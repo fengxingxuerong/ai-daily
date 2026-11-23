@@ -1,0 +1,318 @@
+import { fetchJSON, fetchText } from "./http.mjs";
+import { parseFeed, parseDateSafe } from "./feeds.mjs";
+import { searchBilibiliVideos } from "./bilibili.mjs";
+import {
+  asArray,
+  canonicalUrl,
+  hashId,
+  isAIRelevant,
+  isoFromUnix,
+  stripHtml,
+  textOf,
+  truncate,
+} from "./utils.mjs";
+
+const RSS_FEEDS = [
+  { id: "qbitai", name: "量子位", url: "https://www.qbitai.com/feed", filter: false, limit: 8 },
+  { id: "jiqizhixin", name: "机器之心", url: "https://www.jiqizhixin.com/rss", filter: false, limit: 8 },
+  { id: "infoq", name: "InfoQ 中文", url: "https://www.infoq.cn/feed", filter: true, limit: 8 },
+  { id: "36kr", name: "36 氪", url: "https://36kr.com/feed", filter: true, limit: 8 },
+  { id: "openai", name: "OpenAI", url: "https://openai.com/news/rss.xml", filter: false, limit: 6 },
+  { id: "deepmind", name: "Google DeepMind", url: "https://deepmind.google/blog/rss.xml", filter: false, limit: 6 },
+  { id: "techcrunch", name: "TechCrunch AI", url: "https://techcrunch.com/category/artificial-intelligence/feed/", filter: false, limit: 6 },
+  { id: "verge", name: "The Verge AI", url: "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", filter: false, limit: 6 },
+];
+
+function makeItem(partial) {
+  const url = canonicalUrl(partial.url);
+  return {
+    id: hashId(url || partial.title),
+    source: partial.source,
+    sourceName: partial.sourceName,
+    title: stripHtml(partial.title || "").slice(0, 180),
+    url,
+    publishedAt: partial.publishedAt || null,
+    excerpt: truncate(stripHtml(partial.excerpt || ""), 420),
+    heat: Number(partial.heat) || 0,
+    thumbnail: partial.thumbnail || null,
+    author: partial.author || "",
+  };
+}
+
+async function fetchBilibili() {
+  const urls = [
+    "https://api.bilibili.com/x/web-interface/ranking/v2?rid=0&type=all",
+    "https://api.bilibili.com/x/web-interface/ranking/v2?rid=188&type=all",
+    "https://api.bilibili.com/x/web-interface/popular?ps=50&pn=1",
+  ];
+  const responses = await Promise.allSettled(urls.map((url) => fetchJSON(url)));
+  const seen = new Set();
+  const items = [];
+
+  for (const response of responses) {
+    if (response.status !== "fulfilled") continue;
+    const list = asArray(response.value?.data?.list);
+    for (const video of list) {
+      const title = stripHtml(video.title || "");
+      const desc = stripHtml(video.desc || "");
+      if (!title || seen.has(video.bvid)) continue;
+      if (!isAIRelevant(title, desc)) continue;
+      seen.add(video.bvid);
+      items.push(
+        makeItem({
+          source: "bilibili",
+          sourceName: "B 站热榜",
+          title,
+          url: `https://www.bilibili.com/video/${video.bvid}`,
+          publishedAt: isoFromUnix(video.pubdate),
+          excerpt: desc || `${video.owner?.name || ""} · ${video.tname || ""}`,
+          heat: video.stat?.view || 0,
+          thumbnail: String(video.pic || "").replace(/^http:/, "https:"),
+          author: video.owner?.name || "",
+        }),
+      );
+    }
+  }
+
+  // 热榜里 AI 内容有限，再用搜索补一批最近发布的 AI 视频。
+  try {
+    const searched = await searchBilibiliVideos(["AI大模型", "AI早报", "DeepSeek"], 12);
+    const existing = new Set(items.map((item) => item.url));
+    for (const result of searched) {
+      const item = makeItem(result);
+      if (!existing.has(item.url)) {
+        items.push(item);
+        existing.add(item.url);
+      }
+    }
+  } catch (error) {
+    console.warn(`[bilibili] 搜索补充失败：${error.message}`);
+  }
+
+  return items.slice(0, 32);
+}
+
+async function fetchHackerNews() {
+  const since = Math.floor(Date.now() / 1000) - 4 * 86400;
+  const urls = [
+    `https://hn.algolia.com/api/v1/search?query=AI&tags=story&hitsPerPage=40&numericFilters=created_at_i%3E${since},points%3E25`,
+    `https://hn.algolia.com/api/v1/search_by_date?query=LLM&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E${since}`,
+    `https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=20&numericFilters=created_at_i%3E${since}`,
+  ];
+  const responses = await Promise.allSettled(urls.map((url) => fetchJSON(url, {}, 20000)));
+  const seen = new Set();
+  const items = [];
+
+  for (const response of responses) {
+    if (response.status !== "fulfilled") continue;
+    for (const hit of asArray(response.value?.hits)) {
+      if (!hit?.objectID || seen.has(hit.objectID)) continue;
+      const title = hit.title || "";
+      if (!title) continue;
+      if (!isAIRelevant(title, hit.story_text || "")) continue;
+      seen.add(hit.objectID);
+      items.push(
+        makeItem({
+          source: "hackernews",
+          sourceName: "Hacker News",
+          title,
+          url: hit.url || `https://news.ycombinator.com/item?id=${hit.objectID}`,
+          publishedAt: hit.created_at || null,
+          excerpt: hit.story_text || title,
+          heat: hit.points || 0,
+          author: hit.author || "",
+        }),
+      );
+    }
+  }
+  return items.slice(0, 30);
+}
+
+async function fetchArxiv() {
+  const url =
+    "https://export.arxiv.org/api/query?search_query=cat:cs.AI+OR+cat:cs.CL+OR+cat:cs.LG&sortBy=submittedDate&sortOrder=descending&max_results=40";
+  const xml = await fetchText(url, {}, 30000);
+  const feed = parseFeed(xml);
+  return feed.items
+    .filter((entry) => entry.title && entry.link)
+    .slice(0, 26)
+    .map((entry) =>
+      makeItem({
+        source: "arxiv",
+        sourceName: "arXiv",
+        title: entry.title,
+        url: entry.link,
+        publishedAt: parseDateSafe(entry.pubDate),
+        excerpt: entry.description,
+        heat: 0,
+        author: entry.author,
+      }),
+    );
+}
+
+async function fetchGitHub() {
+  const since = new Date(Date.now() - 75 * 86400_000).toISOString().slice(0, 10);
+  const headers = { accept: "application/vnd.github+json" };
+  if (process.env.GITHUB_TOKEN) {
+    headers.authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
+  }
+  const queries = [
+    `topic:llm created:>${since}`,
+    `topic:ai-agents created:>${since}`,
+    `topic:generative-ai created:>${since}`,
+  ];
+  const responses = await Promise.allSettled(
+    queries.map((query) =>
+      fetchJSON(
+        `https://api.github.com/search/repositories?q=${encodeURIComponent(query)}&sort=stars&order=desc&per_page=12`,
+        { headers },
+        25000,
+      ),
+    ),
+  );
+  const seen = new Set();
+  const items = [];
+  for (const response of responses) {
+    if (response.status !== "fulfilled") continue;
+    for (const repo of asArray(response.value?.items)) {
+      if (!repo?.full_name || seen.has(repo.full_name)) continue;
+      if (!repo.description) continue;
+      seen.add(repo.full_name);
+      items.push(
+        makeItem({
+          source: "github",
+          sourceName: "GitHub 新项目",
+          title: `${repo.full_name} · ${truncate(repo.description, 60)}`,
+          url: repo.html_url,
+          publishedAt: repo.pushed_at || repo.created_at || null,
+          excerpt: `${repo.description}${repo.language ? ` · ${repo.language}` : ""} · ★ ${repo.stargazers_count}`,
+          heat: repo.stargazers_count || 0,
+          author: repo.owner?.login || "",
+        }),
+      );
+    }
+  }
+  return items.slice(0, 20);
+}
+
+async function fetchWeibo() {
+  const json = await fetchJSON(
+    "https://weibo.com/ajax/side/hotSearch",
+    { headers: { referer: "https://weibo.com/", accept: "application/json" } },
+    20000,
+  );
+  const items = [];
+  for (const topic of asArray(json?.data?.realtime)) {
+    const word = String(topic.word || "").replace(/^#|#$/g, "");
+    if (!word || !isAIRelevant(word, topic.note || "")) continue;
+    items.push(
+      makeItem({
+        source: "weibo",
+        sourceName: "微博热搜",
+        title: word,
+        url: `https://s.weibo.com/weibo?q=${encodeURIComponent(`#${word}#`)}`,
+        publishedAt: isoFromUnix(topic.onboard_time || topic.time),
+        excerpt: topic.note || `微博热搜 · 热度 ${topic.num || "-"}`,
+        heat: topic.num || 0,
+      }),
+    );
+  }
+  return items.slice(0, 10);
+}
+
+async function fetchRSSFeed(feed) {
+  const xml = await fetchText(feed.url, {}, 25000);
+  const parsed = parseFeed(xml);
+  const now = Date.now();
+  return parsed.items
+    .filter((entry) => {
+      if (!entry.title || !entry.link) return false;
+      if (feed.filter && !isAIRelevant(entry.title, entry.description)) return false;
+      const time = parseDateSafe(entry.pubDate);
+      if (time && now - new Date(time).getTime() > 12 * 86400_000) return false;
+      return true;
+    })
+    .slice(0, feed.limit)
+    .map((entry) =>
+      makeItem({
+        source: "rss",
+        sourceName: feed.name,
+        title: entry.title,
+        url: entry.link,
+        publishedAt: parseDateSafe(entry.pubDate),
+        excerpt: entry.description,
+        author: entry.author,
+      }),
+    );
+}
+
+async function fetchRSSHub() {
+  const base = (process.env.RSSHUB_BASE || "").replace(/\/+$/, "");
+  if (!base) return [];
+  const routes = [
+    { route: "/zhihu/hotlist", name: "知乎热榜", filter: true, limit: 8 },
+    { route: "/twitter/user/OpenAI", name: "X · OpenAI", filter: false, limit: 5 },
+    { route: "/twitter/user/AnthropicAI", name: "X · Anthropic", filter: false, limit: 5 },
+    { route: "/twitter/user/GoogleDeepMind", name: "X · DeepMind", filter: false, limit: 5 },
+    { route: "/twitter/user/Kimi_Moonshot", name: "X · Kimi", filter: false, limit: 5 },
+  ];
+  const results = await Promise.allSettled(
+    routes.map(async (route) => {
+      const xml = await fetchText(`${base}${route.route}`, {}, 18000);
+      const parsed = parseFeed(xml);
+      return parsed.items
+        .filter((entry) => entry.title && entry.link && (!route.filter || isAIRelevant(entry.title, entry.description)))
+        .slice(0, route.limit)
+        .map((entry) =>
+          makeItem({
+            source: route.route.includes("twitter") ? "x" : "zhihu",
+            sourceName: route.name,
+            title: entry.title,
+            url: entry.link,
+            publishedAt: parseDateSafe(entry.pubDate),
+            excerpt: entry.description,
+            author: entry.author,
+          }),
+        );
+    }),
+  );
+  const items = [];
+  for (const result of results) {
+    if (result.status === "fulfilled") items.push(...result.value);
+  }
+  return items;
+}
+
+export async function collectAll() {
+  const errors = [];
+  const items = [];
+
+  const tasks = [
+    { name: "bilibili", run: fetchBilibili },
+    { name: "hackernews", run: fetchHackerNews },
+    { name: "arxiv", run: fetchArxiv },
+    { name: "github", run: fetchGitHub },
+    { name: "weibo", run: fetchWeibo },
+    { name: "rss", run: async () => {
+      const results = await Promise.allSettled(RSS_FEEDS.map((feed) => fetchRSSFeed(feed)));
+      const collected = [];
+      results.forEach((result, index) => {
+        if (result.status === "fulfilled") collected.push(...result.value);
+        else errors.push({ source: RSS_FEEDS[index].name, message: String(result.reason?.message || result.reason) });
+      });
+      return collected;
+    } },
+    { name: "rsshub", run: fetchRSSHub },
+  ];
+
+  const results = await Promise.allSettled(tasks.map((task) => task.run()));
+  results.forEach((result, index) => {
+    if (result.status === "fulfilled") {
+      items.push(...result.value);
+    } else {
+      errors.push({ source: tasks[index].name, message: String(result.reason?.message || result.reason) });
+    }
+  });
+
+  return { items, errors };
+}

@@ -1,0 +1,307 @@
+import crypto from "node:crypto";
+import fs from "node:fs";
+import path from "node:path";
+
+export const ROOT = path.resolve(import.meta.dirname, "..", "..");
+
+export const CATEGORIES = [
+  "模型发布",
+  "产品应用",
+  "开源项目",
+  "研究论文",
+  "行业动态",
+  "教程观点",
+  "硬件算力",
+];
+
+export const AI_TERMS = [
+  "ai",
+  "a.i.",
+  "agi",
+  "人工智能",
+  "大模型",
+  "大语言模型",
+  "语言模型",
+  "多模态",
+  "生成式",
+  "llm",
+  "gpt",
+  "chatgpt",
+  "claude",
+  "gemini",
+  "deepseek",
+  "qwen",
+  "通义",
+  "千问",
+  "文心",
+  "豆包",
+  "kimi",
+  "智谱",
+  "glm",
+  "grok",
+  "llama",
+  "mistral",
+  "sora",
+  "midjourney",
+  "stable diffusion",
+  "agent",
+  "智能体",
+  "机器学习",
+  "深度学习",
+  "神经网络",
+  "推理模型",
+  "算力",
+  "英伟达",
+  "nvidia",
+  "openai",
+  "anthropic",
+  "hugging face",
+  "transformer",
+  "rag",
+  "微调",
+  "模型训练",
+  "具身智能",
+  "自动驾驶",
+  "世界模型",
+];
+
+export function readJSON(file, fallback) {
+  try {
+    return JSON.parse(fs.readFileSync(file, "utf8"));
+  } catch {
+    return fallback;
+  }
+}
+
+export function writeJSON(file, value) {
+  fs.mkdirSync(path.dirname(file), { recursive: true });
+  fs.writeFileSync(file, JSON.stringify(value, null, 2) + "\n", "utf8");
+}
+
+export function filePath(...parts) {
+  return path.join(ROOT, ...parts);
+}
+
+export function asArray(value) {
+  if (value == null) return [];
+  return Array.isArray(value) ? value : [value];
+}
+
+export function textOf(value) {
+  if (value == null) return "";
+  if (typeof value === "string") return value;
+  if (typeof value === "number") return String(value);
+  if (Array.isArray(value)) return value.map(textOf).join("");
+  if (typeof value === "object") {
+    if (typeof value["#text"] === "string") return value["#text"];
+    if (typeof value.__cdata === "string") return value.__cdata;
+  }
+  return "";
+}
+
+const ENTITIES = {
+  amp: "&",
+  lt: "<",
+  gt: ">",
+  quot: '"',
+  apos: "'",
+  nbsp: " ",
+  hellip: "…",
+  mdash: "—",
+  ndash: "–",
+  ldquo: "“",
+  rdquo: "”",
+  lsquo: "‘",
+  rsquo: "’",
+};
+
+export function decodeEntities(input = "") {
+  return input
+    .replace(/&#x([0-9a-f]+);/gi, (_, hex) => String.fromCodePoint(parseInt(hex, 16)))
+    .replace(/&#(\d+);/g, (_, num) => String.fromCodePoint(Number(num)))
+    .replace(/&([a-z]+);/gi, (match, name) => ENTITIES[name.toLowerCase()] ?? match);
+}
+
+export function stripHtml(input = "") {
+  return decodeEntities(
+    String(input)
+      .replace(/<script[\s\S]*?<\/script>/gi, " ")
+      .replace(/<style[\s\S]*?<\/style>/gi, " ")
+      .replace(/<[^>]+>/g, " "),
+  )
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+export function truncate(input = "", max = 200) {
+  const text = String(input).trim();
+  return text.length > max ? text.slice(0, max - 1).trimEnd() + "…" : text;
+}
+
+export function canonicalUrl(input = "") {
+  try {
+    const url = new URL(input);
+    url.hash = "";
+    const drop = [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content",
+      "spm_id_from",
+      "vd_source",
+      "share_source",
+      "share_medium",
+      "fbclid",
+      "gclid",
+      "ref",
+    ];
+    for (const key of drop) url.searchParams.delete(key);
+    if (url.pathname.length > 1) url.pathname = url.pathname.replace(/\/+$/, "");
+    return url.toString();
+  } catch {
+    return String(input).trim();
+  }
+}
+
+export function hashId(input = "") {
+  return crypto.createHash("sha1").update(String(input)).digest("hex").slice(0, 12);
+}
+
+export function clamp(value, min, max) {
+  return Math.min(max, Math.max(min, value));
+}
+
+export function round(value, digits = 1) {
+  const factor = 10 ** digits;
+  return Math.round(value * factor) / factor;
+}
+
+export function sleep(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+export function nowISO() {
+  return new Date().toISOString();
+}
+
+export function todayShanghai(date = new Date()) {
+  return new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Asia/Shanghai",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+  }).format(date);
+}
+
+export function weekdayShanghai(date = new Date()) {
+  const name = new Intl.DateTimeFormat("en-US", {
+    timeZone: "Asia/Shanghai",
+    weekday: "short",
+  }).format(date);
+  return ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].indexOf(name);
+}
+
+export function daysAgoISO(days, date = new Date()) {
+  return new Date(date.getTime() - days * 86400_000).toISOString();
+}
+
+export function isoFromUnix(seconds) {
+  const n = Number(seconds);
+  if (!Number.isFinite(n) || n <= 0) return null;
+  return new Date(n * 1000).toISOString();
+}
+
+export function isAIRelevant(...texts) {
+  const haystack = texts.filter(Boolean).join(" ").toLowerCase();
+  return AI_TERMS.some((term) => haystack.includes(term));
+}
+
+export function matchedTerms(text = "") {
+  const haystack = text.toLowerCase();
+  return AI_TERMS.filter((term) => haystack.includes(term));
+}
+
+export function guessCategory(text = "", source = "") {
+  if (source === "arxiv") return "研究论文";
+  if (source === "github") return "开源项目";
+  const t = text.toLowerCase();
+  if (/芯片|gpu|算力|显存|数据中心|英伟达|nvidia|台积电|服务器|训练集群/.test(t)) return "硬件算力";
+  if (/论文|研究|benchmark|评测|基准|实验|arxiv|sota|数据集/.test(t)) return "研究论文";
+  if (/开源|github|仓库|权重|repo|star/.test(t)) return "开源项目";
+  if (/发布|上线|推出|更新|版本|模型|release|launch|api/.test(t)) return "模型发布";
+  if (/教程|指南|实践|复盘|访谈|观点|如何|技巧|prompt/.test(t)) return "教程观点";
+  if (/融资|收购|合作|政策|监管|裁员|财报|公司|市场/.test(t)) return "行业动态";
+  return "产品应用";
+}
+
+export function normalizeTitle(title = "") {
+  return String(title)
+    .toLowerCase()
+    .replace(/[^\p{L}\p{N}]+/gu, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+export function titleSimilarity(a, b) {
+  const na = normalizeTitle(a);
+  const nb = normalizeTitle(b);
+  if (!na || !nb) return 0;
+  if (na === nb) return 1;
+  if (na.includes(nb) || nb.includes(na)) {
+    return Math.min(na.length, nb.length) / Math.max(na.length, nb.length);
+  }
+  const ta = new Set(na.split(" ").filter((x) => x.length > 1));
+  const tb = new Set(nb.split(" ").filter((x) => x.length > 1));
+  if (!ta.size || !tb.size) return 0;
+  let hit = 0;
+  for (const token of ta) if (tb.has(token)) hit += 1;
+  return hit / Math.min(ta.size, tb.size);
+}
+
+export function dedupeItems(items) {
+  const output = [];
+  const urls = new Set();
+  for (const item of items) {
+    const url = canonicalUrl(item.url);
+    if (!url || urls.has(url)) continue;
+    const duplicate = output.find(
+      (existing) =>
+        titleSimilarity(existing.title, item.title) > 0.86 &&
+        Math.abs(new Date(existing.publishedAt || 0).getTime() - new Date(item.publishedAt || 0).getTime()) < 86400_000 * 3,
+    );
+    if (duplicate) {
+      if ((item.heat || 0) > (duplicate.heat || 0)) {
+        Object.assign(duplicate, item);
+      }
+      continue;
+    }
+    urls.add(url);
+    output.push({ ...item, url });
+  }
+  return output;
+}
+
+export function mapLimit(list, limit, fn) {
+  const results = new Array(list.length);
+  let cursor = 0;
+  async function worker() {
+    while (cursor < list.length) {
+      const index = cursor++;
+      results[index] = await fn(list[index], index);
+    }
+  }
+  const workers = Array.from({ length: Math.min(limit, list.length) }, worker);
+  return Promise.all(workers).then(() => results);
+}
+
+export function formatDateCN(date) {
+  const d = new Date(`${date}T00:00:00+08:00`);
+  return new Intl.DateTimeFormat("zh-CN", {
+    timeZone: "Asia/Shanghai",
+    year: "numeric",
+    month: "long",
+    day: "numeric",
+    weekday: "short",
+  }).format(d);
+}

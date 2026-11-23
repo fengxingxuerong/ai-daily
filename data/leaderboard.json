@@ -1,0 +1,892 @@
+{
+  "generatedAt": "2026-11-23T22:34:13.304Z",
+  "modelsUpdatedAt": "2026-11-24",
+  "weights": {
+    "frontend": 0.12,
+    "backend": 0.13,
+    "coding": 0.18,
+    "reasoning": 0.18,
+    "longContext": 0.1,
+    "chinese": 0.1,
+    "toolUse": 0.1,
+    "value": 0.09
+  },
+  "dimensions": [
+    {
+      "key": "overall",
+      "label": "综合",
+      "desc": "八个维度按权重加权的综合得分"
+    },
+    {
+      "key": "frontend",
+      "label": "前端",
+      "desc": "页面还原、组件拆分、交互与样式细节"
+    },
+    {
+      "key": "backend",
+      "label": "后端",
+      "desc": "接口设计、数据库、并发与故障排查"
+    },
+    {
+      "key": "coding",
+      "label": "代码",
+      "desc": "复杂仓库理解、重构与测试通过率"
+    },
+    {
+      "key": "reasoning",
+      "label": "推理",
+      "desc": "数学、逻辑与多步规划"
+    },
+    {
+      "key": "longContext",
+      "label": "长上下文",
+      "desc": "长文档检索与跨章节一致性"
+    },
+    {
+      "key": "chinese",
+      "label": "中文",
+      "desc": "中文理解、写作与本土知识"
+    },
+    {
+      "key": "toolUse",
+      "label": "工具调用",
+      "desc": "Agent 编排与函数调用可靠性"
+    },
+    {
+      "key": "value",
+      "label": "性价比",
+      "desc": "能力与价格之比，兼顾免费额度"
+    }
+  ],
+  "boards": {
+    "overall": [
+      {
+        "rank": 1,
+        "id": "gpt-6-1-sol",
+        "name": "GPT-6.1 Sol",
+        "vendor": "OpenAI",
+        "openSource": false,
+        "score": 93,
+        "trend": 0.1
+      },
+      {
+        "rank": 2,
+        "id": "qwen3-8-max",
+        "name": "Qwen3.8-Max",
+        "vendor": "阿里云",
+        "openSource": true,
+        "score": 91.6,
+        "trend": 0.1
+      },
+      {
+        "rank": 3,
+        "id": "claude-fable-5-2",
+        "name": "Claude Fable 5.2",
+        "vendor": "Anthropic",
+        "openSource": false,
+        "score": 91.3,
+        "trend": 0.3
+      },
+      {
+        "rank": 4,
+        "id": "gemini-4-carbon",
+        "name": "Gemini 4 Carbon",
+        "vendor": "Google",
+        "openSource": false,
+        "score": 91.1,
+        "trend": 1.4
+      },
+      {
+        "rank": 5,
+        "id": "claude-opus-5-5",
+        "name": "Claude Opus 5.5",
+        "vendor": "Anthropic",
+        "openSource": false,
+        "score": 90.7,
+        "trend": 0.1
+      },
+      {
+        "rank": 6,
+        "id": "kimi-k3",
+        "name": "Kimi K3",
+        "vendor": "月之暗面",
+        "openSource": true,
+        "score": 89.4,
+        "trend": 0.9
+      },
+      {
+        "rank": 7,
+        "id": "glm-5-3",
+        "name": "GLM-5.3",
+        "vendor": "智谱 AI",
+        "openSource": true,
+        "score": 88.8,
+        "trend": 1.1
+      },
+      {
+        "rank": 8,
+        "id": "deepseek-v4-1-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "vendor": "DeepSeek",
+        "openSource": true,
+        "score": 88.3,
+        "trend": 2.8
+      },
+      {
+        "rank": 9,
+        "id": "grok-4-7",
+        "name": "Grok 4.7",
+        "vendor": "xAI",
+        "openSource": false,
+        "score": 86.5,
+        "trend": -1.2
+      },
+      {
+        "rank": 10,
+        "id": "mistral-large-4",
+        "name": "Mistral Large 4",
+        "vendor": "Mistral AI",
+        "openSource": true,
+        "score": 83.5,
+        "trend": -0.5
+      }
+    ],
+    "frontend": [
+      {
+        "rank": 1,
+        "id": "claude-fable-5-2",
+        "name": "Claude Fable 5.2",
+        "vendor": "Anthropic",
+        "openSource": false,
+        "score": 96,
+        "trend": 0
+      },
+      {
+        "rank": 2,
+        "id": "gpt-6-1-sol",
+        "name": "GPT-6.1 Sol",
+        "vendor": "OpenAI",
+        "openSource": false,
+        "score": 94,
+        "trend": 0
+      },
+      {
+        "rank": 3,
+        "id": "claude-opus-5-5",
+        "name": "Claude Opus 5.5",
+        "vendor": "Anthropic",
+        "openSource": false,
+        "score": 94,
+        "trend": 0
+      },
+      {
+        "rank": 4,
+        "id": "gemini-4-carbon",
+        "name": "Gemini 4 Carbon",
+        "vendor": "Google",
+        "openSource": false,
+        "score": 91,
+        "trend": 0
+      },
+      {
+        "rank": 5,
+        "id": "qwen3-8-max",
+        "name": "Qwen3.8-Max",
+        "vendor": "阿里云",
+        "openSource": true,
+        "score": 90,
+        "trend": 0
+      },
+      {
+        "rank": 6,
+        "id": "grok-4-7",
+        "name": "Grok 4.7",
+        "vendor": "xAI",
+        "openSource": false,
+        "score": 87,
+        "trend": 0
+      },
+      {
+        "rank": 7,
+        "id": "kimi-k3",
+        "name": "Kimi K3",
+        "vendor": "月之暗面",
+        "openSource": true,
+        "score": 85,
+        "trend": 0
+      },
+      {
+        "rank": 8,
+        "id": "glm-5-3",
+        "name": "GLM-5.3",
+        "vendor": "智谱 AI",
+        "openSource": true,
+        "score": 85,
+        "trend": 0
+      },
+      {
+        "rank": 9,
+        "id": "mistral-large-4",
+        "name": "Mistral Large 4",
+        "vendor": "Mistral AI",
+        "openSource": true,
+        "score": 83,
+        "trend": 0
+      },
+      {
+        "rank": 10,
+        "id": "deepseek-v4-1-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "vendor": "DeepSeek",
+        "openSource": true,
+        "score": 82,
+        "trend": 0
+      }
+    ],
+    "backend": [
+      {
+        "rank": 1,
+        "id": "claude-opus-5-5",
+        "name": "Claude Opus 5.5",
+        "vendor": "Anthropic",
+        "openSource": false,
+        "score": 95,
+        "trend": 0
+      },
+      {
+        "rank": 2,
+        "id": "gpt-6-1-sol",
+        "name": "GPT-6.1 Sol",
+        "vendor": "OpenAI",
+        "openSource": false,
+        "score": 93,
+        "trend": 0
+      },
+      {
+        "rank": 3,
+        "id": "claude-fable-5-2",
+        "name": "Claude Fable 5.2",
+        "vendor": "Anthropic",
+        "openSource": false,
+        "score": 93,
+        "trend": 0
+      },
+      {
+        "rank": 4,
+        "id": "qwen3-8-max",
+        "name": "Qwen3.8-Max",
+        "vendor": "阿里云",
+        "openSource": true,
+        "score": 89,
+        "trend": 0
+      },
+      {
+        "rank": 5,
+        "id": "gemini-4-carbon",
+        "name": "Gemini 4 Carbon",
+        "vendor": "Google",
+        "openSource": false,
+        "score": 89,
+        "trend": 0
+      },
+      {
+        "rank": 6,
+        "id": "glm-5-3",
+        "name": "GLM-5.3",
+        "vendor": "智谱 AI",
+        "openSource": true,
+        "score": 87,
+        "trend": 0
+      },
+      {
+        "rank": 7,
+        "id": "deepseek-v4-1-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "vendor": "DeepSeek",
+        "openSource": true,
+        "score": 86,
+        "trend": 0
+      },
+      {
+        "rank": 8,
+        "id": "kimi-k3",
+        "name": "Kimi K3",
+        "vendor": "月之暗面",
+        "openSource": true,
+        "score": 85,
+        "trend": 0
+      },
+      {
+        "rank": 9,
+        "id": "grok-4-7",
+        "name": "Grok 4.7",
+        "vendor": "xAI",
+        "openSource": false,
+        "score": 85,
+        "trend": 0
+      },
+      {
+        "rank": 10,
+        "id": "mistral-large-4",
+        "name": "Mistral Large 4",
+        "vendor": "Mistral AI",
+        "openSource": true,
+        "score": 84,
+        "trend": 0
+      }
+    ],
+    "coding": [
+      {
+        "rank": 1,
+        "id": "claude-fable-5-2",
+        "name": "Claude Fable 5.2",
+        "vendor": "Anthropic",
+        "openSource": false,
+        "score": 98,
+        "trend": 0
+      },
+      {
+        "rank": 2,
+        "id": "claude-opus-5-5",
+        "name": "Claude Opus 5.5",
+        "vendor": "Anthropic",
+        "openSource": false,
+        "score": 95,
+        "trend": 0
+      },
+      {
+        "rank": 3,
+        "id": "gpt-6-1-sol",
+        "name": "GPT-6.1 Sol",
+        "vendor": "OpenAI",
+        "openSource": false,
+        "score": 94,
+        "trend": 0
+      },
+      {
+        "rank": 4,
+        "id": "qwen3-8-max",
+        "name": "Qwen3.8-Max",
+        "vendor": "阿里云",
+        "openSource": true,
+        "score": 89,
+        "trend": 0
+      },
+      {
+        "rank": 5,
+        "id": "gemini-4-carbon",
+        "name": "Gemini 4 Carbon",
+        "vendor": "Google",
+        "openSource": false,
+        "score": 89,
+        "trend": 0
+      },
+      {
+        "rank": 6,
+        "id": "glm-5-3",
+        "name": "GLM-5.3",
+        "vendor": "智谱 AI",
+        "openSource": true,
+        "score": 88,
+        "trend": 0
+      },
+      {
+        "rank": 7,
+        "id": "deepseek-v4-1-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "vendor": "DeepSeek",
+        "openSource": true,
+        "score": 88,
+        "trend": 0
+      },
+      {
+        "rank": 8,
+        "id": "kimi-k3",
+        "name": "Kimi K3",
+        "vendor": "月之暗面",
+        "openSource": true,
+        "score": 87,
+        "trend": 0
+      },
+      {
+        "rank": 9,
+        "id": "grok-4-7",
+        "name": "Grok 4.7",
+        "vendor": "xAI",
+        "openSource": false,
+        "score": 86,
+        "trend": 0
+      },
+      {
+        "rank": 10,
+        "id": "mistral-large-4",
+        "name": "Mistral Large 4",
+        "vendor": "Mistral AI",
+        "openSource": true,
+        "score": 85,
+        "trend": 0
+      }
+    ],
+    "reasoning": [
+      {
+        "rank": 1,
+        "id": "gpt-6-1-sol",
+        "name": "GPT-6.1 Sol",
+        "vendor": "OpenAI",
+        "openSource": false,
+        "score": 97,
+        "trend": 0
+      },
+      {
+        "rank": 2,
+        "id": "claude-fable-5-2",
+        "name": "Claude Fable 5.2",
+        "vendor": "Anthropic",
+        "openSource": false,
+        "score": 96,
+        "trend": 0
+      },
+      {
+        "rank": 3,
+        "id": "claude-opus-5-5",
+        "name": "Claude Opus 5.5",
+        "vendor": "Anthropic",
+        "openSource": false,
+        "score": 94,
+        "trend": 0
+      },
+      {
+        "rank": 4,
+        "id": "gemini-4-carbon",
+        "name": "Gemini 4 Carbon",
+        "vendor": "Google",
+        "openSource": false,
+        "score": 92,
+        "trend": 0
+      },
+      {
+        "rank": 5,
+        "id": "grok-4-7",
+        "name": "Grok 4.7",
+        "vendor": "xAI",
+        "openSource": false,
+        "score": 92,
+        "trend": 0
+      },
+      {
+        "rank": 6,
+        "id": "qwen3-8-max",
+        "name": "Qwen3.8-Max",
+        "vendor": "阿里云",
+        "openSource": true,
+        "score": 91,
+        "trend": 0
+      },
+      {
+        "rank": 7,
+        "id": "kimi-k3",
+        "name": "Kimi K3",
+        "vendor": "月之暗面",
+        "openSource": true,
+        "score": 89,
+        "trend": 0
+      },
+      {
+        "rank": 8,
+        "id": "deepseek-v4-1-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "vendor": "DeepSeek",
+        "openSource": true,
+        "score": 87,
+        "trend": 0
+      },
+      {
+        "rank": 9,
+        "id": "glm-5-3",
+        "name": "GLM-5.3",
+        "vendor": "智谱 AI",
+        "openSource": true,
+        "score": 86,
+        "trend": 0
+      },
+      {
+        "rank": 10,
+        "id": "mistral-large-4",
+        "name": "Mistral Large 4",
+        "vendor": "Mistral AI",
+        "openSource": true,
+        "score": 86,
+        "trend": 0
+      }
+    ],
+    "longContext": [
+      {
+        "rank": 1,
+        "id": "gemini-4-carbon",
+        "name": "Gemini 4 Carbon",
+        "vendor": "Google",
+        "openSource": false,
+        "score": 98,
+        "trend": 0
+      },
+      {
+        "rank": 2,
+        "id": "kimi-k3",
+        "name": "Kimi K3",
+        "vendor": "月之暗面",
+        "openSource": true,
+        "score": 97,
+        "trend": 0
+      },
+      {
+        "rank": 3,
+        "id": "qwen3-8-max",
+        "name": "Qwen3.8-Max",
+        "vendor": "阿里云",
+        "openSource": true,
+        "score": 95,
+        "trend": 0
+      },
+      {
+        "rank": 4,
+        "id": "gpt-6-1-sol",
+        "name": "GPT-6.1 Sol",
+        "vendor": "OpenAI",
+        "openSource": false,
+        "score": 94,
+        "trend": 0
+      },
+      {
+        "rank": 5,
+        "id": "claude-fable-5-2",
+        "name": "Claude Fable 5.2",
+        "vendor": "Anthropic",
+        "openSource": false,
+        "score": 94,
+        "trend": 0
+      },
+      {
+        "rank": 6,
+        "id": "grok-4-7",
+        "name": "Grok 4.7",
+        "vendor": "xAI",
+        "openSource": false,
+        "score": 94,
+        "trend": 0
+      },
+      {
+        "rank": 7,
+        "id": "claude-opus-5-5",
+        "name": "Claude Opus 5.5",
+        "vendor": "Anthropic",
+        "openSource": false,
+        "score": 92,
+        "trend": 0
+      },
+      {
+        "rank": 8,
+        "id": "glm-5-3",
+        "name": "GLM-5.3",
+        "vendor": "智谱 AI",
+        "openSource": true,
+        "score": 92,
+        "trend": 0
+      },
+      {
+        "rank": 9,
+        "id": "deepseek-v4-1-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "vendor": "DeepSeek",
+        "openSource": true,
+        "score": 91,
+        "trend": 0
+      },
+      {
+        "rank": 10,
+        "id": "mistral-large-4",
+        "name": "Mistral Large 4",
+        "vendor": "Mistral AI",
+        "openSource": true,
+        "score": 82,
+        "trend": 0
+      }
+    ],
+    "chinese": [
+      {
+        "rank": 1,
+        "id": "qwen3-8-max",
+        "name": "Qwen3.8-Max",
+        "vendor": "阿里云",
+        "openSource": true,
+        "score": 97,
+        "trend": 0
+      },
+      {
+        "rank": 2,
+        "id": "deepseek-v4-1-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "vendor": "DeepSeek",
+        "openSource": true,
+        "score": 94,
+        "trend": 0
+      },
+      {
+        "rank": 3,
+        "id": "kimi-k3",
+        "name": "Kimi K3",
+        "vendor": "月之暗面",
+        "openSource": true,
+        "score": 93,
+        "trend": 0
+      },
+      {
+        "rank": 4,
+        "id": "glm-5-3",
+        "name": "GLM-5.3",
+        "vendor": "智谱 AI",
+        "openSource": true,
+        "score": 93,
+        "trend": 0
+      },
+      {
+        "rank": 5,
+        "id": "gemini-4-carbon",
+        "name": "Gemini 4 Carbon",
+        "vendor": "Google",
+        "openSource": false,
+        "score": 91,
+        "trend": 0
+      },
+      {
+        "rank": 6,
+        "id": "gpt-6-1-sol",
+        "name": "GPT-6.1 Sol",
+        "vendor": "OpenAI",
+        "openSource": false,
+        "score": 89,
+        "trend": 0
+      },
+      {
+        "rank": 7,
+        "id": "claude-fable-5-2",
+        "name": "Claude Fable 5.2",
+        "vendor": "Anthropic",
+        "openSource": false,
+        "score": 87,
+        "trend": 0
+      },
+      {
+        "rank": 8,
+        "id": "claude-opus-5-5",
+        "name": "Claude Opus 5.5",
+        "vendor": "Anthropic",
+        "openSource": false,
+        "score": 85,
+        "trend": 0
+      },
+      {
+        "rank": 9,
+        "id": "grok-4-7",
+        "name": "Grok 4.7",
+        "vendor": "xAI",
+        "openSource": false,
+        "score": 80,
+        "trend": 0
+      },
+      {
+        "rank": 10,
+        "id": "mistral-large-4",
+        "name": "Mistral Large 4",
+        "vendor": "Mistral AI",
+        "openSource": true,
+        "score": 77,
+        "trend": 0
+      }
+    ],
+    "toolUse": [
+      {
+        "rank": 1,
+        "id": "gpt-6-1-sol",
+        "name": "GPT-6.1 Sol",
+        "vendor": "OpenAI",
+        "openSource": false,
+        "score": 97,
+        "trend": 0
+      },
+      {
+        "rank": 2,
+        "id": "claude-fable-5-2",
+        "name": "Claude Fable 5.2",
+        "vendor": "Anthropic",
+        "openSource": false,
+        "score": 97,
+        "trend": 0
+      },
+      {
+        "rank": 3,
+        "id": "claude-opus-5-5",
+        "name": "Claude Opus 5.5",
+        "vendor": "Anthropic",
+        "openSource": false,
+        "score": 94,
+        "trend": 0
+      },
+      {
+        "rank": 4,
+        "id": "qwen3-8-max",
+        "name": "Qwen3.8-Max",
+        "vendor": "阿里云",
+        "openSource": true,
+        "score": 91,
+        "trend": 0
+      },
+      {
+        "rank": 5,
+        "id": "gemini-4-carbon",
+        "name": "Gemini 4 Carbon",
+        "vendor": "Google",
+        "openSource": false,
+        "score": 91,
+        "trend": 0
+      },
+      {
+        "rank": 6,
+        "id": "glm-5-3",
+        "name": "GLM-5.3",
+        "vendor": "智谱 AI",
+        "openSource": true,
+        "score": 89,
+        "trend": 0
+      },
+      {
+        "rank": 7,
+        "id": "kimi-k3",
+        "name": "Kimi K3",
+        "vendor": "月之暗面",
+        "openSource": true,
+        "score": 88,
+        "trend": 0
+      },
+      {
+        "rank": 8,
+        "id": "grok-4-7",
+        "name": "Grok 4.7",
+        "vendor": "xAI",
+        "openSource": false,
+        "score": 87,
+        "trend": 0
+      },
+      {
+        "rank": 9,
+        "id": "deepseek-v4-1-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "vendor": "DeepSeek",
+        "openSource": true,
+        "score": 84,
+        "trend": 0
+      },
+      {
+        "rank": 10,
+        "id": "mistral-large-4",
+        "name": "Mistral Large 4",
+        "vendor": "Mistral AI",
+        "openSource": true,
+        "score": 83,
+        "trend": 0
+      }
+    ],
+    "value": [
+      {
+        "rank": 1,
+        "id": "deepseek-v4-1-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "vendor": "DeepSeek",
+        "openSource": true,
+        "score": 99,
+        "trend": 0
+      },
+      {
+        "rank": 2,
+        "id": "kimi-k3",
+        "name": "Kimi K3",
+        "vendor": "月之暗面",
+        "openSource": true,
+        "score": 96,
+        "trend": 0
+      },
+      {
+        "rank": 3,
+        "id": "qwen3-8-max",
+        "name": "Qwen3.8-Max",
+        "vendor": "阿里云",
+        "openSource": true,
+        "score": 95,
+        "trend": 0
+      },
+      {
+        "rank": 4,
+        "id": "glm-5-3",
+        "name": "GLM-5.3",
+        "vendor": "智谱 AI",
+        "openSource": true,
+        "score": 95,
+        "trend": 0
+      },
+      {
+        "rank": 5,
+        "id": "gemini-4-carbon",
+        "name": "Gemini 4 Carbon",
+        "vendor": "Google",
+        "openSource": false,
+        "score": 89,
+        "trend": 0
+      },
+      {
+        "rank": 6,
+        "id": "mistral-large-4",
+        "name": "Mistral Large 4",
+        "vendor": "Mistral AI",
+        "openSource": true,
+        "score": 85,
+        "trend": 0
+      },
+      {
+        "rank": 7,
+        "id": "gpt-6-1-sol",
+        "name": "GPT-6.1 Sol",
+        "vendor": "OpenAI",
+        "openSource": false,
+        "score": 80,
+        "trend": 0
+      },
+      {
+        "rank": 8,
+        "id": "grok-4-7",
+        "name": "Grok 4.7",
+        "vendor": "xAI",
+        "openSource": false,
+        "score": 76,
+        "trend": 0
+      },
+      {
+        "rank": 9,
+        "id": "claude-opus-5-5",
+        "name": "Claude Opus 5.5",
+        "vendor": "Anthropic",
+        "openSource": false,
+        "score": 66,
+        "trend": 0
+      },
+      {
+        "rank": 10,
+        "id": "claude-fable-5-2",
+        "name": "Claude Fable 5.2",
+        "vendor": "Anthropic",
+        "openSource": false,
+        "score": 55,
+        "trend": 0
+      }
+    ]
+  },
+  "insight": "Claude 以自主 PR 交付加固编码优势，GPT-6.1 靠客服工具链落地，开源量化继续压低成本。"
+}

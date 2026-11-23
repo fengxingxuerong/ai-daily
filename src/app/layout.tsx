@@ -1,0 +1,68 @@
+import type { Metadata, Viewport } from "next";
+import "./globals.css";
+import { SiteHeader } from "@/components/SiteHeader";
+import { SiteFooter } from "@/components/SiteFooter";
+import { getMeta } from "@/lib/data";
+import { SITE_DESCRIPTION, SITE_LOCALE, SITE_NAME, SITE_TAGLINE, SITE_URL } from "@/lib/site";
+
+const TITLE = `${SITE_NAME} · ${SITE_TAGLINE}`;
+
+export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: TITLE,
+    template: `%s · ${SITE_NAME}`,
+  },
+  description: SITE_DESCRIPTION,
+  keywords: ["AI 日报", "大模型", "LLM", "AI 资讯", "模型榜单", "前端", "后端"],
+  applicationName: SITE_NAME,
+  authors: [{ name: SITE_NAME, url: SITE_URL }],
+  creator: SITE_NAME,
+  publisher: SITE_NAME,
+  alternates: {
+    canonical: "/",
+    types: {
+      "application/rss+xml": [{ url: "/feed.xml", title: `${SITE_NAME} · RSS` }],
+    },
+  },
+  openGraph: {
+    type: "website",
+    url: "/",
+    siteName: SITE_NAME,
+    title: TITLE,
+    description: "自动抓取、自动编辑、自动校准的 AI 日报与大模型榜单。",
+    locale: SITE_LOCALE,
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: TITLE,
+    description: "自动抓取、自动编辑、自动校准的 AI 日报与大模型榜单。",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
+  },
+  formatDetection: { telephone: false, email: false, address: false },
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  themeColor: "#080809",
+  colorScheme: "dark",
+};
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  const meta = getMeta();
+  return (
+    <html lang="zh-CN">
+      <body>
+        <div className="site-bg" aria-hidden="true" />
+        <SiteHeader lastReportDate={meta.lastReportDate} />
+        <main>{children}</main>
+        <SiteFooter lastUpdated={meta.lastRunAt} />
+      </body>
+    </html>
+  );
+}

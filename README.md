@@ -1,0 +1,166 @@
+# AI 日报 · Daily Intelligence
+
+每天自动抓取中文与英文 AI 资讯，交给 LLM 选稿、翻译、写摘要，并持续维护一份「大模型能力矩阵 + 智能榜单」。
+
+- **今日日报**：B 站、微博、Hacker News、arXiv、GitHub、AI 媒体与官方博客
+- **常驻页面**：前端 / 后端 / 代码 / 推理 / 长上下文 / 中文 / 工具调用 / 性价比 八维能力矩阵
+- **智能榜单**：九种视角排序，每周由 LLM 依据新证据微调，单次变化上限 ±3 分
+- **全自动**：GitHub Actions 每日抓取 → 写 JSON → 提交 → Vercel 自动构建
+
+## 快速开始
+
+```bash
+# 1. 安装依赖
+npm install
+
+# 2. 配置模型 API
+cp .env.example .env.local
+#    填入 LLM_BASE_URL / LLM_API_KEY / LLM_MODEL
+
+# 3. 生成第一期日报
+npm run pipeline
+
+# 4. 本地预览
+npm run dev
+```
+
+打开 http://localhost:3000 。
+
+首次运行会真实请求所有数据源并调用 3-5 次 LLM，通常 1-3 分钟。如果模型不可用，会自动退化为「自动摘录模式」，仍然能生成页面。
+
+## 常用命令
+
+```bash
+npm run pipeline              # 抓取 + LLM 编辑 + 更新榜单 + 写数据
+npm run pipeline -- --dry-run # 跑完整流程但不写文件
+npm run pipeline:models       # 强制校准一次模型榜
+node scripts/pipeline.mjs --date=2026-11-24  # 指定日期重跑
+npm run dev                   # 本地开发
+npm run build                 # 生产构建
+npm run typecheck             # TypeScript 检查
+```
+
+## 环境变量
+
+| 变量 | 用途 | 必需 |
+| --- | --- | --- |
+| `LLM_BASE_URL` | OpenAI 兼容接口地址，如 `https://api.deepseek.com/v1` | 是 |
+| `LLM_API_KEY` | 模型 API Key | 是 |
+| `LLM_MODEL` | 模型名，如 `bailu-2.8` / `deepseek-chat` | 是 |
+| `GITHUB_TOKEN` | 提高 GitHub API 限额；Vercel 刷新接口中作为 PAT | 否 |
+| `RSSHUB_BASE` | RSSHub 实例地址，启用知乎 / X 来源 | 否 |
+| `CRON_SECRET` | `/api/refresh` 的 Bearer 口令 | 否 |
+| `GITHUB_REPO` | `owner/repo`，手动触发 workflow 用 | 否 |
+| `GITHUB_WORKFLOW` | workflow 文件名，默认 `daily.yml` | 否 |
+
+> `.env.local` 已被 gitignore。不要把 Key 写进代码或提交历史。
+
+## 部署到 Vercel + GitHub Actions
+
+1. 新建 GitHub 仓库并推送本项目。
+2. 在 Vercel 导入仓库，框架会自动识别为 Next.js，无需额外配置。
+3. Vercel → Settings → Environment Variables 添加：
+   - `LLM_BASE_URL`、`LLM_API_KEY`、`LLM_MODEL`
+   - 可选：`CRON_SECRET`、`GITHUB_REPO`、`GITHUB_TOKEN`（需要 `repo` + `workflow` 权限的 PAT）
+4. 打开 GitHub 仓库 → Settings → Actions → General → Workflow permissions，选择 **Read and write permissions**。
+5. 在 GitHub → Settings → Secrets and variables → Actions 添加：
+   - Secret：`LLM_API_KEY`
+   - Variables（可选）：`LLM_BASE_URL`、`LLM_MODEL`、`RSSHUB_BASE`
+6. 进入 Actions → **Daily AI Report** → Run workflow，手动跑一次验证。
+7. 之后每天北京时间 07:00 自动运行；提交数据后 Vercel 会自动重新部署。
+
+> GitHub Actions 用仓库内置的 `GITHUB_TOKEN` 提交数据；Vercel 监听的是 git push，因此仍会正常触发构建。
+
+### 手动触发刷新接口
+
+配置 `CRON_SECRET`、`GITHUB_TOKEN`（PAT）、`GITHUB_REPO` 后：
+
+```bash
+curl -X POST https://your-site.vercel.app/api/refresh \
+  -H "Authorization: Bearer $CRON_SECRET" \
+  -H "Content-Type: application/json" \
+  -d '{"models": true}'
+```
+
+该接口只负责向 GitHub 发起 `workflow_dispatch`，真正的抓取在 Actions 里执行。
+
+## 项目结构
+
+```
+data/
+  config.json            # 权重、单次调整上限、报告条数
+  models.json            # 模型基线数据（站点唯一事实来源）
+  models-history.json    # 每次评分调整的审计记录
+  leaderboard.json        # 生成的榜单快照与编辑观察
+  meta.json              # 最近运行状态
+  reports/
+    index.json           # 日报索引
+    YYYY-MM-DD.json      # 每日日报
+scripts/
+  pipeline.mjs           # 主流程：抓取 → 选稿 → 日报 → 榜单
+  lib/sources.mjs        # B 站 / HN / arXiv / GitHub / 微博 / RSS
+  lib/llm.mjs            # OpenAI 兼容客户端 + JSON 提取 + 重试
+  lib/schemas.mjs        # zod 校验
+  lib/leaderboard.mjs    # 综合分与九维榜单
+src/
+  app/                   # Next.js App Router 页面
+  components/            # 信息流、雷达图、榜单、表格等
+  lib/                   # 类型、数据读取、格式化
+.github/workflows/daily.yml
+```
+
+## 评分与榜单怎么维护
+
+1. 初始分数是人工整理的编辑基线，来源是公开榜单与社区反馈，**不是官方 benchmark**。
+2. 每周日，流水线把最近 7 天日报的标题、摘要、URL 交给 LLM，让它只对有证据的模型提出微调。
+3. 脚本强制执行：
+   - 单模型单维度最多 ±3 分；
+   - 证据 URL 必须出现在近期日报里，否则整条更新丢弃；
+   - 只能修改已有模型，不能自动新增；
+   - 所有改动写入 `data/models-history.json`。
+4. 综合分 = 八维加权和，权重在 `data/config.json` 的 `weights` 中，总和为 1。
+
+想调整榜单偏好，改权重即可；想加入新模型，手动在 `models.json` 里加一条基线，下一次部署后自动进入所有榜单。
+
+## 增加数据源
+
+编辑 `scripts/lib/sources.mjs`：
+
+- RSS：在 `RSS_FEEDS` 数组里加 `{ id, name, url, filter, limit }`
+- B 站：改 `fetchBilibili()` 中的榜单分区或关键词
+- 知乎 / X：配置 `RSSHUB_BASE` 后会自动启用 `fetchRSSHub()` 里的路由
+- 其他平台：新增一个 `fetchXxx()`，返回统一 item 结构，并加入 `collectAll()` 的 tasks
+
+统一 item 结构：
+
+```js
+{
+  source: "rss",
+  sourceName: "量子位",
+  title: "标题",
+  url: "https://...",
+  publishedAt: "2026-11-24T01:00:00.000Z",
+  excerpt: "正文摘要",
+  heat: 1200,
+  thumbnail: null,
+  author: ""
+}
+```
+
+## 已知限制
+
+- B 站 / 微博接口可能限流或改版；单个源失败不会影响整期日报。
+- RSSHub 公共实例不稳定，建议自建或使用可信实例。
+- LLM 可能误译或漏掉限定条件，重要结论请点原文核对。
+- 模型价格与上下文来自公开信息，可能滞后，采购前以厂商页面为准。
+- 自动生成的榜单不构成投资、采购或选型建议。
+
+## 安全
+
+- API Key 只放在 `.env.local` 或平台环境变量中，绝不提交。
+- 如果 Key 曾出现在聊天记录、截图或公开仓库里，请立即到服务商后台轮换。
+- `CRON_SECRET` 建议使用 32 位以上随机字符串。
+
+## License
+
+MIT（代码）。资讯版权归原作者，本站仅做摘要与跳转。
