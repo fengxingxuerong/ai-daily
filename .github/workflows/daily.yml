@@ -51,6 +51,9 @@ jobs:
             node scripts/pipeline.mjs
           fi
 
+      - name: Validate data
+        run: npm run check:data
+
       - name: Commit data
         run: |
           git config user.name "ai-daily-bot"

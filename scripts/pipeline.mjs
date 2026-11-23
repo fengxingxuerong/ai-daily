@@ -23,6 +23,7 @@ import {
   writeJSON,
 } from "./lib/utils.mjs";
 import { collectAll } from "./lib/sources.mjs";
+import { applyQuotas, applyReliabilityCaps, collapseEvents, entitiesOf } from "./lib/editorial.mjs";
 import { chatJSON, hasLLM, llmLabel } from "./lib/llm.mjs";
 import { SummaryItemSchema } from "./lib/schemas.mjs";
 import {
@@ -79,188 +80,6 @@ function rankCandidates(items) {
       };
     })
     .sort((a, b) => b.rankScore - a.rankScore);
-}
-
-const ENTITY_TERMS = [
-  "英伟达",
-  "黄仁勋",
-  "nvidia",
-  "openai",
-  "anthropic",
-  "claude",
-  "chatgpt",
-  "gpt",
-  "gemini",
-  "google",
-  "谷歌",
-  "deepseek",
-  "qwen",
-  "通义",
-  "千问",
-  "kimi",
-  "月之暗面",
-  "智谱",
-  "glm",
-  "grok",
-  "xai",
-  "mistral",
-  "llama",
-  "meta",
-  "微软",
-  "microsoft",
-  "苹果",
-  "apple",
-  "华为",
-  "字节",
-  "豆包",
-  "百度",
-  "文心",
-  "腾讯",
-  "阿里",
-  "sora",
-  "midjourney",
-  "github",
-  "hugging face",
-  "英特尔",
-  "intel",
-  "amd",
-  "台积电",
-  "tsmc",
-  "特斯拉",
-  "tesla",
-];
-
-function bigramSimilarity(a, b) {
-  const normalize = (text) => String(text).toLowerCase().replace(/[^\p{L}\p{N}]+/gu, "");
-  const left = normalize(a);
-  const right = normalize(b);
-  if (left.length < 2 || right.length < 2) return 0;
-  const grams = new Set();
-  for (let index = 0; index < left.length - 1; index += 1) grams.add(left.slice(index, index + 2));
-  let hits = 0;
-  for (let index = 0; index < right.length - 1; index += 1) {
-    if (grams.has(right.slice(index, index + 2))) hits += 1;
-  }
-  return hits / Math.max(grams.size, right.length - 1);
-}
-
-function entitiesOf(text) {
-  const haystack = String(text).toLowerCase();
-  return new Set(ENTITY_TERMS.filter((term) => haystack.includes(term)));
-}
-
-function sameEvent(a, b) {
-  const entitiesA = entitiesOf(`${a.title} ${a.summary}`);
-  const entitiesB = entitiesOf(`${b.title} ${b.summary}`);
-  const shared = [...entitiesA].filter((entity) => entitiesB.has(entity));
-  const similarity = bigramSimilarity(a.title, b.title);
-  if (shared.length >= 2) return shared.length >= 3 || similarity >= 0.12;
-  return similarity >= 0.55;
-}
-
-const SOCIAL_SOURCE_NAMES = new Set(["B 站热榜", "B 站搜索", "微博热搜", "知乎热榜"]);
-
-/**
- * 同一事件经常被 B 站、微博、外媒分别报道。只在最终列表里合并一次，
- * 优先保留可核实的媒体/官方来源，社交视频只作为旁证。
- */
-function collapseEvents(items) {
-  const kept = [];
-  for (const item of items) {
-    const duplicate = kept.find((existing) => sameEvent(existing, item));
-    if (duplicate) {
-      const duplicateIsSocial = SOCIAL_SOURCE_NAMES.has(duplicate.sourceName);
-      const itemIsSocial = SOCIAL_SOURCE_NAMES.has(item.sourceName);
-      const base = duplicateIsSocial && !itemIsSocial ? { ...item } : duplicate;
-      const names = new Set([...(duplicate.alsoReportedBy || []), duplicate.sourceName, item.sourceName]);
-      names.delete(base.sourceName);
-      if (names.size) base.alsoReportedBy = [...names].slice(0, 4);
-      base.importance = Math.min(100, Math.max(duplicate.importance, item.importance) + 2);
-      if (base !== duplicate) {
-        kept[kept.indexOf(duplicate)] = base;
-      }
-      continue;
-    }
-    kept.push({ ...item });
-  }
-  return kept;
-}
-
-/**
- * 只有 B 站 / 微博等 UGC 来源、没有媒体或官方佐证的条目，降级并标记「待核实」。
- * 它们可以留在信息流里，但不应该支配今天的 headline。
- */
-function applyReliabilityCaps(items) {
-  for (const item of items) {
-    const others = item.alsoReportedBy || [];
-    const socialOnly =
-      SOCIAL_SOURCE_NAMES.has(item.sourceName) &&
-      others.every((name) => SOCIAL_SOURCE_NAMES.has(name) || name.startsWith("X ·"));
-    if (socialOnly) {
-      item.importance = Math.min(item.importance, 65);
-      item.unverified = true;
-      item.tags = [...new Set([...item.tags, "待核实"])].slice(0, 5);
-      if (!item.editorNote || item.editorNote.length < 6) {
-        item.editorNote = "仅社交平台来源，关键细节待核实";
-      }
-    }
-  }
-  return items.sort((a, b) => b.importance - a.importance);
-}
-
-const SOURCE_CAPS = {
-  "GitHub 新项目": 7,
-  "Hacker News": 8,
-  "B 站热榜": 4,
-  "B 站搜索": 4,
-  "微博热搜": 3,
-  arXiv: 4,
-  量子位: 3,
-  机器之心: 3,
-  "36 氪": 3,
-  "InfoQ 中文": 2,
-  OpenAI: 3,
-  "Google DeepMind": 3,
-  "TechCrunch AI": 4,
-  "The Verge AI": 4,
-};
-
-const CATEGORY_CAPS = {
-  开源项目: 9,
-  行业动态: 6,
-  产品应用: 6,
-  模型发布: 5,
-  研究论文: 4,
-  教程观点: 2,
-  硬件算力: 2,
-};
-
-function applyQuotas(items, max) {
-  const sourceCount = {};
-  const categoryCount = {};
-  const selected = [];
-  const overflow = [];
-
-  for (const item of items) {
-    const sourceUsed = sourceCount[item.sourceName] || 0;
-    const categoryUsed = categoryCount[item.category] || 0;
-    if (sourceUsed < (SOURCE_CAPS[item.sourceName] ?? 4) && categoryUsed < (CATEGORY_CAPS[item.category] ?? 5)) {
-      selected.push(item);
-      sourceCount[item.sourceName] = sourceUsed + 1;
-      categoryCount[item.category] = categoryUsed + 1;
-    } else {
-      overflow.push(item);
-    }
-  }
-
-  if (selected.length < Math.min(18, max)) {
-    for (const item of overflow) {
-      if (selected.length >= max) break;
-      selected.push(item);
-    }
-  }
-
-  return selected.slice(0, max);
 }
 
 function compactCandidate(item) {
@@ -524,7 +343,8 @@ async function updateModels() {
     console.log("[models] 没有可用的近期资讯，跳过评分更新");
     return { applied: [], insight: "" };
   }
-  const allowedUrls = new Set(recent.map((item) => canonicalUrl(item.url)));
+  const newsByUrl = new Map(recent.map((item) => [canonicalUrl(item.url), item]));
+  const allowedUrls = new Set(newsByUrl.keys());
   const modelSummary = modelsDoc.models.map((model) => ({
     id: model.id,
     name: model.name,
@@ -614,6 +434,8 @@ ${JSON.stringify(recent.map((item) => ({ title: item.title, summary: item.summar
       changes,
       reason: truncate(String(update.reason || ""), 200),
       evidence,
+      // 证据标题快照：日报被重跑覆盖后，仍能看出当时依据的是哪条资讯。
+      evidenceTitles: evidence.map((url) => truncate(String(newsByUrl.get(url)?.title || ""), 120)),
       overallBefore,
       overallAfter,
     });

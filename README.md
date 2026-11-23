@@ -36,9 +36,30 @@ npm run pipeline -- --dry-run # 跑完整流程但不写文件
 npm run pipeline:models       # 强制校准一次模型榜
 node scripts/pipeline.mjs --date=2026-11-24  # 指定日期重跑
 npm run dev                   # 本地开发
-npm run build                 # 生产构建
-npm run typecheck             # TypeScript 检查
+npm run build                 # 生产构建（会自动跑数据校验）
+npm run check                 # typecheck + 数据校验 + 单测，提交前跑这个
+npm run check:data            # 只校验 data/ 的自洽性
+npm test                      # 只跑单测
 ```
+
+## 质量门禁
+
+三道闸，任意一道不过就阻断构建或 CI：
+
+| 命令 | 拦什么 |
+| --- | --- |
+| `npm run typecheck` | 类型错误 |
+| `npm run check:data` | 数据结构与跨文件一致性（见下） |
+| `npm test` | 编辑决策与工具函数的单测（`node --test`，零额外依赖） |
+
+`check-data.mjs` 校验的内容：
+
+- 五个数据文件的 schema（zod），以及八维权重和为 1、模型 id 不重复、分数齐全；
+- `leaderboard.json` 每个维度的行数、rank 连续、score 与 `models.json` 重算值一致；
+- 日报与索引双向对应，`itemCount` / `headline` / `stats.selected` 对得上，`topStoryIds` 都在 items 里，条目按 importance 降序；
+- `models-history.json` 的改动幅度不超过 `maxScoreDeltaPerUpdate`，证据链接必须出现在近 8 天日报中。
+
+证据失联只报警告不阻断：日报允许重跑，重跑后旧证据可能不再出现在当天的条目里，那是审计快照的正常现象。`prebuild` 已挂上 `check:data`，Vercel 构建时坏数据会直接失败而不是静默出空白页。
 
 ## 环境变量
 
