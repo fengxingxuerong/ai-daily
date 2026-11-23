@@ -47,11 +47,14 @@ npm run typecheck             # TypeScript 检查
 | `LLM_BASE_URL` | OpenAI 兼容接口地址，如 `https://api.deepseek.com/v1` | 是 |
 | `LLM_API_KEY` | 模型 API Key | 是 |
 | `LLM_MODEL` | 模型名，如 `bailu-2.8` / `deepseek-chat` | 是 |
+| `NEXT_PUBLIC_SITE_URL` | 站点对外域名，用于 canonical / og:image / RSS / sitemap 的绝对地址 | 部署时建议设 |
 | `GITHUB_TOKEN` | 提高 GitHub API 限额；Vercel 刷新接口中作为 PAT | 否 |
 | `RSSHUB_BASE` | RSSHub 实例地址，启用知乎 / X 来源 | 否 |
 | `CRON_SECRET` | `/api/refresh` 的 Bearer 口令 | 否 |
 | `GITHUB_REPO` | `owner/repo`，手动触发 workflow 用 | 否 |
 | `GITHUB_WORKFLOW` | workflow 文件名，默认 `daily.yml` | 否 |
+
+> `NEXT_PUBLIC_SITE_URL` 留空时会依次回退到 Vercel 注入的生产域名、`http://localhost:3000`。出现在 canonical 与 og:image 里的地址必须是对外可访问的域名，否则社交平台抓不到分享图。
 
 > `.env.local` 已被 gitignore。不要把 Key 写进代码或提交历史。
 
@@ -61,6 +64,7 @@ npm run typecheck             # TypeScript 检查
 2. 在 Vercel 导入仓库，框架会自动识别为 Next.js，无需额外配置。
 3. Vercel → Settings → Environment Variables 添加：
    - `LLM_BASE_URL`、`LLM_API_KEY`、`LLM_MODEL`
+   - `NEXT_PUBLIC_SITE_URL`（正式域名，影响 canonical / 分享图 / RSS）
    - 可选：`CRON_SECRET`、`GITHUB_REPO`、`GITHUB_TOKEN`（需要 `repo` + `workflow` 权限的 PAT）
 4. 打开 GitHub 仓库 → Settings → Actions → General → Workflow permissions，选择 **Read and write permissions**。
 5. 在 GitHub → Settings → Secrets and variables → Actions 添加：
@@ -98,16 +102,38 @@ data/
     YYYY-MM-DD.json      # 每日日报
 scripts/
   pipeline.mjs           # 主流程：抓取 → 选稿 → 日报 → 榜单
-  lib/sources.mjs        # B 站 / HN / arXiv / GitHub / 微博 / RSS
+  lib/sources.mjs        # 抓取调度与统一 item 结构
+  lib/bilibili.mjs       # B 站热榜 / 搜索
+  lib/feeds.mjs          # RSS / Atom 解析
+  lib/http.mjs           # 带超时与重试的 fetch
   lib/llm.mjs            # OpenAI 兼容客户端 + JSON 提取 + 重试
   lib/schemas.mjs        # zod 校验
   lib/leaderboard.mjs    # 综合分与九维榜单
+  lib/utils.mjs          # 去重、归一化、日期、限流
+assets/fonts/            # 分享图用的 Noto Sans SC（SIL OFL 1.1）
 src/
   app/                   # Next.js App Router 页面
+  app/feed.xml/route.ts  # RSS 2.0
+  app/sitemap.ts         # 站点地图（含每期日报）
+  app/robots.ts          # 爬虫规则
+  app/opengraph-image.tsx# 动态分享卡（1200×630）
   components/            # 信息流、雷达图、榜单、表格等
-  lib/                   # 类型、数据读取、格式化
+  lib/                   # 类型、数据读取、格式化、站点常量
 .github/workflows/daily.yml
+PRODUCT.md               # 产品事实（谁在用、边界、待定项）
+DESIGN.md                # 设计令牌与规则
 ```
+
+## 分发与 SEO
+
+| 地址 | 内容 |
+| --- | --- |
+| `/feed.xml` | RSS 2.0，最近 30 期日报，每期一条 |
+| `/sitemap.xml` | 首页 + 四个常驻页 + 每期日报，带 lastmod |
+| `/robots.txt` | 允许抓取，屏蔽 `/api/`，声明 sitemap |
+| `/opengraph-image` | 1200×630 分享卡，随最新一期内容生成 |
+
+分享卡在构建时按最新一期渲染，字体走 `assets/fonts/` 本地文件（Noto Sans SC，SIL OFL 1.1，可随仓库分发）。新增页面时记得补 `alternates.canonical` 与 `openGraph.url`，否则会被规范到首页。
 
 ## 评分与榜单怎么维护
 
