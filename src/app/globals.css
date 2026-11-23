@@ -9,7 +9,7 @@
   --line-2: #30303a;
   --text: #f4f4ef;
   --muted: #9a9aa3;
-  --dim: #66666f;
+  --dim: #7c7c86;
   --acid: #d9ff43;
   --acid-2: #b7dd2b;
   --violet: #9b8cff;
@@ -71,13 +71,11 @@ a {
   inset: 0;
   z-index: -1;
   pointer-events: none;
+  /* 只保留两处品牌光晕；原先的 64px 网格是纯装饰，与内容结构无关，已移除。 */
   background:
     radial-gradient(900px 520px at 12% -8%, rgba(217, 255, 67, 0.07), transparent 62%),
-    radial-gradient(760px 520px at 96% 4%, rgba(155, 140, 255, 0.06), transparent 60%),
-    linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
-  background-size: auto, auto, 64px 64px, 64px 64px;
-  mask-image: linear-gradient(to bottom, black 0%, black 45%, transparent 100%);
+    radial-gradient(760px 520px at 96% 4%, rgba(155, 140, 255, 0.06), transparent 60%);
+  mask-image: linear-gradient(to bottom, black 0%, black 55%, transparent 100%);
 }
 
 .shell {
@@ -475,7 +473,7 @@ a {
 .feed-index {
   font-family: var(--font-mono);
   font-size: 11px;
-  color: #4c4c55;
+  color: #5f5f6a;
   padding-top: 6px;
 }
 
@@ -644,6 +642,27 @@ a {
 .model-table td:first-child {
   text-align: left;
   padding-left: 18px;
+}
+
+/* 13 列在窄屏要横向滚动，首列锁住模型名；单元格必须不透明，否则下层内容会透上来。 */
+.model-table th:first-child {
+  position: sticky;
+  left: 0;
+  z-index: 3;
+  background: #0c0c10;
+  border-right: 1px solid var(--line);
+}
+
+.model-table td:first-child {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  background: var(--bg-soft);
+  border-right: 1px solid var(--line);
+}
+
+.model-table tbody tr:hover td:first-child {
+  background: #101014;
 }
 
 .score-cell {
@@ -848,6 +867,25 @@ a {
   html {
     scroll-behavior: auto;
   }
+}
+
+/* ── focus ──────────────────────────────────────────── */
+/* 表格排序按钮用了 all: unset，会把 outline 一起清掉，所以这里单独补一条更高的特异性。 */
+:focus-visible {
+  outline: 2px solid var(--acid);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.model-table th button:focus-visible {
+  outline: 2px solid var(--acid);
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+
+.chip:focus-visible,
+.nav-link:focus-visible {
+  outline-offset: 4px;
 }
 
 /* ── responsive ─────────────────────────────────────── */

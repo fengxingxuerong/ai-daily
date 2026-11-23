@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { formatDateTime } from "@/lib/format";
 
 export function SiteFooter({ lastUpdated }: { lastUpdated: string | null }) {
   return (
@@ -41,7 +42,7 @@ export function SiteFooter({ lastUpdated }: { lastUpdated: string | null }) {
             <div className="mt-3 space-y-2.5 text-xs leading-5 text-[var(--muted)]">
               <p>每日 07:00（北京时间）自动更新，模型榜每周校准一次。</p>
               <p className="mono text-[10px] text-[var(--dim)]">
-                最近运行：{lastUpdated ? lastUpdated.slice(0, 16).replace("T", " ") : "等待首期"}
+                最近运行：{lastUpdated ? formatDateTime(lastUpdated) : "等待首期"}
               </p>
               <p className="text-[10px] leading-5 text-[var(--dim)]">
                 分数为编辑基线，不是官方 benchmark。资讯版权归原作者，点击标题跳转原文。

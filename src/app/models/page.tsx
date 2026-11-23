@@ -36,20 +36,22 @@ function HighlightCard({
   accent: string;
 }) {
   return (
-    <Link href="/leaderboard" className="card lift flex min-h-[150px] flex-col p-5">
-      <div className="flex items-center justify-between">
-        <span className="mono text-[9.5px] uppercase tracking-[0.14em] text-[var(--dim)]">{label}</span>
-        <span className="h-1.5 w-1.5 rounded-full" style={{ background: accent }} />
+    <Link href="/leaderboard" className="card lift flex min-h-[150px] flex-col p-5 max-sm:min-h-0 max-sm:p-4">
+      <div className="flex items-center justify-between gap-2">
+        <span className="mono whitespace-nowrap text-[9.5px] uppercase tracking-[0.14em] text-[var(--dim)]">{label}</span>
+        <span className="h-1.5 w-1.5 shrink-0 rounded-full" style={{ background: accent }} />
       </div>
-      <p className="mt-4 text-[17px] font-semibold tracking-[-0.02em]">{model.name}</p>
-      <p className="mt-1 text-[10px] text-[var(--dim)]">{model.vendor}</p>
-      <div className="mt-auto flex items-end justify-between pt-4">
-        <span className="mono text-[27px] leading-none tracking-[-0.04em]" style={{ color: accent }}>
+      <p className="mt-4 line-clamp-2 text-[17px] font-semibold leading-tight tracking-[-0.02em] max-sm:mt-3 max-sm:text-[14px]">
+        {model.name}
+      </p>
+      <p className="mt-1 truncate text-[10px] text-[var(--dim)]">{model.vendor}</p>
+      <div className="mt-auto flex items-end justify-between pt-4 max-sm:pt-3">
+        <span className="mono text-[27px] leading-none tracking-[-0.04em] max-sm:text-[22px]" style={{ color: accent }}>
           {score}
         </span>
         <span className="mono text-[9px] text-[var(--dim)]">/100</span>
       </div>
-      <p className="mt-2 text-[10.5px] leading-5 text-[var(--muted)]">{note}</p>
+      <p className="mt-2 line-clamp-2 text-[10.5px] leading-5 text-[var(--muted)] max-sm:hidden">{note}</p>
     </Link>
   );
 }
@@ -137,7 +139,7 @@ export default function ModelsPage() {
       </PageHeader>
 
       <section className="shell">
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
           <HighlightCard label="综合第一" model={models[0]} score={models[0].overall} note={models[0].bestFor} accent="#d9ff43" />
           <HighlightCard label="前端第一" model={frontendBest} score={frontendBest.scores.frontend} note="页面还原、组件拆分与交互细节" accent="#d9ff43" />
           <HighlightCard label="后端第一" model={backendBest} score={backendBest.scores.backend} note="接口、数据库与故障排查" accent="#9b8cff" />
