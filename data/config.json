@@ -2,17 +2,10 @@
   "siteName": "AI 日报",
   "timezone": "Asia/Shanghai",
   "weights": {
-    "frontend": 0.12,
-    "backend": 0.13,
-    "coding": 0.18,
-    "reasoning": 0.18,
-    "longContext": 0.1,
-    "chinese": 0.1,
-    "toolUse": 0.1,
-    "value": 0.09
+    "coding": 0.4,
+    "reasoning": 0.3,
+    "toolUse": 0.3
   },
-  "maxScoreDeltaPerUpdate": 3,
-  "maxModelsPerUpdate": 5,
-  "maxReportItems": 24,
-  "modelsUpdateWeekday": 0
+  "overallMinCoverage": 1,
+  "maxReportItems": 24
 }

@@ -1,17 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
-import type {
-  DimensionKey,
-  Leaderboard,
-  LeaderboardRow,
-  ModelEntry,
-  Report,
-  ReportMeta,
-  ScoreKey,
-  SiteConfig,
-  SiteMeta,
-} from "./types";
-import { DIMENSIONS, buildBoards, withOverall } from "./scoring";
+import type { Leaderboard, ModelEntry, Report, ReportMeta, SiteConfig, SiteMeta } from "./types";
+import { DIMENSIONS, buildBoards, withBenchmarks } from "./scoring";
 
 const DATA_DIR = path.join(process.cwd(), "data");
 
@@ -27,20 +17,9 @@ export function getConfig(): SiteConfig {
   return readJSON<SiteConfig>(path.join(DATA_DIR, "config.json"), {
     siteName: "AI 日报",
     timezone: "Asia/Shanghai",
-    weights: {
-      frontend: 0.12,
-      backend: 0.13,
-      coding: 0.18,
-      reasoning: 0.18,
-      longContext: 0.1,
-      chinese: 0.1,
-      toolUse: 0.1,
-      value: 0.09,
-    },
-    maxScoreDeltaPerUpdate: 3,
-    maxModelsPerUpdate: 5,
+    weights: { coding: 0.4, reasoning: 0.3, toolUse: 0.3 },
+    overallMinCoverage: 1,
     maxReportItems: 24,
-    modelsUpdateWeekday: 0,
   });
 }
 
@@ -55,7 +34,7 @@ export function getMeta(): SiteMeta {
 export function getModels(): ModelEntry[] {
   const config = getConfig();
   const doc = readJSON<{ models: ModelEntry[] }>(path.join(DATA_DIR, "models.json"), { models: [] });
-  return withOverall(doc.models || [], config.weights);
+  return withBenchmarks(doc.models || [], config.weights, config.overallMinCoverage);
 }
 
 export function getReports(): ReportMeta[] {
@@ -96,13 +75,13 @@ export function getLeaderboard(): Leaderboard {
   const config = getConfig();
   const models = getModels();
   const stored = readJSON<Partial<Leaderboard>>(path.join(DATA_DIR, "leaderboard.json"), {});
-  const boards = stored.boards ?? buildBoards(models);
   return {
     generatedAt: stored.generatedAt ?? new Date().toISOString(),
     modelsUpdatedAt: stored.modelsUpdatedAt ?? "",
-    weights: (stored.weights ?? config.weights) as Record<ScoreKey, number>,
+    weights: stored.weights ?? config.weights,
+    overallMinCoverage: stored.overallMinCoverage ?? config.overallMinCoverage,
     dimensions: stored.dimensions?.length ? stored.dimensions : DIMENSIONS,
-    boards: boards as Record<DimensionKey, LeaderboardRow[]>,
+    boards: stored.boards ?? buildBoards(models),
     insight: stored.insight ?? "",
   };
 }

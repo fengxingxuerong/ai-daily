@@ -54,19 +54,22 @@ export interface ReportMeta {
   generatedBy: "llm" | "fallback";
 }
 
-export type ScoreKey =
-  | "frontend"
-  | "backend"
-  | "coding"
-  | "reasoning"
-  | "longContext"
-  | "chinese"
-  | "toolUse"
-  | "value";
+export type BenchmarkKey = "coding" | "reasoning" | "toolUse";
+export type DimensionKey = "overall" | BenchmarkKey;
+export type BenchmarkSourceType = "official-leaderboard" | "vendor-reported";
 
-export type DimensionKey = "overall" | ScoreKey;
-
-export type ModelScores = Record<ScoreKey, number>;
+export interface BenchmarkMetric {
+  score: number;
+  raw: string;
+  benchmark: string;
+  version: string;
+  mode: string;
+  sourceType: BenchmarkSourceType;
+  sourceUrl: string;
+  sourceTitle: string;
+  observedAt: string;
+  retrievedAt: string;
+}
 
 export interface ModelEntry {
   id: string;
@@ -74,18 +77,13 @@ export interface ModelEntry {
   vendor: string;
   country: string;
   releaseDate: string;
-  contextWindow: number;
-  price: { input: number; output: number };
+  contextWindow: number | null;
+  price: { input: number; output: number } | null;
   openSource: boolean;
-  scores: ModelScores;
-  overall: number;
-  trend: number;
-  strengths: string[];
-  weaknesses: string[];
-  bestFor: string;
-  evidence: { title: string; url: string }[];
+  benchmarks: Partial<Record<BenchmarkKey, BenchmarkMetric>>;
+  overall: number | null;
+  coverage: number;
   updatedAt: string;
-  confidence?: string;
 }
 
 export interface LeaderboardRow {
@@ -95,19 +93,22 @@ export interface LeaderboardRow {
   vendor: string;
   openSource: boolean;
   score: number;
-  trend: number;
+  coverage: number;
 }
 
 export interface Dimension {
   key: DimensionKey;
   label: string;
   desc: string;
+  benchmark?: string;
+  sourceUrl?: string;
 }
 
 export interface Leaderboard {
   generatedAt: string;
   modelsUpdatedAt: string;
-  weights: Record<ScoreKey, number>;
+  weights: Record<BenchmarkKey, number>;
+  overallMinCoverage: number;
   dimensions: Dimension[];
   boards: Record<DimensionKey, LeaderboardRow[]>;
   insight: string;
@@ -116,11 +117,9 @@ export interface Leaderboard {
 export interface SiteConfig {
   siteName: string;
   timezone: string;
-  weights: Record<ScoreKey, number>;
-  maxScoreDeltaPerUpdate: number;
-  maxModelsPerUpdate: number;
+  weights: Record<BenchmarkKey, number>;
+  overallMinCoverage: number;
   maxReportItems: number;
-  modelsUpdateWeekday: number;
 }
 
 export interface SiteMeta {

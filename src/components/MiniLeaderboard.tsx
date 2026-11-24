@@ -3,12 +3,12 @@ import type { ModelEntry } from "@/lib/types";
 import { vendorTint } from "@/lib/ui";
 
 export function MiniLeaderboard({ models, limit = 5 }: { models: ModelEntry[]; limit?: number }) {
-  const top = models.slice(0, limit);
+  const top = models.filter((model) => model.overall !== null).slice(0, limit);
   return (
     <div className="side-card">
       <div className="flex items-center justify-between">
-        <p className="side-title">模型格局 · TOP {limit}</p>
-        <span className="mono text-[9px] text-[var(--dim)]">综合分</span>
+        <p className="side-title">权威基准 · TOP {top.length}</p>
+        <span className="mono text-[9px] text-[var(--dim)]">3/3 覆盖</span>
       </div>
 
       <div className="mt-3">
@@ -22,7 +22,7 @@ export function MiniLeaderboard({ models, limit = 5 }: { models: ModelEntry[]; l
                 <span className="mono text-[12px] text-[var(--text)]">{model.overall}</span>
               </span>
               <span className="mt-2 block h-[3px] overflow-hidden rounded-sm bg-[var(--line)]">
-                <span className="mini-bar block h-full" style={{ width: `${model.overall}%` }} />
+                <span className="mini-bar block h-full" style={{ width: `${model.overall ?? 0}%` }} />
               </span>
             </span>
           </Link>
@@ -33,7 +33,7 @@ export function MiniLeaderboard({ models, limit = 5 }: { models: ModelEntry[]; l
         href="/leaderboard"
         className="mono mt-4 flex items-center justify-between border-t border-[var(--line)] pt-3 text-[10px] tracking-[0.1em] text-[var(--muted)] transition-colors hover:text-[var(--acid)]"
       >
-        <span>查看完整榜单</span>
+        <span>查看基准来源</span>
         <span>→</span>
       </Link>
     </div>

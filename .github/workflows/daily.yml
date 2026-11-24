@@ -4,12 +4,7 @@ on:
   schedule:
     # 23:00 UTC = 07:00 Asia/Shanghai
     - cron: "0 23 * * *"
-  workflow_dispatch:
-    inputs:
-      force_models:
-        description: "同时校准模型榜"
-        type: boolean
-        default: false
+  workflow_dispatch: {}
 
 permissions:
   contents: write
@@ -44,12 +39,7 @@ jobs:
           LLM_MODEL: ${{ vars.LLM_MODEL || 'bailu-2.8' }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           RSSHUB_BASE: ${{ vars.RSSHUB_BASE }}
-        run: |
-          if [ "${{ inputs.force_models }}" = "true" ]; then
-            node scripts/pipeline.mjs --models
-          else
-            node scripts/pipeline.mjs
-          fi
+        run: node scripts/pipeline.mjs
 
       - name: Validate data
         run: npm run check:data

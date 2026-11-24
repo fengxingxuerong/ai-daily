@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
+import { Assistant } from "@/components/Assistant";
 import { getMeta } from "@/lib/data";
 import { SITE_DESCRIPTION, SITE_LOCALE, SITE_NAME, SITE_TAGLINE, SITE_URL } from "@/lib/site";
 
@@ -30,13 +31,13 @@ export const metadata: Metadata = {
     url: "/",
     siteName: SITE_NAME,
     title: TITLE,
-    description: "自动抓取、自动编辑、自动校准的 AI 日报与大模型榜单。",
+    description: "自动抓取、自动编辑的 AI 日报与可追溯的大模型基准矩阵。",
     locale: SITE_LOCALE,
   },
   twitter: {
     card: "summary_large_image",
     title: TITLE,
-    description: "自动抓取、自动编辑、自动校准的 AI 日报与大模型榜单。",
+    description: "自动抓取、自动编辑的 AI 日报与可追溯的大模型基准矩阵。",
   },
   robots: {
     index: true,
@@ -62,6 +63,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <SiteHeader lastReportDate={meta.lastReportDate} />
         <main>{children}</main>
         <SiteFooter lastUpdated={meta.lastRunAt} />
+        <Assistant />
       </body>
     </html>
   );

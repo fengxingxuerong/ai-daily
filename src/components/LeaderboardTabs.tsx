@@ -1,19 +1,9 @@
 "use client";
 
 import { useState } from "react";
-import type { Dimension, DimensionKey, LeaderboardRow, ScoreKey } from "@/lib/types";
-import { SCORE_LABELS } from "@/lib/scoring";
+import type { BenchmarkKey, Dimension, DimensionKey, LeaderboardRow } from "@/lib/types";
+import { BENCHMARK_LABELS } from "@/lib/scoring";
 import { vendorTint } from "@/lib/ui";
-
-function Trend({ value, size = "sm" }: { value: number; size?: "sm" | "lg" }) {
-  if (!value) return <span className="mono text-[10px] text-[var(--dim)]">—</span>;
-  const up = value > 0;
-  return (
-    <span className={`mono ${up ? "trend-up" : "trend-down"} ${size === "lg" ? "text-[12px]" : "text-[10px]"}`}>
-      {up ? "▲" : "▼"} {Math.abs(value).toFixed(1)}
-    </span>
-  );
-}
 
 export function LeaderboardTabs({
   boards,
@@ -25,15 +15,14 @@ export function LeaderboardTabs({
   boards: Record<DimensionKey, LeaderboardRow[]>;
   dimensions: Dimension[];
   insight: string;
-  weights: Record<ScoreKey, number>;
+  weights: Record<BenchmarkKey, number>;
   updatedAt: string;
 }) {
   const [active, setActive] = useState<DimensionKey>("overall");
-  const board = boards[active] ?? boards.overall ?? [];
+  const board = boards[active] ?? [];
   const top = board.slice(0, 3);
   const rest = board.slice(3);
   const dimension = dimensions.find((item) => item.key === active);
-  const isOverall = active === "overall";
 
   return (
     <div>
@@ -54,7 +43,7 @@ export function LeaderboardTabs({
 
       <div className="mt-4 flex flex-wrap items-center justify-between gap-2">
         <p className="text-[12.5px] text-[var(--muted)]">{dimension?.desc}</p>
-        <p className="mono text-[10px] text-[var(--dim)]">更新于 {updatedAt || "—"}</p>
+        <p className="mono text-[10px] text-[var(--dim)]">数据截至 {updatedAt || "—"}</p>
       </div>
 
       <div className="podium mt-6">
@@ -70,7 +59,7 @@ export function LeaderboardTabs({
               <span className="podium-score" style={{ color: index === 0 ? "var(--acid)" : "var(--text)" }}>
                 {row.score}
               </span>
-              {isOverall ? <Trend value={row.trend} size="lg" /> : null}
+              <span className="mono text-[9px] text-[var(--dim)]">覆盖 {Math.round(row.coverage * 100)}%</span>
             </div>
           </div>
         ))}
@@ -93,26 +82,24 @@ export function LeaderboardTabs({
             </div>
             <div className="text-right">
               <div className="mono text-[16px]">{row.score}</div>
-              {isOverall ? <Trend value={row.trend} /> : <span className="mono text-[9px] text-[var(--dim)]">/100</span>}
+              <span className="mono text-[9px] text-[var(--dim)]">覆盖 {Math.round(row.coverage * 100)}%</span>
             </div>
           </div>
         ))}
       </div>
 
-      <div className="card mt-8 border-l-2 border-l-[var(--acid)] p-5">
-        <p className="kicker">编辑观察</p>
-        <p className="mt-2 text-[13.5px] leading-7 text-[var(--muted)]">
-          {insight || "本周还没有新的榜单观察，编辑模型会在下次校准后补充。"}
-        </p>
+      <div className="card mt-8 p-5">
+        <p className="kicker">数据说明</p>
+        <p className="mt-2 text-[13.5px] leading-7 text-[var(--muted)]">{insight}</p>
       </div>
 
       <div className="mt-6 grid gap-4 sm:grid-cols-2">
         <div className="side-card">
           <p className="side-title">综合分权重</p>
           <div className="mt-4 grid grid-cols-2 gap-x-6 gap-y-3">
-            {(Object.keys(weights) as ScoreKey[]).map((key) => (
+            {(Object.keys(weights) as BenchmarkKey[]).map((key) => (
               <div key={key} className="flex items-center justify-between gap-2 text-[12px]">
-                <span className="text-[var(--muted)]">{SCORE_LABELS[key]}</span>
+                <span className="text-[var(--muted)]">{BENCHMARK_LABELS[key]}</span>
                 <span className="mono text-[var(--text)]">{Math.round(weights[key] * 100)}%</span>
               </div>
             ))}
@@ -123,10 +110,10 @@ export function LeaderboardTabs({
           <p className="side-title">评分规则</p>
           <div className="prose-cn mt-3">
             <p className="!mb-2 !text-[12.5px] !leading-6">
-              分数 0-100，由编辑模型每周依据新资讯微调；单次单维度最多 ±3 分，且必须附上可核验的原文链接。
+              代码与工具调用采用官方 leaderboard；推理采用厂商官方 GPQA 页面。不同评测口径不能直接等同，页面会保留模式与来源。
             </p>
             <p className="!mb-0 !text-[12.5px] !leading-6">
-              初始基线来自公开榜单与社区反馈，不是官方 benchmark。选择模型时请结合自己的任务、预算与合规要求。
+              缺失基准不补分；综合分只对三项基准完整覆盖的模型计算。LLM 不参与模型评分。
             </p>
           </div>
         </div>

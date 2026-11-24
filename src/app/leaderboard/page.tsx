@@ -1,45 +1,37 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { getLeaderboard, getModels } from "@/lib/data";
+import { BENCHMARK_KEYS, BENCHMARK_LABELS, DIMENSIONS } from "@/lib/scoring";
 import { PageHeader, SectionTitle } from "@/components/Layout";
 import { LeaderboardTabs } from "@/components/LeaderboardTabs";
-import { vendorTint } from "@/lib/ui";
 
-const DESCRIPTION = "按综合、前端、后端、代码、推理、长上下文、中文、工具调用与性价比排序的大模型榜单。";
+const DESCRIPTION = "按 SWE-bench Verified、GPQA Diamond 与 BFCL V4 公开结果排序的模型基准榜单。";
 
 export const metadata: Metadata = {
-  title: "智能榜单",
+  title: "权威基准榜单",
   description: DESCRIPTION,
   alternates: { canonical: "/leaderboard" },
-  openGraph: { url: "/leaderboard", title: "智能榜单", description: DESCRIPTION },
+  openGraph: { url: "/leaderboard", title: "权威基准榜单", description: DESCRIPTION },
 };
 
 export default function LeaderboardPage() {
   const leaderboard = getLeaderboard();
   const models = getModels();
-  const overall = leaderboard.boards.overall ?? [];
-  const leader = overall[0];
-  const moved = [...models].filter((model) => Math.abs(model.trend || 0) > 0).sort((a, b) => Math.abs(b.trend) - Math.abs(a.trend));
+  const complete = models.filter((model) => model.overall !== null);
   const updatedAt = leaderboard.modelsUpdatedAt || leaderboard.generatedAt.slice(0, 10);
 
   return (
     <div>
       <PageHeader
-        kicker="SMART LEADERBOARD · 每周校准"
-        title={
-          <>
-            一张会自己
-            <br className="hidden sm:block" />
-            校准的模型榜单。
-          </>
-        }
-        description="九个视角看同一批模型：综合、前端、后端、代码、推理、长上下文、中文、工具调用、性价比。分数只是编辑判断，证据和变化幅度都留在明面上。"
+        kicker="BENCHMARK LEADERBOARD · 公开可追溯"
+        title={<>每一项排名，<br className="hidden sm:block" />都有原始出处。</>}
+        description="代码与工具调用来自官方 leaderboard，推理来自厂商官方 GPQA 页面。缺失基准不补分，综合榜只收录三项基准完整覆盖的模型。"
       >
         <div className="mt-8 flex flex-wrap items-center gap-x-8 gap-y-3 border-t border-[var(--line)] pt-5">
-          <span className="mono text-[10.5px] text-[var(--dim)]">{models.length} 个模型 · 9 个维度</span>
-          <span className="mono text-[10.5px] text-[var(--dim)]">综合第一 {leader?.name ?? "—"} {leader?.score ?? ""}</span>
-          <span className="mono text-[10.5px] text-[var(--dim)]">最近校准 {updatedAt}</span>
-          <span className="mono text-[10.5px] text-[var(--dim)]">单次变动 ≤ ±3</span>
+          <span className="mono text-[10.5px] text-[var(--dim)]">{models.length} 个模型</span>
+          <span className="mono text-[10.5px] text-[var(--dim)]">{complete.length} 个进入综合榜</span>
+          <span className="mono text-[10.5px] text-[var(--dim)]">数据截至 {updatedAt}</span>
+          <span className="mono text-[10.5px] text-[var(--dim)]">无 LLM 调分</span>
         </div>
       </PageHeader>
 
@@ -54,36 +46,27 @@ export default function LeaderboardPage() {
       </section>
 
       <section className="shell mt-16">
-        <SectionTitle
-          index="02"
-          title="本期变动"
-          desc="只有出现新证据的模型才会被调整；幅度被限制在每次 ±3 分。"
-          right={<span className="mono text-[10px] text-[var(--dim)]">{moved.length} 个模型有变化</span>}
-        />
-        {moved.length ? (
-          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {moved.slice(0, 6).map((model) => (
-              <div key={model.id} className="card flex items-center justify-between gap-4 p-5">
+        <SectionTitle index="02" title="数据完整度" desc="覆盖度不是能力分，只表示这个模型有多少项同口径权威数据。" />
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {models.map((model) => (
+            <div key={model.id} className="card p-5">
+              <div className="flex items-center justify-between gap-3">
                 <div className="min-w-0">
-                  <div className="flex items-center gap-2">
-                    <span className="h-1.5 w-1.5 rounded-full" style={{ background: vendorTint(model.vendor) }} />
-                    <p className="truncate text-[13.5px] font-medium">{model.name}</p>
-                  </div>
-                  <p className="mt-1.5 text-[10px] text-[var(--dim)]">{model.vendor} · 校准于 {model.updatedAt}</p>
+                  <p className="truncate text-[13.5px] font-medium">{model.name}</p>
+                  <p className="mt-1 text-[10px] text-[var(--dim)]">{model.vendor}</p>
                 </div>
-                <div className="text-right">
-                  <span className={`mono text-[18px] ${model.trend > 0 ? "trend-up" : "trend-down"}`}>
-                    {model.trend > 0 ? "+" : ""}
-                    {model.trend.toFixed(1)}
-                  </span>
-                  <p className="mono text-[9px] text-[var(--dim)]">综合分</p>
-                </div>
+                <span className="mono text-[18px] text-[var(--acid)]">{Math.round(model.coverage * 100)}%</span>
               </div>
-            ))}
-          </div>
-        ) : (
-          <div className="card p-6 text-[13px] text-[var(--muted)]">本期没有满足证据要求的调整，榜单保持不变。</div>
-        )}
+              <div className="mt-4 flex gap-2">
+                {BENCHMARK_KEYS.map((key) => (
+                  <span key={key} className="chip" data-active={Boolean(model.benchmarks[key])}>
+                    {BENCHMARK_LABELS[key]} {model.benchmarks[key] ? model.benchmarks[key]!.score : "暂无"}
+                  </span>
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
       </section>
 
       <section className="shell mt-16">
@@ -92,23 +75,17 @@ export default function LeaderboardPage() {
           <div className="card p-5">
             <p className="mono text-[10px] text-[var(--acid)]">01 / 先看单项</p>
             <h3 className="mt-2 text-[15px] font-semibold">综合分不是唯一答案</h3>
-            <p className="mt-2 text-[12px] leading-6 text-[var(--muted)]">
-              写前端看「前端」和「代码」，做后端看「后端」与「长上下文」，做 Agent 看「工具调用」。综合分只适合快速缩小范围。
-            </p>
+            <p className="mt-2 text-[12px] leading-6 text-[var(--muted)]">写代码看 SWE-bench，做科研看 GPQA，搭 Agent 看 BFCL。不同任务应选择不同基准。</p>
           </div>
           <div className="card p-5">
-            <p className="mono text-[10px] text-[var(--acid)]">02 / 再看成本</p>
-            <h3 className="mt-2 text-[15px] font-semibold">性价比是独立维度</h3>
-            <p className="mt-2 text-[12px] leading-6 text-[var(--muted)]">
-              价格按官方输入/输出每百万 token 计。高性价比不等于适合所有任务，它只说明单位成本下的能力密度。
-            </p>
+            <p className="mono text-[10px] text-[var(--acid)]">02 / 再看来源</p>
+            <h3 className="mt-2 text-[15px] font-semibold">官方榜与厂商自报分开标</h3>
+            <p className="mt-2 text-[12px] leading-6 text-[var(--muted)]">GPQA 目前主要来自厂商官方页面，可能与第三方复测存在差异；代码和工具调用保留官方评测模式。</p>
           </div>
           <div className="card p-5">
             <p className="mono text-[10px] text-[var(--acid)]">03 / 最后复测</p>
             <h3 className="mt-2 text-[15px] font-semibold">用自己的任务集验证</h3>
-            <p className="mt-2 text-[12px] leading-6 text-[var(--muted)]">
-              榜单会滞后于真实发布，也可能受噪音影响。正式选型前，用 20-50 条自己的真实请求做一轮盲测，比任何榜单都可靠。
-            </p>
+            <p className="mt-2 text-[12px] leading-6 text-[var(--muted)]">基准只覆盖特定能力切片。正式选型前，用 20–50 条真实请求做盲测，比任何单一榜单更可靠。</p>
           </div>
         </div>
       </section>
@@ -116,15 +93,15 @@ export default function LeaderboardPage() {
       <section className="shell mt-14">
         <div className="card p-6">
           <p className="text-[13px] leading-7 text-[var(--muted)]">
-            想深入了解分数如何维护、证据如何校验？可以看{" "}
-            <Link href="/about" className="text-[var(--acid)] underline decoration-[rgba(217,255,67,0.35)] underline-offset-4">
-              自动化说明
-            </Link>
-            ，或直接打开{" "}
-            <Link href="/models" className="text-[var(--acid)] underline decoration-[rgba(217,255,67,0.35)] underline-offset-4">
-              能力矩阵
-            </Link>
-            对比雷达图与价格。
+            想查看每个模型的原始分数、评测模式与来源链接，可以打开{" "}
+            <Link href="/models" className="text-[var(--acid)] underline decoration-[rgba(217,255,67,0.35)] underline-offset-4">权威基准矩阵</Link>
+            ，或直接访问{" "}
+            {DIMENSIONS.filter((dimension) => dimension.sourceUrl).map((dimension, index, items) => (
+              <span key={dimension.key}>
+                <a href={dimension.sourceUrl} target="_blank" rel="noopener noreferrer" className="text-[var(--acid)] underline decoration-[rgba(217,255,67,0.35)] underline-offset-4">{dimension.benchmark}</a>
+                {index < items.length - 1 ? "、" : "。"}
+              </span>
+            ))}
           </p>
         </div>
       </section>

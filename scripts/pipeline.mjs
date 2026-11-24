@@ -5,7 +5,6 @@ import {
   CATEGORIES,
   ROOT,
   clamp,
-  canonicalUrl,
   dedupeItems,
   filePath,
   formatDateCN,
@@ -19,36 +18,25 @@ import {
   round,
   todayShanghai,
   truncate,
-  weekdayShanghai,
   writeJSON,
 } from "./lib/utils.mjs";
 import { collectAll } from "./lib/sources.mjs";
 import { applyQuotas, applyReliabilityCaps, collapseEvents, entitiesOf } from "./lib/editorial.mjs";
 import { chatJSON, hasLLM, llmLabel } from "./lib/llm.mjs";
 import { SummaryItemSchema } from "./lib/schemas.mjs";
-import {
-  DIMENSIONS,
-  SCORE_KEYS,
-  buildBoards,
-  computeOverall,
-  defaultInsight,
-  withOverall,
-} from "./lib/leaderboard.mjs";
+import { DIMENSIONS, buildBoards, defaultInsight, withBenchmarks } from "./lib/leaderboard.mjs";
 
 const args = process.argv.slice(2);
 const flags = new Set(args);
 const dryRun = flags.has("--dry-run");
-const forceModels = flags.has("--models");
 const dateArg = args.find((arg) => arg.startsWith("--date="))?.split("=")[1];
 const date = dateArg && /^\d{4}-\d{2}-\d{2}$/.test(dateArg) ? dateArg : todayShanghai();
 const startedAt = Date.now();
 
 const config = readJSON(filePath("data/config.json"), {
   weights: { frontend: 0.12, backend: 0.13, coding: 0.18, reasoning: 0.18, longContext: 0.1, chinese: 0.1, toolUse: 0.1, value: 0.09 },
-  maxScoreDeltaPerUpdate: 3,
-  maxModelsPerUpdate: 5,
+  overallMinCoverage: 1,
   maxReportItems: 24,
-  modelsUpdateWeekday: 0,
 });
 const modelsDoc = readJSON(filePath("data/models.json"), { models: [] });
 const meta = readJSON(filePath("data/meta.json"), {});
@@ -314,150 +302,6 @@ function updateReportIndex(report) {
   writeJSON(indexPath, next);
 }
 
-function loadRecentNews(days = 8) {
-  const dir = filePath("data/reports");
-  if (!fs.existsSync(dir)) return [];
-  const files = fs
-    .readdirSync(dir)
-    .filter((file) => /^\d{4}-\d{2}-\d{2}\.json$/.test(file))
-    .sort()
-    .slice(-days);
-  const news = [];
-  for (const file of files) {
-    const report = readJSON(path.join(dir, file), null);
-    if (!report?.items) continue;
-    for (const item of report.items) {
-      news.push({
-        title: item.title,
-        summary: item.summary,
-        url: item.url,
-        source: item.sourceName,
-        date: report.date,
-        unverified: Boolean(item.unverified),
-      });
-    }
-  }
-  return news.slice(0, 60);
-}
-
-async function updateModels() {
-  // 只用可核实的条目作为评分证据；B 站/微博等社交来源仅作线索，不推动分数。
-  const recent = loadRecentNews(8).filter((item) => !item.unverified);
-  if (!recent.length) {
-    console.log("[models] 没有可用的近期资讯，跳过评分更新");
-    return { applied: [], insight: "" };
-  }
-  const newsByUrl = new Map(recent.map((item) => [canonicalUrl(item.url), item]));
-  const allowedUrls = new Set(newsByUrl.keys());
-  const modelSummary = modelsDoc.models.map((model) => ({
-    id: model.id,
-    name: model.name,
-    scores: model.scores,
-    price: model.price,
-    contextWindow: model.contextWindow,
-    openSource: Boolean(model.openSource),
-  }));
-
-  const prompt = `今天是 ${date}。你在维护一个 AI 大模型能力榜，分数 0-100，维度：
-frontend（前端）、backend（后端）、coding（代码）、reasoning（推理）、longContext（长上下文）、chinese（中文）、toolUse（工具调用）、value（性价比）。
-
-以下是当前评分，以及最近几天的日报条目。请只依据给定资讯，提出有证据的微调。
-
-规则：
-1. 最多更新 ${config.maxModelsPerUpdate || 5} 个模型，只改确有新证据的维度，没有证据不要动。
-2. 每个维度单次最多变动 ±${config.maxScoreDeltaPerUpdate || 3} 分，脚本会强制截断。
-3. evidence 必须原样复制给定资讯中的 url，至少 1 条；使用不存在的 url 会导致整条更新被丢弃。
-4. reason 不超过 50 字，写清依据（发布、评测、开源等），不要空话。
-5. 不要新增模型，不要删除模型。
-
-输出 JSON：
-{"updates":[{"id":"模型id","scores":{"frontend":92,"coding":91},"reason":"依据...","evidence":["https://..."]}],"insight":"一句本周模型格局观察，不超过 60 字"}
-
-当前评分：
-${JSON.stringify(modelSummary)}
-
-最近资讯：
-${JSON.stringify(recent.map((item) => ({ title: item.title, summary: item.summary, url: item.url, source: item.source, date: item.date })))}`;
-
-  let json;
-  try {
-    json = await chatJSON({
-      system: "你是模型能力榜的主编，谨慎、重证据，拒绝没有依据的分数波动。你只输出合法 JSON。",
-      user: prompt,
-      maxTokens: 5000,
-      temperature: 0.15,
-      label: "models",
-    });
-  } catch (error) {
-    console.error(`[models] 评分更新失败：${error.message}`);
-    return { applied: [], insight: "" };
-  }
-
-  const updates = Array.isArray(json.updates) ? json.updates : [];
-  const byId = new Map(modelsDoc.models.map((model) => [model.id, model]));
-  const applied = [];
-  const historyPath = filePath("data/models-history.json");
-  const historyDoc = readJSON(historyPath, { entries: [] });
-
-  for (const update of updates.slice(0, config.maxModelsPerUpdate || 5)) {
-    if (!update || typeof update.id !== "string") continue;
-    const model = byId.get(update.id);
-    if (!model) {
-      console.warn(`[models] 忽略未知模型 ${update.id}`);
-      continue;
-    }
-    const evidence = (Array.isArray(update.evidence) ? update.evidence : [])
-      .map((url) => canonicalUrl(String(url)))
-      .filter((url) => allowedUrls.has(url));
-    if (!evidence.length) {
-      console.warn(`[models] ${model.name} 的更新缺少有效证据，已丢弃`);
-      continue;
-    }
-    const overallBefore = computeOverall(model.scores, config.weights);
-    const changes = {};
-    for (const [key, rawValue] of Object.entries(update.scores || {})) {
-      if (!SCORE_KEYS.includes(key)) continue;
-      const current = Number(model.scores[key]) || 0;
-      const proposed = Number(rawValue);
-      if (!Number.isFinite(proposed)) continue;
-      const next = Math.round(clamp(proposed, current - (config.maxScoreDeltaPerUpdate || 3), current + (config.maxScoreDeltaPerUpdate || 3)));
-      if (next === current) continue;
-      changes[key] = { from: current, to: next };
-      model.scores[key] = next;
-    }
-    if (!Object.keys(changes).length) continue;
-    const overallAfter = computeOverall(model.scores, config.weights);
-    model.updatedAt = date;
-    model.trend = round(overallAfter - overallBefore, 1);
-    model.confidence = "live";
-    applied.push({ model: model.name, changes, reason: truncate(String(update.reason || ""), 120) });
-    historyDoc.entries.push({
-      date,
-      modelId: model.id,
-      name: model.name,
-      changes,
-      reason: truncate(String(update.reason || ""), 200),
-      evidence,
-      // 证据标题快照：日报被重跑覆盖后，仍能看出当时依据的是哪条资讯。
-      evidenceTitles: evidence.map((url) => truncate(String(newsByUrl.get(url)?.title || ""), 120)),
-      overallBefore,
-      overallAfter,
-    });
-    console.log(`[models] ${model.name}: ${Object.entries(changes).map(([key, value]) => `${key} ${value.from}→${value.to}`).join(", ")}`);
-  }
-
-  if (applied.length) {
-    modelsDoc.updatedAt = date;
-    historyDoc.entries = historyDoc.entries.slice(-300);
-    writeJSON(filePath("data/models.json"), modelsDoc);
-    writeJSON(historyPath, historyDoc);
-  } else {
-    console.log("[models] 本轮没有满足证据要求的调整");
-  }
-
-  return { applied, insight: truncate(String(json.insight || ""), 120) };
-}
-
 async function main() {
   console.log(`\n=== AI 日报流水线 · ${date} ===`);
   console.log(`[env] 编辑模型：${llmLabel()}${dryRun ? " · DRY RUN" : ""}`);
@@ -494,24 +338,15 @@ async function main() {
   console.log(`[report] ${report.items.length} 条 · ${report.generatedBy} · ${truncate(report.headline, 40)}`);
   console.log(`[top] ${report.items.slice(0, 5).map((item) => item.title).join(" | ")}`);
 
-  const weekly = forceModels || weekdayShanghai() === Number(config.modelsUpdateWeekday ?? 0);
-  let modelResult = { applied: [], insight: "" };
-  if (weekly && hasLLM() && !dryRun) {
-    modelResult = await updateModels();
-  } else if (weekly && dryRun) {
-    console.log("[models] DRY RUN 跳过评分更新");
-  }
-
-  const models = withOverall(modelsDoc.models, config.weights);
-  const existingLeaderboard = readJSON(filePath("data/leaderboard.json"), {});
-  const insight = modelResult.insight || existingLeaderboard.insight || defaultInsight(models);
+  const models = withBenchmarks(modelsDoc.models, config.weights, config.overallMinCoverage);
   const leaderboard = {
     generatedAt: nowISO(),
     modelsUpdatedAt: modelsDoc.updatedAt,
     weights: config.weights,
+    overallMinCoverage: config.overallMinCoverage,
     dimensions: DIMENSIONS,
     boards: buildBoards(models),
-    insight,
+    insight: defaultInsight(models),
   };
   if (!dryRun) writeJSON(filePath("data/leaderboard.json"), leaderboard);
 
@@ -525,11 +360,11 @@ async function main() {
       errors: errors.length,
       generatedBy: report.generatedBy,
     },
-    lastModelsUpdate: modelResult.applied.length ? date : meta.lastModelsUpdate || modelsDoc.updatedAt,
+    lastModelsUpdate: meta.lastModelsUpdate || modelsDoc.updatedAt,
   };
   if (!dryRun) writeJSON(filePath("data/meta.json"), nextMeta);
 
-  console.log(`[models] 综合第一 ${models[0]?.name} ${models[0]?.overall} · 本周调整 ${modelResult.applied.length} 个模型`);
+  console.log(`[models] 基准矩阵 ${models.length} 个模型 · 完整覆盖 ${models.filter((model) => model.overall !== null).length} 个`);
   console.log(`[done] ${((Date.now() - startedAt) / 1000).toFixed(1)}s`);
   if (dryRun) console.log("[dry-run] 未写入任何文件\n");
   else console.log(`[write] data/reports/${date}.json · data/leaderboard.json\n`);

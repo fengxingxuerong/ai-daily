@@ -3,7 +3,7 @@ import Link from "next/link";
 import { getModels, getReports } from "@/lib/data";
 import { PageHeader, SectionTitle } from "@/components/Layout";
 
-const DESCRIPTION = "AI 日报的抓取、筛选、LLM 编辑、榜单校准与部署流程说明。";
+const DESCRIPTION = "AI 日报的抓取、筛选、LLM 编辑与权威基准矩阵说明。";
 
 export const metadata: Metadata = {
   title: "它是怎么自动运转的",
@@ -45,8 +45,8 @@ const STEPS = [
   },
   {
     num: "07",
-    title: "榜单校准",
-    body: "每周日读取最近 7 天日报，对模型八维评分提出微调。改动必须附上日报中真实存在的链接，脚本会把单维变化截断在 ±3 分，并写入历史记录。",
+    title: "基准矩阵",
+    body: "模型矩阵不使用 LLM 调分。代码采用 SWE-bench Verified 官方榜，推理采用厂商官方 GPQA Diamond 页面，工具调用采用 BFCL V4 官方结果；缺失基准不补分。",
   },
 ];
 
@@ -57,7 +57,7 @@ const SOURCES = [
   { name: "arXiv", type: "论文", detail: "cs.AI / cs.CL / cs.LG 最新投稿" },
   { name: "GitHub", type: "开源", detail: "topic:llm、ai-agents、generative-ai 的新项目，按 star 排序" },
   { name: "量子位 / 机器之心", type: "中文媒体", detail: "RSS 全文源，保留最近 12 天" },
-  { name: "InfoQ / 36 氪", type: "科技媒体", detail: "综合 RSS，仅保留 AI 相关文章" },
+  { name: "36 氪", type: "科技媒体", detail: "综合 RSS，仅保留 AI 相关文章" },
   { name: "OpenAI / DeepMind", type: "官方博客", detail: "官方 RSS，模型与产品动态" },
   { name: "TechCrunch / The Verge", type: "英文科技媒体", detail: "AI 垂类 RSS，补充海外产品与融资动态" },
   { name: "知乎 / X", type: "可选", detail: "配置 RSSHUB_BASE 后启用，默认关闭以避免反爬不稳定" },
@@ -69,8 +69,8 @@ const GUARDRAILS = [
     body: "每一条日报都保留原文链接，摘要不允许脱离原文；模型榜每次调整必须附上近期日报里的真实 URL，陌生链接会被丢弃。",
   },
   {
-    title: "分数不能跳变",
-    body: "单次单维度最多 ±3 分，且只能改已有模型。脚本负责截断与校验，LLM 只有提议权，没有直接写终值的权力。",
+    title: "来源必须可追溯",
+    body: "每个基准分数都保存原始指标、模型版本、评测模式、来源 URL 与观测日期；页面允许直接跳回官方来源核对。",
   },
   {
     title: "失败也要出报",
@@ -78,7 +78,7 @@ const GUARDRAILS = [
   },
   {
     title: "所有判断留痕",
-    body: "日报按日期存档；模型调整写入 models-history.json，记录旧值、新值、理由与证据链接，方便回查。",
+    body: "日报按日期存档；模型基准数据保存在 models.json，榜单由脚本从原始分数重算，不保留人工或 LLM 调整空间。",
   },
   {
     title: "静态优先",
@@ -101,13 +101,13 @@ export default function AboutPage() {
             只有一条流水线。
           </>
         }
-        description="这个站点每天自己抓取、自己选稿、自己写摘要，每周自己校准模型榜。下面是它完整的运转方式，以及我们给它上的几道锁。"
+        description="这个站点每天自己抓取、自己选稿、自己写摘要，并用公开基准维护模型矩阵。下面是它完整的运转方式，以及我们给它上的几道锁。"
       >
         <div className="mt-8 flex flex-wrap items-center gap-x-8 gap-y-3 border-t border-[var(--line)] pt-5">
           <span className="mono text-[10.5px] text-[var(--dim)]">每天 07:00 更新</span>
           <span className="mono text-[10.5px] text-[var(--dim)]">3-5 次 LLM 调用 / 天</span>
           <span className="mono text-[10.5px] text-[var(--dim)]">{models.length} 个模型 · {reports.length} 期日报</span>
-          <span className="mono text-[10.5px] text-[var(--dim)]">100% 静态页面</span>
+          <span className="mono text-[10.5px] text-[var(--dim)]">静态页面 + 动态助手</span>
         </div>
       </PageHeader>
 
@@ -186,7 +186,7 @@ export default function AboutPage() {
             <ul className="mt-3 space-y-2.5 text-[12px] leading-6 text-[var(--muted)]">
               <li>· RSS 与热榜接口可能改版或限流，抓取失败会跳过该源，不保证每天来源齐全。</li>
               <li>· LLM 可能误译、漏掉限定条件，或把相关事件写成因果；重要结论请点原文核对。</li>
-              <li>· 模型分数是编辑判断，不是厂商官方评测；价格与上下文也可能已经变化。</li>
+              <li>· 基准结果可能滞后；GPQA 为厂商自报，SWE-bench 与 BFCL 的评测脚手架也不同，跨榜比较需看模式。</li>
               <li>· 收录不等于推荐，标题中的「最强」「颠覆」不代表本站立场。</li>
             </ul>
           </div>
@@ -200,7 +200,7 @@ export default function AboutPage() {
 {`curl -X POST https://your-site.vercel.app/api/refresh \\
   -H "Authorization: Bearer $CRON_SECRET" \\
   -H "Content-Type: application/json" \\
-  -d '{"models": true}'`}
+  -d '{}'`}
             </pre>
             <p className="mt-3 text-[10px] leading-5 text-[var(--dim)]">
               注意：Vercel 上的 GITHUB_TOKEN 需要 repo + workflow 权限的 PAT；Actions 内部使用的是它自己的临时令牌。

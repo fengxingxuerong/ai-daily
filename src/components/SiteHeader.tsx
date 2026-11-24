@@ -6,7 +6,7 @@ import { usePathname } from "next/navigation";
 const NAV = [
   { href: "/", label: "今日日报" },
   { href: "/models", label: "模型矩阵" },
-  { href: "/leaderboard", label: "智能榜单" },
+  { href: "/leaderboard", label: "基准榜单" },
   { href: "/archive", label: "归档" },
   { href: "/about", label: "关于" },
 ];

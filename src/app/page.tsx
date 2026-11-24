@@ -5,10 +5,10 @@ import { EmptyState, SectionTitle } from "@/components/Layout";
 import { MiniLeaderboard, SourceBreakdown } from "@/components/MiniLeaderboard";
 import { ReportFeed } from "@/components/ReportFeed";
 import { StoryCard } from "@/components/StoryCard";
-import type { ModelEntry, ReportItem } from "@/lib/types";
+import type { BenchmarkKey, ModelEntry, ReportItem } from "@/lib/types";
 
-function DimensionTop({ models, dimension, label }: { models: ModelEntry[]; dimension: "frontend" | "backend"; label: string }) {
-  const top = [...models].sort((a, b) => b.scores[dimension] - a.scores[dimension]).slice(0, 3);
+function DimensionTop({ models, dimension, label }: { models: ModelEntry[]; dimension: BenchmarkKey; label: string }) {
+  const top = [...models].filter((model) => model.benchmarks[dimension]).sort((a, b) => (b.benchmarks[dimension]?.score ?? 0) - (a.benchmarks[dimension]?.score ?? 0)).slice(0, 3);
   return (
     <div>
       <div className="flex items-baseline justify-between">
@@ -22,12 +22,12 @@ function DimensionTop({ models, dimension, label }: { models: ModelEntry[]; dime
             <span className="min-w-0 flex-1">
               <span className="flex items-baseline justify-between gap-2">
                 <span className="truncate text-[13px]">{model.name}</span>
-                <span className="mono text-[12px] text-[var(--acid)]">{model.scores[dimension]}</span>
+                <span className="mono text-[12px] text-[var(--acid)]">{model.benchmarks[dimension]?.score}</span>
               </span>
               <span className="mt-1.5 block h-[2px] overflow-hidden rounded-sm bg-[var(--line)]">
                 <span
                   className="block h-full bg-[var(--acid)]"
-                  style={{ width: `${model.scores[dimension]}%`, opacity: 0.8 }}
+                  style={{ width: `${model.benchmarks[dimension]?.score ?? 0}%`, opacity: 0.8 }}
                 />
               </span>
             </span>
@@ -117,7 +117,7 @@ export default function HomePage() {
             <div className="side-card">
               <p className="side-title">这个站点怎么运转</p>
               <p className="mt-3 text-[12px] leading-6 text-[var(--muted)]">
-                每天 07:00 自动抓取公开来源，去重后交给 LLM 选稿、写摘要，再提交到仓库触发部署。模型榜每周依据新资讯校准一次。
+                每天 07:00 自动抓取公开来源，去重后交给 LLM 选稿、写摘要。模型矩阵只使用可追溯的公开基准，不由 LLM 调分。
               </p>
               <Link href="/about" className="mono mt-4 inline-flex text-[10px] tracking-[0.1em] text-[var(--acid)]">
                 查看流水线 →
@@ -138,10 +138,10 @@ export default function HomePage() {
             <div>
               <p className="kicker">MODEL INTELLIGENCE</p>
               <h2 className="mt-4 max-w-[420px] text-[clamp(26px,3.4vw,38px)] font-semibold leading-[1.15] tracking-[-0.035em]">
-                前端好用，还是后端更厉害？
+                哪个模型，在哪些基准上更强？
               </h2>
               <p className="mt-4 max-w-[440px] text-[13px] leading-7 text-[var(--muted)]">
-                「强」不是一维的。前端拼审美与还原，后端拼架构与排障，中文、长上下文、工具调用和价格又是另一套账。我们把它们拆成八个维度，持续维护。
+                代码、推理、工具调用分开看。每项分数都保留官方来源、评测模式和日期；没有权威数据的维度直接留空，不猜分。
               </p>
               <div className="mt-6 flex flex-wrap gap-3">
                 <Link
@@ -154,14 +154,14 @@ export default function HomePage() {
                   href="/leaderboard"
                   className="inline-flex items-center gap-2 rounded-full border border-[var(--line-2)] px-4 py-2 text-[12px] text-[var(--muted)] transition-colors hover:text-[var(--text)]"
                 >
-                  看智能榜单
+                  看基准榜单
                 </Link>
               </div>
             </div>
 
             <div className="grid grid-cols-2 gap-8">
-              <DimensionTop models={models} dimension="frontend" label="前端" />
-              <DimensionTop models={models} dimension="backend" label="后端" />
+              <DimensionTop models={models} dimension="coding" label="代码" />
+              <DimensionTop models={models} dimension="reasoning" label="推理" />
             </div>
           </div>
         </div>

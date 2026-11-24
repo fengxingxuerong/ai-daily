@@ -1,11 +1,11 @@
 # AI 日报 · Daily Intelligence
 
-每天自动抓取中文与英文 AI 资讯，交给 LLM 选稿、翻译、写摘要，并持续维护一份「大模型能力矩阵 + 智能榜单」。
+每天自动抓取中文与英文 AI 资讯，交给 LLM 选稿、翻译、写摘要，并维护一份基于公开基准的「大模型权威矩阵」。
 
 - **今日日报**：B 站、微博、Hacker News、arXiv、GitHub 新项目与日榜、AI 媒体与官方博客
 - **九个分类**：模型发布、产品应用、开源项目、研究论文、行业动态、教程观点、硬件算力、智能体、免费资源
-- **常驻页面**：前端 / 后端 / 代码 / 推理 / 长上下文 / 中文 / 工具调用 / 性价比 八维能力矩阵
-- **智能榜单**：九种视角排序，每周由 LLM 依据新证据微调，单次变化上限 ±3 分
+- **权威矩阵**：SWE-bench Verified 代码、GPQA Diamond 推理、BFCL V4 工具调用三项公开基准
+- **可追溯**：每项分数保存原始指标、模型版本、评测模式、来源 URL 与日期；缺失数据不补分，LLM 不参与评分
 - **全自动**：GitHub Actions 每日抓取 → 写 JSON → 提交 → Vercel 自动构建
 
 ## 快速开始
@@ -34,7 +34,6 @@ npm run dev
 ```bash
 npm run pipeline              # 抓取 + LLM 编辑 + 更新榜单 + 写数据
 npm run pipeline -- --dry-run # 跑完整流程但不写文件
-npm run pipeline:models       # 强制校准一次模型榜
 node scripts/pipeline.mjs --date=2026-11-24  # 指定日期重跑
 npm run dev                   # 本地开发
 npm run build                 # 生产构建（会自动跑数据校验）
@@ -55,12 +54,12 @@ npm test                      # 只跑单测
 
 `check-data.mjs` 校验的内容：
 
-- 五个数据文件的 schema（zod），以及八维权重和为 1、模型 id 不重复、分数齐全；
-- `leaderboard.json` 每个维度的行数、rank 连续、score 与 `models.json` 重算值一致；
-- 日报与索引双向对应，`itemCount` / `headline` / `stats.selected` 对得上，`topStoryIds` 都在 items 里，条目按 importance 降序；
-- `models-history.json` 的改动幅度不超过 `maxScoreDeltaPerUpdate`，证据链接必须出现在近 8 天日报中。
+- `config` / `models` / `leaderboard` / `meta` / `reports` 的 schema（zod），以及三项权重和为 1、模型 id 不重复、来源字段齐全；
+- 每个基准分数必须来自允许的官方域名，GPQA 必须标为 `vendor-reported`；
+- `leaderboard.json` 的行数、rank、score、coverage 必须与 `models.json` 重算值一致；
+- 日报与索引双向对应，`itemCount` / `headline` / `stats.selected` 对得上，`topStoryIds` 都在 items 里，条目按 importance 降序。
 
-证据失联只报警告不阻断：日报允许重跑，重跑后旧证据可能不再出现在当天的条目里，那是审计快照的正常现象。`prebuild` 已挂上 `check:data`，Vercel 构建时坏数据会直接失败而不是静默出空白页。
+基准结果超过 180 天未更新会报警告但不阻断，页面会保留观测日期。`prebuild` 已挂上 `check:data`，Vercel 构建时坏数据会直接失败而不是静默出空白页。
 
 ## 环境变量
 
@@ -105,7 +104,7 @@ npm test                      # 只跑单测
 curl -X POST https://your-site.vercel.app/api/refresh \
   -H "Authorization: Bearer $CRON_SECRET" \
   -H "Content-Type: application/json" \
-  -d '{"models": true}'
+  -d '{}'
 ```
 
 该接口只负责向 GitHub 发起 `workflow_dispatch`，真正的抓取在 Actions 里执行。
@@ -116,7 +115,6 @@ curl -X POST https://your-site.vercel.app/api/refresh \
 data/
   config.json            # 权重、单次调整上限、报告条数
   models.json            # 模型基线数据（站点唯一事实来源）
-  models-history.json    # 每次评分调整的审计记录
   leaderboard.json        # 生成的榜单快照与编辑观察
   meta.json              # 最近运行状态
   reports/
@@ -157,18 +155,15 @@ DESIGN.md                # 设计令牌与规则
 
 分享卡在构建时按最新一期渲染，字体走 `assets/fonts/` 本地文件（Noto Sans SC，SIL OFL 1.1，可随仓库分发）。新增页面时记得补 `alternates.canonical` 与 `openGraph.url`，否则会被规范到首页。
 
-## 评分与榜单怎么维护
+## 权威基准矩阵怎么维护
 
-1. 初始分数是人工整理的编辑基线，来源是公开榜单与社区反馈，**不是官方 benchmark**。
-2. 每周日，流水线把最近 7 天日报的标题、摘要、URL 交给 LLM，让它只对有证据的模型提出微调。
-3. 脚本强制执行：
-   - 单模型单维度最多 ±3 分；
-   - 证据 URL 必须出现在近期日报里，否则整条更新丢弃；
-   - 只能修改已有模型，不能自动新增；
-   - 所有改动写入 `data/models-history.json`。
-4. 综合分 = 八维加权和，权重在 `data/config.json` 的 `weights` 中，总和为 1。
+1. `data/models.json` 的每个分数必须保存 `benchmark`、`version`、`mode`、`sourceType`、`sourceUrl`、`observedAt`、`retrievedAt`。
+2. 代码使用 SWE-bench Verified 官方榜，工具调用使用 BFCL V4 官方 CSV，推理使用厂商官方 GPQA Diamond 页面。
+3. 综合分 = 代码 40% + 推理 30% + 工具调用 30%；任一基准缺失时不计算综合分。
+4. LLM 不参与模型评分，日报流水线也不会修改模型分数。
+5. 数据门禁会拒绝非官方来源域名、错误来源类型和重算不一致的榜单。
 
-想调整榜单偏好，改权重即可；想加入新模型，手动在 `models.json` 里加一条基线，下一次部署后自动进入所有榜单。
+想加入新模型或更新成绩，先在 `data/models.json` 补齐可追溯基准，再运行 `npm run check:data` 和 `npm run build`。
 
 ## 增加数据源
 
@@ -204,8 +199,9 @@ DESIGN.md                # 设计令牌与规则
 - B 站 / 微博接口可能限流或改版；单个源失败不会影响整期日报。
 - RSSHub 公共实例不稳定，建议自建或使用可信实例。
 - LLM 可能误译或漏掉限定条件，重要结论请点原文核对。
+- 基准结果可能滞后；GPQA 为厂商自报，SWE-bench 与 BFCL 的评测模式也不同，跨榜比较需看口径。
 - 模型价格与上下文来自公开信息，可能滞后，采购前以厂商页面为准。
-- 自动生成的榜单不构成投资、采购或选型建议。
+- 基准矩阵不构成投资、采购或选型建议。
 
 ## 安全
 

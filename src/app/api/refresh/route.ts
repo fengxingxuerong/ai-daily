@@ -10,7 +10,7 @@ export async function GET() {
   return NextResponse.json({
     ok: true,
     info: "POST 到此接口并携带 Authorization: Bearer <CRON_SECRET>，可触发 GitHub Actions 的 workflow_dispatch。",
-    body: { models: "true 时同时校准模型榜" },
+    body: { optional: "无需请求体" },
   });
 }
 
@@ -30,14 +30,6 @@ export async function POST(request: Request) {
   ].filter((value): value is string => Boolean(value));
   if (missing.length) return notConfigured(missing);
 
-  let forceModels = false;
-  try {
-    const body = (await request.json()) as { models?: boolean | string };
-    forceModels = body?.models === true || body?.models === "true";
-  } catch {
-    forceModels = false;
-  }
-
   const response = await fetch(`https://api.github.com/repos/${repo}/actions/workflows/${workflow}/dispatches`, {
     method: "POST",
     headers: {
@@ -48,7 +40,7 @@ export async function POST(request: Request) {
     },
     body: JSON.stringify({
       ref,
-      inputs: { force_models: forceModels ? "true" : "false" },
+      inputs: {},
     }),
   });
 
@@ -66,6 +58,5 @@ export async function POST(request: Request) {
     repo,
     workflow,
     ref,
-    forceModels,
   });
 }
