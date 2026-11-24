@@ -12,7 +12,39 @@ export const CATEGORIES = [
   "行业动态",
   "教程观点",
   "硬件算力",
+  "智能体",
+  "免费资源",
 ];
+
+/** 明显属于「白嫖 / 免费额度」的信号词。只用强信号，裸「免费」「free」不参与判定。 */
+export const FREE_TERMS = [
+  "白嫖",
+  "限免",
+  "限时免费",
+  "免费额度",
+  "免费 apikey",
+  "免费 api",
+  "免费 api key",
+  "免费试用",
+  "免费算力",
+  "免费调用",
+  "免费领取",
+  "免费开放",
+  "免费 token",
+  "free tier",
+  "free plan",
+  "free api",
+  "free credit",
+  "no cost",
+];
+
+/** 「free ... api/key/credits」这类连续搭配，覆盖 "Permanent Free LLM API (API Keys)" 这种写法。 */
+const FREE_PATTERN = /\bfree\b[\s\w-]{0,24}\b(api|apis|key|keys|credit|credits|tier|plan|token|tokens|quota)\b/i;
+
+export function isFreebie(text = "") {
+  const t = String(text).toLowerCase();
+  return FREE_TERMS.some((term) => t.includes(term)) || FREE_PATTERN.test(t);
+}
 
 export const AI_TERMS = [
   "ai",
@@ -62,7 +94,15 @@ export const AI_TERMS = [
   "模型训练",
   "具身智能",
   "自动驾驶",
+  "world model",
   "世界模型",
+  "mcp",
+  "model context protocol",
+  "copilot",
+  "agentic",
+  "function calling",
+  "工具调用",
+  "多智能体",
 ];
 
 export function readJSON(file, fallback) {
@@ -224,12 +264,18 @@ export function matchedTerms(text = "") {
 
 export function guessCategory(text = "", source = "") {
   if (source === "arxiv") return "研究论文";
-  if (source === "github") return "开源项目";
   const t = text.toLowerCase();
+  // 免费额度要抢在「开源项目」和「模型发布」前面：白送 API 的新闻，读者关心的是能不能白嫖。
+  // 判定只用强信号词，所以不会被 "free and open source" 这类描述带偏。
+  if (isFreebie(t)) return "免费资源";
+  if (source === "github") return "开源项目";
   if (/芯片|gpu|算力|显存|数据中心|英伟达|nvidia|台积电|服务器|训练集群/.test(t)) return "硬件算力";
   if (/论文|研究|benchmark|评测|基准|实验|arxiv|sota|数据集/.test(t)) return "研究论文";
   if (/开源|github|仓库|权重|repo|star/.test(t)) return "开源项目";
   if (/发布|上线|推出|更新|版本|模型|release|launch|api/.test(t)) return "模型发布";
+  if (/智能体|agent|mcp|model context protocol|copilot|agentic|autonomous|多智能体|工具调用|function calling/.test(t)) {
+    return "智能体";
+  }
   if (/教程|指南|实践|复盘|访谈|观点|如何|技巧|prompt/.test(t)) return "教程观点";
   if (/融资|收购|合作|政策|监管|裁员|财报|公司|市场/.test(t)) return "行业动态";
   return "产品应用";

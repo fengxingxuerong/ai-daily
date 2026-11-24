@@ -57,6 +57,7 @@ export const SOCIAL_SOURCE_NAMES = new Set(["B 站热榜", "B 站搜索", "微�
 
 export const SOURCE_CAPS = {
   "GitHub 新项目": 7,
+  "GitHub 热榜": 5,
   "Hacker News": 8,
   "B 站热榜": 4,
   "B 站搜索": 4,
@@ -77,6 +78,8 @@ export const CATEGORY_CAPS = {
   行业动态: 6,
   产品应用: 6,
   模型发布: 5,
+  智能体: 5,
+  免费资源: 3,
   研究论文: 4,
   教程观点: 2,
   硬件算力: 2,
@@ -159,22 +162,37 @@ export function applyReliabilityCaps(items) {
 }
 
 /**
- * 先按来源/分类配额挑，人数不足 18 条时用 overflow 补齐，最后截到 max。
- * 这个 18 是「一期最少要有多少条」的下限，不是上限。
+ * 同一底层平台的不同榜单算一族，避免 GitHub 热榜 + 新项目合计霸屏。
+ * 其余源按 sourceName 各算各的。
+ */
+export const SOURCE_FAMILIES = { github: "github" };
+export const FAMILY_CAPS = { github: 8 };
+
+/**
+ * 先按来源/分类/平台族配额挑；人数不足 18 条时用 overflow 补齐，但补齐阶段仍守一条软上限
+ * （分类配额的 2 倍），否则单一分类会靠补齐把配额架空。最后截到 max。
  */
 export function applyQuotas(items, max) {
   const sourceCount = {};
   const categoryCount = {};
+  const familyCount = {};
   const selected = [];
   const overflow = [];
 
   for (const item of items) {
+    const family = SOURCE_FAMILIES[item.source] ?? item.sourceName;
     const sourceUsed = sourceCount[item.sourceName] || 0;
     const categoryUsed = categoryCount[item.category] || 0;
-    if (sourceUsed < (SOURCE_CAPS[item.sourceName] ?? 4) && categoryUsed < (CATEGORY_CAPS[item.category] ?? 5)) {
+    const familyUsed = familyCount[family] || 0;
+    if (
+      sourceUsed < (SOURCE_CAPS[item.sourceName] ?? 4) &&
+      categoryUsed < (CATEGORY_CAPS[item.category] ?? 5) &&
+      familyUsed < (FAMILY_CAPS[family] ?? Number.MAX_SAFE_INTEGER)
+    ) {
       selected.push(item);
       sourceCount[item.sourceName] = sourceUsed + 1;
       categoryCount[item.category] = categoryUsed + 1;
+      familyCount[family] = familyUsed + 1;
     } else {
       overflow.push(item);
     }
@@ -183,9 +201,16 @@ export function applyQuotas(items, max) {
   if (selected.length < Math.min(18, max)) {
     for (const item of overflow) {
       if (selected.length >= max) break;
+      const categoryUsed = categoryCount[item.category] || 0;
+      if (categoryUsed >= (CATEGORY_CAPS[item.category] ?? 5) * 2) continue;
       selected.push(item);
+      categoryCount[item.category] = categoryUsed + 1;
+      sourceCount[item.sourceName] = (sourceCount[item.sourceName] || 0) + 1;
     }
   }
 
-  return selected.slice(0, max);
+  // 补齐是把 overflow 追加到尾部，会破坏输入的顺序，这里统一按影响度收敛一次。
+  return selected
+    .slice(0, max)
+    .sort((a, b) => b.importance - a.importance);
 }

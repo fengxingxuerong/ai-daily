@@ -49,6 +49,8 @@ colors:
   cat-industry: "#ffb86b"
   cat-guide: "#f0a6ff"
   cat-hardware: "#ff7a68"
+  cat-agent: "#ff8a5c"
+  cat-free: "#b7dd2b"
   # ── source brand ──
   src-bilibili: "#fb7299"
   src-hackernews: "#ff8a3d"
@@ -82,6 +84,10 @@ colors:
   cat-guide-line: "rgba(240, 166, 255, 0.25)"
   cat-hardware-bg: "rgba(255, 122, 104, 0.08)"
   cat-hardware-line: "rgba(255, 122, 104, 0.25)"
+  cat-agent-bg: "rgba(255, 138, 92, 0.09)"
+  cat-agent-line: "rgba(255, 138, 92, 0.26)"
+  cat-free-bg: "rgba(183, 221, 43, 0.09)"
+  cat-free-line: "rgba(183, 221, 43, 0.26)"
   warn-bg: "rgba(255, 184, 107, 0.07)"
   warn-line: "rgba(255, 184, 107, 0.32)"
   # ── 半透明表面 ──

@@ -5,7 +5,9 @@ export type Category =
   | "研究论文"
   | "行业动态"
   | "教程观点"
-  | "硬件算力";
+  | "硬件算力"
+  | "智能体"
+  | "免费资源";
 
 export type SourceKey = "bilibili" | "hackernews" | "arxiv" | "github" | "weibo" | "zhihu" | "x" | "rss";
 

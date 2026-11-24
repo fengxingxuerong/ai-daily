@@ -7,6 +7,7 @@ import {
   guessCategory,
   hashId,
   isAIRelevant,
+  isFreebie,
   normalizeTitle,
   round,
   titleSimilarity,
@@ -93,6 +94,23 @@ test("guessCategory：来源优先，其次关键词", () => {
   assert.equal(guessCategory("手把手教程：如何写 prompt"), "教程观点");
   assert.equal(guessCategory("某公司完成 A 轮融资"), "行业动态");
   assert.equal(guessCategory("一款新的写作工具"), "产品应用");
+});
+
+test("guessCategory：智能体与免费资源的判定", () => {
+  assert.equal(guessCategory("基于 MCP 的多智能体编排框架"), "智能体");
+  assert.equal(guessCategory("Claude Code 新增子 Agent 能力，支持工具调用"), "智能体");
+  assert.equal(guessCategory("某厂商开放免费额度，注册送 100 万 token"), "免费资源");
+  assert.equal(guessCategory("Permanent Free LLM API (API Keys)"), "免费资源");
+  assert.equal(guessCategory("限时免费开放测试"), "免费资源");
+});
+
+test("isFreebie：只认强信号，不被普通描述带偏", () => {
+  assert.equal(isFreebie("Free LLM API (API Keys)"), true);
+  assert.equal(isFreebie("free tier with 1M tokens"), true);
+  assert.equal(isFreebie("免费额度 100 万 token"), true);
+  assert.equal(isFreebie("free and open source CRM for solopreneurs"), false);
+  assert.equal(isFreebie("a free weekend side project"), false);
+  assert.equal(isFreebie("开源权重模型发布"), false);
 });
 
 test("isAIRelevant：命中术语才算相关", () => {

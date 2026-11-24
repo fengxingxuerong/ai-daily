@@ -304,6 +304,16 @@ a {
   background: rgba(255, 122, 104, 0.08);
   border-color: rgba(255, 122, 104, 0.25);
 }
+.cat-agent {
+  color: #ffb08a;
+  background: rgba(255, 138, 92, 0.09);
+  border-color: rgba(255, 138, 92, 0.26);
+}
+.cat-free {
+  color: #c8ee5a;
+  background: rgba(183, 221, 43, 0.09);
+  border-color: rgba(183, 221, 43, 0.26);
+}
 
 .tag {
   font-family: var(--font-mono);

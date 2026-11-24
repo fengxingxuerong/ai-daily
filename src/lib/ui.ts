@@ -8,6 +8,8 @@ export const categoryClass: Record<Category, string> = {
   行业动态: "cat-industry",
   教程观点: "cat-guide",
   硬件算力: "cat-hardware",
+  智能体: "cat-agent",
+  免费资源: "cat-free",
 };
 
 export const categoryColor: Record<Category, string> = {
@@ -18,6 +20,8 @@ export const categoryColor: Record<Category, string> = {
   行业动态: "#ffb86b",
   教程观点: "#f0a6ff",
   硬件算力: "#ff7a68",
+  智能体: "#ff8a5c",
+  免费资源: "#b7dd2b",
 };
 
 export const sourceMeta: Record<SourceKey, { mark: string; color: string; label: string }> = {

@@ -100,20 +100,57 @@ test("applyReliabilityCaps：输出按 importance 降序", () => {
   assert.deepEqual(sorted.map((entry) => entry.id), ["high", "mid", "low"]);
 });
 
-test("applyQuotas：单来源超上限时先按配额截断，再用 overflow 补到 max", () => {
+test("applyQuotas：单来源超上限时先按配额截断，补齐阶段受软上限约束", () => {
   const items = Array.from({ length: 30 }, (_, index) =>
     item({ id: `h${index}`, title: `头条 ${index}`, sourceName: "Hacker News", importance: 90 - index }),
   );
 
   const picked = applyQuotas(items, 24);
 
-  assert.equal(picked.length, 24, "8 条配额先入选，剩余 22 条从 overflow 补到上限 24");
-  assert.equal(picked.filter((entry) => entry.sourceName === "Hacker News").length, 24);
+  // HN 配额 8；补齐阶段分类上限是 6 的 2 倍 = 12，所以最多补到 12 条，不会吃满 24。
+  assert.equal(picked.length, 12);
+  assert.equal(picked.filter((entry) => entry.sourceName === "Hacker News").length, 12);
   assert.deepEqual(
     picked.slice(0, 8).map((entry) => entry.id),
     ["h0", "h1", "h2", "h3", "h4", "h5", "h6", "h7"],
     "配额内的条目保持原顺序",
   );
+});
+
+test("applyQuotas：GitHub 两个榜单在初选阶段合计不超过平台族上限", () => {
+  const items = [
+    ...Array.from({ length: 8 }, (_, index) =>
+      item({ id: `t${index}`, title: `热榜 ${index}`, source: "github", sourceName: "GitHub 热榜", category: "智能体", importance: 90 - index }),
+    ),
+    ...Array.from({ length: 8 }, (_, index) =>
+      item({ id: `n${index}`, title: `新项目 ${index}`, source: "github", sourceName: "GitHub 新项目", category: "开源项目", importance: 70 - index }),
+    ),
+  ];
+
+  const picked = applyQuotas(items, 24);
+
+  assert.equal(picked.length, 16, "候选不足 18 条时补齐可以突破族上限");
+  assert.equal(
+    picked.filter((entry) => entry.source === "github" && entry.importance >= 78).length,
+    8,
+    "初选阶段按族上限只放 8 条 GitHub",
+  );
+});
+
+test("applyQuotas：补齐后仍按影响度降序", () => {
+  const items = [
+    item({ id: "a", title: "A", sourceName: "源甲", category: "行业动态", importance: 90 }),
+    item({ id: "b", title: "B", sourceName: "源乙", category: "行业动态", importance: 80 }),
+    item({ id: "c", title: "C", sourceName: "源丙", category: "行业动态", importance: 70 }),
+    item({ id: "d", title: "D", sourceName: "源丁", category: "行业动态", importance: 60 }),
+    item({ id: "e", title: "E", sourceName: "源戊", category: "行业动态", importance: 50 }),
+    item({ id: "f", title: "F", sourceName: "源己", category: "行业动态", importance: 40 }),
+    item({ id: "g", title: "G", sourceName: "源庚", category: "行业动态", importance: 95 }),
+  ];
+
+  const picked = applyQuotas(items, 24);
+  const scores = picked.map((entry) => entry.importance);
+  assert.deepEqual(scores, [...scores].sort((x, y) => y - x));
 });
 
 test("applyQuotas：结果不超过 max", () => {

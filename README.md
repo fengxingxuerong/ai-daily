@@ -2,7 +2,8 @@
 
 每天自动抓取中文与英文 AI 资讯，交给 LLM 选稿、翻译、写摘要，并持续维护一份「大模型能力矩阵 + 智能榜单」。
 
-- **今日日报**：B 站、微博、Hacker News、arXiv、GitHub、AI 媒体与官方博客
+- **今日日报**：B 站、微博、Hacker News、arXiv、GitHub 新项目与日榜、AI 媒体与官方博客
+- **九个分类**：模型发布、产品应用、开源项目、研究论文、行业动态、教程观点、硬件算力、智能体、免费资源
 - **常驻页面**：前端 / 后端 / 代码 / 推理 / 长上下文 / 中文 / 工具调用 / 性价比 八维能力矩阵
 - **智能榜单**：九种视角排序，每周由 LLM 依据新证据微调，单次变化上限 ±3 分
 - **全自动**：GitHub Actions 每日抓取 → 写 JSON → 提交 → Vercel 自动构建
@@ -175,8 +176,12 @@ DESIGN.md                # 设计令牌与规则
 
 - RSS：在 `RSS_FEEDS` 数组里加 `{ id, name, url, filter, limit }`
 - B 站：改 `fetchBilibili()` 中的榜单分区或关键词
+- GitHub：`fetchGitHub()` 的 `queries` 控制主题检索（含 `topic:free llm` 专抓免费额度清单）；`fetchGitHubTrending()` 抓每日热榜页面
+- Hacker News：`fetchHackerNews()` 里的查询组，含 agent 与 free tier 专项
 - 知乎 / X：配置 `RSSHUB_BASE` 后会自动启用 `fetchRSSHub()` 里的路由
 - 其他平台：新增一个 `fetchXxx()`，返回统一 item 结构，并加入 `collectAll()` 的 tasks
+
+> InfoQ 中文 RSS 已移除：`www.infoq.cn/feed` 对非中国 IP 返回 451，GitHub Actions 上会每天固定报错一次。
 
 统一 item 结构：
 

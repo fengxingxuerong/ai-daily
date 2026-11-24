@@ -1,91 +1,108 @@
 {
   "date": "2026-11-24",
-  "generatedAt": "2026-11-23T22:34:13.299Z",
+  "generatedAt": "2026-11-24T00:12:16.514Z",
   "generatedBy": "llm",
   "model": "bailu-2.8",
-  "headline": "Agent 开始审代码，也伸手进个人数据",
-  "overview": "今天最实的进展是智能体从「生成」转向「把关」与「接入」：Claude Ship 让智能体审查乃至批准代码变更，谷歌把 Drive、Wallet 数据接进搜索 AI 模式。开源侧多为轻量工具，NariQ 把 27B 模型压到约 10GB。分歧也明显：热搜称黄仁勋恢复 CEO 职务、盘前涨 28%，The Verge 称其 11 月 12 日已辞职并涉调查，均无官方佐证，暂不宜当结论。",
+  "headline": "智能体从写代码转向审代码与验收",
+  "overview": "今天的重心从「生成」转向「验收」：Claude Ship 让智能体审阅、修复并批准 PR，agent-autoloop、magpie 等开源项目也在补齐任务闭环与模型调度。GLM-5.4 主打 loop transformer，但未披露基准；另有待核实说法称其 28 层循环跑两遍、对标两到三万亿参数，与官方口径不符，暂不宜采信。能耗讨论多为观点、缺统一口径，「免 Key」通道的稳定性与合规性同样存疑。",
   "topStoryIds": [
-    "43b498f2b7e3",
-    "588f7b0a1e0d",
-    "81ecb7742efe"
+    "49ef9cf5084c",
+    "5094532b4e2e",
+    "588f7b0a1e0d"
   ],
   "items": [
     {
-      "id": "43b498f2b7e3",
-      "title": "Anthropic 推出 Claude Ship 代码审查智能体",
-      "summary": "Anthropic 发布开发者工具 Claude Ship，允许 AI 智能体对代码变更执行审查、修复与批准，目标是缓解 AI 生成代码堆积带来的评审瓶颈。官方尚未披露定价与开放范围。",
-      "category": "产品应用",
+      "id": "49ef9cf5084c",
+      "title": "Claude Ship 上线：智能体可审阅、修复并批准 PR",
+      "summary": "Anthropic 发布 Claude Ship，Claude 可自动审阅、修复并批准 pull request，目标是消除 AI 生成代码大量堆积后形成的评审瓶颈。",
+      "category": "智能体",
       "tags": [
         "Anthropic",
-        "代码审查",
-        "智能体"
+        "Claude Ship",
+        "编码智能体"
       ],
-      "importance": 88,
-      "editorNote": "评审自动化是真瓶颈，落地效果待观察",
+      "importance": 85,
+      "editorNote": "评审自动化落地，权限边界才是关键",
       "source": "rss",
-      "sourceName": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes",
-      "originalTitle": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
-      "publishedAt": "2026-11-23T22:05:50.000Z",
+      "sourceName": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests",
+      "originalTitle": "Claude AI can review pull requests and ship fixes on its own now",
+      "publishedAt": "2026-11-23T20:00:00.000Z",
       "heat": 0,
-      "thumbnail": null,
-      "alsoReportedBy": [
-        "The Verge AI"
-      ]
+      "thumbnail": null
+    },
+    {
+      "id": "5094532b4e2e",
+      "title": "GLM-5.4 发布：首个 loop transformer 面向通用编码",
+      "summary": "GLM-5.4 在 Hacker News 发布，官方称这是其首个 loop transformer 架构，主打通用编码能力。除架构描述外，暂未披露具体基准数据。",
+      "category": "模型发布",
+      "tags": [
+        "GLM-5.4",
+        "loop transformer",
+        "编码"
+      ],
+      "importance": 84,
+      "editorNote": "循环架构能否兑现编码增益仍待基准",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://z.ai/blog/glm-5.4",
+      "originalTitle": "GLM-5.4: Toward generalized coding with our first loop transformer",
+      "publishedAt": "2026-11-23T10:06:43Z",
+      "heat": 1030,
+      "thumbnail": null
+    },
+    {
+      "id": "f2155f2e5494",
+      "title": "免登录免 Key 插件可调用 DeepSeek V4.1 等模型",
+      "summary": "该项目称在 dsh 安装插件后无需登录、注册或填 API Key，即可不限量使用 DeepSeek V4.1 Flash、Kimi K3 等前沿模型。此类免费通道的稳定性与合规性存疑，建议谨慎。",
+      "category": "免费资源",
+      "tags": [
+        "免费额度",
+        "插件",
+        "前沿模型"
+      ],
+      "importance": 80,
+      "editorNote": "免费但来源与合规性均需自行核实",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "originalTitle": "Ebony-Vinyl/dsh-our-free-model · 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flas…",
+      "publishedAt": "2026-11-23T09:41:40Z",
+      "heat": 85037,
+      "thumbnail": null
     },
     {
       "id": "81ecb7742efe",
-      "title": "NariQ 将 Qwen3.8-27B 压到 10GB 且接近 BF16 质量",
-      "summary": "团队发布 NariQ，将 Qwen3.8-27B 量化为 3-bit 及以下，模型文件约 10GB，称在智能体任务、数学、多语言推理与图像理解上接近 BF16 质量，并自称首个达到该精度的方案。",
-      "category": "开源项目",
+      "title": "NariQ 把 Qwen3.8-27B 压到 10GB 近 BF16 水平",
+      "summary": "团队发布 NariQ，对 Qwen3.8-27B 做 3-bit 及更低比特量化，称在智能体任务、数学、多语言推理与图像理解上接近 BF16 质量，文件约 10GB，并自称首个此类方案。",
+      "category": "模型发布",
       "tags": [
         "量化",
         "Qwen",
-        "本地部署"
+        "低比特"
       ],
-      "importance": 78,
-      "editorNote": "3-bit 保住 BF16 质量，本地部署门槛再降",
+      "importance": 72,
+      "editorNote": "低比特量化的质量边界再往前推",
       "source": "hackernews",
       "sourceName": "Hacker News",
       "url": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF",
       "originalTitle": "NariQ: BF16-level Qwen3.8-27B in a 10 GB file",
       "publishedAt": "2026-11-23T13:42:38Z",
-      "heat": 96,
-      "thumbnail": null
-    },
-    {
-      "id": "0365ec89c7e5",
-      "title": "magpie：在菜单栏为各编码 Agent 切换模型",
-      "summary": "开源工具 magpie 在 macOS 菜单栏统一管理编码 Agent 的模型路由，可让 Codex 跑在 DeepSeek 上、Claude Code 跑在 Kimi 上，用 Go 编写，GitHub 星标已超 4 万。",
-      "category": "开源项目",
-      "tags": [
-        "模型路由",
-        "编码Agent",
-        "macOS"
-      ],
-      "importance": 72,
-      "editorNote": "多模型混用成常态，路由层开始被工具化",
-      "source": "github",
-      "sourceName": "GitHub 新项目",
-      "url": "https://github.com/yetone/magpie",
-      "originalTitle": "yetone/magpie · Every agent's model. One place. Codex on DeepSeek, Claude C…",
-      "publishedAt": "2026-11-23T20:29:16Z",
-      "heat": 40449,
+      "heat": 109,
       "thumbnail": null
     },
     {
       "id": "588f7b0a1e0d",
-      "title": "谷歌 AI 模式接入 Drive 与 Wallet 个人数据",
-      "summary": "Google 将 Personal Intelligence 引入搜索 AI 模式，可调用 Drive、Wallet 及 Gemini 应用内的用户数据生成个性化回答。具体上线地区与数据授权方式尚未公布。",
+      "title": "谷歌 AI 模式接入 Drive 与 Wallet，回答更个性化",
+      "summary": "Google 将 Personal Intelligence 引入搜索 AI 模式，可调用 Drive、Wallet 及 Gemini 应用内的用户数据，让回答更贴合个人情境，进一步动用自家生态的数据优势。",
       "category": "产品应用",
       "tags": [
         "Google",
-        "搜索",
+        "AI 搜索",
         "个性化"
       ],
       "importance": 72,
-      "editorNote": "搜索入口握有数据，个性化是双刃剑",
+      "editorNote": "数据打通提升体验，隐私争议随之而来",
       "source": "rss",
       "sourceName": "TechCrunch AI",
       "url": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses",
@@ -95,199 +112,246 @@
       "thumbnail": null
     },
     {
-      "id": "ab2f6e9843a1",
-      "title": "936 个智能体 12 周发近千篇论文，还搞同行评议",
-      "summary": "据量子位报道，一个由 936 个智能体组成的「AI 科学家社会」在 12 周内产出近千篇论文，并引入同行评议机制。",
-      "category": "研究论文",
-      "tags": [
-        "多智能体",
-        "自动科研",
-        "论文评议"
-      ],
-      "importance": 71,
-      "editorNote": "规模惊人，论文质量与评议机制仍待观察",
-      "source": "rss",
-      "sourceName": "量子位",
-      "url": "https://www.qbitai.com/2026/11/512004.html",
-      "originalTitle": "“Agent版arXiv”来了！936个智能体12个星期狂发近千篇论文，连同行评议都整上了",
-      "publishedAt": "2026-11-23T06:59:38.000Z",
-      "heat": 0,
-      "thumbnail": null
-    },
-    {
       "id": "b145c01d75a1",
       "title": "谷歌开源 Agent 软件设计与评审插件",
-      "summary": "谷歌开源 Python 插件 elephant-goldfish-model，面向用 Agent 进行软件设计与代码评审的场景，GitHub 星标已超 2.2 万，仓库未披露更多基准数据。",
-      "category": "开源项目",
+      "summary": "谷歌在 GitHub 开源 elephant-goldfish-model，用 Agent 辅助软件设计与评审，以 Python 实现，已获约 2.2 万星标。候选信息有限，具体能力待文档确认。",
+      "category": "智能体",
       "tags": [
         "谷歌",
-        "代码评审",
-        "Agent"
+        "Agent",
+        "代码评审"
       ],
       "importance": 70,
-      "editorNote": "大厂把 Agent 工作流做成插件，值得跟进",
+      "editorNote": "大厂出手的 Agent 工作流插件",
       "source": "github",
       "sourceName": "GitHub 新项目",
       "url": "https://github.com/google/elephant-goldfish-model",
       "originalTitle": "google/elephant-goldfish-model · Open-source plugin for designing and reviewing software wit…",
       "publishedAt": "2026-11-23T19:10:30Z",
-      "heat": 22411,
+      "heat": 22424,
       "thumbnail": null
     },
     {
-      "id": "1d0c151fefed",
-      "title": "OpenAI 与 Cisco 发布 Linux 开源运行时 Shirudo",
-      "summary": "OpenAI 与 Cisco 联合推出 Shirudo，这是一个面向 Linux 的开源运行时，帮助团队在滚动部署补丁期间保护正在运行的系统。",
-      "category": "开源项目",
+      "id": "05ce2220cc64",
+      "title": "开源清单：永久免费 LLM API Key 汇总",
+      "summary": "GitHub 项目 mnfst/awesome-free-llm-apis 汇总可长期免费使用的 LLM API 与 Key，以 JavaScript 实现，已获约 1.4 万星。",
+      "category": "免费资源",
       "tags": [
-        "OpenAI",
-        "Cisco",
-        "Linux 安全"
+        "免费API",
+        "LLM",
+        "开源清单"
       ],
-      "importance": 66,
-      "editorNote": "补丁窗口期的安全缺口，切入点很实际",
-      "source": "rss",
-      "sourceName": "OpenAI",
-      "url": "https://openai.com/index/introducing-shirudo",
-      "originalTitle": "OpenAI and Cisco introduce Shirudo",
-      "publishedAt": "2026-11-23T21:20:00.000Z",
-      "heat": 0,
-      "thumbnail": null
-    },
-    {
-      "id": "7c5a87e9ea77",
-      "title": "黄仁勋恢复英伟达 CEO 职务",
-      "summary": "微博热搜显示黄仁勋恢复英伟达 CEO 职务，马斯克等人公开回应，相关词条称英伟达盘前一度大涨 28%，独立调查委员会将继续调查。上述细节均来自热搜词条，尚无官方公告佐证。",
-      "category": "行业动态",
-      "tags": [
-        "英伟达",
-        "人事",
-        "资本市场",
-        "待核实"
-      ],
-      "importance": 65,
-      "editorNote": "人事与股价传闻混杂，需等官方口径",
-      "source": "weibo",
-      "sourceName": "微博热搜",
-      "url": "https://s.weibo.com/weibo?q=%23%E9%BB%84%E4%BB%81%E5%8B%8B%E6%81%A2%E5%A4%8D%E8%8B%B1%E4%BC%9F%E8%BE%BECEO%E8%81%8C%E5%8A%A1%23",
-      "originalTitle": "黄仁勋恢复英伟达CEO职务",
-      "publishedAt": null,
-      "heat": 170076,
-      "thumbnail": null,
-      "unverified": true
-    },
-    {
-      "id": "47b1648bdb93",
-      "title": "黄仁勋辞职后重返 Nvidia CEO 职位",
-      "summary": "The Verge 梳理黄仁勋重返 Nvidia CEO 的经过：他于 11 月 12 日辞去职务，此前承认与 Megaspeed 高管 Alice Huang 的婚外情，公司最初宣布展开调查。",
-      "category": "行业动态",
-      "tags": [
-        "Nvidia",
-        "人事变动",
-        "公司治理"
-      ],
-      "importance": 64,
-      "editorNote": "人事与权力交织，细节仍待核实",
-      "source": "rss",
-      "sourceName": "The Verge AI",
-      "url": "https://www.theverge.com/tech/1040428/nvidia-jensen-huang-ceo-return",
-      "originalTitle": "How Jensen Huang ended up as Nvidia CEO again",
-      "publishedAt": "2026-11-23T19:57:18.000Z",
-      "heat": 0,
-      "thumbnail": null
-    },
-    {
-      "id": "97c28dfefe84",
-      "title": "dsh-go：把 DeepSeek Harness 装进手机",
-      "summary": "开源项目 dsh-go 用 Dart 实现，可在手机本机运行 DeepSeek Harness，也能远程遥控电脑上的会话，GitHub 星标约 3 万。",
-      "category": "开源项目",
-      "tags": [
-        "DeepSeek",
-        "移动端",
-        "远程控制"
-      ],
-      "importance": 62,
-      "editorNote": "编码 Agent 从桌面走向随身入口",
+      "importance": 70,
+      "editorNote": "清单易过期，用前先核对额度条款",
       "source": "github",
       "sourceName": "GitHub 新项目",
-      "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "originalTitle": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-      "publishedAt": "2026-11-23T22:31:18Z",
-      "heat": 30737,
-      "thumbnail": null
-    },
-    {
-      "id": "9082ea4d357e",
-      "title": "geo-sleuth：用多源地理数据反查照片拍摄地",
-      "summary": "GitHub 项目 geo-sleuth 以 agent skill 形式，结合 OpenStreetMap 几何、地形天际线、卫星影像与街景推断照片拍摄地点，并展示推理过程。",
-      "category": "开源项目",
-      "tags": [
-        "地理定位",
-        "智能体技能",
-        "开源"
-      ],
-      "importance": 60,
-      "editorNote": "多源地理推理，展示过程是亮点",
-      "source": "github",
-      "sourceName": "GitHub 新项目",
-      "url": "https://github.com/Oldcircle/geo-sleuth",
-      "originalTitle": "Oldcircle/geo-sleuth · An agent skill that finds where a photo was taken — OpenStr…",
-      "publishedAt": "2026-11-19T17:48:38Z",
-      "heat": 7453,
+      "url": "https://github.com/mnfst/awesome-free-llm-apis",
+      "originalTitle": "mnfst/awesome-free-llm-apis · List of Permanent Free LLM API (API Keys)",
+      "publishedAt": "2026-11-23T14:33:34Z",
+      "heat": 14049,
       "thumbnail": null
     },
     {
       "id": "969dd462482a",
-      "title": "开源 agent-autoloop：命令行智能体后台自主接活",
-      "summary": "GitHub 项目 agent-autoloop 以 TypeScript 实现，让命令行 Agent 在后台自主接任务并持续跟进，仅在需要决策时推送卡片请求确认，已获约 6.4k 星。",
-      "category": "开源项目",
+      "title": "agent-autoloop：让命令行 Agent 后台自主接活",
+      "summary": "开源项目 agent-autoloop 让命令行 Agent 在后台自动接任务并跟进到底，遇到不确定事项才推送卡片请人决策，已获约 6300 星。",
+      "category": "智能体",
       "tags": [
-        "智能体",
+        "Agent",
         "命令行",
         "开源"
       ],
-      "importance": 58,
-      "editorNote": "后台自治的关键，在于何时打断人",
+      "importance": 68,
+      "editorNote": "人机交接的边界设计比自动化更关键",
       "source": "github",
       "sourceName": "GitHub 新项目",
       "url": "https://github.com/KKKKhazix/agent-autoloop",
       "originalTitle": "KKKKhazix/agent-autoloop · 让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
       "publishedAt": "2026-11-23T01:13:36Z",
-      "heat": 6388,
+      "heat": 6389,
       "thumbnail": null
     },
     {
-      "id": "21bd1d482ae2",
-      "title": "mod_WSGI 作者推出 AI 辅助 Rust 服务器 Muru",
-      "summary": "mod_WSGI 作者发布 Muru：一款用 Rust 编写、用于托管 Python 应用的服务器，开发过程中借助了 AI 辅助。项目在 Hacker News 获得约 78 点热度，延续了 Python 部署栈向 Rust 重写的趋势。",
-      "category": "开源项目",
+      "id": "0365ec89c7e5",
+      "title": "magpie：菜单栏统一切换各家 Agent 模型",
+      "summary": "magpie 用 Go 编写，在菜单栏统一管理编码 Agent 的模型选择，可让 Codex 跑在 DeepSeek 上、Claude Code 跑在 Kimi 上。项目已获约 4 万星标。",
+      "category": "智能体",
       "tags": [
-        "Rust",
-        "Python",
-        "Web服务器"
+        "Agent",
+        "模型路由",
+        "开源"
       ],
-      "importance": 58,
-      "editorNote": "老牌 WSGI 作者下场，Rust 重写有看点",
+      "importance": 66,
+      "editorNote": "多 Agent 模型切换的实用小工具",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/yetone/magpie",
+      "originalTitle": "yetone/magpie · Every agent's model. One place. Codex on DeepSeek, Claude C…",
+      "publishedAt": "2026-11-23T23:29:31Z",
+      "heat": 40462,
+      "thumbnail": null
+    },
+    {
+      "id": "e07ac352780b",
+      "title": "GPT-6.2 全量上线 ChatGPT，图像理解升至 71.7%",
+      "summary": "OpenAI 将 GPT-6.2 推入 ChatGPT 聊天标签页，Plus 与 Pro 用户当日全量开放。官方称图像理解得分从 47.4% 提升至 71.7%。",
+      "category": "模型发布",
+      "tags": [
+        "OpenAI",
+        "GPT-6.2",
+        "多模态",
+        "待核实"
+      ],
+      "importance": 65,
+      "editorNote": "图像理解涨幅是唯一硬指标，其余待验证",
+      "source": "bilibili",
+      "sourceName": "B 站搜索",
+      "url": "https://www.bilibili.com/video/BV1GWydzgEmW",
+      "originalTitle": "GPT-6.2 杀进 ChatGPT：图像理解 47.4%→71.7%，黄仁勋也回来了 | AI 日报 · 第 47 期",
+      "publishedAt": "2026-11-23T23:56:27.000Z",
+      "heat": 6,
+      "thumbnail": "https://i0.hdslb.com/bfs/archive/1d5f3a5204f82c15b8404d4cd837773cd54ee4dc.png",
+      "unverified": true
+    },
+    {
+      "id": "fd0b5d6ed721",
+      "title": "英伟达恢复黄仁勋全部职务，盘前大涨31%",
+      "summary": "11 月 23 日晚英伟达公告恢复黄仁勋总裁、CEO 及董事会成员职务，纳斯达克盘前涨 7%，英伟达盘前涨 31%。视频称特朗普力挺是关键，后续影响仍待观察。",
+      "category": "行业动态",
+      "tags": [
+        "英伟达",
+        "人事变动",
+        "美股",
+        "待核实"
+      ],
+      "importance": 65,
+      "editorNote": "人事反转背后的政策风险信号",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1CVyXzJEab",
+      "originalTitle": "黄仁勋恢复原职，美股大涨7%，英伟达盘前暴涨31%，适才相戏耳，特朗普力挺是关键",
+      "publishedAt": "2026-11-23T15:47:24.000Z",
+      "heat": 584326,
+      "thumbnail": "https://i2.hdslb.com/bfs/archive/9a5ac691802d7a31cd19877797d050d0187b6ed0.jpg",
+      "alsoReportedBy": [
+        "微博热搜"
+      ],
+      "unverified": true
+    },
+    {
+      "id": "84c5a9d9cc6c",
+      "title": "智谱发布 GLM-5.4：参数不变，循环层跑两遍",
+      "summary": "智谱推出 GLM-5.4，28 层循环跑两遍、参数未增加，官方称可对标两到三万亿参数模型；订阅额度升至 1.5 倍，支持看图写代码。公开跑分与 API、权重仍待安全评估。",
+      "category": "模型发布",
+      "tags": [
+        "智谱",
+        "GLM-5.4",
+        "模型发布",
+        "待核实"
+      ],
+      "importance": 65,
+      "editorNote": "架构取巧待跑分验证，权重未放是硬伤",
+      "source": "bilibili",
+      "sourceName": "B 站搜索",
+      "url": "https://www.bilibili.com/video/BV1VEydzCEu8",
+      "originalTitle": "参数没变，智商翻三倍？智谱发新 模型",
+      "publishedAt": "2026-11-23T23:53:33.000Z",
+      "heat": 10,
+      "thumbnail": "https://i0.hdslb.com/bfs/archive/9ecc7c3c6513bc2a5a0f4bb7db9674837498b6ae.jpg",
+      "unverified": true
+    },
+    {
+      "id": "6cd333e9aa7f",
+      "title": "Vercel 开源 Agent 界面行为库 vercel-labs/ui",
+      "summary": "vercel-labs 发布 TypeScript 库 ui，提供一组供 Agent 构建新一代用户界面的行为原语，GitHub 已获约 6800 星。",
+      "category": "智能体",
+      "tags": [
+        "Vercel",
+        "Agent",
+        "UI"
+      ],
+      "importance": 64,
+      "editorNote": "Agent 生成 UI 的交互规范仍在早期",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/vercel-labs/ui",
+      "originalTitle": "vercel-labs/ui · A library of behaviors for agents to build the next generat…",
+      "publishedAt": "2026-11-23T21:49:15Z",
+      "heat": 6801,
+      "thumbnail": null
+    },
+    {
+      "id": "983a3c8a0a32",
+      "title": "free-coding-models：170+ 免费编码模型一键装",
+      "summary": "该项目可在命令行中检索、跑分并安装来自 15 家以上提供方的 170 多个免费编码 LLM，实时更新，已获约 2900 星。",
+      "category": "免费资源",
+      "tags": [
+        "免费模型",
+        "编码",
+        "CLI"
+      ],
+      "importance": 62,
+      "editorNote": "免费额度多有限速，适合做原型验证",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/vava-nessa/free-coding-models",
+      "originalTitle": "vava-nessa/free-coding-models · Find, benchmark and install in CLI 170+ FREE coding LLM mod…",
+      "publishedAt": "2026-11-23T04:31:35Z",
+      "heat": 2946,
+      "thumbnail": null
+    },
+    {
+      "id": "38c61351fe0d",
+      "title": "报告：2028 年 Anthropic 用电 87% 来自天然气",
+      "summary": "有分析指出，到 2028 年 Anthropic 的电力结构中 87% 将来自天然气、11% 来自煤炭，反映 AI 数据中心扩张对化石能源的依赖仍在加深。",
+      "category": "硬件算力",
+      "tags": [
+        "算力",
+        "能源",
+        "数据中心"
+      ],
+      "importance": 62,
+      "editorNote": "算力扩张的能源账，比模型跑分更现实",
       "source": "hackernews",
       "sourceName": "Hacker News",
-      "url": "https://simonwillison.net/2026/Nov/21/muru",
-      "originalTitle": "Muru – AI-assisted Rust server for Python apps by mod_WSGI's creator",
-      "publishedAt": "2026-11-22T09:57:01Z",
-      "heat": 78,
+      "url": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power",
+      "originalTitle": "87% of the Anthropic power will come from gas and 11% from coal in 2028",
+      "publishedAt": "2026-11-22T08:57:34Z",
+      "heat": 1026,
+      "thumbnail": null
+    },
+    {
+      "id": "ba93566b3baf",
+      "title": "AI 能耗争议再起：被指成为气候负担",
+      "summary": "Hacker News 讨论帖《AI 正成为气候灾难》以 134 热度成为本批最热条目，聚焦数据中心电力需求与碳排放压力。原文为观点性论述，未给出统一的统计口径与量化测算。",
+      "category": "行业动态",
+      "tags": [
+        "能耗",
+        "数据中心",
+        "气候"
+      ],
+      "importance": 60,
+      "editorNote": "能耗争论升温，但原文缺量化证据",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://www.bloodinthemachine.com/p/ai-is-becoming-a-disaster-for-the",
+      "originalTitle": "AI is becoming a disaster for the climate",
+      "publishedAt": "2026-11-22T12:19:46Z",
+      "heat": 134,
       "thumbnail": null
     },
     {
       "id": "680b35173b97",
-      "title": "Richpanel 借 GPT-6 系列 30 天自动化半数客服",
-      "summary": "OpenAI 案例显示，Richpanel 用 GPT-6 Astra 与 GPT-6.1 Sol 为客服智能体配备工具和流程，GPT-6 Luna 负责对话，30 天内自动化 50% 的支持工作。",
+      "title": "OpenAI 客服案例：30 天自动化 50% 工单",
+      "summary": "OpenAI 公布 Richpanel 案例：组合使用 GPT-6 Astra、GPT-6.1 Sol 与 GPT-6 Luna 搭建客服智能体，并为其配置工具与流程，称可在 30 天内自动化约 50% 的客服工作。数据由厂商提供，暂无第三方验证。",
       "category": "产品应用",
       "tags": [
-        "OpenAI",
         "客服",
-        "GPT-6"
+        "GPT-6",
+        "OpenAI"
       ],
       "importance": 56,
-      "editorNote": "模型分工明确，但数据来自厂商案例",
+      "editorNote": "多模型分工思路可参考，数据需谨慎看",
       "source": "rss",
       "sourceName": "OpenAI",
       "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
@@ -297,100 +361,57 @@
       "thumbnail": null
     },
     {
-      "id": "26088bef70ca",
-      "title": "lemo-opuscar：99 种纯代码生成的影片风格",
-      "summary": "项目为 Claude Code 提供 99 种开箱即用的影片风格，每种含风格提示词与一段纯代码生成的样片，样片由 Claude Opus 5.5 完成，未使用视频模型，星标约 2 万。",
-      "category": "开源项目",
-      "tags": [
-        "Claude Code",
-        "代码生成",
-        "创意工具"
-      ],
-      "importance": 55,
-      "editorNote": "纯代码出片，风格库比模型更稀缺",
-      "source": "github",
-      "sourceName": "GitHub 新项目",
-      "url": "https://github.com/lemomo-ai/lemo-opuscar",
-      "originalTitle": "lemomo-ai/lemo-opuscar · A toolbox of film styles made in code for Claude Code: 99 r…",
-      "publishedAt": "2026-11-23T04:53:40Z",
-      "heat": 20282,
-      "thumbnail": null
-    },
-    {
-      "id": "388f4aa5f277",
-      "title": "Supertake 融资 2000 万美元，AI 代选股票组合",
-      "summary": "Supertake 完成 2000 万美元融资，用户可把对市场的判断交给 AI agent，由其转换为股票组合，无需自己挑选个股。",
-      "category": "行业动态",
-      "tags": [
-        "融资",
-        "智能体",
-        "投资"
-      ],
-      "importance": 50,
-      "editorNote": "把预测变仓位，合规与风控待验证",
-      "source": "rss",
-      "sourceName": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios",
-      "originalTitle": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
-      "publishedAt": "2026-11-23T22:02:05.000Z",
-      "heat": 0,
-      "thumbnail": null
-    },
-    {
       "id": "4f0ed76760ef",
       "title": "本地 AI 入门指南：Inkling、Qwen 与 Unsloth",
-      "summary": "一篇面向新手的教程，介绍用 Inkling、Qwen 与 Unsloth 在本地运行模型的流程，在 Hacker News 获得约 730 点热度，偏入门科普而非性能评测。",
+      "summary": "Hacker News 上流传的入门教程，介绍用 Inkling、Qwen 与 Unsloth 在本地运行模型的流程，面向初次尝试本地部署的开发者。",
       "category": "教程观点",
       "tags": [
         "本地部署",
-        "教程",
-        "Unsloth"
+        "Qwen",
+        "教程"
       ],
-      "importance": 45,
-      "editorNote": "入门路径清晰，但缺少横向性能对比",
+      "importance": 55,
+      "editorNote": "本地推理门槛下降，但硬件成本仍在",
       "source": "hackernews",
       "sourceName": "Hacker News",
       "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
       "originalTitle": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
       "publishedAt": "2026-11-22T21:01:16Z",
-      "heat": 734,
+      "heat": 743,
       "thumbnail": null
     },
     {
-      "id": "5063578480c1",
-      "title": "B站 AI 创造公开赛：Claude 全程开发的像素射击游戏",
-      "summary": "B 站 AI 创造公开赛作品上线，一款像素射击游戏可在站内点击即玩，作者称全程使用 Claude Fable 5.2 开发。视频未披露开发周期与代码规模。",
-      "category": "产品应用",
+      "id": "770a34dc0c64",
+      "title": "哈佛 AI 安全课程 CS 2881R 引发关注",
+      "summary": "哈佛大学 CS 2881R《AI Safety》课程在 Hacker News 获得 78 热度，课程资料围绕 AI 安全的基础议题与研究方向展开，可作为系统入门的教学参考。",
+      "category": "教程观点",
       "tags": [
-        "AI 生成游戏",
-        "Claude",
-        "B站",
-        "待核实"
+        "AI安全",
+        "课程",
+        "哈佛"
       ],
-      "importance": 38,
-      "editorNote": "模型能力展示，更像社区运营素材",
-      "source": "bilibili",
-      "sourceName": "B 站热榜",
-      "url": "https://www.bilibili.com/video/BV1vBypzDECn",
-      "originalTitle": "在B站就能玩到的像素射击游戏，点击即玩！【B站AI创造公开赛】",
-      "publishedAt": "2026-11-20T12:18:54.000Z",
-      "heat": 804945,
-      "thumbnail": "https://i0.hdslb.com/bfs/archive/1c375923573e166e4072c3282175ddc8ae67d535.jpg",
-      "unverified": true
+      "importance": 52,
+      "editorNote": "名校课程适合系统补 AI 安全基础",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://boazbk.github.io/mltheoryseminar",
+      "originalTitle": "Harvard CS 2881R AI Safety",
+      "publishedAt": "2026-11-22T18:01:54Z",
+      "heat": 78,
+      "thumbnail": null
     }
   ],
   "stats": {
-    "fetched": 143,
-    "selected": 18,
+    "fetched": 155,
+    "selected": 19,
     "sources": {
-      "TechCrunch AI": 3,
-      "Hacker News": 3,
-      "GitHub 新项目": 6,
-      "量子位": 1,
-      "OpenAI": 2,
-      "微博热搜": 1,
       "The Verge AI": 1,
-      "B 站热榜": 1
+      "Hacker News": 6,
+      "GitHub 新项目": 7,
+      "TechCrunch AI": 1,
+      "B 站搜索": 2,
+      "B 站热榜": 1,
+      "OpenAI": 1
     }
   }
 }

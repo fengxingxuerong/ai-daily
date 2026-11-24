@@ -15,7 +15,6 @@ import {
 const RSS_FEEDS = [
   { id: "qbitai", name: "量子位", url: "https://www.qbitai.com/feed", filter: false, limit: 8 },
   { id: "jiqizhixin", name: "机器之心", url: "https://www.jiqizhixin.com/rss", filter: false, limit: 8 },
-  { id: "infoq", name: "InfoQ 中文", url: "https://www.infoq.cn/feed", filter: true, limit: 8 },
   { id: "36kr", name: "36 氪", url: "https://36kr.com/feed", filter: true, limit: 8 },
   { id: "openai", name: "OpenAI", url: "https://openai.com/news/rss.xml", filter: false, limit: 6 },
   { id: "deepmind", name: "Google DeepMind", url: "https://deepmind.google/blog/rss.xml", filter: false, limit: 6 },
@@ -98,6 +97,9 @@ async function fetchHackerNews() {
     `https://hn.algolia.com/api/v1/search?query=AI&tags=story&hitsPerPage=40&numericFilters=created_at_i%3E${since},points%3E25`,
     `https://hn.algolia.com/api/v1/search_by_date?query=LLM&tags=story&hitsPerPage=30&numericFilters=created_at_i%3E${since}`,
     `https://hn.algolia.com/api/v1/search?query=OpenAI&tags=story&hitsPerPage=20&numericFilters=created_at_i%3E${since}`,
+    // 智能体与「免费额度」是两个持续有货的方向，单独查一次，不靠关键词顺带命中。
+    `https://hn.algolia.com/api/v1/search?query=agent&tags=story&hitsPerPage=25&numericFilters=created_at_i%3E${since},points%3E20`,
+    `https://hn.algolia.com/api/v1/search?query=%22free%20tier%22&tags=story&hitsPerPage=15&numericFilters=created_at_i%3E${since},points%3E15`,
   ];
   const responses = await Promise.allSettled(urls.map((url) => fetchJSON(url, {}, 20000)));
   const seen = new Set();
@@ -125,7 +127,7 @@ async function fetchHackerNews() {
       );
     }
   }
-  return items.slice(0, 30);
+  return items.slice(0, 40);
 }
 
 async function fetchArxiv() {
@@ -159,7 +161,10 @@ async function fetchGitHub() {
   const queries = [
     `topic:llm created:>${since}`,
     `topic:ai-agents created:>${since}`,
+    `topic:mcp created:>${since}`,
     `topic:generative-ai created:>${since}`,
+    // 白嫖 / 免费额度类仓库，awesome-free-llm-apis、free-coding-models 这类清单来自这里
+    `topic:free llm`,
   ];
   const responses = await Promise.allSettled(
     queries.map((query) =>
@@ -172,11 +177,19 @@ async function fetchGitHub() {
   );
   const seen = new Set();
   const items = [];
-  for (const response of responses) {
-    if (response.status !== "fulfilled") continue;
-    for (const repo of asArray(response.value?.items)) {
-      if (!repo?.full_name || seen.has(repo.full_name)) continue;
-      if (!repo.description) continue;
+  // 每个查询轮流取一条，避免前几个查询把名额吃光——否则 topic:free 那批永远进不来。
+  const buckets = responses.map((response) =>
+    response.status === "fulfilled" ? asArray(response.value?.items) : [],
+  );
+  const limit = 32;
+  for (let index = 0; items.length < limit; index += 1) {
+    let progressed = false;
+    for (const bucket of buckets) {
+      const repo = bucket[index];
+      if (!repo) continue;
+      progressed = true;
+      if (items.length >= limit) break;
+      if (!repo?.full_name || seen.has(repo.full_name) || !repo.description) continue;
       seen.add(repo.full_name);
       items.push(
         makeItem({
@@ -191,8 +204,48 @@ async function fetchGitHub() {
         }),
       );
     }
+    if (!progressed) break;
   }
-  return items.slice(0, 20);
+  return items;
+}
+
+/**
+ * GitHub 官方没有 trending API，只能抓页面。
+ * 只依赖 <article class="Box-row"> 与几个稳定字段，取不到就返回空，不抛错。
+ */
+async function fetchGitHubTrending() {
+  const html = await fetchText("https://github.com/trending?since=daily", {}, 25000);
+  const blocks = html.match(/<article class="Box-row">[\s\S]*?<\/article>/g) || [];
+  const now = new Date().toISOString();
+  const items = [];
+
+  for (const block of blocks) {
+    const name = block.match(/<h2[^>]*>[\s\S]*?href="\/([^"/]+\/[^"/]+)"/);
+    if (!name) continue;
+    const fullName = name[1].trim().replace(/\/$/, "");
+    const descMatch = block.match(/<p class="[^"]*col-9[^"]*">\s*([\s\S]*?)<\/p>/);
+    const language = block.match(/itemprop="programmingLanguage">([^<]+)</);
+    const today = block.match(/([\d,]+)\s*stars today/);
+    const description = descMatch ? stripHtml(descMatch[1]) : "";
+    const starsToday = today ? Number(today[1].replace(/,/g, "")) : 0;
+    const text = `${fullName} ${description}`;
+    if (!isAIRelevant(text)) continue;
+
+    const lang = language ? language[1].trim() : "";
+    items.push(
+      makeItem({
+        source: "github",
+        sourceName: "GitHub 热榜",
+        title: `${fullName} · ${truncate(description || lang || "今日热榜", 56)}`,
+        url: `https://github.com/${fullName}`,
+        publishedAt: now,
+        excerpt: `${description}${lang ? ` · ${lang}` : ""} · 今日 +${starsToday} star`,
+        heat: starsToday,
+      }),
+    );
+  }
+
+  return items.slice(0, 12);
 }
 
 async function fetchWeibo() {
@@ -292,6 +345,7 @@ export async function collectAll() {
     { name: "hackernews", run: fetchHackerNews },
     { name: "arxiv", run: fetchArxiv },
     { name: "github", run: fetchGitHub },
+    { name: "github-trending", run: fetchGitHubTrending },
     { name: "weibo", run: fetchWeibo },
     { name: "rss", run: async () => {
       const results = await Promise.allSettled(RSS_FEEDS.map((feed) => fetchRSSFeed(feed)));
