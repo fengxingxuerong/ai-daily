@@ -17,9 +17,9 @@ const CONFIG = {
 
 function metric(score, key) {
   const definitions = {
-    coding: { benchmark: "SWE-bench Verified", sourceType: "official-leaderboard", sourceUrl: "https://www.swebench.com/" },
-    reasoning: { benchmark: "GPQA Diamond", sourceType: "vendor-reported", sourceUrl: "https://openai.com/example" },
-    toolUse: { benchmark: "BFCL V4", sourceType: "official-leaderboard", sourceUrl: "https://gorilla.cs.berkeley.edu/leaderboard.html" },
+    coding: { benchmark: "FrontierCode-AA 2.0", sourceType: "independent-evaluation", sourceUrl: "https://artificialanalysis.ai/example" },
+    reasoning: { benchmark: "HLE-Diamond", sourceType: "independent-evaluation", sourceUrl: "https://artificialanalysis.ai/example" },
+    toolUse: { benchmark: "AutomationBench-AA", sourceType: "independent-evaluation", sourceUrl: "https://artificialanalysis.ai/example" },
   };
   return {
     score,
@@ -60,7 +60,7 @@ function fixture(mutate) {
       price: { input: 0.5, output: 2 },
       openSource: true,
       updatedAt: "2026-11-25",
-      benchmarks: { coding: metric(72, "coding") },
+      benchmarks: { coding: metric(72, "coding"), reasoning: metric(70, "reasoning"), toolUse: metric(68, "toolUse") },
     },
   ];
 
@@ -153,31 +153,49 @@ test("榜单缺少某个维度会被拦下", () => {
   assert.ok(errors.some((error) => /boards\.toolUse: 缺失/.test(error)), errors.join("\n"));
 });
 
-test("非官方来源域名会被拦下", () => {
+test("非独立评测域名会被拦下", () => {
   const { errors } = fixture((io) => {
     const models = io.read("models.json");
     models.models[0].benchmarks.coding.sourceUrl = "https://example.com/fake";
     io.write("models.json", models);
   });
-  assert.ok(errors.some((error) => /非允许的官方来源域名/.test(error)), errors.join("\n"));
+  assert.ok(errors.some((error) => /非允许的独立评测域名/.test(error)), errors.join("\n"));
 });
 
-test("厂商自报成绩必须标为 vendor-reported", () => {
+test("非独立评测来源会被拦下", () => {
   const { errors } = fixture((io) => {
     const models = io.read("models.json");
-    models.models[0].benchmarks.reasoning.sourceType = "official-leaderboard";
+    models.models[0].benchmarks.reasoning.sourceType = "vendor-reported";
     io.write("models.json", models);
   });
   assert.ok(errors.some((error) => /reasoning\.sourceType/.test(error)), errors.join("\n"));
 });
 
-test("缺失基准的模型不会进入综合榜", () => {
+test("同一型号不能同时进入 models 与 watchlist", () => {
   const { errors } = fixture((io) => {
-    const leaderboard = io.read("leaderboard.json");
-    leaderboard.boards.overall.push({ rank: 2, id: "model-b", name: "Model B", vendor: "Vendor B", openSource: true, score: 50, coverage: 1 / 3 });
-    io.write("leaderboard.json", leaderboard);
+    const models = io.read("models.json");
+    models.watchlist = [{ id: "model-a", name: "Model A", vendor: "Vendor A", country: "US", releaseDate: "2026-06-01", reason: "duplicate", sourceUrl: "https://example.com/model-a" }];
+    io.write("models.json", models);
   });
-  assert.ok(errors.some((error) => /boards\.overall/.test(error)), errors.join("\n"));
+  assert.ok(errors.some((error) => /不能同时出现在 models 与 watchlist/.test(error)), errors.join("\n"));
+});
+
+test("模型更新时间与 models.json 不一致会被拦下", () => {
+  const { errors } = fixture((io) => {
+    const meta = io.read("meta.json");
+    meta.lastModelsUpdate = "2026-11-24";
+    io.write("meta.json", meta);
+  });
+  assert.ok(errors.some((error) => /lastModelsUpdate/.test(error)), errors.join("\n"));
+});
+
+test("缺失基准的模型必须移到 watchlist", () => {
+  const { errors } = fixture((io) => {
+    const models = io.read("models.json");
+    delete models.models[0].benchmarks.toolUse;
+    io.write("models.json", models);
+  });
+  assert.ok(errors.some((error) => /缺少 toolUse，请移入 watchlist/.test(error)), errors.join("\n"));
 });
 
 test("日报条目未按 importance 降序会被拦下", () => {
@@ -205,4 +223,29 @@ test("日报里的非 http 链接会被拦下", () => {
     io.write("reports/2026-11-24.json", report);
   });
   assert.ok(errors.some((error) => /items\.0\.url/.test(error)), errors.join("\n"));
+});
+
+test("合法勘误保留原条目并通过校验", () => {
+  const { errors } = fixture((io) => {
+    const report = io.read("reports/2026-11-24.json");
+    report.items[0].correction = { note: "原文实际为三家公司，前稿误写为五家。", correctedAt: "2026-11-25T08:00:00.000Z" };
+    io.write("reports/2026-11-24.json", report);
+  });
+  assert.deepEqual(errors, []);
+});
+
+test("勘误说明过短或时间非法会被拦下", () => {
+  const short = fixture((io) => {
+    const report = io.read("reports/2026-11-24.json");
+    report.items[0].correction = { note: "错了", correctedAt: "2026-11-25T08:00:00.000Z" };
+    io.write("reports/2026-11-24.json", report);
+  });
+  assert.ok(short.errors.some((error) => /correction\.note/.test(error)), short.errors.join("\n"));
+
+  const invalidTime = fixture((io) => {
+    const report = io.read("reports/2026-11-24.json");
+    report.items[0].correction = { note: "这是一条有效的勘误说明。", correctedAt: "not-a-date" };
+    io.write("reports/2026-11-24.json", report);
+  });
+  assert.ok(invalidTime.errors.some((error) => /correction\.correctedAt/.test(error)), invalidTime.errors.join("\n"));
 });

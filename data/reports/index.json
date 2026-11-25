@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-11-25",
+    "headline": "GLM-5.4 换架构，Agent 工具链铺开",
+    "itemCount": 23,
+    "generatedAt": "2026-11-24T19:05:55.008Z",
+    "generatedBy": "llm"
+  },
+  {
     "date": "2026-11-24",
     "headline": "智能体从写代码转向审代码与验收",
     "itemCount": 19,

@@ -1,17 +1,34 @@
 import Link from "next/link";
+import { BENCHMARK_KEYS } from "@/lib/scoring";
 import type { ModelEntry } from "@/lib/types";
 import { vendorTint } from "@/lib/ui";
 
-export function MiniLeaderboard({ models, limit = 5 }: { models: ModelEntry[]; limit?: number }) {
-  const top = models.filter((model) => model.overall !== null).slice(0, limit);
+export function MiniLeaderboard({ models, limit = 3 }: { models: ModelEntry[]; limit?: number }) {
+  const complete = models.filter((model) => model.overall !== null);
+  const top = complete.slice(0, limit);
   return (
     <div className="side-card">
       <div className="flex items-center justify-between">
-        <p className="side-title">权威基准 · TOP {top.length}</p>
-        <span className="mono text-[9px] text-[var(--dim)]">3/3 覆盖</span>
+        <p className="side-title">旗舰基准覆盖</p>
+        <span className="mono text-[9px] text-[var(--dim)]">官方发布</span>
       </div>
 
-      <div className="mt-3">
+      <div className="mt-4 grid grid-cols-3 divide-x divide-[var(--line)]">
+        <div>
+          <p className="mono text-[20px] leading-none tracking-[-0.04em]">{models.length}</p>
+          <p className="mt-2 text-[9.5px] text-[var(--dim)]">当前旗舰</p>
+        </div>
+        <div className="pl-3">
+          <p className="mono text-[20px] leading-none tracking-[-0.04em] text-[var(--acid)]">{complete.length}</p>
+          <p className="mt-2 text-[9.5px] text-[var(--dim)]">三项齐全</p>
+        </div>
+        <div className="pl-3">
+          <p className="mono text-[20px] leading-none tracking-[-0.04em]">{BENCHMARK_KEYS.length}</p>
+          <p className="mt-2 text-[9.5px] text-[var(--dim)]">公开基准</p>
+        </div>
+      </div>
+
+      <div className="mt-4">
         {top.map((model, index) => (
           <Link key={model.id} href="/leaderboard" className="mini-row block">
             <span className="mini-rank">{String(index + 1).padStart(2, "0")}</span>
@@ -27,13 +44,14 @@ export function MiniLeaderboard({ models, limit = 5 }: { models: ModelEntry[]; l
             </span>
           </Link>
         ))}
+        {!top.length ? <p className="text-[11px] leading-5 text-[var(--muted)]">暂时没有三项基准齐全的模型，不生成综合排名。</p> : null}
       </div>
 
       <Link
-        href="/leaderboard"
+        href="/models"
         className="mono mt-4 flex items-center justify-between border-t border-[var(--line)] pt-3 text-[10px] tracking-[0.1em] text-[var(--muted)] transition-colors hover:text-[var(--acid)]"
       >
-        <span>查看基准来源</span>
+        <span>查看单项成绩与缺口</span>
         <span>→</span>
       </Link>
     </div>

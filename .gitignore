@@ -12,5 +12,7 @@ Thumbs.db
 *.log
 npm-debug.log*
 shots/
+test-results/
+playwright-report/
 data-backup-qa/
 .impeccable/

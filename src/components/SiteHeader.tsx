@@ -18,7 +18,7 @@ export function SiteHeader({ lastReportDate }: { lastReportDate: string | null }
   return (
     <header className="site-header">
       <div className="shell flex h-[60px] items-center justify-between gap-6">
-        <Link href="/" className="flex shrink-0 items-center gap-2.5" aria-label="AI 日报首页">
+        <Link href="/" className="flex shrink-0 items-center gap-2.5">
           <span className="logo-mark">AI</span>
           <span className="hidden flex-col leading-none sm:flex">
             <span className="text-[13px] font-semibold tracking-tight">AI 日报</span>
@@ -28,7 +28,13 @@ export function SiteHeader({ lastReportDate }: { lastReportDate: string | null }
 
         <nav className="no-scrollbar -mx-1 flex items-center gap-5 overflow-x-auto px-1 sm:gap-7" aria-label="主导航">
           {NAV.map((item) => (
-            <Link key={item.href} href={item.href} className="nav-link" data-active={isActive(item.href)}>
+            <Link
+              key={item.href}
+              href={item.href}
+              className="nav-link"
+              data-active={isActive(item.href)}
+              aria-current={isActive(item.href) ? "page" : undefined}
+            >
               {item.label}
             </Link>
           ))}

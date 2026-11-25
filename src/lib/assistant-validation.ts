@@ -3,6 +3,7 @@ export type AssistantTurn = { role: "user" | "assistant"; content: string };
 export type AssistantPayload = {
   question: string;
   history: AssistantTurn[];
+  provider?: string;
 };
 
 export const MAX_QUESTION_LENGTH = 400;
@@ -35,6 +36,10 @@ export function parseAssistantPayload(value: unknown): ParseResult {
   if (question.length > MAX_QUESTION_LENGTH) {
     return { ok: false, error: `问题太长了，控制在 ${MAX_QUESTION_LENGTH} 字以内。` };
   }
+  const provider = typeof payload.provider === "string" ? payload.provider.trim() : "";
+  if (provider && !/^[a-z0-9_-]{1,40}$/i.test(provider)) {
+    return { ok: false, error: "助手线路编号无效。" };
+  }
 
   const rawHistory = Array.isArray(payload.history) ? payload.history : [];
   const history = rawHistory.filter(isTurn).slice(-MAX_HISTORY_TURNS);
@@ -47,5 +52,5 @@ export function parseAssistantPayload(value: unknown): ParseResult {
     return { ok: false, error: "对话历史太长，请新开一轮提问。" };
   }
 
-  return { ok: true, value: { question, history } };
+  return { ok: true, value: { question, history, ...(provider ? { provider } : {}) } };
 }

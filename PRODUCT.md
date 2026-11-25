@@ -18,7 +18,7 @@ web
 
 ## Positioning
 
-不是资讯聚合器，而是「有编辑判断、且判断可审计」的日报。模型矩阵不由 LLM 调分：代码采用 SWE-bench Verified 官方榜，推理采用厂商官方 GPQA Diamond 页面，工具调用采用 BFCL V4 官方结果；缺失基准不补分。
+不是资讯聚合器，而是「有编辑判断、且判断可审计」的日报。模型矩阵只收录三项成绩齐全的当前旗舰，不由 LLM 调分：代码采用 FrontierCode-AA 2.0，推理采用 HLE-Diamond，工具调用采用 AutomationBench-AA；成绩来自 Artificial Analysis 独立评测，缺少同套件成绩的型号进入 watchlist。
 
 ## Constraints
 

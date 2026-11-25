@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-25T00:00:00.000Z",
+  "generatedAt": "2026-11-24T19:31:57.247Z",
   "modelsUpdatedAt": "2026-11-25",
   "weights": {
     "coding": 0.4,
@@ -16,222 +16,250 @@
     {
       "key": "coding",
       "label": "代码",
-      "desc": "SWE-bench Verified 官方榜单，统一 mini-SWE-agent 口径",
-      "benchmark": "SWE-bench Verified",
-      "sourceUrl": "https://www.swebench.com/"
+      "desc": "FrontierCode-AA 2.0，Artificial Analysis 统一 Stirrup 框架独立评测",
+      "benchmark": "FrontierCode-AA 2.0",
+      "sourceUrl": "https://artificialanalysis.ai/evaluations/frontiercode-2-0"
     },
     {
       "key": "reasoning",
       "label": "推理",
-      "desc": "GPQA Diamond，采用模型厂商官方公布成绩",
-      "benchmark": "GPQA Diamond"
+      "desc": "HLE-Diamond，1,000 题独立评测，不使用工具",
+      "benchmark": "HLE-Diamond",
+      "sourceUrl": "https://artificialanalysis.ai/methodology/intelligence-benchmarking"
     },
     {
       "key": "toolUse",
       "label": "工具调用",
-      "desc": "Berkeley Function Calling Leaderboard V4 官方结果",
-      "benchmark": "BFCL V4",
-      "sourceUrl": "https://gorilla.cs.berkeley.edu/leaderboard.html"
+      "desc": "AutomationBench-AA，v1.0.6 私有 657 任务独立评测",
+      "benchmark": "AutomationBench-AA",
+      "sourceUrl": "https://artificialanalysis.ai/evaluations/automationbench-aa"
     }
   ],
   "boards": {
     "overall": [
       {
         "rank": 1,
-        "id": "claude-opus-4-5-20251101",
-        "name": "Claude Opus 4.5",
+        "id": "claude-fable-5-2",
+        "name": "Claude Fable 5.2",
         "vendor": "Anthropic",
         "openSource": false,
-        "score": 80.1,
+        "score": 66.5,
         "coverage": 1
       },
       {
         "rank": 2,
-        "id": "gemini-3-pro-preview",
-        "name": "Gemini 3 Pro",
-        "vendor": "Google",
+        "id": "gpt-6-2-astra",
+        "name": "GPT-6.2 Astra",
+        "vendor": "OpenAI",
         "openSource": false,
-        "score": 77.2,
+        "score": 63,
         "coverage": 1
       },
       {
         "rank": 3,
-        "id": "claude-sonnet-4-5-20250929",
-        "name": "Claude Sonnet 4.5",
-        "vendor": "Anthropic",
+        "id": "gemini-4-neon",
+        "name": "Gemini 4 Neon",
+        "vendor": "Google",
         "openSource": false,
-        "score": 75.6,
+        "score": 62.9,
         "coverage": 1
       },
       {
         "rank": 4,
-        "id": "gpt-5-2-2025-12-11",
-        "name": "GPT-5.2",
-        "vendor": "OpenAI",
+        "id": "qwen4-max",
+        "name": "Qwen4-Max",
+        "vendor": "Alibaba Qwen",
         "openSource": false,
-        "score": 73.6,
+        "score": 45.8,
+        "coverage": 1
+      },
+      {
+        "rank": 5,
+        "id": "kimi-k3-1-pro",
+        "name": "Kimi K3.1 Pro",
+        "vendor": "Moonshot AI",
+        "openSource": true,
+        "score": 43.4,
+        "coverage": 1
+      },
+      {
+        "rank": 6,
+        "id": "deepseek-v4-1-flash-1017",
+        "name": "DeepSeek V4.1 Flash 1017",
+        "vendor": "DeepSeek",
+        "openSource": true,
+        "score": 39,
         "coverage": 1
       }
     ],
     "coding": [
       {
         "rank": 1,
-        "id": "claude-opus-4-5-20251101",
-        "name": "Claude Opus 4.5",
+        "id": "claude-fable-5-2",
+        "name": "Claude Fable 5.2",
         "vendor": "Anthropic",
         "openSource": false,
-        "score": 76.8,
+        "score": 48.8,
         "coverage": 1
       },
       {
         "rank": 2,
-        "id": "claude-opus-4-6",
-        "name": "Claude Opus 4.6",
-        "vendor": "Anthropic",
+        "id": "gpt-6-2-astra",
+        "name": "GPT-6.2 Astra",
+        "vendor": "OpenAI",
         "openSource": false,
-        "score": 75.6,
-        "coverage": 0.3333333333333333
+        "score": 45.4,
+        "coverage": 1
       },
       {
         "rank": 3,
-        "id": "glm-5",
-        "name": "GLM-5",
-        "vendor": "Z.ai",
-        "openSource": true,
-        "score": 72.8,
-        "coverage": 0.3333333333333333
+        "id": "gemini-4-neon",
+        "name": "Gemini 4 Neon",
+        "vendor": "Google",
+        "openSource": false,
+        "score": 44.4,
+        "coverage": 1
       },
       {
         "rank": 4,
-        "id": "gpt-5-2-2025-12-11",
-        "name": "GPT-5.2",
-        "vendor": "OpenAI",
-        "openSource": false,
-        "score": 72.8,
+        "id": "deepseek-v4-1-flash-1017",
+        "name": "DeepSeek V4.1 Flash 1017",
+        "vendor": "DeepSeek",
+        "openSource": true,
+        "score": 28.5,
         "coverage": 1
       },
       {
         "rank": 5,
-        "id": "claude-sonnet-4-5-20250929",
-        "name": "Claude Sonnet 4.5",
-        "vendor": "Anthropic",
+        "id": "qwen4-max",
+        "name": "Qwen4-Max",
+        "vendor": "Alibaba Qwen",
         "openSource": false,
-        "score": 71.4,
+        "score": 26.5,
         "coverage": 1
       },
       {
         "rank": 6,
-        "id": "kimi-k2-5",
-        "name": "Kimi K2.5",
+        "id": "kimi-k3-1-pro",
+        "name": "Kimi K3.1 Pro",
         "vendor": "Moonshot AI",
         "openSource": true,
-        "score": 70.8,
-        "coverage": 0.3333333333333333
-      },
-      {
-        "rank": 7,
-        "id": "gemini-3-pro-preview",
-        "name": "Gemini 3 Pro",
-        "vendor": "Google",
-        "openSource": false,
-        "score": 69.6,
+        "score": 25.5,
         "coverage": 1
-      },
-      {
-        "rank": 8,
-        "id": "gpt-5-1-2025-11-13",
-        "name": "GPT-5.1",
-        "vendor": "OpenAI",
-        "openSource": false,
-        "score": 66,
-        "coverage": 0.6666666666666666
       }
     ],
     "reasoning": [
       {
         "rank": 1,
-        "id": "gpt-5-2-2025-12-11",
-        "name": "GPT-5.2",
-        "vendor": "OpenAI",
+        "id": "claude-fable-5-2",
+        "name": "Claude Fable 5.2",
+        "vendor": "Anthropic",
         "openSource": false,
-        "score": 92.4,
+        "score": 80.2,
         "coverage": 1
       },
       {
         "rank": 2,
-        "id": "gemini-3-pro-preview",
-        "name": "Gemini 3 Pro",
-        "vendor": "Google",
+        "id": "gpt-6-2-astra",
+        "name": "GPT-6.2 Astra",
+        "vendor": "OpenAI",
         "openSource": false,
-        "score": 91.9,
+        "score": 72.2,
         "coverage": 1
       },
       {
         "rank": 3,
-        "id": "gpt-5-1-2025-11-13",
-        "name": "GPT-5.1",
-        "vendor": "OpenAI",
+        "id": "gemini-4-neon",
+        "name": "Gemini 4 Neon",
+        "vendor": "Google",
         "openSource": false,
-        "score": 88.1,
-        "coverage": 0.6666666666666666
+        "score": 71.3,
+        "coverage": 1
       },
       {
         "rank": 4,
-        "id": "claude-opus-4-5-20251101",
-        "name": "Claude Opus 4.5",
-        "vendor": "Anthropic",
+        "id": "qwen4-max",
+        "name": "Qwen4-Max",
+        "vendor": "Alibaba Qwen",
         "openSource": false,
-        "score": 87,
+        "score": 44.9,
         "coverage": 1
       },
       {
         "rank": 5,
-        "id": "claude-sonnet-4-5-20250929",
-        "name": "Claude Sonnet 4.5",
-        "vendor": "Anthropic",
-        "openSource": false,
-        "score": 83.4,
+        "id": "kimi-k3-1-pro",
+        "name": "Kimi K3.1 Pro",
+        "vendor": "Moonshot AI",
+        "openSource": true,
+        "score": 37.3,
+        "coverage": 1
+      },
+      {
+        "rank": 6,
+        "id": "deepseek-v4-1-flash-1017",
+        "name": "DeepSeek V4.1 Flash 1017",
+        "vendor": "DeepSeek",
+        "openSource": true,
+        "score": 25.3,
         "coverage": 1
       }
     ],
     "toolUse": [
       {
         "rank": 1,
-        "id": "claude-opus-4-5-20251101",
-        "name": "Claude Opus 4.5",
-        "vendor": "Anthropic",
+        "id": "gemini-4-neon",
+        "name": "Gemini 4 Neon",
+        "vendor": "Google",
         "openSource": false,
-        "score": 77.47,
+        "score": 79.3,
         "coverage": 1
       },
       {
         "rank": 2,
-        "id": "claude-sonnet-4-5-20250929",
-        "name": "Claude Sonnet 4.5",
-        "vendor": "Anthropic",
+        "id": "gpt-6-2-astra",
+        "name": "GPT-6.2 Astra",
+        "vendor": "OpenAI",
         "openSource": false,
-        "score": 73.24,
+        "score": 77.2,
         "coverage": 1
       },
       {
         "rank": 3,
-        "id": "gemini-3-pro-preview",
-        "name": "Gemini 3 Pro",
-        "vendor": "Google",
+        "id": "claude-fable-5-2",
+        "name": "Claude Fable 5.2",
+        "vendor": "Anthropic",
         "openSource": false,
-        "score": 72.51,
+        "score": 76.4,
         "coverage": 1
       },
       {
         "rank": 4,
-        "id": "gpt-5-2-2025-12-11",
-        "name": "GPT-5.2",
-        "vendor": "OpenAI",
+        "id": "kimi-k3-1-pro",
+        "name": "Kimi K3.1 Pro",
+        "vendor": "Moonshot AI",
+        "openSource": true,
+        "score": 73.3,
+        "coverage": 1
+      },
+      {
+        "rank": 5,
+        "id": "qwen4-max",
+        "name": "Qwen4-Max",
+        "vendor": "Alibaba Qwen",
         "openSource": false,
-        "score": 55.87,
+        "score": 72.6,
+        "coverage": 1
+      },
+      {
+        "rank": 6,
+        "id": "deepseek-v4-1-flash-1017",
+        "name": "DeepSeek V4.1 Flash 1017",
+        "vendor": "DeepSeek",
+        "openSource": true,
+        "score": 66.6,
         "coverage": 1
       }
     ]
   },
-  "insight": "综合分仅覆盖 4 个模型；其余模型因缺少同口径基准不参与综合排名。"
+  "insight": "当前 6 款旗舰均采用同一套 Artificial Analysis 独立评测，三项基准全部齐全。"
 }

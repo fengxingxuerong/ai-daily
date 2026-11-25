@@ -4,9 +4,10 @@
 
 - **今日日报**：B 站、微博、Hacker News、arXiv、GitHub 新项目与日榜、AI 媒体与官方博客
 - **九个分类**：模型发布、产品应用、开源项目、研究论文、行业动态、教程观点、硬件算力、智能体、免费资源
-- **权威矩阵**：SWE-bench Verified 代码、GPQA Diamond 推理、BFCL V4 工具调用三项公开基准
-- **可追溯**：每项分数保存原始指标、模型版本、评测模式、来源 URL 与日期；缺失数据不补分，LLM 不参与评分
+- **旗舰矩阵**：只收录三项成绩齐全的当前旗舰，采用 FrontierCode-AA 2.0 代码、HLE-Diamond 推理、AutomationBench-AA 工具调用三项独立评测
+- **可追溯**：每项分数保存原始指标、模型版本、评测模式、来源 URL 与日期；缺少同套件成绩的型号进入 watchlist，LLM 不参与评分
 - **全自动**：GitHub Actions 每日抓取 → 写 JSON → 提交 → Vercel 自动构建
+- **站内更新**：直接对助手说“更新今天的 AI 日报”，任务完成后页面自动刷新
 
 ## 快速开始
 
@@ -27,6 +28,8 @@ npm run dev
 
 打开 http://localhost:3000 。
 
+站内助手支持两条线路切换。第二条 Key 只需写入 `.env.local` 的 `LLM_API_KEY_2`；如果地址或模型不同，再设置 `LLM_BASE_URL_2`、`LLM_MODEL_2`。密钥不要写进前端或提交到仓库。
+
 首次运行会真实请求所有数据源并调用 3-5 次 LLM，通常 1-3 分钟。如果模型不可用，会自动退化为「自动摘录模式」，仍然能生成页面。
 
 ## 常用命令
@@ -39,27 +42,31 @@ npm run dev                   # 本地开发
 npm run build                 # 生产构建（会自动跑数据校验）
 npm run check                 # typecheck + 数据校验 + 单测，提交前跑这个
 npm run check:data            # 只校验 data/ 的自洽性
+npm run check:freshness       # 校验当天日报、运行时间、来源错误与降级状态
 npm test                      # 只跑单测
+npm run check:e2e             # 构建后用真实浏览器跑首页、助手、移动端、接口与无障碍门禁
 ```
 
 ## 质量门禁
 
-三道闸，任意一道不过就阻断构建或 CI：
+五道闸，任意一道不过就阻断构建或 CI：
 
 | 命令 | 拦什么 |
 | --- | --- |
 | `npm run typecheck` | 类型错误 |
 | `npm run check:data` | 数据结构与跨文件一致性（见下） |
-| `npm test` | 编辑决策与工具函数的单测（`node --test`，零额外依赖） |
+| `npm run check:freshness` | 当天日报是否新鲜、是否空稿、来源错误是否超阈值、是否意外降级 |
+| `npm test` | 编辑决策与工具函数的单测（`node:test`） |
+| `npm run test:e2e` | Chromium 真实浏览器流程、控制台错误、移动端溢出与严重无障碍问题 |
 
 `check-data.mjs` 校验的内容：
 
 - `config` / `models` / `leaderboard` / `meta` / `reports` 的 schema（zod），以及三项权重和为 1、模型 id 不重复、来源字段齐全；
-- 每个基准分数必须来自允许的官方域名，GPQA 必须标为 `vendor-reported`；
+- 每个基准分数必须来自 `artificialanalysis.ai`，并标为 `independent-evaluation`；只接受 FrontierCode-AA 2.0、HLE-Diamond、AutomationBench-AA，且排名模型必须三项齐全；
 - `leaderboard.json` 的行数、rank、score、coverage 必须与 `models.json` 重算值一致；
 - 日报与索引双向对应，`itemCount` / `headline` / `stats.selected` 对得上，`topStoryIds` 都在 items 里，条目按 importance 降序。
 
-基准结果超过 180 天未更新会报警告但不阻断，页面会保留观测日期。`prebuild` 已挂上 `check:data`，Vercel 构建时坏数据会直接失败而不是静默出空白页。
+基准结果超过 180 天未更新会报警告但不阻断，页面会保留观测日期。`prebuild` 已挂上 `check:data`，Vercel 构建时坏数据会直接失败而不是静默出空白页。每日工作流在提交前额外运行 `check:freshness`：默认要求 30 小时内生成当天日报、最多 2 个来源错误且不能意外降级到自动摘录；不达标时工作流失败并保留线上旧页面。
 
 ## 环境变量
 
@@ -68,12 +75,20 @@ npm test                      # 只跑单测
 | `LLM_BASE_URL` | OpenAI 兼容接口地址，如 `https://api.deepseek.com/v1` | 是 |
 | `LLM_API_KEY` | 模型 API Key | 是 |
 | `LLM_MODEL` | 模型名，如 `bailu-2.8` / `deepseek-chat` | 是 |
+| `LLM_LABEL` | 默认助手线路显示名 | 否 |
+| `LLM_BASE_URL_2` | 第二条助手线路地址；留空则继承 `LLM_BASE_URL` | 否 |
+| `LLM_API_KEY_2` | 第二条助手线路 Key；填入后助手下拉框自动出现备用线路 | 否 |
+| `LLM_MODEL_2` | 第二条助手线路模型；留空则继承 `LLM_MODEL` | 否 |
+| `LLM_LABEL_2` | 第二条助手线路显示名 | 否 |
 | `NEXT_PUBLIC_SITE_URL` | 站点对外域名，用于 canonical / og:image / RSS / sitemap 的绝对地址 | 部署时建议设 |
 | `GITHUB_TOKEN` | 提高 GitHub API 限额；Vercel 刷新接口中作为 PAT | 否 |
 | `RSSHUB_BASE` | RSSHub 实例地址，启用知乎 / X 来源 | 否 |
 | `CRON_SECRET` | `/api/refresh` 的 Bearer 口令 | 否 |
 | `GITHUB_REPO` | `owner/repo`，手动触发 workflow 用 | 否 |
 | `GITHUB_WORKFLOW` | workflow 文件名，默认 `daily.yml` | 否 |
+| `ALLOW_LOCAL_REFRESH` | 仅在自托管且文件系统可写时允许助手直接运行本地流水线 | 否 |
+| `UPSTASH_REDIS_REST_URL` | Upstash Redis REST 地址；也支持 `KV_REST_API_URL` | Vercel 必填 |
+| `UPSTASH_REDIS_REST_TOKEN` | Upstash Redis REST Token；也支持 `KV_REST_API_TOKEN` | Vercel 必填 |
 
 > `NEXT_PUBLIC_SITE_URL` 留空时会依次回退到 Vercel 注入的生产域名、`http://localhost:3000`。出现在 canonical 与 og:image 里的地址必须是对外可访问的域名，否则社交平台抓不到分享图。
 
@@ -86,6 +101,7 @@ npm test                      # 只跑单测
 3. Vercel → Settings → Environment Variables 添加：
    - `LLM_BASE_URL`、`LLM_API_KEY`、`LLM_MODEL`
    - `NEXT_PUBLIC_SITE_URL`（正式域名，影响 canonical / 分享图 / RSS）
+   - `UPSTASH_REDIS_REST_URL`、`UPSTASH_REDIS_REST_TOKEN`（生产环境持久化限流，缺失时助手拒绝请求）
    - 可选：`CRON_SECRET`、`GITHUB_REPO`、`GITHUB_TOKEN`（需要 `repo` + `workflow` 权限的 PAT）
 4. 打开 GitHub 仓库 → Settings → Actions → General → Workflow permissions，选择 **Read and write permissions**。
 5. 在 GitHub → Settings → Secrets and variables → Actions 添加：
@@ -109,26 +125,30 @@ curl -X POST https://your-site.vercel.app/api/refresh \
 
 该接口只负责向 GitHub 发起 `workflow_dispatch`，真正的抓取在 Actions 里执行。
 
+也可以直接对站内助手说“更新今天的 AI 日报”。本地预览会启动 `scripts/pipeline.mjs`，线上环境会触发 GitHub Actions；助手轮询任务状态，成功后自动刷新页面，失败时保留旧内容。更新接口每个 IP 10 分钟最多触发一次，本地同时只允许一个任务。
+
 ## 项目结构
 
 ```
 data/
   config.json            # 权重、单次调整上限、报告条数
   models.json            # 模型基线数据（站点唯一事实来源）
-  leaderboard.json        # 生成的榜单快照与编辑观察
+  leaderboard.json        # 由 models.json 重算的榜单快照
   meta.json              # 最近运行状态
   reports/
     index.json           # 日报索引
     YYYY-MM-DD.json      # 每日日报
 scripts/
   pipeline.mjs           # 主流程：抓取 → 选稿 → 日报 → 榜单
+  check-data.mjs         # 数据结构与跨文件一致性
+  check-freshness.mjs    # 当天日报、来源健康与降级门禁
   lib/sources.mjs        # 抓取调度与统一 item 结构
   lib/bilibili.mjs       # B 站热榜 / 搜索
   lib/feeds.mjs          # RSS / Atom 解析
   lib/http.mjs           # 带超时与重试的 fetch
   lib/llm.mjs            # OpenAI 兼容客户端 + JSON 提取 + 重试
   lib/schemas.mjs        # zod 校验
-  lib/leaderboard.mjs    # 综合分与九维榜单
+  lib/leaderboard.mjs    # 综合分与三项基准榜单
   lib/utils.mjs          # 去重、归一化、日期、限流
 assets/fonts/            # 分享图用的 Noto Sans SC（SIL OFL 1.1）
 src/
@@ -139,9 +159,12 @@ src/
   app/opengraph-image.tsx# 动态分享卡（1200×630）
   components/            # 信息流、雷达图、榜单、表格等
   lib/                   # 类型、数据读取、格式化、站点常量
+e2e/site.spec.ts         # Chromium 浏览器、接口与无障碍门禁
+.github/workflows/ci.yml
 .github/workflows/daily.yml
 PRODUCT.md               # 产品事实（谁在用、边界、待定项）
 DESIGN.md                # 设计令牌与规则
+LICENSE                  # MIT 许可证
 ```
 
 ## 分发与 SEO
@@ -157,11 +180,11 @@ DESIGN.md                # 设计令牌与规则
 
 ## 权威基准矩阵怎么维护
 
-1. `data/models.json` 的每个分数必须保存 `benchmark`、`version`、`mode`、`sourceType`、`sourceUrl`、`observedAt`、`retrievedAt`。
-2. 代码使用 SWE-bench Verified 官方榜，工具调用使用 BFCL V4 官方 CSV，推理使用厂商官方 GPQA Diamond 页面。
-3. 综合分 = 代码 40% + 推理 30% + 工具调用 30%；任一基准缺失时不计算综合分。
+1. `data/models.json` 的 `models` 只收录三项成绩齐全的当前旗舰；每个分数必须保存 `benchmark`、`version`、`mode`、`sourceType`、`sourceUrl`、`observedAt`、`retrievedAt`。
+2. 代码使用 FrontierCode-AA 2.0，工具调用使用 AutomationBench-AA，推理使用 HLE-Diamond；只接受 Artificial Analysis 独立评测。
+3. 综合分 = 代码 40% + 推理 30% + 工具调用 30%；缺少同套件成绩的型号移入 `watchlist`，不参与排名。
 4. LLM 不参与模型评分，日报流水线也不会修改模型分数。
-5. 数据门禁会拒绝非官方来源域名、错误来源类型和重算不一致的榜单。
+5. 数据门禁会拒绝非独立评测域名、错误来源类型、缺项模型和重算不一致的榜单。
 
 想加入新模型或更新成绩，先在 `data/models.json` 补齐可追溯基准，再运行 `npm run check:data` 和 `npm run build`。
 
@@ -194,12 +217,18 @@ DESIGN.md                # 设计令牌与规则
 }
 ```
 
+## 纠错与隐私
+
+- 发现摘要误读或事实错误时，在 `data/reports/YYYY-MM-DD.json` 对应条目的 `items[]` 追加 `correction: { note, correctedAt }`，保留原摘要与原文链接，再运行 `npm run check && npm run build`。页面会展示“更正 + 日期 + 说明”，变更进入 git 历史。
+- 勘误只由维护者修改数据文件完成，公开站点不提供免认证编辑接口。
+- 助手只在当前页面内存中保留对话，并把问题、最近六轮历史及本站上下文发送到所选模型服务商。本站不持久保存聊天；服务商的日志、训练与留存策略以其说明为准。
+
 ## 已知限制
 
 - B 站 / 微博接口可能限流或改版；单个源失败不会影响整期日报。
 - RSSHub 公共实例不稳定，建议自建或使用可信实例。
 - LLM 可能误译或漏掉限定条件，重要结论请点原文核对。
-- 基准结果可能滞后；GPQA 为厂商自报，SWE-bench 与 BFCL 的评测模式也不同，跨榜比较需看口径。
+- 基准结果可能滞后；三项成绩虽为统一独立评测，版本与 effort 不同仍会影响结果，比较前需看口径。
 - 模型价格与上下文来自公开信息，可能滞后，采购前以厂商页面为准。
 - 基准矩阵不构成投资、采购或选型建议。
 
@@ -208,6 +237,8 @@ DESIGN.md                # 设计令牌与规则
 - API Key 只放在 `.env.local` 或平台环境变量中，绝不提交。
 - 如果 Key 曾出现在聊天记录、截图或公开仓库里，请立即到服务商后台轮换。
 - `CRON_SECRET` 建议使用 32 位以上随机字符串。
+- 本地助手使用内存限流；Vercel 使用 Redis REST 持久化固定窗口限流，未配置、配置不完整或 Redis 不可用时失败关闭，避免多实例绕过或无限调用模型。
+- 助手 POST 与日报刷新 POST 都校验同源请求；服务端只接受线路 ID，不接受客户端提交 URL、模型或 Key。
 
 ## License
 

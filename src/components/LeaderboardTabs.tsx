@@ -110,7 +110,7 @@ export function LeaderboardTabs({
           <p className="side-title">评分规则</p>
           <div className="prose-cn mt-3">
             <p className="!mb-2 !text-[12.5px] !leading-6">
-              代码与工具调用采用官方 leaderboard；推理采用厂商官方 GPQA 页面。不同评测口径不能直接等同，页面会保留模式与来源。
+              三项成绩均由 Artificial Analysis 独立评测，统一使用 FrontierCode-AA 2.0、HLE-Diamond 与 AutomationBench-AA。比较前请看每项分数的模式与来源。
             </p>
             <p className="!mb-0 !text-[12.5px] !leading-6">
               缺失基准不补分；综合分只对三项基准完整覆盖的模型计算。LLM 不参与模型评分。

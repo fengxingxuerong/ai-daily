@@ -46,7 +46,7 @@ const STEPS = [
   {
     num: "07",
     title: "基准矩阵",
-    body: "模型矩阵不使用 LLM 调分。代码采用 SWE-bench Verified 官方榜，推理采用厂商官方 GPQA Diamond 页面，工具调用采用 BFCL V4 官方结果；缺失基准不补分。",
+    body: "模型矩阵只收录三项成绩齐全的当前旗舰，不使用 LLM 调分。代码采用 FrontierCode-AA 2.0，推理采用 HLE-Diamond，工具调用采用 AutomationBench-AA；成绩来自 Artificial Analysis 独立评测。",
   },
 ];
 
@@ -79,6 +79,14 @@ const GUARDRAILS = [
   {
     title: "所有判断留痕",
     body: "日报按日期存档；模型基准数据保存在 models.json，榜单由脚本从原始分数重算，不保留人工或 LLM 调整空间。",
+  },
+  {
+    title: "纠错留痕",
+    body: "发现摘要误读或事实错误时，在对应 JSON 条目追加 correction 勘误，保留原文并重新构建；页面会显示更正日期与说明，修改进入 git 历史。",
+  },
+  {
+    title: "隐私边界",
+    body: "助手只把问题、最近对话与本站上下文提交到所选模型服务商，不在本站持久保存聊天。服务商的日志与留存策略以其说明为准，请勿发送密钥或个人信息。",
   },
   {
     title: "静态优先",
@@ -186,15 +194,19 @@ export default function AboutPage() {
             <ul className="mt-3 space-y-2.5 text-[12px] leading-6 text-[var(--muted)]">
               <li>· RSS 与热榜接口可能改版或限流，抓取失败会跳过该源，不保证每天来源齐全。</li>
               <li>· LLM 可能误译、漏掉限定条件，或把相关事件写成因果；重要结论请点原文核对。</li>
-              <li>· 基准结果可能滞后；GPQA 为厂商自报，SWE-bench 与 BFCL 的评测脚手架也不同，跨榜比较需看模式。</li>
+              <li>· 基准结果可能滞后；三项成绩虽为统一独立评测，effort 与版本不同仍会影响结果，比较前需看模式。</li>
               <li>· 收录不等于推荐，标题中的「最强」「颠覆」不代表本站立场。</li>
             </ul>
           </div>
           <div className="card min-w-0 p-6" id="trigger">
             <h3 className="text-[15px] font-semibold">手动触发一次更新</h3>
             <p className="mt-3 text-[12px] leading-6 text-[var(--muted)]">
-              在 Vercel 配置 <span className="mono text-[var(--text)]">CRON_SECRET</span>、<span className="mono text-[var(--text)]">GITHUB_TOKEN</span> 与{" "}
-              <span className="mono text-[var(--text)]">GITHUB_REPO</span> 后，可以调用站点的刷新接口，转发 GitHub Actions 的 workflow_dispatch。
+              直接对站内助手说“更新今天的 AI 日报”即可。本地预览会运行本地流水线，线上环境在配置 <span className="mono text-[var(--text)]">GITHUB_TOKEN</span> 与{" "}
+              <span className="mono text-[var(--text)]">GITHUB_REPO</span> 后会触发 GitHub Actions；助手轮询状态，成功后自动刷新页面。
+            </p>
+            <p className="mt-3 text-[12px] leading-6 text-[var(--muted)]">
+              也可以手动调用刷新接口。配置 <span className="mono text-[var(--text)]">CRON_SECRET</span>、<span className="mono text-[var(--text)]">GITHUB_TOKEN</span> 与{" "}
+              <span className="mono text-[var(--text)]">GITHUB_REPO</span> 后：
             </p>
             <pre className="mono mt-4 overflow-x-auto rounded-lg border border-[var(--line)] bg-black/50 p-4 text-[10.5px] leading-6 text-[var(--muted)]">
 {`curl -X POST https://your-site.vercel.app/api/refresh \\

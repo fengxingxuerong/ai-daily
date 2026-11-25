@@ -11,7 +11,10 @@
     "start": "next start",
     "typecheck": "tsc --noEmit",
     "check:data": "node scripts/check-data.mjs",
+    "check:freshness": "node scripts/check-freshness.mjs",
     "test": "node --test tests/**/*.test.mjs",
+    "test:e2e": "playwright test",
+    "check:e2e": "npm run build && npm run test:e2e",
     "check": "npm run typecheck && npm run check:data && npm test",
     "pipeline": "node --env-file-if-exists=.env.local scripts/pipeline.mjs",
     "pipeline:dry": "node --env-file-if-exists=.env.local scripts/pipeline.mjs --dry-run"
@@ -24,6 +27,8 @@
     "zod": "4.6.7"
   },
   "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.65.1",
     "@tailwindcss/postcss": "4.3.5",
     "@types/node": "^24.0.0",
     "@types/react": "^19.0.0",

@@ -34,7 +34,7 @@ export function ReportFeed({ items, showFilters = true }: { items: ReportItem[];
               aria-pressed={active === category}
             >
               {category}
-              <span className="text-[9px] opacity-55">{countFor(category)}</span>
+              <span className="text-[9px]">{countFor(category)}</span>
             </button>
           ))}
         </div>
@@ -57,9 +57,9 @@ export function ReportFeed({ items, showFilters = true }: { items: ReportItem[];
                 <span className="flex items-center gap-1.5 text-[10px] text-[var(--dim)]">
                   <SourceMark source={item.source} sourceName={item.sourceName} />
                   <span className="mono">{item.sourceName}</span>
-                  {item.publishedAt ? <span className="mono opacity-60">· {formatTime(item.publishedAt)}</span> : null}
+                  {item.publishedAt ? <span className="mono">· {formatTime(item.publishedAt)}</span> : null}
                   {item.alsoReportedBy?.length ? (
-                    <span className="mono opacity-60">· 另 {item.alsoReportedBy.length} 家报道</span>
+                    <span className="mono">· 另 {item.alsoReportedBy.length} 家报道</span>
                   ) : null}
                 </span>
                 {item.importance >= 90 ? <span className="ref-badge">HOT</span> : null}
@@ -68,6 +68,12 @@ export function ReportFeed({ items, showFilters = true }: { items: ReportItem[];
 
               <h3 className="feed-title">{item.title}</h3>
               <p className="feed-summary">{item.summary}</p>
+              {item.correction ? (
+                <span className="mt-3 block rounded-lg border border-[rgba(255,184,77,0.3)] bg-[rgba(255,184,77,0.06)] px-3 py-2 text-[11px] leading-5 text-[#ffcf85]">
+                  <strong className="font-semibold">更正 · {item.correction.correctedAt.slice(0, 10)}</strong>
+                  <span className="mt-0.5 block">{item.correction.note}</span>
+                </span>
+              ) : null}
               {item.editorNote ? <p className="editor-note">“{item.editorNote}”</p> : null}
 
               {item.tags.length ? (

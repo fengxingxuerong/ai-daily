@@ -51,6 +51,11 @@ colors:
   cat-hardware: "#ff7a68"
   cat-agent: "#ff8a5c"
   cat-free: "#b7dd2b"
+  cat-agent-text: "#ffb08a"
+  cat-free-text: "#c8ee5a"
+  assistant-text: "#dcdce2"
+  assistant-error: "#ffc2c2"
+  assistant-notice: "#ffb3b3"
   # ── source brand ──
   src-bilibili: "#fb7299"
   src-hackernews: "#ff8a3d"
@@ -190,6 +195,7 @@ rounded:
   md: "8px"
   chip: "10px"
   node: "13px"
+  bubble: "12px"
   lg: "14px"
   xl: "16px"
   pill: "999px"
@@ -286,9 +292,13 @@ components:
 
 - `StoryCard`：三列必读卡，top 行是排名 + 来源首字母标记，底部固定 impact 分数。
 - `ReportFeed`：单列信息流，三栏网格（序号 / 正文 / 分数），分类 chip 过滤为客户端状态。
-- `RadarChart`：三项权威基准雷达，酸性绿描边 + 12% 填充，仅完整覆盖模型绘制。
+- `RadarChart`：三项独立评测雷达，酸性绿描边 + 12% 填充，仅三项齐全的模型绘制。
+- `BenchmarkShowcase`：首页模型区的三项基准切换器，一次展示当前维度的前三名、评测模式和日期，避免把三个维度挤成静态小卡。
+- `MiniLeaderboard`：首页侧栏的旗舰覆盖摘要，区分全项旗舰与公开独立基准数量。
 - `LeaderboardTabs`：综合 / 代码 / 推理 / 工具调用四个视角切换，行内条形宽度即分数百分比。
 - `ModelTable`：完整对比表，首列 `sticky left:0` 并带右描边，数值右对齐等宽；窄屏上方有一行「左右滑动」提示。
+- `Watchlist`：已发布但缺少同套件独立评测的旗舰，只展示原因与官方发布页，不参与排名。
+- `Assistant`：除问答外可执行“更新今天的 AI 日报”；进行中显示真实任务阶段，成功后 `router.refresh()`，失败保留旧页面。
 
 ## Do's and Don'ts
 

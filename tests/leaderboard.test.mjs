@@ -12,12 +12,12 @@ function metric(score) {
   return {
     score,
     raw: `${score}%`,
-    benchmark: "SWE-bench Verified",
-    version: "500-task",
-    mode: "mini-SWE-agent 2.0.0",
-    sourceType: "official-leaderboard",
-    sourceUrl: "https://www.swebench.com/",
-    sourceTitle: "SWE-bench Official Leaderboards",
+    benchmark: "FrontierCode-AA 2.0",
+    version: "132 tasks · Stirrup · 3 runs",
+    mode: "max",
+    sourceType: "independent-evaluation",
+    sourceUrl: "https://artificialanalysis.ai/example",
+    sourceTitle: "Artificial Analysis",
     observedAt: "2026-11-25",
     retrievedAt: "2026-11-25",
   };
@@ -42,8 +42,8 @@ function model(id, benchmarks, overrides = {}) {
 function fullModel(id, score) {
   return model(id, {
     coding: metric(score),
-    reasoning: { ...metric(score), benchmark: "GPQA Diamond", sourceType: "vendor-reported", sourceUrl: "https://openai.com/example" },
-    toolUse: { ...metric(score), benchmark: "BFCL V4", sourceUrl: "https://gorilla.cs.berkeley.edu/leaderboard.html" },
+    reasoning: { ...metric(score), benchmark: "HLE-Diamond" },
+    toolUse: { ...metric(score), benchmark: "AutomationBench-AA" },
   });
 }
 
@@ -91,4 +91,20 @@ test("buildBoards：overall 列表按综合分降序", () => {
   const boards = buildBoards(withBenchmarks(modelsDoc.models, config.weights, config.overallMinCoverage));
   const scores = boards.overall.map((row) => row.score);
   assert.deepEqual(scores, [...scores].sort((a, b) => b - a));
+});
+
+test("排名模型三项齐全，未齐全型号进入 watchlist", () => {
+  const expected = [
+    "claude-fable-5-2",
+    "deepseek-v4-1-flash-1017",
+    "gemini-4-neon",
+    "gpt-6-2-astra",
+    "kimi-k3-1-pro",
+    "qwen4-max",
+  ];
+  assert.deepEqual(modelsDoc.models.map((entry) => entry.id).sort(), expected);
+  assert.deepEqual(modelsDoc.watchlist.map((entry) => entry.id).sort(), ["glm-5-4", "grok-4-7"]);
+  for (const model of modelsDoc.models) {
+    assert.equal(Object.keys(model.benchmarks).sort().join(","), "coding,reasoning,toolUse", model.id);
+  }
 });

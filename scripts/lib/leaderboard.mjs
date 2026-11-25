@@ -4,9 +4,9 @@ export const BENCHMARK_KEYS = ["coding", "reasoning", "toolUse"];
 
 export const DIMENSIONS = [
   { key: "overall", label: "综合", desc: "仅对三项基准全部覆盖的模型，按公开权重计算" },
-  { key: "coding", label: "代码", desc: "SWE-bench Verified 官方榜单，统一 mini-SWE-agent 口径", benchmark: "SWE-bench Verified", sourceUrl: "https://www.swebench.com/" },
-  { key: "reasoning", label: "推理", desc: "GPQA Diamond，采用模型厂商官方公布成绩", benchmark: "GPQA Diamond" },
-  { key: "toolUse", label: "工具调用", desc: "Berkeley Function Calling Leaderboard V4 官方结果", benchmark: "BFCL V4", sourceUrl: "https://gorilla.cs.berkeley.edu/leaderboard.html" },
+  { key: "coding", label: "代码", desc: "FrontierCode-AA 2.0，Artificial Analysis 统一 Stirrup 框架独立评测", benchmark: "FrontierCode-AA 2.0", sourceUrl: "https://artificialanalysis.ai/evaluations/frontiercode-2-0" },
+  { key: "reasoning", label: "推理", desc: "HLE-Diamond，1,000 题独立评测，不使用工具", benchmark: "HLE-Diamond", sourceUrl: "https://artificialanalysis.ai/methodology/intelligence-benchmarking" },
+  { key: "toolUse", label: "工具调用", desc: "AutomationBench-AA，v1.0.6 私有 657 任务独立评测", benchmark: "AutomationBench-AA", sourceUrl: "https://artificialanalysis.ai/evaluations/automationbench-aa" },
 ];
 
 export function benchmarkCoverage(model) {
@@ -61,5 +61,5 @@ export function buildBoards(models) {
 export function defaultInsight(models) {
   const complete = models.filter((model) => model.overall !== null);
   if (!complete.length) return "暂无可计算综合分的模型。";
-  return `综合分仅覆盖 ${complete.length} 个模型；其余模型因缺少同口径基准不参与综合排名。`;
+  return `当前 ${models.length} 款旗舰均采用同一套 Artificial Analysis 独立评测，三项基准全部齐全。`;
 }

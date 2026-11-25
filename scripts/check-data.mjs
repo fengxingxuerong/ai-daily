@@ -7,12 +7,8 @@ import { BENCHMARK_KEYS, DIMENSIONS, buildBoards, withBenchmarks } from "./lib/l
 
 const SOURCE_KEYS = ["bilibili", "hackernews", "arxiv", "github", "weibo", "zhihu", "x", "rss"];
 const DATE_KEY = /^\d{4}-\d{2}-\d{2}$/;
-const BENCHMARK_NAMES = { coding: "SWE-bench Verified", reasoning: "GPQA Diamond", toolUse: "BFCL V4" };
-const SOURCE_HOSTS = {
-  coding: ["swebench.com"],
-  reasoning: ["anthropic.com", "blog.google", "openai.com"],
-  toolUse: ["gorilla.cs.berkeley.edu"],
-};
+const BENCHMARK_NAMES = { coding: "FrontierCode-AA 2.0", reasoning: "HLE-Diamond", toolUse: "AutomationBench-AA" };
+const EVALUATION_HOSTS = ["artificialanalysis.ai"];
 
 const timestamp = z.string().refine((value) => !Number.isNaN(Date.parse(value)), "不是可解析的时间");
 const httpUrl = z.string().refine((value) => /^https?:\/\/\S+$/i.test(value), "必须是 http(s) 链接");
@@ -23,7 +19,7 @@ const BenchmarkMetricSchema = z.object({
   benchmark: z.string().min(1),
   version: z.string().min(1),
   mode: z.string().min(1),
-  sourceType: z.enum(["official-leaderboard", "vendor-reported"]),
+  sourceType: z.literal("independent-evaluation"),
   sourceUrl: httpUrl,
   sourceTitle: z.string().min(1),
   observedAt: timestamp,
@@ -47,6 +43,10 @@ const ReportItemSchema = z.object({
   thumbnail: z.string().nullable().optional(),
   alsoReportedBy: z.array(z.string()).max(8).optional(),
   unverified: z.boolean().optional(),
+  correction: z.object({
+    note: z.string().min(4).max(400),
+    correctedAt: timestamp,
+  }).optional(),
 });
 
 const ReportSchema = z.object({
@@ -96,10 +96,21 @@ const ModelSchema = z.object({
   updatedAt: timestamp,
 });
 
+const WatchlistModelSchema = z.object({
+  id: z.string().min(1),
+  name: z.string().min(1),
+  vendor: z.string().min(1),
+  country: z.string().min(1),
+  releaseDate: z.string().min(4),
+  reason: z.string().min(1),
+  sourceUrl: httpUrl,
+});
+
 const ModelsDocSchema = z.object({
   updatedAt: timestamp,
   note: z.string().optional(),
   models: z.array(ModelSchema).min(1),
+  watchlist: z.array(WatchlistModelSchema).default([]),
 });
 
 const RowSchema = z.object({
@@ -155,11 +166,8 @@ function validateBenchmarkSources(models, problems, warnings) {
       if (metric.benchmark !== BENCHMARK_NAMES[key]) {
         problems.push(`${label}.benchmark: 应为 ${BENCHMARK_NAMES[key]}`);
       }
-      if (key === "reasoning" && metric.sourceType !== "vendor-reported") {
-        problems.push(`${label}.sourceType: GPQA 成绩必须标为 vendor-reported`);
-      }
-      if ((key === "coding" || key === "toolUse") && metric.sourceType !== "official-leaderboard") {
-        problems.push(`${label}.sourceType: 必须来自官方 leaderboard`);
+      if (metric.sourceType !== "independent-evaluation") {
+        problems.push(`${label}.sourceType: 必须来自 Artificial Analysis 独立评测，并标为 independent-evaluation`);
       }
       let host = "";
       try {
@@ -167,8 +175,8 @@ function validateBenchmarkSources(models, problems, warnings) {
       } catch {
         problems.push(`${label}.sourceUrl: 非法 URL`);
       }
-      if (host && !SOURCE_HOSTS[key].some((allowed) => host === allowed || host.endsWith(`.${allowed}`))) {
-        problems.push(`${label}.sourceUrl: 非允许的官方来源域名 ${host}`);
+      if (host && !EVALUATION_HOSTS.some((allowed) => host === allowed || host.endsWith(`.${allowed}`))) {
+        problems.push(`${label}.sourceUrl: 非允许的独立评测域名 ${host}`);
       }
       const ageDays = (Date.now() - Date.parse(metric.observedAt)) / 86_400_000;
       if (ageDays > 180) warnings.push(`${label}: 基准结果已 ${Math.floor(ageDays)} 天未更新`);
@@ -209,6 +217,17 @@ export function validateDataset(dataDir = path.join(ROOT, "data")) {
     modelIds.add(model.id);
   }
   validateBenchmarkSources(modelsDoc.models || [], problems, warnings);
+  for (const model of modelsDoc.models || []) {
+    const missing = BENCHMARK_KEYS.filter((key) => !model.benchmarks?.[key]);
+    if (missing.length) problems.push(`models.json → ${model.id}: 缺少 ${missing.join("、")}，请移入 watchlist，不参与排名`);
+  }
+  const watchlistIds = new Set((modelsDoc.watchlist || []).map((model) => model.id));
+  for (const model of modelsDoc.models || []) {
+    if (watchlistIds.has(model.id)) problems.push(`models.json → ${model.id}: 不能同时出现在 models 与 watchlist`);
+  }
+  if (meta.lastModelsUpdate !== modelsDoc.updatedAt) {
+    problems.push(`meta.json → lastModelsUpdate: ${meta.lastModelsUpdate || "(空)"} 与 models.json.updatedAt ${modelsDoc.updatedAt} 不一致`);
+  }
 
   const expected = withBenchmarks(modelsDoc.models || [], config.weights, config.overallMinCoverage);
   const expectedBoards = buildBoards(expected);

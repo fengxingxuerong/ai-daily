@@ -360,7 +360,7 @@ async function main() {
       errors: errors.length,
       generatedBy: report.generatedBy,
     },
-    lastModelsUpdate: meta.lastModelsUpdate || modelsDoc.updatedAt,
+    lastModelsUpdate: modelsDoc.updatedAt,
   };
   if (!dryRun) writeJSON(filePath("data/meta.json"), nextMeta);
 

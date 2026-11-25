@@ -1,0 +1,489 @@
+{
+  "date": "2026-11-25",
+  "generatedAt": "2026-11-24T19:05:55.008Z",
+  "generatedBy": "llm",
+  "model": "bailu-2.8",
+  "headline": "GLM-5.4 换架构，Agent 工具链铺开",
+  "overview": "今天的主线是模型与工具链同步推进：智谱 GLM-5.4 转向 loop transformer 架构，但参数量与基准成绩均未披露；开源侧则集中在让 Agent 更易接入不同模型、命令行工具与本地量化部署。行业层面，Anthropic 股价跌破发行价，为 AI 初创估值敲了一记提醒。需要留意的是，多个「免 Key 用前沿模型」「永久免费 API」类项目未说明模型来源与授权方式，NariQ 的「首个 3-bit 以下」也属自述，均宜按待验证对待。",
+  "topStoryIds": [
+    "5094532b4e2e",
+    "0365ec89c7e5",
+    "81ecb7742efe",
+    "9824edc2f485"
+  ],
+  "items": [
+    {
+      "id": "5094532b4e2e",
+      "title": "GLM-5.4 发布：首个 loop transformer",
+      "summary": "智谱 GLM 系列更新至 5.4，官方称这是其首个 loop transformer 架构，方向指向「通用化编码」能力。标题未披露参数量与基准成绩，具体提升幅度仍待技术报告。",
+      "category": "模型发布",
+      "tags": [
+        "GLM",
+        "loop transformer",
+        "代码生成"
+      ],
+      "importance": 82,
+      "editorNote": "架构创新点比版本号更值得看，等基准数据",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://z.ai/blog/glm-5.4",
+      "originalTitle": "GLM-5.4: Toward generalized coding with our first loop transformer",
+      "publishedAt": "2026-11-23T10:06:43Z",
+      "heat": 1157,
+      "thumbnail": null
+    },
+    {
+      "id": "0365ec89c7e5",
+      "title": "开源工具 magpie：菜单栏为 Agent 切换模型",
+      "summary": "magpie 是用 Go 编写的菜单栏工具，可以让 Codex 接入 DeepSeek、让 Claude Code 接入 Kimi 等，从而自由组合不同的 Agent 与模型。项目已获约 4.1 万星，定位是「所有 Agent 的模型，都在一处」。",
+      "category": "智能体",
+      "tags": [
+        "编码Agent",
+        "模型路由",
+        "开源"
+      ],
+      "importance": 80,
+      "editorNote": "多模型混搭，降低单一供应商依赖",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/yetone/magpie",
+      "originalTitle": "yetone/magpie · Every agent's model. One place. Codex on DeepSeek, Claude C…",
+      "publishedAt": "2026-11-24T18:51:57Z",
+      "heat": 40990,
+      "thumbnail": null
+    },
+    {
+      "id": "81ecb7742efe",
+      "title": "NariQ 把 Qwen3.8-27B 压到 10GB 近 BF16 质量",
+      "summary": "NariQ 发布 Qwen3.8-27B 的 3-bit 及以下量化版本，文件约 10GB；据称在智能体任务、数学、多语言推理与图像理解上接近 BF16 质量，并自称是首个达到该水平的 3-bit 以下量化方案。",
+      "category": "开源项目",
+      "tags": [
+        "量化",
+        "Qwen",
+        "端侧部署"
+      ],
+      "importance": 78,
+      "editorNote": "低比特量化让 27B 模型进消费级显卡",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF",
+      "originalTitle": "NariQ: BF16-level Qwen3.8-27B in a 10 GB file",
+      "publishedAt": "2026-11-23T13:42:38Z",
+      "heat": 188,
+      "thumbnail": null
+    },
+    {
+      "id": "9082ea4d357e",
+      "title": "开源 Agent 技能 geo-sleuth 可反查照片拍摄地",
+      "summary": "项目以 OpenStreetMap 几何、海拔天际线、卫星影像与街景为线索推断照片拍摄地，并展示推理过程；兼容 Claude Code、Codex、Cursor、Gemini CLI 等编码 Agent。",
+      "category": "智能体",
+      "tags": [
+        "Agent技能",
+        "地理定位",
+        "开源"
+      ],
+      "importance": 74,
+      "editorNote": "看点是把多源地理数据串成可验证推理链",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/Oldcircle/geo-sleuth",
+      "originalTitle": "Oldcircle/geo-sleuth · An agent skill that finds where a photo was taken — OpenStr…",
+      "publishedAt": "2026-11-19T17:48:38Z",
+      "heat": 7503,
+      "thumbnail": null,
+      "alsoReportedBy": [
+        "GitHub 热榜"
+      ]
+    },
+    {
+      "id": "983a3c8a0a32",
+      "title": "CLI 工具一键发现并安装 170+ 免费编码大模型",
+      "summary": "开源项目 free-coding-models 提供命令行工具，可实时发现、基准测试并安装来自 15 家以上提供商的 170 多个免费编码 LLM 模型，降低本地获取编码模型门槛。",
+      "category": "免费资源",
+      "tags": [
+        "免费模型",
+        "CLI",
+        "编码LLM"
+      ],
+      "importance": 72,
+      "editorNote": "聚合免费编码模型入口，适合快速试跑。",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/vava-nessa/free-coding-models",
+      "originalTitle": "vava-nessa/free-coding-models · Find, benchmark and install in CLI 170+ FREE coding LLM mod…",
+      "publishedAt": "2026-11-23T04:31:35Z",
+      "heat": 2948,
+      "thumbnail": null
+    },
+    {
+      "id": "f2155f2e5494",
+      "title": "dsh 插件声称免 API Key 使用前沿模型",
+      "summary": "GitHub 项目 dsh-our-free-model 提供插件，安装后无需登录、注册或填写 API Key，即可在 dsh 中使用 DeepSeek V4.1 Flash、Kimi K3 等模型，并声称完全免费不限量。项目未说明模型来源与授权方式，实际可用性需自行验证。",
+      "category": "免费资源",
+      "tags": [
+        "免费额度",
+        "dsh",
+        "插件"
+      ],
+      "importance": 70,
+      "editorNote": "免费来源不明，长期可用性存疑",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "originalTitle": "Ebony-Vinyl/dsh-our-free-model · 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flas…",
+      "publishedAt": "2026-11-24T11:19:33Z",
+      "heat": 85918,
+      "thumbnail": null
+    },
+    {
+      "id": "05ce2220cc64",
+      "title": "免费 LLM API 清单开源，收录永久免费 Key",
+      "summary": "该仓库整理可长期免费使用的 LLM API Key 渠道，以 JavaScript 维护，GitHub 星标约 1.4 万。适合做原型验证或低预算实验时，先查有哪些可用额度。",
+      "category": "免费资源",
+      "tags": [
+        "免费 API",
+        "LLM",
+        "开源清单"
+      ],
+      "importance": 70,
+      "editorNote": "免费额度常有变动，接入前需自行验证",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/mnfst/awesome-free-llm-apis",
+      "originalTitle": "mnfst/awesome-free-llm-apis · List of Permanent Free LLM API (API Keys)",
+      "publishedAt": "2026-11-24T12:20:03Z",
+      "heat": 14105,
+      "thumbnail": null
+    },
+    {
+      "id": "97c28dfefe84",
+      "title": "dsh-Go：把 DeepSeek Harness 装进手机",
+      "summary": "dsh-Go 用 Dart 实现，可在手机本机运行 DeepSeek Harness，也能远程遥控电脑上的会话，项目已获约 3.1 万星。它适合在移动端随时接管编码 Agent 任务。",
+      "category": "智能体",
+      "tags": [
+        "编码Agent",
+        "移动端",
+        "开源"
+      ],
+      "importance": 66,
+      "editorNote": "移动端接管 Agent，补上碎片时间场景",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "originalTitle": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "publishedAt": "2026-11-24T19:02:12Z",
+      "heat": 31304,
+      "thumbnail": null
+    },
+    {
+      "id": "969dd462482a",
+      "title": "agent-autoloop：让命令行 Agent 后台自主接活",
+      "summary": "该项目让命令行 Agent 在后台自行领取并跟进任务，平时不打扰用户，只在遇到拿不准的问题时推送卡片请求确认。TypeScript 实现，星标约 6500。",
+      "category": "智能体",
+      "tags": [
+        "命令行 Agent",
+        "自动化",
+        "人机协作"
+      ],
+      "importance": 66,
+      "editorNote": "关键在「何时找人拍板」的边界设计",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/KKKKhazix/agent-autoloop",
+      "originalTitle": "KKKKhazix/agent-autoloop · 让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
+      "publishedAt": "2026-11-24T01:35:10Z",
+      "heat": 6481,
+      "thumbnail": null
+    },
+    {
+      "id": "9824edc2f485",
+      "title": "Anthropic 股价跌破发行价，AI 初创估值承压",
+      "summary": "TechCrunch 报道，Anthropic 上市后股价已跌破 IPO 发行价，被视为 AI 初创公司估值可能承压的信号。报道未披露具体跌幅与市值数据。",
+      "category": "行业动态",
+      "tags": [
+        "Anthropic",
+        "估值",
+        "资本市场"
+      ],
+      "importance": 66,
+      "editorNote": "头部公司破发，或影响一级市场融资节奏",
+      "source": "rss",
+      "sourceName": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups",
+      "originalTitle": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
+      "publishedAt": "2026-11-24T18:30:42.000Z",
+      "heat": 0,
+      "thumbnail": null
+    },
+    {
+      "id": "a9bca652f0af",
+      "title": "开源 Agent 聚焦 CI/CD 可靠性，日增 408 star",
+      "summary": "Tracer-Cloud/opensre 是一个面向 CI/CD 可靠性的开源 Agent 项目，使用 Python 开发，当日新增 408 star，切入 DevOps 自动化与稳定性监控场景。",
+      "category": "智能体",
+      "tags": [
+        "开源Agent",
+        "CI/CD",
+        "DevOps"
+      ],
+      "importance": 65,
+      "editorNote": "CI/CD 可靠性 Agent 方向，落地场景明确。",
+      "source": "github",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/Tracer-Cloud/opensre",
+      "originalTitle": "Tracer-Cloud/opensre · The open-source agent for CI/CD reliability.",
+      "publishedAt": "2026-11-24T19:03:23.197Z",
+      "heat": 408,
+      "thumbnail": null
+    },
+    {
+      "id": "1555ed6bcb12",
+      "title": "MiniMind：两小时从零训练 64M 小模型",
+      "summary": "开源项目 MiniMind 提供完整流程，可在约两小时内从零训练出 64M 参数的小型语言模型，覆盖预训练到微调的主要环节，适合作为学习练手项目。项目今日新增约 727 星。",
+      "category": "开源项目",
+      "tags": [
+        "小模型",
+        "训练流程",
+        "开源"
+      ],
+      "importance": 64,
+      "editorNote": "入门练手成本低，但离实用模型尚远",
+      "source": "github",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/jingyaogong/minimind",
+      "originalTitle": "jingyaogong/minimind · 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scra…",
+      "publishedAt": "2026-11-24T19:03:23.197Z",
+      "heat": 727,
+      "thumbnail": null
+    },
+    {
+      "id": "6096cc3a83ec",
+      "title": "港大开源 CLI-Anything，让软件 Agent 原生",
+      "summary": "HKUDS 提出「让所有软件 Agent 原生」，通过 CLI-Hub 把命令行工具封装为 Agent 可调用的接口，Python 实现，单日新增约 1000 星。",
+      "category": "智能体",
+      "tags": [
+        "CLI",
+        "Agent 基础设施",
+        "开源"
+      ],
+      "importance": 64,
+      "editorNote": "思路朴素但覆盖面大，落地看工具质量",
+      "source": "github",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "originalTitle": "HKUDS/CLI-Anything · \"CLI-Anything: Making ALL Software Agent-Native\" -- CLI…",
+      "publishedAt": "2026-11-24T19:03:23.197Z",
+      "heat": 1075,
+      "thumbnail": null
+    },
+    {
+      "id": "e213ef04a870",
+      "title": "Tidal 宣布禁止 AI 生成音乐上架",
+      "summary": "流媒体平台 Tidal 宣布禁止 AI 生成音乐，该消息在 Hacker News 引发讨论，热度 278。此举可能影响 AI 音乐创作者的发行渠道与平台内容策略。",
+      "category": "行业动态",
+      "tags": [
+        "AI音乐",
+        "Tidal",
+        "版权"
+      ],
+      "importance": 58,
+      "editorNote": "平台级禁令，关注对 AI 音乐生态的连锁影响。",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://variety.com/2026/music/news/tidal-bans-ai-generated-music-1236956924",
+      "originalTitle": "Tidal bans AI-generated music",
+      "publishedAt": "2026-11-24T16:12:38Z",
+      "heat": 278,
+      "thumbnail": null
+    },
+    {
+      "id": "8129f68e2603",
+      "title": "rust-anything：按录制行为逐步重写为 Rust",
+      "summary": "该项目支持把 TypeScript、Python、Go、Java 等语言的 CLI、HTTP 服务与库逐块迁移到 Rust，每一步都用原项目录制的行为做对照校验，星标约 9100。",
+      "category": "开源项目",
+      "tags": [
+        "Rust",
+        "迁移工具",
+        "开源"
+      ],
+      "importance": 58,
+      "editorNote": "行为对照是关键，复杂业务仍需人工兜底",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "originalTitle": "erkamyaman/rust-anything · Rewrite your whole app in Rust, one piece at a time, checke…",
+      "publishedAt": "2026-11-24T19:00:26Z",
+      "heat": 9149,
+      "thumbnail": null
+    },
+    {
+      "id": "29504616ac00",
+      "title": "Pandex 通过 MCP 向 AI Agent 提供欧盟法律文本",
+      "summary": "Pandex 以 MCP 服务形式把欧盟官方法律文本接入 AI Agent，让编码与办公类 Agent 在回答合规问题时可直接检索法条原文。公开信息有限，覆盖范围与更新频率尚不明确。",
+      "category": "智能体",
+      "tags": [
+        "MCP",
+        "合规",
+        "法律数据"
+      ],
+      "importance": 58,
+      "editorNote": "合规数据接入 MCP，企业场景值得关注",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://www.pandex.io/",
+      "originalTitle": "Pandex – Official European Law for AI Agents, over MCP",
+      "publishedAt": "2026-11-21T20:47:41Z",
+      "heat": 141,
+      "thumbnail": null
+    },
+    {
+      "id": "fa70fb2b90f0",
+      "title": "魔搭开源 ModelScope Cookbook 实战指南",
+      "summary": "魔搭社区发布 ModelScope Cookbook（紫皮书），面向开发者覆盖模型选型、推理、微调、评测、RAG、Agent 与 AIGC，从跑通第一个模型讲到构建实际应用。",
+      "category": "教程观点",
+      "tags": [
+        "ModelScope",
+        "微调",
+        "实战指南"
+      ],
+      "importance": 56,
+      "editorNote": "中文实战资料，适合团队内部培训",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/modelscope/ms-cookbook",
+      "originalTitle": "modelscope/ms-cookbook · 魔搭紫皮书｜ModelScope Cookbook：面向开发者的开源模型应用实战指南，覆盖模型选型、推理、微调、评测、…",
+      "publishedAt": "2026-11-24T01:20:37Z",
+      "heat": 539,
+      "thumbnail": null
+    },
+    {
+      "id": "c66888541306",
+      "title": "OpenVINO 开源推理优化工具包持续获关注",
+      "summary": "Intel 的 OpenVINO 是用于优化和部署 AI 推理的开源工具包，基于 C++ 开发，当日新增 187 star，面向边缘与本地推理加速场景。",
+      "category": "开源项目",
+      "tags": [
+        "OpenVINO",
+        "推理优化",
+        "Intel"
+      ],
+      "importance": 55,
+      "editorNote": "边缘推理部署常用工具，生态成熟。",
+      "source": "github",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "originalTitle": "openvinotoolkit/openvino · OpenVINO™ is an open source toolkit for optimizing and…",
+      "publishedAt": "2026-11-24T19:03:23.197Z",
+      "heat": 187,
+      "thumbnail": null
+    },
+    {
+      "id": "4f0ed76760ef",
+      "title": "本地 AI 入门指南：Inkling、Qwen 与 Unsloth 组合",
+      "summary": "Hacker News 热帖（热度 768）介绍如何使用 Inkling、Qwen 和 Unsloth 搭建本地 AI 环境，面向初学者，覆盖模型下载、微调与本地部署流程。",
+      "category": "教程观点",
+      "tags": [
+        "本地AI",
+        "Qwen",
+        "Unsloth"
+      ],
+      "importance": 52,
+      "editorNote": "本地部署入门路径清晰，适合个人开发者。",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
+      "originalTitle": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
+      "publishedAt": "2026-11-22T21:01:16Z",
+      "heat": 768,
+      "thumbnail": null
+    },
+    {
+      "id": "e0ad3efb80c2",
+      "title": "AI 领域的杰文斯悖论：Token 降价难抵资本开支",
+      "summary": "Hacker News 文章（热度 77）探讨 AI 行业中的杰文斯悖论，认为 Token 成本下降未必能覆盖持续增长的资本支出，引发对 AI 经济模型的讨论。",
+      "category": "行业动态",
+      "tags": [
+        "AI经济",
+        "资本开支",
+        "Token成本"
+      ],
+      "importance": 50,
+      "editorNote": "AI 成本结构分析，关注商业化可持续性。",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://philippdubach.com/posts/cheaper-ai-tokens-wont-pay-for-capex",
+      "originalTitle": "Jevons Paradox in AI: Cheaper Tokens Won't Pay for Capex",
+      "publishedAt": "2026-11-24T09:39:50Z",
+      "heat": 77,
+      "thumbnail": null
+    },
+    {
+      "id": "1e07143f5956",
+      "title": "NetBeans 原生企业级 Java AI 框架亮相",
+      "summary": "Show HN 项目展示了一个纯 Java、Apache 许可的企业级 AI 框架，支持多模型多模态，具备 JIT 代码执行能力，可集成 NetBeans IDE 实时生成 Swing/JavaFX UI。",
+      "category": "开源项目",
+      "tags": [
+        "Java",
+        "AI框架",
+        "NetBeans"
+      ],
+      "importance": 42,
+      "editorNote": "企业 Java 栈 AI 集成，受众偏窄但实用。",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://plugins.netbeans.apache.org/catalogue?id=141",
+      "originalTitle": "Show HN: NetBeans-Native AI Harness for Enterprise Java",
+      "publishedAt": "2026-11-24T18:10:27Z",
+      "heat": 3,
+      "thumbnail": null
+    },
+    {
+      "id": "04505768a30e",
+      "title": "Agent 能否 12 小时从零写出超越 vLLM 的推理引擎？",
+      "summary": "Hacker News 讨论（热度 4）提出实验性问题：编码 Agent 能否在 12 小时内从零编写推理引擎并超越 vLLM 性能，引发对 Agent 工程能力边界的思考。",
+      "category": "智能体",
+      "tags": [
+        "编码Agent",
+        "vLLM",
+        "推理引擎"
+      ],
+      "importance": 40,
+      "editorNote": "Agent 极限能力测试话题，结果待验证。",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://github.com/humanityslastsystem/hls",
+      "originalTitle": "Can agents write inference engines from scratch in 12 hours and beat vLLM?",
+      "publishedAt": "2026-11-24T18:20:27Z",
+      "heat": 4,
+      "thumbnail": null
+    },
+    {
+      "id": "327dd9bd13ea",
+      "title": "Mac 菜单栏工具实时显示 Claude Code 与 Codex 额度",
+      "summary": "开发者发布 AI Usage Menu，在 macOS 菜单栏常驻显示 Claude Code 与 Codex 的用量上限，方便重度使用者随时查看剩余额度。项目以 Show HN 形式发布，热度较低，功能范围有限。",
+      "category": "产品应用",
+      "tags": [
+        "开发工具",
+        "macOS",
+        "用量监控"
+      ],
+      "importance": 38,
+      "editorNote": "小工具解决实际痛点，但仅覆盖两款产品",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://github.com/navbuildz/ai-usage-menu",
+      "originalTitle": "Show HN: AI Usage Menu, Claude Code and Codex limits in your Mac menu bar",
+      "publishedAt": "2026-11-24T17:08:37Z",
+      "heat": 1,
+      "thumbnail": null
+    }
+  ],
+  "stats": {
+    "fetched": 172,
+    "selected": 23,
+    "sources": {
+      "Hacker News": 9,
+      "GitHub 新项目": 9,
+      "TechCrunch AI": 1,
+      "GitHub 热榜": 4
+    }
+  }
+}

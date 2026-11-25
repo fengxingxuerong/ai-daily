@@ -28,6 +28,10 @@ export interface ReportItem {
   thumbnail?: string | null;
   alsoReportedBy?: string[];
   unverified?: boolean;
+  correction?: {
+    note: string;
+    correctedAt: string;
+  };
 }
 
 export interface Report {
@@ -56,7 +60,7 @@ export interface ReportMeta {
 
 export type BenchmarkKey = "coding" | "reasoning" | "toolUse";
 export type DimensionKey = "overall" | BenchmarkKey;
-export type BenchmarkSourceType = "official-leaderboard" | "vendor-reported";
+export type BenchmarkSourceType = "independent-evaluation";
 
 export interface BenchmarkMetric {
   score: number;
@@ -84,6 +88,16 @@ export interface ModelEntry {
   overall: number | null;
   coverage: number;
   updatedAt: string;
+}
+
+export interface WatchlistModel {
+  id: string;
+  name: string;
+  vendor: string;
+  country: string;
+  releaseDate: string;
+  reason: string;
+  sourceUrl: string;
 }
 
 export interface LeaderboardRow {

@@ -2,41 +2,11 @@ import Link from "next/link";
 import { getLatestReport, getModels, getReports } from "@/lib/data";
 import { formatDateTime, issueNumber } from "@/lib/format";
 import { EmptyState, SectionTitle } from "@/components/Layout";
+import { BenchmarkShowcase } from "@/components/BenchmarkShowcase";
 import { MiniLeaderboard, SourceBreakdown } from "@/components/MiniLeaderboard";
 import { ReportFeed } from "@/components/ReportFeed";
 import { StoryCard } from "@/components/StoryCard";
-import type { BenchmarkKey, ModelEntry, ReportItem } from "@/lib/types";
-
-function DimensionTop({ models, dimension, label }: { models: ModelEntry[]; dimension: BenchmarkKey; label: string }) {
-  const top = [...models].filter((model) => model.benchmarks[dimension]).sort((a, b) => (b.benchmarks[dimension]?.score ?? 0) - (a.benchmarks[dimension]?.score ?? 0)).slice(0, 3);
-  return (
-    <div>
-      <div className="flex items-baseline justify-between">
-        <p className="mono text-[10px] uppercase tracking-[0.16em] text-[var(--dim)]">{label}</p>
-        <span className="mono text-[9px] text-[var(--dim)]">TOP 3</span>
-      </div>
-      <div className="mt-3 space-y-3">
-        {top.map((model, index) => (
-          <div key={model.id} className="flex items-center gap-3">
-            <span className="mono w-4 text-[10px] text-[var(--dim)]">{index + 1}</span>
-            <span className="min-w-0 flex-1">
-              <span className="flex items-baseline justify-between gap-2">
-                <span className="truncate text-[13px]">{model.name}</span>
-                <span className="mono text-[12px] text-[var(--acid)]">{model.benchmarks[dimension]?.score}</span>
-              </span>
-              <span className="mt-1.5 block h-[2px] overflow-hidden rounded-sm bg-[var(--line)]">
-                <span
-                  className="block h-full bg-[var(--acid)]"
-                  style={{ width: `${model.benchmarks[dimension]?.score ?? 0}%`, opacity: 0.8 }}
-                />
-              </span>
-            </span>
-          </div>
-        ))}
-      </div>
-    </div>
-  );
-}
+import type { ReportItem } from "@/lib/types";
 
 export default function HomePage() {
   const report = getLatestReport();
@@ -159,10 +129,7 @@ export default function HomePage() {
               </div>
             </div>
 
-            <div className="grid grid-cols-2 gap-8">
-              <DimensionTop models={models} dimension="coding" label="代码" />
-              <DimensionTop models={models} dimension="reasoning" label="推理" />
-            </div>
+            <BenchmarkShowcase models={models} />
           </div>
         </div>
       </section>

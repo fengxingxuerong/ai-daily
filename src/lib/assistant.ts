@@ -74,7 +74,7 @@ export function buildSiteContext() {
     const top = models.filter((model) => model.overall !== null).slice(0, 5);
     lines.push("\n## 模型榜");
     lines.push(
-      `共 ${models.length} 个模型，代码、推理、工具调用三项基准加权；分数来自公开来源，不是 LLM 编辑评分，缺失基准不补分。`,
+      `共 ${models.length} 款全项旗舰，代码、推理、工具调用三项基准加权；分数来自 Artificial Analysis 独立评测，不是 LLM 编辑评分，缺失同套件成绩的型号不参与排名。`,
     );
     lines.push(
       `综合前五：${top.map((model) => `${model.name} ${model.overall}（覆盖 ${Math.round(model.coverage * 100)}%）`).join("、")}。`,
@@ -106,15 +106,10 @@ export const ASSISTANT_SYSTEM_PROMPT = `你是「AI 日报」网站内的助手�
 3. 引用条目时带来源和影响度，例如「Claude Ship（TechCrunch AI，85）」。
 4. 标了「待核实」的条目，回答时必须提示「仅社交平台来源，未获官方证实」。
 5. 不要编造链接或数字。读者想看原文，就告诉他条目名称和来源，让他在页面上点。
-6. 提到榜单分数时，说明它来自 SWE-bench、GPQA 或 BFCL 的公开结果；GPQA 是厂商自报，缺失基准不补分，LLM 不参与调分。
-7. 与站点数据无关的问题（写代码、闲聊、预测股价），一句话说明你只负责解释本站内容。`;
+6. 提到榜单分数时，说明它来自 FrontierCode-AA 2.0、HLE-Diamond 或 AutomationBench-AA 的 Artificial Analysis 独立评测；三项成绩必须齐全才参与综合排名，LLM 不参与调分。
+7. 用户明确要求“更新今天的 AI 日报”时，前端会直接执行更新并轮询任务，你不要假装已经更新；如果仍由你收到这条消息，只说明更新已由页面任务处理。
+8. 与站点数据无关的问题（写代码、闲聊、预测股价），一句话说明你只负责解释本站内容。`;
 
-/** 模型是否就绪。缺任一项都返回缺失的变量名，交给接口层决定怎么报错。 */
-export function assistantConfig() {
-  const base = (process.env.LLM_BASE_URL || "").replace(/\/+$/, "");
-  const key = process.env.LLM_API_KEY || "";
-  const model = process.env.LLM_MODEL || "bailu-2.8";
-  const missing = [!base ? "LLM_BASE_URL" : null, !key ? "LLM_API_KEY" : null].filter((value): value is string => Boolean(value));
-  return { ready: missing.length === 0, base, key, model, missing };
-}
+export { assistantConfig, assistantProviders, publicAssistantProviders } from "./assistant-providers";
+export type { AssistantProviderConfig, PublicAssistantProvider } from "./assistant-providers";
 

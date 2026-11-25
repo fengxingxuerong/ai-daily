@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { getConfig, getModels } from "@/lib/data";
+import { getConfig, getModels, getWatchlist } from "@/lib/data";
 import { BENCHMARK_KEYS, BENCHMARK_LABELS, DIMENSIONS } from "@/lib/scoring";
 import { formatContext, formatPrice } from "@/lib/format";
 import { vendorTint } from "@/lib/ui";
@@ -9,7 +9,7 @@ import { RadarChart } from "@/components/RadarChart";
 import { ModelTable } from "@/components/ModelTable";
 import type { BenchmarkKey, ModelEntry } from "@/lib/types";
 
-const DESCRIPTION = "基于 SWE-bench Verified、GPQA Diamond 与 BFCL V4 的可追溯模型基准矩阵。";
+const DESCRIPTION = "基于 FrontierCode-AA 2.0、HLE-Diamond 与 AutomationBench-AA 独立评测的当前旗舰模型矩阵。";
 
 export const metadata: Metadata = {
   title: "权威基准矩阵",
@@ -79,6 +79,7 @@ function BenchmarkPanel({ title, desc, models, dimension, accent }: { title: str
 
 export default function ModelsPage() {
   const models = getModels();
+  const watchlist = getWatchlist();
   const config = getConfig();
   const complete = models.filter((model) => model.overall !== null);
   const codingBest = bestBy(models, "coding");
@@ -90,12 +91,12 @@ export default function ModelsPage() {
       <PageHeader
         kicker="BENCHMARK MATRIX · 权威基准"
         title={<>只跑分，<br className="hidden sm:block" />不猜分。</>}
-        description="代码采用 SWE-bench Verified 官方榜，推理采用厂商官方 GPQA Diamond 页面，工具调用采用 BFCL V4 官方结果。缺失数据直接标注，综合分只对三项基准完整覆盖的模型计算。"
+        description="只收录三项成绩齐全的当前旗舰，统一采用 Artificial Analysis 独立评测：FrontierCode-AA 2.0、HLE-Diamond、AutomationBench-AA。缺少同套件成绩的型号进入待评测区。"
       >
         <div className="mt-8 flex flex-wrap items-center gap-x-8 gap-y-3 border-t border-[var(--line)] pt-5">
-          <span className="mono text-[10.5px] text-[var(--dim)]">{models.length} 个模型</span>
-          <span className="mono text-[10.5px] text-[var(--dim)]">{complete.length} 个完整覆盖</span>
-          <span className="mono text-[10.5px] text-[var(--dim)]">3 项公开基准</span>
+          <span className="mono text-[10.5px] text-[var(--dim)]">{models.length} 款全项旗舰</span>
+          <span className="mono text-[10.5px] text-[var(--dim)]">{watchlist.length} 款待评测</span>
+          <span className="mono text-[10.5px] text-[var(--dim)]">3 项独立评测</span>
           <span className="mono text-[10.5px] text-[var(--dim)]">LLM 不参与评分</span>
         </div>
       </PageHeader>
@@ -103,18 +104,18 @@ export default function ModelsPage() {
       <section className="shell">
         <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
           {complete[0] ? <HighlightCard label="综合第一 · 3/3" model={complete[0]} score={complete[0].overall!} note="代码 40% · 推理 30% · 工具调用 30%" accent="#d9ff43" /> : null}
-          <HighlightCard label="代码第一" model={codingBest} score={codingBest.benchmarks.coding!.score} note="SWE-bench Verified 官方榜" accent="#d9ff43" />
-          <HighlightCard label="推理第一" model={reasoningBest} score={reasoningBest.benchmarks.reasoning!.score} note="GPQA Diamond · 厂商官方成绩" accent="#9b8cff" />
-          <HighlightCard label="工具调用第一" model={toolBest} score={toolBest.benchmarks.toolUse!.score} note="BFCL V4 官方榜" accent="#59e3c4" />
+          <HighlightCard label="代码第一" model={codingBest} score={codingBest.benchmarks.coding!.score} note="FrontierCode-AA 2.0 · 独立评测" accent="#d9ff43" />
+          <HighlightCard label="推理第一" model={reasoningBest} score={reasoningBest.benchmarks.reasoning!.score} note="HLE-Diamond · 独立评测" accent="#9b8cff" />
+          <HighlightCard label="工具调用第一" model={toolBest} score={toolBest.benchmarks.toolUse!.score} note="AutomationBench-AA · 独立评测" accent="#59e3c4" />
         </div>
       </section>
 
       <section className="shell mt-16">
         <SectionTitle index="01" title="三项基准分别谁更强" desc="每项分数保留原始评测模式与日期，点击可查来源。" />
         <div className="grid gap-4 md:grid-cols-3">
-          <BenchmarkPanel title="代码 · 真实仓库修复" desc="SWE-bench Verified，统一 mini-SWE-agent 口径" models={models} dimension="coding" accent="#d9ff43" />
-          <BenchmarkPanel title="推理 · 博士级科学问答" desc="GPQA Diamond，厂商官方公布成绩" models={models} dimension="reasoning" accent="#9b8cff" />
-          <BenchmarkPanel title="工具调用 · 函数与智能体" desc="BFCL V4 Overall Accuracy" models={models} dimension="toolUse" accent="#59e3c4" />
+          <BenchmarkPanel title="代码 · 真实仓库评审" desc="FrontierCode-AA 2.0，统一 Stirrup 框架" models={models} dimension="coding" accent="#d9ff43" />
+          <BenchmarkPanel title="推理 · 高难知识问答" desc="HLE-Diamond，1,000 题且不使用工具" models={models} dimension="reasoning" accent="#9b8cff" />
+          <BenchmarkPanel title="工具调用 · 跨应用工作流" desc="AutomationBench-AA，私有 657 任务" models={models} dimension="toolUse" accent="#59e3c4" />
         </div>
       </section>
 
@@ -147,12 +148,33 @@ export default function ModelsPage() {
       </section>
 
       <section className="shell mt-16">
-        <SectionTitle index="03" title="完整对比表" desc="点击表头排序；黄色高亮为该基准当前最高分；“暂无”表示没有纳入同口径权威数据。" />
+        <SectionTitle index="03" title="完整对比表" desc="点击表头排序；黄色高亮为该基准当前最高分；“暂无”表示该旗舰尚未公布可对齐的同口径官方成绩。" />
         <ModelTable models={models} />
       </section>
 
       <section className="shell mt-16">
-        <SectionTitle index="04" title="口径与边界" desc="权威不等于绝对真实；这里公开每一项数据的来源、模式与缺口。" />
+        <SectionTitle index="04" title="待评测旗舰" desc="已发布但缺少同套件独立评测，暂不参与排名；不用 30B 消融或旧型号成绩代填。" />
+        <div className="grid gap-4 md:grid-cols-2">
+          {watchlist.map((model) => (
+            <div key={model.id} className="card p-5">
+              <div className="flex items-start justify-between gap-3">
+                <div>
+                  <h3 className="text-[15px] font-semibold tracking-[-0.02em]">{model.name}</h3>
+                  <p className="mt-1 text-[10px] text-[var(--dim)]">{model.vendor} · {model.releaseDate}</p>
+                </div>
+                <span className="ref-badge">待评测</span>
+              </div>
+              <p className="mt-3 text-[12px] leading-6 text-[var(--muted)]">{model.reason}</p>
+              <a href={model.sourceUrl} target="_blank" rel="noopener noreferrer" className="mono mt-3 inline-block text-[9.5px] text-[var(--acid)]">
+                官方发布页 ↗
+              </a>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section className="shell mt-16">
+        <SectionTitle index="05" title="口径与边界" desc="权威不等于绝对真实；这里公开每一项数据的来源、模式与缺口。" />
         <div className="grid gap-4 lg:grid-cols-[1.2fr_0.8fr]">
           <div className="grid gap-3 sm:grid-cols-3">
             {DIMENSIONS.filter((dimension) => dimension.key !== "overall").map((dimension) => (
@@ -170,7 +192,7 @@ export default function ModelsPage() {
             <div className="prose-cn mt-4">
               <p>综合分 = 代码 × {Math.round(config.weights.coding * 100)}% + 推理 × {Math.round(config.weights.reasoning * 100)}% + 工具调用 × {Math.round(config.weights.toolUse * 100)}%。</p>
               <p>任一基准缺失时不计算综合分，不用 0 填充，也不让 LLM 根据新闻加减分。</p>
-              <p className="!mb-0">GPQA 为厂商自报成绩，可能与第三方复测存在差异；SWE-bench 与 BFCL 的脚手架、推理档位也不同，跨榜比较需看模式。</p>
+              <p className="!mb-0">三项成绩均由 Artificial Analysis 独立评测，避免厂商自报与不同 harness 混排。分数仍受模型版本、effort 与评测时间影响，比较前请看每行的 mode 与 version。</p>
             </div>
           </div>
         </div>

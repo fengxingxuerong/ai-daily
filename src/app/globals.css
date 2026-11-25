@@ -40,9 +40,11 @@ body {
   text-rendering: optimizeLegibility;
 }
 
-a {
-  color: inherit;
-  text-decoration: none;
+@layer base {
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
 }
 
 ::selection {
@@ -483,7 +485,7 @@ a {
 .feed-index {
   font-family: var(--font-mono);
   font-size: 11px;
-  color: #5f5f6a;
+  color: var(--dim);
   padding-top: 6px;
 }
 
@@ -1041,6 +1043,48 @@ a {
   border-color: var(--line-2);
 }
 
+.assistant-provider-row {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 14px;
+  border-bottom: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.012);
+}
+
+.assistant-provider-row label {
+  color: var(--dim);
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.assistant-provider-row select {
+  min-width: 0;
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--panel);
+  color: var(--text);
+  font-size: 11px;
+  padding: 6px 8px;
+}
+
+.assistant-provider-row select:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.assistant-provider-model {
+  max-width: 92px;
+  overflow: hidden;
+  color: var(--dim);
+  font-family: var(--font-mono);
+  font-size: 9px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
 .assistant-log {
   display: flex;
   flex: 1;
@@ -1091,6 +1135,20 @@ a {
 
 .assistant-msg[data-role="user"] {
   justify-content: flex-end;
+}
+
+.assistant-msg[data-role="assistant"] {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+.assistant-message-provider {
+  padding-left: 4px;
+  color: var(--dim);
+  font-family: var(--font-mono);
+  font-size: 8.5px;
+  letter-spacing: 0.04em;
 }
 
 .assistant-bubble {

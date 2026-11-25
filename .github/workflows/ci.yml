@@ -44,3 +44,20 @@ jobs:
         run: npm run build
         env:
           NEXT_PUBLIC_SITE_URL: https://ai-daily.example.com
+
+      - name: Install Playwright browser
+        run: npx playwright install --with-deps chromium
+
+      - name: Browser E2E and accessibility
+        run: npm run test:e2e
+
+      - name: Upload browser evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: browser-e2e
+          path: |
+            shots/e2e
+            playwright-report
+          if-no-files-found: ignore
+          retention-days: 7

@@ -1,7 +1,13 @@
 import { NextResponse } from "next/server";
-import { ASSISTANT_SYSTEM_PROMPT, assistantConfig, buildSiteContext } from "@/lib/assistant";
+import {
+  ASSISTANT_SYSTEM_PROMPT,
+  assistantConfig,
+  assistantProviders,
+  buildSiteContext,
+  publicAssistantProviders,
+} from "@/lib/assistant";
 import { parseAssistantPayload } from "@/lib/assistant-validation";
-import { rateLimit } from "@/lib/assistant-rate-limit";
+import { rateLimitAsync } from "@/lib/assistant-rate-limit";
 import { ThinkFilter } from "@/lib/assistant-stream";
 
 export const dynamic = "force-dynamic";
@@ -179,19 +185,30 @@ async function streamChat({
 }
 
 export async function GET() {
-  return NextResponse.json({ ok: true });
+  const providers = publicAssistantProviders();
+  const defaultProvider = providers.find((provider) => provider.ready)?.id || providers[0]?.id || null;
+  return NextResponse.json({ ok: true, providers, defaultProvider });
+}
+
+function isSameOrigin(request: Request) {
+  const origin = request.headers.get("origin");
+  if (!origin) return true;
+  const host = request.headers.get("x-forwarded-host") || request.headers.get("host");
+  if (!host) return false;
+  try {
+    return new URL(origin).host === host;
+  } catch {
+    return false;
+  }
 }
 
 export async function POST(request: Request) {
-  const config = assistantConfig();
-  if (!config.ready) {
-    return NextResponse.json({ ok: false, error: "站内助手还没有接入模型。" }, { status: 503 });
-  }
-
+  if (!isSameOrigin(request)) return NextResponse.json({ ok: false, error: "请求来源不受支持。" }, { status: 403 });
   const identity =
     request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || request.headers.get("x-real-ip") || "local";
-  const limit = rateLimit(identity);
+  const limit = await rateLimitAsync(identity);
   if (!limit.allowed) {
+    if (limit.unavailable) return NextResponse.json({ ok: false, error: "助手限流服务暂不可用，请稍后重试。" }, { status: 503 });
     return NextResponse.json({ ok: false, error: `问得有点快，${limit.retryAfter} 秒后再试。` }, { status: 429 });
   }
 
@@ -204,6 +221,17 @@ export async function POST(request: Request) {
 
   const parsed = parseAssistantPayload(rawPayload);
   if (!parsed.ok) return NextResponse.json({ ok: false, error: parsed.error }, { status: 400 });
+
+  if (parsed.value.provider && !assistantProviders().some((provider) => provider.id === parsed.value.provider)) {
+    return NextResponse.json({ ok: false, error: "所选助手线路不存在。" }, { status: 400 });
+  }
+  const config = assistantConfig(parsed.value.provider);
+  if (!config?.ready) {
+    return NextResponse.json(
+      { ok: false, error: "所选助手线路尚未配置完整。", missing: config?.missing || [] },
+      { status: 503 },
+    );
+  }
 
   const messages: ChatMessage[] = [
     { role: "system", content: `${ASSISTANT_SYSTEM_PROMPT}\n\n---\n\n以下是本站当前数据：\n\n${buildSiteContext()}` },

@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import type { Leaderboard, ModelEntry, Report, ReportMeta, SiteConfig, SiteMeta } from "./types";
+import type { Leaderboard, ModelEntry, Report, ReportMeta, SiteConfig, SiteMeta, WatchlistModel } from "./types";
 import { DIMENSIONS, buildBoards, withBenchmarks } from "./scoring";
 
 const DATA_DIR = path.join(process.cwd(), "data");
@@ -35,6 +35,11 @@ export function getModels(): ModelEntry[] {
   const config = getConfig();
   const doc = readJSON<{ models: ModelEntry[] }>(path.join(DATA_DIR, "models.json"), { models: [] });
   return withBenchmarks(doc.models || [], config.weights, config.overallMinCoverage);
+}
+
+export function getWatchlist(): WatchlistModel[] {
+  const doc = readJSON<{ watchlist?: WatchlistModel[] }>(path.join(DATA_DIR, "models.json"), { watchlist: [] });
+  return doc.watchlist || [];
 }
 
 export function getReports(): ReportMeta[] {

@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { getLeaderboard, getModels } from "@/lib/data";
+import { getLeaderboard, getModels, getWatchlist } from "@/lib/data";
 import { BENCHMARK_KEYS, BENCHMARK_LABELS, DIMENSIONS } from "@/lib/scoring";
 import { PageHeader, SectionTitle } from "@/components/Layout";
 import { LeaderboardTabs } from "@/components/LeaderboardTabs";
 
-const DESCRIPTION = "按 SWE-bench Verified、GPQA Diamond 与 BFCL V4 公开结果排序的模型基准榜单。";
+const DESCRIPTION = "按 FrontierCode-AA 2.0、HLE-Diamond 与 AutomationBench-AA 独立评测排序的当前旗舰模型榜单。";
 
 export const metadata: Metadata = {
   title: "权威基准榜单",
@@ -17,6 +17,7 @@ export const metadata: Metadata = {
 export default function LeaderboardPage() {
   const leaderboard = getLeaderboard();
   const models = getModels();
+  const watchlist = getWatchlist();
   const complete = models.filter((model) => model.overall !== null);
   const updatedAt = leaderboard.modelsUpdatedAt || leaderboard.generatedAt.slice(0, 10);
 
@@ -25,13 +26,13 @@ export default function LeaderboardPage() {
       <PageHeader
         kicker="BENCHMARK LEADERBOARD · 公开可追溯"
         title={<>每一项排名，<br className="hidden sm:block" />都有原始出处。</>}
-        description="代码与工具调用来自官方 leaderboard，推理来自厂商官方 GPQA 页面。缺失基准不补分，综合榜只收录三项基准完整覆盖的模型。"
+        description="只收录三项成绩齐全的当前旗舰，统一采用 Artificial Analysis 独立评测。不同版本、effort 与套件不混排；缺少同套件成绩的型号不参与排名。"
       >
         <div className="mt-8 flex flex-wrap items-center gap-x-8 gap-y-3 border-t border-[var(--line)] pt-5">
-          <span className="mono text-[10.5px] text-[var(--dim)]">{models.length} 个模型</span>
+          <span className="mono text-[10.5px] text-[var(--dim)]">{models.length} 款全项旗舰</span>
           <span className="mono text-[10.5px] text-[var(--dim)]">{complete.length} 个进入综合榜</span>
           <span className="mono text-[10.5px] text-[var(--dim)]">数据截至 {updatedAt}</span>
-          <span className="mono text-[10.5px] text-[var(--dim)]">无 LLM 调分</span>
+          <span className="mono text-[10.5px] text-[var(--dim)]">独立评测 · 无 LLM 调分</span>
         </div>
       </PageHeader>
 
@@ -67,6 +68,11 @@ export default function LeaderboardPage() {
             </div>
           ))}
         </div>
+        {watchlist.length ? (
+          <p className="mt-4 text-[11px] leading-6 text-[var(--dim)]">
+            待评测：{watchlist.map((model) => model.name).join("、")}。这些型号已发布，但缺少同套件独立评测，暂不参与排名。
+          </p>
+        ) : null}
       </section>
 
       <section className="shell mt-16">
@@ -75,12 +81,12 @@ export default function LeaderboardPage() {
           <div className="card p-5">
             <p className="mono text-[10px] text-[var(--acid)]">01 / 先看单项</p>
             <h3 className="mt-2 text-[15px] font-semibold">综合分不是唯一答案</h3>
-            <p className="mt-2 text-[12px] leading-6 text-[var(--muted)]">写代码看 SWE-bench，做科研看 GPQA，搭 Agent 看 BFCL。不同任务应选择不同基准。</p>
+            <p className="mt-2 text-[12px] leading-6 text-[var(--muted)]">写代码看 FrontierCode-AA，做科研看 HLE-Diamond，搭工作流 Agent 看 AutomationBench-AA。不同任务应选择不同基准。</p>
           </div>
           <div className="card p-5">
             <p className="mono text-[10px] text-[var(--acid)]">02 / 再看来源</p>
-            <h3 className="mt-2 text-[15px] font-semibold">官方榜与厂商自报分开标</h3>
-            <p className="mt-2 text-[12px] leading-6 text-[var(--muted)]">GPQA 目前主要来自厂商官方页面，可能与第三方复测存在差异；代码和工具调用保留官方评测模式。</p>
+            <h3 className="mt-2 text-[15px] font-semibold">独立评测，口径透明</h3>
+            <p className="mt-2 text-[12px] leading-6 text-[var(--muted)]">三项成绩均由 Artificial Analysis 独立评测，避免厂商自报与不同 harness 混排；每项都保留版本、模式与日期。</p>
           </div>
           <div className="card p-5">
             <p className="mono text-[10px] text-[var(--acid)]">03 / 最后复测</p>

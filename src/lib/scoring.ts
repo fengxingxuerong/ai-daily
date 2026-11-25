@@ -13,22 +13,23 @@ export const DIMENSIONS: Dimension[] = [
   {
     key: "coding",
     label: "代码",
-    desc: "SWE-bench Verified 官方榜单，统一 mini-SWE-agent 口径",
-    benchmark: "SWE-bench Verified",
-    sourceUrl: "https://www.swebench.com/",
+    desc: "FrontierCode-AA 2.0，Artificial Analysis 统一 Stirrup 框架独立评测",
+    benchmark: "FrontierCode-AA 2.0",
+    sourceUrl: "https://artificialanalysis.ai/evaluations/frontiercode-2-0",
   },
   {
     key: "reasoning",
     label: "推理",
-    desc: "GPQA Diamond，采用模型厂商官方公布成绩",
-    benchmark: "GPQA Diamond",
+    desc: "HLE-Diamond，1,000 题独立评测，不使用工具",
+    benchmark: "HLE-Diamond",
+    sourceUrl: "https://artificialanalysis.ai/methodology/intelligence-benchmarking",
   },
   {
     key: "toolUse",
     label: "工具调用",
-    desc: "Berkeley Function Calling Leaderboard V4 官方结果",
-    benchmark: "BFCL V4",
-    sourceUrl: "https://gorilla.cs.berkeley.edu/leaderboard.html",
+    desc: "AutomationBench-AA，v1.0.6 私有 657 任务独立评测",
+    benchmark: "AutomationBench-AA",
+    sourceUrl: "https://artificialanalysis.ai/evaluations/automationbench-aa",
   },
 ];
 
