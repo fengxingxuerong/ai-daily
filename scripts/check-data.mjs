@@ -106,6 +106,11 @@ const EventInsightSchema = z.object({
   sourceCount: z.number().int().min(1),
   sources: z.array(z.string().min(1)),
   heat: z.number(),
+  evidence: z.array(z.object({ title: z.string().min(1), url: httpUrl, sourceName: z.string().min(1), date: z.string().regex(DATE_KEY) })),
+  context: z.object({ firstSeenAt: timestamp, lastSeenAt: timestamp, sourceCount: z.number().int().min(1), updateCount: z.number().int().min(1) }),
+  impact: z.array(z.string().min(1)).min(1),
+  judgment: z.object({ level: z.enum(["multi-source", "single-source", "unverified"]), text: z.string().min(1) }),
+  nextSignal: z.array(z.string().min(1)).min(1),
   items: z.array(InsightItemSchema).min(1),
 });
 
@@ -114,6 +119,27 @@ const InsightsSchema = z.object({
   weekly: z.array(WeeklyInsightSchema),
   trends: z.array(TrendInsightSchema),
   events: z.array(EventInsightSchema),
+});
+
+const GithubTrendsSchema = z.object({
+  generatedAt: timestamp,
+  repos: z.array(z.object({
+    fullName: z.string().min(1),
+    url: httpUrl,
+    description: z.string(),
+    language: z.string().nullable(),
+    stars: z.number().int().min(0).nullable(),
+    starsToday: z.number().int().min(0).nullable(),
+    sourceName: z.string().min(1),
+    createdAt: timestamp.nullable(),
+    pushedAt: timestamp.nullable(),
+    active: z.boolean(),
+    firstSeenAt: timestamp,
+    lastSeenAt: timestamp,
+    change24h: z.number().int().nullable(),
+    change7d: z.number().int().nullable(),
+    history: z.array(z.object({ at: timestamp, stars: z.number().int().min(0) })).max(30),
+  })),
 });
 
 const SourceHealthSchema = z.object({
@@ -261,6 +287,7 @@ export function validateDataset(dataDir = path.join(ROOT, "data")) {
   const index = read(path.join("reports", "index.json"), null);
   const insights = read("insights.json", null);
   const sourceHealth = read("source-health.json", null);
+  const githubTrends = read("github-trends.json", null);
 
   if (!config) problems.push("config.json: 缺失或不是合法 JSON");
   if (!modelsDoc) problems.push("models.json: 缺失或不是合法 JSON");
@@ -269,6 +296,7 @@ export function validateDataset(dataDir = path.join(ROOT, "data")) {
   if (!index) problems.push("reports/index.json: 缺失或不是合法 JSON");
   if (!insights) problems.push("insights.json: 缺失或不是合法 JSON");
   if (!sourceHealth) problems.push("source-health.json: 缺失或不是合法 JSON");
+  if (!githubTrends) problems.push("github-trends.json: 缺失或不是合法 JSON");
   if (problems.length) return { errors: problems, warnings };
 
   collectIssues("config.json", ConfigSchema, config, problems);
@@ -278,6 +306,7 @@ export function validateDataset(dataDir = path.join(ROOT, "data")) {
   collectIssues("reports/index.json", z.array(ReportMetaSchema), index, problems);
   collectIssues("insights.json", InsightsSchema, insights, problems);
   collectIssues("source-health.json", SourceHealthSchema, sourceHealth, problems);
+  collectIssues("github-trends.json", GithubTrendsSchema, githubTrends, problems);
 
   const sourceIds = new Set();
   for (const source of sourceHealth?.sources || []) {

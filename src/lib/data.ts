@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import type { Insights, Leaderboard, LibraryItem, ModelEntry, Report, ReportMeta, SiteConfig, SiteMeta, SourceHealth, WatchlistModel } from "./types";
+import type { GithubTrends, Insights, Leaderboard, LibraryItem, ModelEntry, Report, ReportMeta, SiteConfig, SiteMeta, SourceHealth, WatchlistModel } from "./types";
 import { DIMENSIONS, buildBoards, withBenchmarks } from "./scoring";
 
 const DATA_DIR = path.join(process.cwd(), "data");
@@ -104,6 +104,10 @@ export function getInsights(): Insights {
 
 export function getSourceHealth(): SourceHealth {
   return readJSON<SourceHealth>(path.join(DATA_DIR, "source-health.json"), { updatedAt: "", sources: [] });
+}
+
+export function getGithubTrends(): GithubTrends {
+  return readJSON<GithubTrends>(path.join(DATA_DIR, "github-trends.json"), { generatedAt: "", repos: [] });
 }
 
 export function getLeaderboard(): Leaderboard {

@@ -21,6 +21,7 @@ export function SiteFooter({ lastUpdated }: { lastUpdated: string | null }) {
             <div className="mt-3 flex flex-col gap-2.5">
               <Link href="/" className="footer-link">今日日报</Link>
               <Link href="/bilibili" className="footer-link">B 站 AI 频道</Link>
+              <Link href="/github" className="footer-link">GitHub Star 增速</Link>
               <Link href="/trends" className="footer-link">趋势与事件</Link>
               <Link href="/weekly" className="footer-link">每周简报</Link>
               <Link href="/status" className="footer-link">渠道健康</Link>

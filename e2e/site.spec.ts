@@ -155,6 +155,7 @@ test("B 站、周报、趋势与渠道健康页面可用", async ({ page }) => {
   const errors = collectErrors(page);
   for (const [route, heading] of [
     ["/bilibili", "B 站 AI 频道"],
+    ["/github", "哪些开源项目正在涨"],
     ["/weekly", "本周必读"],
     ["/trends", "哪些话题正在升温"],
     ["/status", "渠道与运行状态"],
@@ -168,6 +169,9 @@ test("B 站、周报、趋势与渠道健康页面可用", async ({ page }) => {
   await page.goto("/status");
   await expectNoSeriousA11yIssues(page);
   await page.screenshot({ path: "shots/e2e/source-health.png", fullPage: true });
+  await page.goto("/github");
+  await expectNoSeriousA11yIssues(page);
+  await page.screenshot({ path: "shots/e2e/github-trends.png", fullPage: true });
   expect(errors).toEqual([]);
 });
 
@@ -182,7 +186,7 @@ test("公开 JSON API、llms.txt、OpenAPI 与 MCP 只读工具", async ({ reque
   expect(itemBody.count).toBeLessThanOrEqual(5);
   expect(itemBody.items.length).toBe(itemBody.count);
 
-  for (const route of ["/api/v1/trends.json", "/api/v1/events.json", "/api/v1/weekly/latest.json", "/api/v1/source-health.json", "/openapi-v1.json"]) {
+  for (const route of ["/api/v1/trends.json", "/api/v1/events.json", "/api/v1/weekly/latest.json", "/api/v1/source-health.json", "/api/v1/github-trends.json", "/openapi-v1.json"]) {
     expect((await request.get(route)).ok()).toBe(true);
   }
   const category = await request.get(`/api/v1/category/${encodeURIComponent("智能体")}.json`);
@@ -197,10 +201,17 @@ test("公开 JSON API、llms.txt、OpenAPI 与 MCP 只读工具", async ({ reque
   expect((await init.json()).result.serverInfo.name).toBe("ai-daily");
 
   const list = await request.post("/api/mcp", { data: { jsonrpc: "2.0", id: 2, method: "tools/list" } });
-  expect((await list.json()).result.tools.map((tool: { name: string }) => tool.name)).toContain("search_news");
+  const toolNames = (await list.json()).result.tools.map((tool: { name: string }) => tool.name);
+  expect(toolNames).toEqual(expect.arrayContaining(["search_news", "get_events", "get_github_trends"]));
 
   const call = await request.post("/api/mcp", { data: { jsonrpc: "2.0", id: 3, method: "tools/call", params: { name: "search_news", arguments: { q: "AI", days: 30, limit: 3 } } } });
   const callBody = await call.json();
   expect(callBody.result.isError).toBe(false);
   expect(JSON.parse(callBody.result.content[0].text).length).toBeLessThanOrEqual(3);
+
+  const events = await request.post("/api/mcp", { data: { jsonrpc: "2.0", id: 4, method: "tools/call", params: { name: "get_events", arguments: {} } } });
+  const eventList = JSON.parse((await events.json()).result.content[0].text);
+  expect(eventList[0].evidence.length).toBeGreaterThan(0);
+  expect(eventList[0].impact.length).toBeGreaterThan(0);
+  expect(eventList[0].nextSignal.length).toBeGreaterThan(0);
 });

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-25T18:18:20.047Z",
+  "generatedAt": "2026-11-25T18:46:16.834Z",
   "weekly": [
     {
       "weekStart": "2026-11-23",
@@ -329,6 +329,44 @@
         "Hacker News"
       ],
       "heat": 260,
+      "evidence": [
+        {
+          "title": "GLM-5.4 发布：首个 loop transformer 面向通用编码",
+          "url": "https://z.ai/blog/glm-5.4",
+          "sourceName": "Hacker News",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "GLM-5.4 发布：首个 loop transformer",
+          "url": "https://z.ai/blog/glm-5.4",
+          "sourceName": "Hacker News",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "GLM-5.4 发布：首个循环 Transformer 主攻通用编码",
+          "url": "https://z.ai/blog/glm-5.4",
+          "sourceName": "Hacker News",
+          "date": "2026-11-26"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-23T10:06:43Z",
+        "lastSeenAt": "2026-11-23T10:06:43Z",
+        "sourceCount": 1,
+        "updateCount": 3
+      },
+      "impact": [
+        "能力与基准变化",
+        "开放方式与生态"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "官方基准与模型卡",
+        "价格、上下文与开放时间"
+      ],
       "items": [
         {
           "date": "2026-11-24",
@@ -409,6 +447,44 @@
         "GitHub 新项目"
       ],
       "heat": 236,
+      "evidence": [
+        {
+          "title": "magpie：菜单栏统一切换各家 Agent 模型",
+          "url": "https://github.com/yetone/magpie",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "开源工具 magpie：菜单栏为 Agent 切换模型",
+          "url": "https://github.com/yetone/magpie",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "magpie：菜单栏统一调度各家编码 Agent",
+          "url": "https://github.com/yetone/magpie",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-11-26"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-23T23:29:31Z",
+        "lastSeenAt": "2026-11-25T17:17:31Z",
+        "sourceCount": 1,
+        "updateCount": 3
+      },
+      "impact": [
+        "开发与协作流程",
+        "权限、可靠性与成本"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "真实任务成功率",
+        "权限边界与人工接管机制"
+      ],
       "items": [
         {
           "date": "2026-11-24",
@@ -489,6 +565,44 @@
         "GitHub 新项目"
       ],
       "heat": 195,
+      "evidence": [
+        {
+          "title": "agent-autoloop：让命令行 Agent 后台自主接活",
+          "url": "https://github.com/KKKKhazix/agent-autoloop",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "agent-autoloop：让命令行 Agent 后台自主接活",
+          "url": "https://github.com/KKKKhazix/agent-autoloop",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "agent-autoloop让命令行Agent后台自主跟进",
+          "url": "https://github.com/KKKKhazix/agent-autoloop",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-11-26"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-23T01:13:36Z",
+        "lastSeenAt": "2026-11-25T02:00:44Z",
+        "sourceCount": 1,
+        "updateCount": 3
+      },
+      "impact": [
+        "开发与协作流程",
+        "权限、可靠性与成本"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "真实任务成功率",
+        "权限边界与人工接管机制"
+      ],
       "items": [
         {
           "date": "2026-11-24",
@@ -569,6 +683,44 @@
         "Hacker News"
       ],
       "heat": 163,
+      "evidence": [
+        {
+          "title": "本地 AI 入门指南：Inkling、Qwen 与 Unsloth",
+          "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
+          "sourceName": "Hacker News",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "本地 AI 入门指南：Inkling、Qwen 与 Unsloth 组合",
+          "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
+          "sourceName": "Hacker News",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "本地 AI 入门指南：Inkling、Qwen 与 Unsloth",
+          "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
+          "sourceName": "Hacker News",
+          "date": "2026-11-26"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-22T21:01:16Z",
+        "lastSeenAt": "2026-11-22T21:01:16Z",
+        "sourceCount": 1,
+        "updateCount": 3
+      },
+      "impact": [
+        "实践方法",
+        "适用边界"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "可复现步骤",
+        "不同场景下的反例"
+      ],
       "items": [
         {
           "date": "2026-11-24",
@@ -652,6 +804,38 @@
         "TechCrunch AI"
       ],
       "heat": 156,
+      "evidence": [
+        {
+          "title": "英伟达恢复黄仁勋全部职务，盘前大涨31%",
+          "url": "https://www.bilibili.com/video/BV1CVyXzJEab",
+          "sourceName": "B 站热榜",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "英伟达芯片流向 Megaspeed 受查，黄仁勋待回应",
+          "url": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed",
+          "sourceName": "TechCrunch AI",
+          "date": "2026-11-26"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-23T15:47:24.000Z",
+        "lastSeenAt": "2026-11-25T13:00:00.000Z",
+        "sourceCount": 3,
+        "updateCount": 2
+      },
+      "impact": [
+        "市场与供应链",
+        "竞争格局"
+      ],
+      "judgment": {
+        "level": "unverified",
+        "text": "含未核实社交信号，结论需等待官方或媒体佐证。"
+      },
+      "nextSignal": [
+        "官方或当事人回应",
+        "后续财务与业务数据"
+      ],
       "items": [
         {
           "date": "2026-11-24",
@@ -715,6 +899,38 @@
         "GitHub 新项目"
       ],
       "heat": 153,
+      "evidence": [
+        {
+          "title": "免登录免 Key 插件可调用 DeepSeek V4.1 等模型",
+          "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "dsh 插件声称免 API Key 使用前沿模型",
+          "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-11-25"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-23T09:41:40Z",
+        "lastSeenAt": "2026-11-24T11:19:33Z",
+        "sourceCount": 1,
+        "updateCount": 2
+      },
+      "impact": [
+        "使用额度",
+        "服务稳定性"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "额度与限流规则",
+        "服务持续时长"
+      ],
       "items": [
         {
           "date": "2026-11-24",
@@ -773,6 +989,40 @@
         "Hacker News"
       ],
       "heat": 153,
+      "evidence": [
+        {
+          "title": "NariQ 把 Qwen3.8-27B 压到 10GB 近 BF16 水平",
+          "url": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF",
+          "sourceName": "Hacker News",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "NariQ 把 Qwen3.8-27B 压到 10GB 近 BF16 质量",
+          "url": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF",
+          "sourceName": "Hacker News",
+          "date": "2026-11-25"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-23T13:42:38Z",
+        "lastSeenAt": "2026-11-23T13:42:38Z",
+        "sourceCount": 1,
+        "updateCount": 2
+      },
+      "impact": [
+        "能力与基准变化",
+        "开放方式与生态",
+        "采用成本与迁移"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "官方基准与模型卡",
+        "价格、上下文与开放时间",
+        "Release 与提交活跃度"
+      ],
       "items": [
         {
           "date": "2026-11-24",
@@ -831,6 +1081,40 @@
         "GitHub 新项目"
       ],
       "heat": 149,
+      "evidence": [
+        {
+          "title": "谷歌开源 Agent 软件设计与评审插件",
+          "url": "https://github.com/google/elephant-goldfish-model",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "谷歌开源 Agent 软件设计评审插件",
+          "url": "https://github.com/google/elephant-goldfish-model",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-11-26"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-23T19:10:30Z",
+        "lastSeenAt": "2026-11-25T16:52:54Z",
+        "sourceCount": 1,
+        "updateCount": 2
+      },
+      "impact": [
+        "开发与协作流程",
+        "权限、可靠性与成本",
+        "采用成本与迁移"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "真实任务成功率",
+        "权限边界与人工接管机制",
+        "Release 与提交活跃度"
+      ],
       "items": [
         {
           "date": "2026-11-24",
@@ -889,6 +1173,38 @@
         "GitHub 新项目"
       ],
       "heat": 143,
+      "evidence": [
+        {
+          "title": "开源清单：永久免费 LLM API Key 汇总",
+          "url": "https://github.com/mnfst/awesome-free-llm-apis",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "免费 LLM API 清单开源，收录永久免费 Key",
+          "url": "https://github.com/mnfst/awesome-free-llm-apis",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-11-25"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-23T14:33:34Z",
+        "lastSeenAt": "2026-11-24T12:20:03Z",
+        "sourceCount": 1,
+        "updateCount": 2
+      },
+      "impact": [
+        "使用额度",
+        "服务稳定性"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "额度与限流规则",
+        "服务持续时长"
+      ],
       "items": [
         {
           "date": "2026-11-24",
@@ -947,6 +1263,40 @@
         "GitHub 新项目"
       ],
       "heat": 139,
+      "evidence": [
+        {
+          "title": "dsh-Go：把 DeepSeek Harness 装进手机",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "dsh-Go：把 DeepSeek Harness 装进手机",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-11-26"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-24T19:02:12Z",
+        "lastSeenAt": "2026-11-25T14:58:28Z",
+        "sourceCount": 1,
+        "updateCount": 2
+      },
+      "impact": [
+        "开发与协作流程",
+        "权限、可靠性与成本",
+        "使用流程"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "真实任务成功率",
+        "权限边界与人工接管机制",
+        "真实用户反馈"
+      ],
       "items": [
         {
           "date": "2026-11-25",
@@ -1005,6 +1355,38 @@
         "Hacker News"
       ],
       "heat": 115,
+      "evidence": [
+        {
+          "title": "Tidal 宣布禁止 AI 生成音乐上架",
+          "url": "https://variety.com/2026/music/news/tidal-bans-ai-generated-music-1236956924",
+          "sourceName": "Hacker News",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "Tidal 宣布禁止 AI 生成音乐上架",
+          "url": "https://variety.com/2026/music/news/tidal-bans-ai-generated-music-1236956924",
+          "sourceName": "Hacker News",
+          "date": "2026-11-26"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-24T16:12:38Z",
+        "lastSeenAt": "2026-11-24T16:12:38Z",
+        "sourceCount": 1,
+        "updateCount": 2
+      },
+      "impact": [
+        "市场与供应链",
+        "竞争格局"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "官方或当事人回应",
+        "后续财务与业务数据"
+      ],
       "items": [
         {
           "date": "2026-11-25",
@@ -1063,6 +1445,32 @@
         "The Verge AI"
       ],
       "heat": 85,
+      "evidence": [
+        {
+          "title": "Claude Ship 上线：智能体可审阅、修复并批准 PR",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests",
+          "sourceName": "The Verge AI",
+          "date": "2026-11-24"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-23T20:00:00.000Z",
+        "lastSeenAt": "2026-11-23T20:00:00.000Z",
+        "sourceCount": 1,
+        "updateCount": 1
+      },
+      "impact": [
+        "开发与协作流程",
+        "权限、可靠性与成本"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "真实任务成功率",
+        "权限边界与人工接管机制"
+      ],
       "items": [
         {
           "date": "2026-11-24",
@@ -1099,6 +1507,32 @@
         "TechCrunch AI"
       ],
       "heat": 74,
+      "evidence": [
+        {
+          "title": "亚马逊与 Meta 洽谈解除 Muse 购物智能体封禁",
+          "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse",
+          "sourceName": "TechCrunch AI",
+          "date": "2026-11-26"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-25T14:10:18.000Z",
+        "lastSeenAt": "2026-11-25T14:10:18.000Z",
+        "sourceCount": 1,
+        "updateCount": 1
+      },
+      "impact": [
+        "开发与协作流程",
+        "权限、可靠性与成本"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "真实任务成功率",
+        "权限边界与人工接管机制"
+      ],
       "items": [
         {
           "date": "2026-11-26",
@@ -1137,6 +1571,32 @@
         "GitHub 热榜"
       ],
       "heat": 74,
+      "evidence": [
+        {
+          "title": "开源 Agent 技能 geo-sleuth 可反查照片拍摄地",
+          "url": "https://github.com/Oldcircle/geo-sleuth",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-11-25"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-19T17:48:38Z",
+        "lastSeenAt": "2026-11-19T17:48:38Z",
+        "sourceCount": 2,
+        "updateCount": 1
+      },
+      "impact": [
+        "开发与协作流程",
+        "权限、可靠性与成本"
+      ],
+      "judgment": {
+        "level": "multi-source",
+        "text": "多来源共同指向同一事件，细节仍以原始证据为准。"
+      },
+      "nextSignal": [
+        "真实任务成功率",
+        "权限边界与人工接管机制"
+      ],
       "items": [
         {
           "date": "2026-11-25",
@@ -1175,6 +1635,32 @@
         "TechCrunch AI"
       ],
       "heat": 72,
+      "evidence": [
+        {
+          "title": "谷歌 AI 模式接入 Drive 与 Wallet，回答更个性化",
+          "url": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses",
+          "sourceName": "TechCrunch AI",
+          "date": "2026-11-24"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-23T19:14:46.000Z",
+        "lastSeenAt": "2026-11-23T19:14:46.000Z",
+        "sourceCount": 1,
+        "updateCount": 1
+      },
+      "impact": [
+        "使用流程",
+        "商业化与合规"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "真实用户反馈",
+        "定价、权限与合规说明"
+      ],
       "items": [
         {
           "date": "2026-11-24",
@@ -1211,6 +1697,32 @@
         "GitHub 新项目"
       ],
       "heat": 72,
+      "evidence": [
+        {
+          "title": "CLI 工具一键发现并安装 170+ 免费编码大模型",
+          "url": "https://github.com/vava-nessa/free-coding-models",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-11-25"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-23T04:31:35Z",
+        "lastSeenAt": "2026-11-23T04:31:35Z",
+        "sourceCount": 1,
+        "updateCount": 1
+      },
+      "impact": [
+        "使用额度",
+        "服务稳定性"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "额度与限流规则",
+        "服务持续时长"
+      ],
       "items": [
         {
           "date": "2026-11-25",
@@ -1247,6 +1759,32 @@
         "Hacker News"
       ],
       "heat": 71,
+      "evidence": [
+        {
+          "title": "NariQ让Qwen3.8-27B以3bit运行",
+          "url": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF",
+          "sourceName": "Hacker News",
+          "date": "2026-11-26"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-23T13:42:38Z",
+        "lastSeenAt": "2026-11-23T13:42:38Z",
+        "sourceCount": 1,
+        "updateCount": 1
+      },
+      "impact": [
+        "方法复现",
+        "独立验证"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "代码与数据公开",
+        "独立复现结果"
+      ],
       "items": [
         {
           "date": "2026-11-26",
@@ -1283,6 +1821,32 @@
         "GitHub 新项目"
       ],
       "heat": 71,
+      "evidence": [
+        {
+          "title": "开源项目收录 170+ 免费编码模型，支持 CLI 安装",
+          "url": "https://github.com/vava-nessa/free-coding-models",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-11-26"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-23T04:31:35Z",
+        "lastSeenAt": "2026-11-23T04:31:35Z",
+        "sourceCount": 1,
+        "updateCount": 1
+      },
+      "impact": [
+        "使用额度",
+        "服务稳定性"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "额度与限流规则",
+        "服务持续时长"
+      ],
       "items": [
         {
           "date": "2026-11-26",
@@ -1319,6 +1883,32 @@
         "TechCrunch AI"
       ],
       "heat": 70,
+      "evidence": [
+        {
+          "title": "AI 数据中心建设变难，neocloud 厂商承压",
+          "url": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it",
+          "sourceName": "TechCrunch AI",
+          "date": "2026-11-26"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-25T15:41:43.000Z",
+        "lastSeenAt": "2026-11-25T15:41:43.000Z",
+        "sourceCount": 1,
+        "updateCount": 1
+      },
+      "impact": [
+        "供给与成本",
+        "性能与能效"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "实测吞吐与能效",
+        "供货与交付周期"
+      ],
       "items": [
         {
           "date": "2026-11-26",
@@ -1356,6 +1946,32 @@
         "量子位"
       ],
       "heat": 68,
+      "evidence": [
+        {
+          "title": "智元灵心平台一年孵化超 3 万个机器人智能体",
+          "url": "https://www.qbitai.com/2026/11/512715.html",
+          "sourceName": "量子位",
+          "date": "2026-11-26"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-25T14:32:57.000Z",
+        "lastSeenAt": "2026-11-25T14:32:57.000Z",
+        "sourceCount": 1,
+        "updateCount": 1
+      },
+      "impact": [
+        "开发与协作流程",
+        "权限、可靠性与成本"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "真实任务成功率",
+        "权限边界与人工接管机制"
+      ],
       "items": [
         {
           "date": "2026-11-26",
@@ -1393,6 +2009,32 @@
         "TechCrunch AI"
       ],
       "heat": 66,
+      "evidence": [
+        {
+          "title": "Anthropic 股价跌破发行价，AI 初创估值承压",
+          "url": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups",
+          "sourceName": "TechCrunch AI",
+          "date": "2026-11-25"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-24T18:30:42.000Z",
+        "lastSeenAt": "2026-11-24T18:30:42.000Z",
+        "sourceCount": 1,
+        "updateCount": 1
+      },
+      "impact": [
+        "市场与供应链",
+        "竞争格局"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "官方或当事人回应",
+        "后续财务与业务数据"
+      ],
       "items": [
         {
           "date": "2026-11-25",
@@ -1429,6 +2071,32 @@
         "GitHub 热榜"
       ],
       "heat": 65,
+      "evidence": [
+        {
+          "title": "开源 Agent 聚焦 CI/CD 可靠性，日增 408 star",
+          "url": "https://github.com/Tracer-Cloud/opensre",
+          "sourceName": "GitHub 热榜",
+          "date": "2026-11-25"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-24T19:03:23.197Z",
+        "lastSeenAt": "2026-11-24T19:03:23.197Z",
+        "sourceCount": 1,
+        "updateCount": 1
+      },
+      "impact": [
+        "开发与协作流程",
+        "权限、可靠性与成本"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "真实任务成功率",
+        "权限边界与人工接管机制"
+      ],
       "items": [
         {
           "date": "2026-11-25",
@@ -1465,6 +2133,32 @@
         "B 站搜索"
       ],
       "heat": 65,
+      "evidence": [
+        {
+          "title": "GPT-6.2 全量上线 ChatGPT，图像理解升至 71.7%",
+          "url": "https://www.bilibili.com/video/BV1GWydzgEmW",
+          "sourceName": "B 站搜索",
+          "date": "2026-11-24"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-23T23:56:27.000Z",
+        "lastSeenAt": "2026-11-23T23:56:27.000Z",
+        "sourceCount": 1,
+        "updateCount": 1
+      },
+      "impact": [
+        "能力与基准变化",
+        "开放方式与生态"
+      ],
+      "judgment": {
+        "level": "unverified",
+        "text": "含未核实社交信号，结论需等待官方或媒体佐证。"
+      },
+      "nextSignal": [
+        "官方基准与模型卡",
+        "价格、上下文与开放时间"
+      ],
       "items": [
         {
           "date": "2026-11-24",
@@ -1502,6 +2196,32 @@
         "B 站搜索"
       ],
       "heat": 65,
+      "evidence": [
+        {
+          "title": "智谱发布 GLM-5.4：参数不变，循环层跑两遍",
+          "url": "https://www.bilibili.com/video/BV1VEydzCEu8",
+          "sourceName": "B 站搜索",
+          "date": "2026-11-24"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-23T23:53:33.000Z",
+        "lastSeenAt": "2026-11-23T23:53:33.000Z",
+        "sourceCount": 1,
+        "updateCount": 1
+      },
+      "impact": [
+        "能力与基准变化",
+        "开放方式与生态"
+      ],
+      "judgment": {
+        "level": "unverified",
+        "text": "含未核实社交信号，结论需等待官方或媒体佐证。"
+      },
+      "nextSignal": [
+        "官方基准与模型卡",
+        "价格、上下文与开放时间"
+      ],
       "items": [
         {
           "date": "2026-11-24",
@@ -1539,6 +2259,32 @@
         "GitHub 热榜"
       ],
       "heat": 64,
+      "evidence": [
+        {
+          "title": "MiniMind：两小时从零训练 64M 小模型",
+          "url": "https://github.com/jingyaogong/minimind",
+          "sourceName": "GitHub 热榜",
+          "date": "2026-11-25"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-24T19:03:23.197Z",
+        "lastSeenAt": "2026-11-24T19:03:23.197Z",
+        "sourceCount": 1,
+        "updateCount": 1
+      },
+      "impact": [
+        "采用成本与迁移",
+        "维护活跃度与社区"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "Release 与提交活跃度",
+        "真实采用案例"
+      ],
       "items": [
         {
           "date": "2026-11-25",
@@ -1575,6 +2321,32 @@
         "GitHub 热榜"
       ],
       "heat": 64,
+      "evidence": [
+        {
+          "title": "港大开源 CLI-Anything，让软件 Agent 原生",
+          "url": "https://github.com/HKUDS/CLI-Anything",
+          "sourceName": "GitHub 热榜",
+          "date": "2026-11-25"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-24T19:03:23.197Z",
+        "lastSeenAt": "2026-11-24T19:03:23.197Z",
+        "sourceCount": 1,
+        "updateCount": 1
+      },
+      "impact": [
+        "开发与协作流程",
+        "权限、可靠性与成本"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "真实任务成功率",
+        "权限边界与人工接管机制"
+      ],
       "items": [
         {
           "date": "2026-11-25",
@@ -1611,6 +2383,32 @@
         "GitHub 新项目"
       ],
       "heat": 64,
+      "evidence": [
+        {
+          "title": "Vercel 开源 Agent 界面行为库 vercel-labs/ui",
+          "url": "https://github.com/vercel-labs/ui",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-11-24"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-23T21:49:15Z",
+        "lastSeenAt": "2026-11-23T21:49:15Z",
+        "sourceCount": 1,
+        "updateCount": 1
+      },
+      "impact": [
+        "开发与协作流程",
+        "权限、可靠性与成本"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "真实任务成功率",
+        "权限边界与人工接管机制"
+      ],
       "items": [
         {
           "date": "2026-11-24",
@@ -1647,6 +2445,32 @@
         "GitHub 新项目"
       ],
       "heat": 62,
+      "evidence": [
+        {
+          "title": "Vercel开源ui库让Agent驱动下一代UI",
+          "url": "https://github.com/vercel-labs/ui",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-11-26"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-25T16:39:47Z",
+        "lastSeenAt": "2026-11-25T16:39:47Z",
+        "sourceCount": 1,
+        "updateCount": 1
+      },
+      "impact": [
+        "开发与协作流程",
+        "权限、可靠性与成本"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "真实任务成功率",
+        "权限边界与人工接管机制"
+      ],
       "items": [
         {
           "date": "2026-11-26",
@@ -1683,6 +2507,32 @@
         "GitHub 新项目"
       ],
       "heat": 62,
+      "evidence": [
+        {
+          "title": "free-coding-models：170+ 免费编码模型一键装",
+          "url": "https://github.com/vava-nessa/free-coding-models",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-11-24"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-23T04:31:35Z",
+        "lastSeenAt": "2026-11-23T04:31:35Z",
+        "sourceCount": 1,
+        "updateCount": 1
+      },
+      "impact": [
+        "使用额度",
+        "服务稳定性"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "额度与限流规则",
+        "服务持续时长"
+      ],
       "items": [
         {
           "date": "2026-11-24",
@@ -1719,6 +2569,32 @@
         "Hacker News"
       ],
       "heat": 62,
+      "evidence": [
+        {
+          "title": "报告：2028 年 Anthropic 用电 87% 来自天然气",
+          "url": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power",
+          "sourceName": "Hacker News",
+          "date": "2026-11-24"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-22T08:57:34Z",
+        "lastSeenAt": "2026-11-22T08:57:34Z",
+        "sourceCount": 1,
+        "updateCount": 1
+      },
+      "impact": [
+        "供给与成本",
+        "性能与能效"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "实测吞吐与能效",
+        "供货与交付周期"
+      ],
       "items": [
         {
           "date": "2026-11-24",
@@ -1755,6 +2631,32 @@
         "arXiv"
       ],
       "heat": 60,
+      "evidence": [
+        {
+          "title": "AIChipBench：评测 LLM 智能体做 AI 加速器设计",
+          "url": "https://arxiv.org/abs/2611.33093v1",
+          "sourceName": "arXiv",
+          "date": "2026-11-26"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-24T18:28:41.000Z",
+        "lastSeenAt": "2026-11-24T18:28:41.000Z",
+        "sourceCount": 1,
+        "updateCount": 1
+      },
+      "impact": [
+        "方法复现",
+        "独立验证"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "代码与数据公开",
+        "独立复现结果"
+      ],
       "items": [
         {
           "date": "2026-11-26",
@@ -1792,6 +2694,32 @@
         "Hacker News"
       ],
       "heat": 60,
+      "evidence": [
+        {
+          "title": "AI 能耗争议再起：被指成为气候负担",
+          "url": "https://www.bloodinthemachine.com/p/ai-is-becoming-a-disaster-for-the",
+          "sourceName": "Hacker News",
+          "date": "2026-11-24"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-22T12:19:46Z",
+        "lastSeenAt": "2026-11-22T12:19:46Z",
+        "sourceCount": 1,
+        "updateCount": 1
+      },
+      "impact": [
+        "市场与供应链",
+        "竞争格局"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "官方或当事人回应",
+        "后续财务与业务数据"
+      ],
       "items": [
         {
           "date": "2026-11-24",
@@ -1828,6 +2756,32 @@
         "GitHub 新项目"
       ],
       "heat": 58,
+      "evidence": [
+        {
+          "title": "ARTEX成社区接管版AI渗透测试系统",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-11-26"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-24T19:49:01Z",
+        "lastSeenAt": "2026-11-24T19:49:01Z",
+        "sourceCount": 1,
+        "updateCount": 1
+      },
+      "impact": [
+        "采用成本与迁移",
+        "维护活跃度与社区"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "Release 与提交活跃度",
+        "真实采用案例"
+      ],
       "items": [
         {
           "date": "2026-11-26",
@@ -1864,6 +2818,32 @@
         "GitHub 新项目"
       ],
       "heat": 58,
+      "evidence": [
+        {
+          "title": "rust-anything：按录制行为逐步重写为 Rust",
+          "url": "https://github.com/erkamyaman/rust-anything",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-11-25"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-24T19:00:26Z",
+        "lastSeenAt": "2026-11-24T19:00:26Z",
+        "sourceCount": 1,
+        "updateCount": 1
+      },
+      "impact": [
+        "采用成本与迁移",
+        "维护活跃度与社区"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "Release 与提交活跃度",
+        "真实采用案例"
+      ],
       "items": [
         {
           "date": "2026-11-25",
@@ -1900,6 +2880,32 @@
         "Hacker News"
       ],
       "heat": 58,
+      "evidence": [
+        {
+          "title": "Pandex 通过 MCP 向 AI Agent 提供欧盟法律文本",
+          "url": "https://www.pandex.io/",
+          "sourceName": "Hacker News",
+          "date": "2026-11-25"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-21T20:47:41Z",
+        "lastSeenAt": "2026-11-21T20:47:41Z",
+        "sourceCount": 1,
+        "updateCount": 1
+      },
+      "impact": [
+        "开发与协作流程",
+        "权限、可靠性与成本"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "真实任务成功率",
+        "权限边界与人工接管机制"
+      ],
       "items": [
         {
           "date": "2026-11-25",
@@ -1937,6 +2943,32 @@
         "GitHub 新项目"
       ],
       "heat": 57,
+      "evidence": [
+        {
+          "title": "Carry：把各家 AI 对话存成本地 Markdown",
+          "url": "https://carry.md/",
+          "sourceName": "Hacker News",
+          "date": "2026-11-26"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-25T03:19:02Z",
+        "lastSeenAt": "2026-11-25T03:19:02Z",
+        "sourceCount": 2,
+        "updateCount": 1
+      },
+      "impact": [
+        "使用流程",
+        "商业化与合规"
+      ],
+      "judgment": {
+        "level": "multi-source",
+        "text": "多来源共同指向同一事件，细节仍以原始证据为准。"
+      },
+      "nextSignal": [
+        "真实用户反馈",
+        "定价、权限与合规说明"
+      ],
       "items": [
         {
           "date": "2026-11-26",
@@ -1975,6 +3007,32 @@
         "arXiv"
       ],
       "heat": 56,
+      "evidence": [
+        {
+          "title": "论文用 U 统计量改进 GRPO 推理训练",
+          "url": "https://arxiv.org/abs/2611.33064v1",
+          "sourceName": "arXiv",
+          "date": "2026-11-26"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-24T18:05:01.000Z",
+        "lastSeenAt": "2026-11-24T18:05:01.000Z",
+        "sourceCount": 1,
+        "updateCount": 1
+      },
+      "impact": [
+        "方法复现",
+        "独立验证"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "代码与数据公开",
+        "独立复现结果"
+      ],
       "items": [
         {
           "date": "2026-11-26",
@@ -2011,6 +3069,32 @@
         "GitHub 新项目"
       ],
       "heat": 56,
+      "evidence": [
+        {
+          "title": "魔搭开源 ModelScope Cookbook 实战指南",
+          "url": "https://github.com/modelscope/ms-cookbook",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-11-25"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-24T01:20:37Z",
+        "lastSeenAt": "2026-11-24T01:20:37Z",
+        "sourceCount": 1,
+        "updateCount": 1
+      },
+      "impact": [
+        "实践方法",
+        "适用边界"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "可复现步骤",
+        "不同场景下的反例"
+      ],
       "items": [
         {
           "date": "2026-11-25",
@@ -2047,6 +3131,32 @@
         "OpenAI"
       ],
       "heat": 56,
+      "evidence": [
+        {
+          "title": "OpenAI 客服案例：30 天自动化 50% 工单",
+          "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+          "sourceName": "OpenAI",
+          "date": "2026-11-24"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-23T08:00:00.000Z",
+        "lastSeenAt": "2026-11-23T08:00:00.000Z",
+        "sourceCount": 1,
+        "updateCount": 1
+      },
+      "impact": [
+        "使用流程",
+        "商业化与合规"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "真实用户反馈",
+        "定价、权限与合规说明"
+      ],
       "items": [
         {
           "date": "2026-11-24",
@@ -2083,6 +3193,32 @@
         "GitHub 热榜"
       ],
       "heat": 55,
+      "evidence": [
+        {
+          "title": "OpenVINO 开源推理优化工具包持续获关注",
+          "url": "https://github.com/openvinotoolkit/openvino",
+          "sourceName": "GitHub 热榜",
+          "date": "2026-11-25"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-24T19:03:23.197Z",
+        "lastSeenAt": "2026-11-24T19:03:23.197Z",
+        "sourceCount": 1,
+        "updateCount": 1
+      },
+      "impact": [
+        "采用成本与迁移",
+        "维护活跃度与社区"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "Release 与提交活跃度",
+        "真实采用案例"
+      ],
       "items": [
         {
           "date": "2026-11-25",

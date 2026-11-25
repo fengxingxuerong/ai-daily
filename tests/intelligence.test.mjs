@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { buildInsights, weekStart } from "../scripts/lib/intelligence.mjs";
 import { mergeSourceHealth } from "../scripts/lib/source-health.mjs";
 import { applySourceMinimums } from "../scripts/lib/editorial.mjs";
+import { buildGithubTrends } from "../scripts/lib/github-trends.mjs";
 import { filterLibraryItems, integerParam } from "../src/lib/news-query.ts";
 
 function item(id, overrides = {}) {
@@ -44,6 +45,11 @@ test("周报按原文链接去重，趋势按周期对比，事件跨日合并",
   const merged = insights.events.find((event) => event.items.some((entry) => entry.id === "shared"));
   assert.equal(merged.items.length, 2);
   assert.equal(merged.sourceCount, 1);
+  assert.equal(merged.evidence.length, 2);
+  assert.equal(merged.context.updateCount, 2);
+  assert.equal(merged.judgment.level, "single-source");
+  assert.ok(merged.impact.length > 0);
+  assert.ok(merged.nextSignal.length > 0);
 });
 
 test("源健康合并保留历史成功率并累计连续失败", () => {
@@ -72,6 +78,27 @@ test("B 站最小配额会替换最低优先级非 B 站条目且不超上限", 
   assert.equal(result.length, 3);
   assert.equal(result.filter((entry) => entry.source === "bilibili").length, 1);
   assert.ok(!result.some((entry) => entry.id === "c"));
+});
+
+test("GitHub Star 增速只使用精确快照差值，不估算", () => {
+  const t0 = "2026-11-19T00:00:00.000Z";
+  const t1 = "2026-11-20T00:00:00.000Z";
+  const t6 = "2026-11-25T00:00:00.000Z";
+  const t7 = "2026-11-26T00:00:00.000Z";
+  const repo = (stars, starsToday = null) => [{
+    url: "https://github.com/example/agent",
+    sourceName: "GitHub 新项目",
+    repo: { fullName: "example/agent", stars, starsToday, description: "Agent", language: "TypeScript", createdAt: null, pushedAt: null },
+  }];
+  const first = buildGithubTrends({ repos: [] }, repo(100, 12), t0);
+  assert.equal(first.repos[0].change24h, null);
+  assert.equal(first.repos[0].starsToday, 12);
+  const second = buildGithubTrends(first, repo(112, 9), t1);
+  assert.equal(second.repos[0].change24h, 12);
+  const sixth = buildGithubTrends(second, repo(130, 15), t6);
+  const week = buildGithubTrends(sixth, repo(150, 20), t7);
+  assert.equal(week.repos[0].change24h, 20);
+  assert.equal(week.repos[0].change7d, 50);
 });
 
 test("公开查询支持全文、来源、分类、天数与上限", () => {

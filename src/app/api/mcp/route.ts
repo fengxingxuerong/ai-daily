@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { getAllItems, getInsights, getLatestReport, getSourceHealth } from "@/lib/data";
+import { getAllItems, getGithubTrends, getInsights, getLatestReport, getSourceHealth } from "@/lib/data";
 import { filterLibraryItems } from "@/lib/news-query";
 
 export const dynamic = "force-dynamic";
@@ -28,8 +28,10 @@ const tools = [
     },
   },
   { name: "get_trends", description: "读取最近七天话题趋势", inputSchema: { type: "object", properties: {}, additionalProperties: false } },
+  { name: "get_events", description: "读取事件证据、影响与下一信号", inputSchema: { type: "object", properties: {}, additionalProperties: false } },
   { name: "get_weekly", description: "读取最新每周简报", inputSchema: { type: "object", properties: {}, additionalProperties: false } },
   { name: "get_source_health", description: "读取资讯渠道健康状态", inputSchema: { type: "object", properties: {}, additionalProperties: false } },
+  { name: "get_github_trends", description: "读取 GitHub AI 项目总 Star 与精确增速", inputSchema: { type: "object", properties: {}, additionalProperties: false } },
 ];
 
 function rpc(body: unknown, status = 200) {
@@ -58,12 +60,14 @@ function callTool(name: string, args: Record<string, unknown>) {
     });
   }
   if (name === "get_trends") return getInsights().trends;
+  if (name === "get_events") return getInsights().events;
   if (name === "get_weekly") {
     const weekly = getInsights().weekly[0];
     if (!weekly) throw new Error("周报尚未生成");
     return weekly;
   }
   if (name === "get_source_health") return getSourceHealth();
+  if (name === "get_github_trends") return getGithubTrends();
   throw new Error("未知工具");
 }
 

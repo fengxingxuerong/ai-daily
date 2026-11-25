@@ -9,7 +9,9 @@
 - **全自动**：GitHub Actions 每日抓取 → 写 JSON → 提交 → 连接 Vercel 后自动构建
 - **搜索与阅读**：全文搜索、⌘K、来源/时间/分类筛选、收藏、已读、历史与本地导入导出
 - **B 站频道**：最近七天 AI 视频聚合，每日保留 2 个入选名额
-- **周报与趋势**：每周简报、话题升温、跨来源事件时间线
+- **GitHub Star 增速**：新项目与热榜总 Star 快照，精确计算 24h/7d 差值，不估算
+- **周报与趋势**：每周简报、话题升温、跨来源事件时间线，以及证据/影响/下一信号
+- **主动通知**：每日流程成功或失败后推送 Telegram、飞书、Slack、通用 Webhook 或邮件
 - **开放数据**：公开 JSON API、OpenAPI、`llms.txt` 与只读 MCP
 - **渠道健康**：逐源成功率、AI 含量、连续失败与最近成功时间
 - **站内更新**：直接对助手说“更新今天的 AI 日报”，任务完成后页面自动刷新
@@ -49,7 +51,9 @@ npm run check                 # typecheck + 数据校验 + 单测，提交前跑
 npm run check:data            # 只校验 data/ 的自洽性
 npm run check:freshness       # 校验当天日报、运行时间、来源错误与降级状态
 npm run insights:build        # 从现有日报重算周报、话题趋势与事件时间线
+npm run github:refresh        # 刷新 GitHub AI 项目总 Star 快照与精确增速
 npm run sources:check         # 试抓全部渠道并更新 source-health.json；有失败时退出 1
+node scripts/notify.mjs       # 按本地环境变量发送一次通知；未配置则跳过
 npm test                      # 只跑单测
 npm run check:e2e             # 构建后用真实浏览器跑首页、助手、移动端、接口与无障碍门禁
 ```
@@ -68,11 +72,12 @@ npm run check:e2e             # 构建后用真实浏览器跑首页、助手、
 
 `check-data.mjs` 校验的内容：
 
-- `config` / `models` / `leaderboard` / `meta` / `reports` / `insights` / `source-health` 的 schema（zod），以及三项权重和为 1、模型 id 不重复、来源字段齐全；
+- `config` / `models` / `leaderboard` / `meta` / `reports` / `insights` / `source-health` / `github-trends` 的 schema（zod），以及三项权重和为 1、模型 id 不重复、来源字段齐全；
 - 每个基准分数必须来自 `artificialanalysis.ai`，并标为 `independent-evaluation`；只接受 FrontierCode-AA 2.0、HLE-Diamond、AutomationBench-AA，且排名模型必须三项齐全；
 - `leaderboard.json` 的行数、rank、score、coverage 必须与 `models.json` 重算值一致；
 - 日报与索引双向对应，`itemCount` / `headline` / `stats.selected` 对得上，`topStoryIds` 都在 items 里，条目按 importance 降序；
-- 源健康计数、成功率、AI 比例自洽；事件条目 `key` 必须等于 `date:id`。
+- 源健康计数、成功率、AI 比例自洽；事件条目 `key` 必须等于 `date:id`，证据、影响和下一信号字段齐全；
+- GitHub Star 快照历史不超过 30 条，缺失历史窗口时增速为 `null`，不补 0 或估算。
 
 基准结果超过 180 天未更新会报警告但不阻断，页面会保留观测日期。`prebuild` 已挂上 `check:data`，Vercel 构建时坏数据会直接失败而不是静默出空白页。每日工作流在提交前额外运行 `check:freshness`：默认要求 30 小时内生成当天日报、最多 2 个来源错误且不能意外降级到自动摘录；不达标时工作流失败并保留线上旧页面。
 
@@ -97,6 +102,11 @@ npm run check:e2e             # 构建后用真实浏览器跑首页、助手、
 | `ALLOW_LOCAL_REFRESH` | 仅在自托管且文件系统可写时允许助手直接运行本地流水线 | 否 |
 | `UPSTASH_REDIS_REST_URL` | Upstash Redis REST 地址；也支持 `KV_REST_API_URL` | Vercel 必填 |
 | `UPSTASH_REDIS_REST_TOKEN` | Upstash Redis REST Token；也支持 `KV_REST_API_TOKEN` | Vercel 必填 |
+| `TELEGRAM_BOT_TOKEN` / `TELEGRAM_CHAT_ID` | Telegram 每日结果通知 | 否 |
+| `FEISHU_WEBHOOK_URL` | 飞书机器人 Webhook | 否 |
+| `SLACK_WEBHOOK_URL` | Slack Incoming Webhook | 否 |
+| `GENERIC_WEBHOOK_URL` | 自定义 JSON Webhook | 否 |
+| `RESEND_API_KEY` / `NOTIFY_EMAIL_TO` / `NOTIFY_EMAIL_FROM` | Resend 邮件通知 | 否 |
 
 > `NEXT_PUBLIC_SITE_URL` 留空时会依次回退到 Vercel 注入的生产域名、`http://localhost:3000`。出现在 canonical 与 og:image 里的地址必须是对外可访问的域名，否则社交平台抓不到分享图。
 
@@ -114,7 +124,8 @@ npm run check:e2e             # 构建后用真实浏览器跑首页、助手、
 4. 打开 GitHub 仓库 → Settings → Actions → General → Workflow permissions，选择 **Read and write permissions**。
 5. 在 GitHub → Settings → Secrets and variables → Actions 添加：
    - Secret：`LLM_API_KEY`
-   - Variables（可选）：`LLM_BASE_URL`、`LLM_MODEL`、`RSSHUB_BASE`
+   - Variables（可选）：`LLM_BASE_URL`、`LLM_MODEL`、`RSSHUB_BASE`、`NEXT_PUBLIC_SITE_URL`
+   - 通知 Secrets（可选）：`TELEGRAM_BOT_TOKEN`、`TELEGRAM_CHAT_ID`、`FEISHU_WEBHOOK_URL`、`SLACK_WEBHOOK_URL`、`GENERIC_WEBHOOK_URL`、`RESEND_API_KEY`、`NOTIFY_EMAIL_TO`、`NOTIFY_EMAIL_FROM`
 6. 进入 Actions → **Daily AI Report** → Run workflow，手动跑一次验证。
 7. 之后每天北京时间 07:00 自动运行；提交数据后 Vercel 会自动重新部署。
 
@@ -145,6 +156,7 @@ data/
   meta.json              # 最近运行状态
   insights.json         # 周报、话题趋势与事件时间线
   source-health.json    # 逐源抓取健康快照
+  github-trends.json    # GitHub 项目总 Star 与精确增速快照
   reports/
     index.json           # 日报索引
     YYYY-MM-DD.json      # 每日日报
@@ -154,6 +166,8 @@ scripts/
   check-freshness.mjs    # 当天日报、来源健康与降级门禁
   check-sources.mjs      # 逐源试抓与健康快照
   build-insights.mjs     # 周报、趋势与事件时间线重算
+  refresh-github-trends.mjs # GitHub Star 快照刷新
+  notify.mjs             # 每日成功/失败通知
   lib/sources.mjs        # 抓取调度与统一 item 结构
   lib/bilibili.mjs       # B 站热榜 / 搜索
   lib/feeds.mjs          # RSS / Atom 解析
@@ -234,7 +248,8 @@ LICENSE                  # MIT 许可证
 - 顶部“搜索”或 `Ctrl/⌘ + K` 打开跨归档全文搜索；信息流支持来源、时间范围与分类筛选。
 - 收藏、已读和阅读历史只保存在当前浏览器，可在搜索面板导入/导出 JSON，不需要账号。
 - `/bilibili` 展示最近七天通过 AI 相关性筛选的 B 站内容；pipeline 在候选有效时保留至少 2 个 B 站名额。
-- `/weekly` 生成按原文链接去重的每周简报；`/trends` 展示近七天话题变化与跨来源事件时间线。
+- `/github` 展示 GitHub AI 项目总 Star、今日新增和精确 24h/7d 增速；首个快照没有历史差值时显示 `—`。
+- `/weekly` 生成按原文链接去重的每周简报；`/trends` 展示近七天话题变化、跨来源事件时间线，以及证据、影响维度、判断边界和下一信号。
 - `/status` 展示逐源抓取状态、条数、AI 含量、历史成功率、连续失败和最后成功时间。
 
 ## 公开 API 与 MCP
@@ -248,9 +263,14 @@ LICENSE                  # MIT 许可证
 - `GET /api/v1/events.json`
 - `GET /api/v1/weekly/latest.json`
 - `GET /api/v1/source-health.json`
+- `GET /api/v1/github-trends.json`
 - `GET /openapi-v1.json`：OpenAPI 3.1 描述
 - `GET /llms.txt`：Agent 接入说明
-- `POST /api/mcp`：Streamable HTTP MCP，工具包括 `get_latest_daily`、`search_news`、`get_trends`、`get_weekly`、`get_source_health`
+- `POST /api/mcp`：Streamable HTTP MCP，工具包括 `get_latest_daily`、`search_news`、`get_trends`、`get_events`、`get_weekly`、`get_source_health`、`get_github_trends`
+
+## 每日更新通知
+
+每日工作流无论成功或失败都会运行 `scripts/notify.mjs`。通知默认关闭，只有配置对应 GitHub Actions Secret 后才发送；支持 Telegram、飞书、Slack、通用 JSON Webhook 与 Resend 邮件，可同时配置多个渠道。密钥不会进入仓库、页面或日志。
 
 ## 纠错与隐私
 

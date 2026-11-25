@@ -104,6 +104,7 @@ function fixture(mutate) {
     },
     "insights.json": { generatedAt: "2026-11-25T00:00:00.000Z", weekly: [], trends: [], events: [] },
     "source-health.json": { updatedAt: "2026-11-25T00:00:00.000Z", sources: [] },
+    "github-trends.json": { generatedAt: "2026-11-25T00:00:00.000Z", repos: [] },
     "reports/index.json": [{ date: "2026-11-24", headline: "测试头条标题", itemCount: 2, generatedAt: "2026-11-23T22:34:13.299Z", generatedBy: "llm" }],
     "reports/2026-11-24.json": report,
   };
@@ -274,6 +275,11 @@ test("事件条目 key 必须与日期和 id 一致", () => {
     insights.events = [{
       id: "event-1", title: source.title, summary: source.summary, firstSeenAt: report.generatedAt, lastSeenAt: report.generatedAt,
       sourceCount: 1, sources: [source.sourceName], heat: 80,
+      evidence: [{ title: source.title, url: source.url, sourceName: source.sourceName, date: report.date }],
+      context: { firstSeenAt: report.generatedAt, lastSeenAt: report.generatedAt, sourceCount: 1, updateCount: 1 },
+      impact: ["行业影响仍待观察"],
+      judgment: { level: "single-source", text: "单一来源观察，暂不作为已证实行业结论。" },
+      nextSignal: ["等待更多可核实证据"],
       items: [{ ...source, date: report.date, key: "wrong", correction: null }],
     }];
     io.write("insights.json", insights);

@@ -16,12 +16,13 @@ export function GET() {
 - Events: ${absoluteUrl("/api/v1/events.json")}
 - Weekly: ${absoluteUrl("/api/v1/weekly/latest.json")}
 - Source health: ${absoluteUrl("/api/v1/source-health.json")}
+- GitHub AI star momentum: ${absoluteUrl("/api/v1/github-trends.json")}
 - OpenAPI: ${absoluteUrl("/openapi-v1.json")}
 
 ## MCP
 
 Read-only Streamable HTTP endpoint: ${absoluteUrl("/api/mcp")}
-Tools: get_latest_daily, search_news, get_trends, get_weekly, get_source_health.
+Tools: get_latest_daily, search_news, get_trends, get_events, get_weekly, get_source_health, get_github_trends.
 
 ## Usage
 

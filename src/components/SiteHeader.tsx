@@ -7,6 +7,7 @@ import { LibraryTrigger } from "./NewsLibrary";
 const NAV = [
   { href: "/", label: "今日日报" },
   { href: "/bilibili", label: "B 站" },
+  { href: "/github", label: "GitHub" },
   { href: "/models", label: "模型矩阵" },
   { href: "/leaderboard", label: "基准榜单" },
   { href: "/trends", label: "趋势" },

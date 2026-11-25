@@ -17,7 +17,9 @@
 - 不混用厂商自报、旧型号或不同 harness 分数；`models` 中的型号必须三项齐全，否则移入 `watchlist`。
 - 缺失成绩不能按 0 处理，也不能参与综合排名。
 - `scripts/check-data.mjs` 是数据门禁：只允许 `artificialanalysis.ai`，模型更新时间必须与 `meta.json` 一致；`insights.json` 与 `source-health.json` 是必需产物。
-- pipeline 必须同步生成日报、索引、榜单、逐源健康和 insights；`npm run insights:build` 可纯本地重算周报/趋势/事件，`npm run sources:check` 会真实试抓并更新健康快照。
+- pipeline 必须同步生成日报、索引、榜单、逐源健康、insights 和 GitHub Star 快照；`npm run insights:build` 可纯本地重算周报/趋势/事件，`npm run sources:check` 会真实试抓并更新健康快照，`npm run github:refresh` 只刷新 GitHub 快照。
+- GitHub Star 的 24h/7d 只允许由足够接近的历史快照精确计算；没有窗口时保留 `null`，显示 `—`，不得估算或补 0。
+- 事件必须保留 evidence、context、impact、judgment、nextSignal；判断边界要区分多源、单源和未核实，不得把编辑判断写成事实。
 - B 站候选有效时，最终日报至少保留 2 个 B 站条目；不得把空结果伪装成已入选。
 - 日报勘误通过条目上的 `correction: { note, correctedAt }` 留痕，保留原摘要与原文链接，不提供免认证编辑接口。
 - `scripts/check-freshness.mjs` 是发布门禁：默认要求 30 小时内的当天日报、最多 2 个来源错误且拒绝意外降级；每日工作流必须在提交前运行。
@@ -29,6 +31,7 @@
 - 助手问题和最近六轮历史会外发所选模型服务商，界面必须保留隐私提示；不得声称服务商不会留存或训练。
 - 收藏、已读和阅读历史只能存浏览器 localStorage，并提供导入/导出；不得引入账号或上传用户阅读状态。
 - `/api/v1/*`、`/openapi-v1.json`、`/llms.txt`、`/api/mcp` 只读公开数据，不得返回 Key、日志、私有配置或编辑能力。
+- 每日通知默认关闭，Token/Webhook/邮件凭证只能进 GitHub Actions Secrets 或本地环境变量；通知脚本不得输出凭证或完整敏感 URL。
 
 ## 页面与组件
 
@@ -66,6 +69,9 @@
 | 生产构建可产出 | `npm run build` |
 | 当天日报与来源健康 | `npm run check:freshness` + `tests/freshness.test.mjs` |
 | 逐源健康与 insights 自洽 | `scripts/check-data.mjs` + `tests/intelligence.test.mjs` |
+| GitHub Star 精确增速 | `buildGithubTrends` + `tests/intelligence.test.mjs` |
+| 事件证据与下一信号 | `buildInsights` + `e2e/site.spec.ts` |
+| 通知成功/失败文案 | `scripts/notify.mjs` + `tests/notify.test.mjs` |
 | B 站最小配额 | `applySourceMinimums` + `tests/intelligence.test.mjs` |
 | 搜索、收藏与公开 API | `e2e/site.spec.ts` + `tests/intelligence.test.mjs` |
 | 生产限流不静默降级 | `src/lib/assistant-rate-limit.ts` + `tests/assistant.test.mjs` |

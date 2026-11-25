@@ -107,6 +107,11 @@ export interface EventInsight {
   sourceCount: number;
   sources: string[];
   heat: number;
+  evidence: { title: string; url: string; sourceName: string; date: string }[];
+  context: { firstSeenAt: string; lastSeenAt: string; sourceCount: number; updateCount: number };
+  impact: string[];
+  judgment: { level: "multi-source" | "single-source" | "unverified"; text: string };
+  nextSignal: string[];
   items: InsightItem[];
 }
 
@@ -115,6 +120,29 @@ export interface Insights {
   weekly: WeeklyInsight[];
   trends: TrendInsight[];
   events: EventInsight[];
+}
+
+export interface GithubTrendRepo {
+  fullName: string;
+  url: string;
+  description: string;
+  language: string | null;
+  stars: number | null;
+  starsToday: number | null;
+  sourceName: string;
+  createdAt: string | null;
+  pushedAt: string | null;
+  active: boolean;
+  firstSeenAt: string;
+  lastSeenAt: string;
+  change24h: number | null;
+  change7d: number | null;
+  history: { at: string; stars: number }[];
+}
+
+export interface GithubTrends {
+  generatedAt: string;
+  repos: GithubTrendRepo[];
 }
 
 export interface ReportMeta {

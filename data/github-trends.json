@@ -1,0 +1,973 @@
+{
+  "generatedAt": "2026-11-25T18:41:18.685Z",
+  "repos": [
+    {
+      "fullName": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 84 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "language": "Python",
+      "stars": 22688,
+      "starsToday": 1644,
+      "sourceName": "GitHub 热榜",
+      "createdAt": "2026-05-05T11:22:32Z",
+      "pushedAt": "2026-11-25T04:26:49Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 22688
+        }
+      ]
+    },
+    {
+      "fullName": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "language": "HTML",
+      "stars": 72834,
+      "starsToday": 1133,
+      "sourceName": "GitHub 热榜",
+      "createdAt": "2026-04-16T18:01:16Z",
+      "pushedAt": "2026-11-25T04:53:00Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 72834
+        }
+      ]
+    },
+    {
+      "fullName": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+      "language": "TypeScript",
+      "stars": 209822,
+      "starsToday": 1131,
+      "sourceName": "GitHub 热榜",
+      "createdAt": "2024-04-15T21:02:29Z",
+      "pushedAt": "2026-11-25T18:27:15Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 209822
+        }
+      ]
+    },
+    {
+      "fullName": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "language": "Python",
+      "stars": 65547,
+      "starsToday": 1094,
+      "sourceName": "GitHub 热榜",
+      "createdAt": "2026-03-08T13:52:57Z",
+      "pushedAt": "2026-11-20T10:05:15Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 65547
+        }
+      ]
+    },
+    {
+      "fullName": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "language": "Python",
+      "stars": 74959,
+      "starsToday": 950,
+      "sourceName": "GitHub 热榜",
+      "createdAt": "2026-01-23T20:37:37Z",
+      "pushedAt": "2026-11-25T17:59:27Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 74959
+        }
+      ]
+    },
+    {
+      "fullName": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 326455,
+      "starsToday": 902,
+      "sourceName": "GitHub 热榜",
+      "createdAt": "2025-10-09T19:45:18Z",
+      "pushedAt": "2026-11-24T23:59:04Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 326455
+        }
+      ]
+    },
+    {
+      "fullName": "mjmirza/app-store-compliance",
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 124 documented rejection patterns and fixes, privacy manifest and Data safety checks, 114 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "language": "Shell",
+      "stars": 6373,
+      "starsToday": 853,
+      "sourceName": "GitHub 热榜",
+      "createdAt": "2026-06-06T11:29:45Z",
+      "pushedAt": "2026-11-25T18:38:37Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 6373
+        }
+      ]
+    },
+    {
+      "fullName": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "language": "Python",
+      "stars": 70862,
+      "starsToday": 828,
+      "sourceName": "GitHub 热榜",
+      "createdAt": "2024-07-27T04:34:12Z",
+      "pushedAt": "2026-11-23T04:01:07Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 70862
+        }
+      ]
+    },
+    {
+      "fullName": "toeverything/AFFiNE",
+      "url": "https://github.com/toeverything/AFFiNE",
+      "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. ",
+      "language": "TypeScript",
+      "stars": 78360,
+      "starsToday": 578,
+      "sourceName": "GitHub 热榜",
+      "createdAt": "2022-07-31T18:45:21Z",
+      "pushedAt": "2026-11-25T18:37:26Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 78360
+        }
+      ]
+    },
+    {
+      "fullName": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "language": "TypeScript",
+      "stars": 12921,
+      "starsToday": 352,
+      "sourceName": "GitHub 热榜",
+      "createdAt": "2026-01-16T17:17:17Z",
+      "pushedAt": "2026-11-24T21:51:04Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 12921
+        }
+      ]
+    },
+    {
+      "fullName": "Tracer-Cloud/opensre",
+      "url": "https://github.com/Tracer-Cloud/opensre",
+      "description": "The open-source agent for CI/CD reliability.",
+      "language": "Python",
+      "stars": 15454,
+      "starsToday": 343,
+      "sourceName": "GitHub 热榜",
+      "createdAt": "2026-01-13T00:04:47Z",
+      "pushedAt": "2026-11-25T18:22:45Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 15454
+        }
+      ]
+    },
+    {
+      "fullName": "openvinotoolkit/openvino",
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+      "language": "C++",
+      "stars": 12617,
+      "starsToday": 188,
+      "sourceName": "GitHub 热榜",
+      "createdAt": "2018-10-15T10:54:40Z",
+      "pushedAt": "2026-11-25T18:09:04Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 12617
+        }
+      ]
+    },
+    {
+      "fullName": "Ebony-Vinyl/dsh-our-free-model",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+      "language": "JavaScript",
+      "stars": 87027,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-09-24T16:17:19Z",
+      "pushedAt": "2026-11-25T15:42:39Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 87027
+        }
+      ]
+    },
+    {
+      "fullName": "yetone/magpie",
+      "url": "https://github.com/yetone/magpie",
+      "description": "Every agent's model. One place. Codex on DeepSeek, Claude Code on Kimi, from the menu bar.",
+      "language": "Go",
+      "stars": 41440,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-09-23T16:22:35Z",
+      "pushedAt": "2026-11-25T17:45:37Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 41440
+        }
+      ]
+    },
+    {
+      "fullName": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "language": "Dart",
+      "stars": 31910,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-10-25T08:09:52Z",
+      "pushedAt": "2026-11-25T18:33:35Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 31910
+        }
+      ]
+    },
+    {
+      "fullName": "google/elephant-goldfish-model",
+      "url": "https://github.com/google/elephant-goldfish-model",
+      "description": "Open-source plugin for designing and reviewing software with agents",
+      "language": "Python",
+      "stars": 22973,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-09-13T16:31:06Z",
+      "pushedAt": "2026-11-25T16:52:54Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 22973
+        }
+      ]
+    },
+    {
+      "fullName": "lemomo-ai/lemo-opuscar",
+      "url": "https://github.com/lemomo-ai/lemo-opuscar",
+      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+      "language": "JavaScript",
+      "stars": 21040,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-09-26T10:10:41Z",
+      "pushedAt": "2026-11-23T04:53:40Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 21040
+        }
+      ]
+    },
+    {
+      "fullName": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "Actively maintained ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "language": "Go",
+      "stars": 20436,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-10-08T21:14:39Z",
+      "pushedAt": "2026-11-24T19:49:01Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 20436
+        }
+      ]
+    },
+    {
+      "fullName": "tangency-labs/solidcraft",
+      "url": "https://github.com/tangency-labs/solidcraft",
+      "description": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
+      "language": "Rust",
+      "stars": 18218,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-10-07T18:57:48Z",
+      "pushedAt": "2026-11-25T18:40:27Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 18218
+        }
+      ]
+    },
+    {
+      "fullName": "mnfst/awesome-free-llm-apis",
+      "url": "https://github.com/mnfst/awesome-free-llm-apis",
+      "description": "List of Permanent Free LLM API  (API Keys)",
+      "language": "JavaScript",
+      "stars": 14178,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-03-21T18:14:07Z",
+      "pushedAt": "2026-11-25T14:09:16Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 14178
+        }
+      ]
+    },
+    {
+      "fullName": "KKKKhazix/AIHOT",
+      "url": "https://github.com/KKKKhazix/AIHOT",
+      "description": "一个自己找热点、自己写日报的网站框架。把信源和精选标准换成你的，它就是你的行业热点站。",
+      "language": "TypeScript",
+      "stars": 11404,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-09-28T23:40:05Z",
+      "pushedAt": "2026-11-25T14:45:34Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 11404
+        }
+      ]
+    },
+    {
+      "fullName": "wangzan101/Mika",
+      "url": "https://github.com/wangzan101/Mika",
+      "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
+      "language": "Kotlin",
+      "stars": 9981,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-10-29T14:34:07Z",
+      "pushedAt": "2026-11-25T10:33:19Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 9981
+        }
+      ]
+    },
+    {
+      "fullName": "rehan-remade/universal-modder",
+      "url": "https://github.com/rehan-remade/universal-modder",
+      "description": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/audio, in-game testing, showcase videos.",
+      "language": "Python",
+      "stars": 9877,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-09-30T05:00:35Z",
+      "pushedAt": "2026-11-25T18:21:05Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 9877
+        }
+      ]
+    },
+    {
+      "fullName": "erkamyaman/rust-anything",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "description": "Rewrite your whole app in Rust, one piece at a time, checked against the original's recorded behavior at every step. CLIs, HTTP servers and libraries in TypeScript, Python, C, Go, Ruby and Java.",
+      "language": "Rust",
+      "stars": 9532,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-11-16T12:10:36Z",
+      "pushedAt": "2026-11-25T17:13:31Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 9532
+        }
+      ]
+    },
+    {
+      "fullName": "jev-chat/jev-chat-jarvis",
+      "url": "https://github.com/jev-chat/jev-chat-jarvis",
+      "description": "The chat decision assistant: before you reply, Jev reads the chat, judges intent and risk, and drafts replies you fill in with one tap. You press send. Android · Windows · macOS · iOS | 聊天辅助决策工具：先看懂对方再回复，发不发由你。",
+      "language": "Kotlin",
+      "stars": 8512,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-09-21T11:12:53Z",
+      "pushedAt": "2026-11-05T17:34:41Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 8512
+        }
+      ]
+    },
+    {
+      "fullName": "mdiri-ai/SoduWork",
+      "url": "https://github.com/mdiri-ai/SoduWork",
+      "description": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
+      "language": "JavaScript",
+      "stars": 8070,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-10-29T02:43:14Z",
+      "pushedAt": "2026-11-25T17:06:20Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 8070
+        }
+      ]
+    },
+    {
+      "fullName": "Oldcircle/geo-sleuth",
+      "url": "https://github.com/Oldcircle/geo-sleuth",
+      "description": "An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and shows its work. Works with Claude Code, Codex, Cursor, Gemini CLI, OpenCode and GitHub Copilot.",
+      "language": "Python",
+      "stars": 7543,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-09-18T08:51:34Z",
+      "pushedAt": "2026-11-25T12:50:24Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 7543
+        }
+      ]
+    },
+    {
+      "fullName": "vercel-labs/ui",
+      "url": "https://github.com/vercel-labs/ui",
+      "description": "A library of behaviors for agents to build and drive the next generation of user interfaces.",
+      "language": "TypeScript",
+      "stars": 7475,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-10-26T17:39:27Z",
+      "pushedAt": "2026-11-25T16:39:47Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 7475
+        }
+      ]
+    },
+    {
+      "fullName": "Louis-CFM/coucou",
+      "url": "https://github.com/Louis-CFM/coucou",
+      "description": "A tiny friend in your Mac's notch and on your iPhone that keeps an eye on your AI coding agents: Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more. Approve from the notch or your Lock Screen.",
+      "language": "Swift",
+      "stars": 7454,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-09-27T21:54:12Z",
+      "pushedAt": "2026-11-24T17:41:36Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 7454
+        }
+      ]
+    },
+    {
+      "fullName": "qybaihe/bla",
+      "url": "https://github.com/qybaihe/bla",
+      "description": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
+      "language": "TypeScript",
+      "stars": 6848,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-10-25T05:25:45Z",
+      "pushedAt": "2026-11-25T03:40:21Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 6848
+        }
+      ]
+    },
+    {
+      "fullName": "KKKKhazix/agent-autoloop",
+      "url": "https://github.com/KKKKhazix/agent-autoloop",
+      "description": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
+      "language": "TypeScript",
+      "stars": 6544,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-11-03T08:02:11Z",
+      "pushedAt": "2026-11-25T02:00:44Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 6544
+        }
+      ]
+    },
+    {
+      "fullName": "Inkloom-art/inkloom",
+      "url": "https://github.com/Inkloom-art/inkloom",
+      "description": "Specialised AI models for logo design — a brand-analysis model turns a business into constraints, typography and symbol models construct the mark, and a composition engine produces real lockups and clear-space rules. Early access open.",
+      "language": "TypeScript",
+      "stars": 3208,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-09-20T07:54:30Z",
+      "pushedAt": "2026-11-09T21:16:42Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 3208
+        }
+      ]
+    },
+    {
+      "fullName": "vava-nessa/free-coding-models",
+      "url": "https://github.com/vava-nessa/free-coding-models",
+      "description": "Find, benchmark and install in CLI 170+ FREE coding LLM models across 15+ providers in real time",
+      "language": "HTML",
+      "stars": 2949,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-02-20T23:12:50Z",
+      "pushedAt": "2026-11-23T04:31:35Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 2949
+        }
+      ]
+    },
+    {
+      "fullName": "jwadow/kiro-gateway",
+      "url": "https://github.com/jwadow/kiro-gateway",
+      "description": "👻 Proxy API gateway for Kiro IDE & CLI (Amazon Q Developer / AWS CodeWhisperer). Use free Claude models with any client.",
+      "language": "Python",
+      "stars": 2361,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2025-12-13T00:36:49Z",
+      "pushedAt": "2026-05-18T19:35:19Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 2361
+        }
+      ]
+    },
+    {
+      "fullName": "Amm1rr/WebAI-to-API",
+      "url": "https://github.com/Amm1rr/WebAI-to-API",
+      "description": "Webchat to API",
+      "language": "Python",
+      "stars": 1413,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2023-07-22T21:06:30Z",
+      "pushedAt": "2026-11-01T12:55:29Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 1413
+        }
+      ]
+    },
+    {
+      "fullName": "dalisoft/awesome-hosting",
+      "url": "https://github.com/dalisoft/awesome-hosting",
+      "description": "List of awesome hosting sorted by minimal plan price",
+      "language": null,
+      "stars": 973,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2019-05-31T12:27:02Z",
+      "pushedAt": "2026-11-23T17:19:45Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 973
+        }
+      ]
+    },
+    {
+      "fullName": "blendi-remade/dioramas",
+      "url": "https://github.com/blendi-remade/dioramas",
+      "description": "A free, open-source framework for cinematic, interactive 3D websites with AI-generated assets (Nano Banana 2 + Meshy 7.1 on fal). 20 example sites.",
+      "language": "JavaScript",
+      "stars": 963,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-09-30T00:07:56Z",
+      "pushedAt": "2026-09-30T00:10:22Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 963
+        }
+      ]
+    },
+    {
+      "fullName": "RockChinQ/free-one-api",
+      "url": "https://github.com/RockChinQ/free-one-api",
+      "description": "LLM 逆向工程接口管理 | 通过标准 OpenAI API 访问 ChatGPT / gpt4free / Bard / Claude / HuggingChat / 通义千问 等 AI 的破解版 || ChatGPT reverse engineering API management | Access all reverse engineered LLM libs by standard OpenAI API format  || 免费 ChatGPT Free GPT LLM API | 逆向工程 转 OpenAI API | converts all llm libs to OpenAI API",
+      "language": "Rust",
+      "stars": 958,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2023-09-14T03:16:35Z",
+      "pushedAt": "2026-11-21T02:29:20Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 958
+        }
+      ]
+    },
+    {
+      "fullName": "flexpilot-ai/vscode-extension",
+      "url": "https://github.com/flexpilot-ai/vscode-extension",
+      "description": "Flexpilot - Open-Source, Native and a True GitHub Copilot Alternative for VS Code",
+      "language": "TypeScript",
+      "stars": 810,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2024-11-01T09:45:08Z",
+      "pushedAt": "2025-02-01T17:09:17Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 810
+        }
+      ]
+    },
+    {
+      "fullName": "patch-gg/anymove",
+      "url": "https://github.com/patch-gg/anymove",
+      "description": "Motion capture for any creature from one AI video: two cameras in one frame, a DINOv2 joint reader, the rig fitted in both views, a GLB out.",
+      "language": "Python",
+      "stars": 664,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-10-27T08:00:42Z",
+      "pushedAt": "2026-11-13T08:43:41Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 664
+        }
+      ]
+    },
+    {
+      "fullName": "YellowLaborerMarket/Gemini-Config-Checker-",
+      "url": "https://github.com/YellowLaborerMarket/Gemini-Config-Checker-",
+      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "language": "Makefile",
+      "stars": 454,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-11-15T16:48:18Z",
+      "pushedAt": "2026-11-15T16:49:31Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 454
+        }
+      ]
+    },
+    {
+      "fullName": "weightcashiercupola/Gemini-Config-Checker-",
+      "url": "https://github.com/weightcashiercupola/Gemini-Config-Checker-",
+      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "language": "Makefile",
+      "stars": 452,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-11-15T16:47:11Z",
+      "pushedAt": "2026-11-15T16:48:06Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 452
+        }
+      ]
+    },
+    {
+      "fullName": "WindGatorRise37/Gemini-Config-Checker-",
+      "url": "https://github.com/WindGatorRise37/Gemini-Config-Checker-",
+      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "language": "Makefile",
+      "stars": 451,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-11-15T16:47:17Z",
+      "pushedAt": "2026-11-15T16:48:17Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 451
+        }
+      ]
+    },
+    {
+      "fullName": "WireProvostPucker/Gemini-Config-Checker-",
+      "url": "https://github.com/WireProvostPucker/Gemini-Config-Checker-",
+      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "language": "Makefile",
+      "stars": 451,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-11-15T16:48:15Z",
+      "pushedAt": "2026-11-15T16:49:25Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-11-25T18:41:18.685Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 451
+        }
+      ]
+    }
+  ]
+}

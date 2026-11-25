@@ -9,6 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes: MetadataRoute.Sitemap = [
     { url: absoluteUrl("/"), lastModified: latestGeneratedAt, changeFrequency: "daily", priority: 1 },
     { url: absoluteUrl("/bilibili"), lastModified: latestGeneratedAt, changeFrequency: "daily", priority: 0.7 },
+    { url: absoluteUrl("/github"), lastModified: latestGeneratedAt, changeFrequency: "daily", priority: 0.7 },
     { url: absoluteUrl("/models"), changeFrequency: "weekly", priority: 0.8 },
     { url: absoluteUrl("/leaderboard"), changeFrequency: "weekly", priority: 0.8 },
     { url: absoluteUrl("/trends"), lastModified: latestGeneratedAt, changeFrequency: "daily", priority: 0.7 },

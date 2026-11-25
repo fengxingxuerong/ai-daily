@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { getAllItems, getInsights, getLatestReport, getSourceHealth } from "@/lib/data";
+import { getAllItems, getGithubTrends, getInsights, getLatestReport, getSourceHealth } from "@/lib/data";
 import { filterLibraryItems, integerParam, textParam } from "@/lib/news-query";
 
 export const dynamic = "force-dynamic";
@@ -70,6 +70,10 @@ export async function GET(request: Request, { params }: { params: Promise<{ segm
 
   if (segments.length === 1 && segments[0] === "source-health.json") {
     return json(getSourceHealth());
+  }
+
+  if (segments.length === 1 && segments[0] === "github-trends.json") {
+    return json(getGithubTrends());
   }
 
   return json({ ok: false, error: "接口不存在" }, 404);

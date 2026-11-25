@@ -66,6 +66,21 @@ export default function TrendsPage() {
               </div>
               <h3 className="mt-3 text-[15px] font-semibold leading-6">{event.title}</h3>
               <p className="mt-2 text-[12px] leading-6 text-[var(--muted)]">{event.summary}</p>
+              <p className="mt-3 rounded-lg border border-[var(--line)] bg-black/20 px-3 py-2 text-[10.5px] leading-5 text-[var(--muted)]">{event.judgment.text}</p>
+              <div className="mt-3 grid gap-3 sm:grid-cols-2">
+                <div>
+                  <p className="kicker">影响维度</p>
+                  <ul className="mt-1.5 space-y-1 text-[10.5px] leading-5 text-[var(--muted)]">
+                    {event.impact.map((value) => <li key={value}>· {value}</li>)}
+                  </ul>
+                </div>
+                <div>
+                  <p className="kicker">下一信号</p>
+                  <ul className="mt-1.5 space-y-1 text-[10.5px] leading-5 text-[var(--muted)]">
+                    {event.nextSignal.map((value) => <li key={value}>· {value}</li>)}
+                  </ul>
+                </div>
+              </div>
               <div className="mt-4 space-y-2 border-t border-[var(--line)] pt-3">
                 {event.items.map((item) => (
                   <a key={item.key} href={item.url} target="_blank" rel="noopener noreferrer" className="group flex items-start justify-between gap-3">

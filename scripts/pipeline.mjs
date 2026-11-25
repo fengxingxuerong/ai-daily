@@ -24,6 +24,7 @@ import { collectAll } from "./lib/sources.mjs";
 import { applyQuotas, applyReliabilityCaps, applySourceMinimums, collapseEvents, entitiesOf } from "./lib/editorial.mjs";
 import { mergeSourceHealth } from "./lib/source-health.mjs";
 import { buildInsights } from "./lib/intelligence.mjs";
+import { buildGithubTrends } from "./lib/github-trends.mjs";
 import { chatJSON, hasLLM, llmLabel } from "./lib/llm.mjs";
 import { SummaryItemSchema } from "./lib/schemas.mjs";
 import { DIMENSIONS, buildBoards, defaultInsight, withBenchmarks } from "./lib/leaderboard.mjs";
@@ -43,6 +44,7 @@ const config = readJSON(filePath("data/config.json"), {
 const modelsDoc = readJSON(filePath("data/models.json"), { models: [] });
 const meta = readJSON(filePath("data/meta.json"), {});
 const sourceHealth = readJSON(filePath("data/source-health.json"), { sources: [] });
+const githubTrends = readJSON(filePath("data/github-trends.json"), { repos: [] });
 
 function rankCandidates(items) {
   const now = Date.now();
@@ -350,6 +352,7 @@ async function main() {
       .filter(Boolean);
     writeJSON(filePath("data/source-health.json"), mergeSourceHealth(sourceHealth, sourceRuns, nowISO()));
     writeJSON(filePath("data/insights.json"), buildInsights(reports));
+    writeJSON(filePath("data/github-trends.json"), buildGithubTrends(githubTrends, rawItems.filter((item) => item.source === "github"), nowISO()));
   }
   console.log(`[report] ${report.items.length} 条 · ${report.generatedBy} · ${truncate(report.headline, 40)}`);
   console.log(`[top] ${report.items.slice(0, 5).map((item) => item.title).join(" | ")}`);
@@ -384,7 +387,7 @@ async function main() {
   console.log(`[models] 基准矩阵 ${models.length} 个模型 · 完整覆盖 ${models.filter((model) => model.overall !== null).length} 个`);
   console.log(`[done] ${((Date.now() - startedAt) / 1000).toFixed(1)}s`);
   if (dryRun) console.log("[dry-run] 未写入任何文件\n");
-  else console.log(`[write] data/reports/${date}.json · data/leaderboard.json · data/source-health.json · data/insights.json\n`);
+  else console.log(`[write] data/reports/${date}.json · data/leaderboard.json · data/source-health.json · data/insights.json · data/github-trends.json\n`);
 }
 
 main().catch((error) => {

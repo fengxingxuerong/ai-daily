@@ -41,6 +41,7 @@ function makeItem(partial) {
     heat: Number(partial.heat) || 0,
     thumbnail: partial.thumbnail || null,
     author: partial.author || "",
+    ...(partial.repo ? { repo: partial.repo } : {}),
   };
 }
 
@@ -207,6 +208,15 @@ async function fetchGitHub() {
           excerpt: `${repo.description}${repo.language ? ` · ${repo.language}` : ""} · ★ ${repo.stargazers_count}`,
           heat: repo.stargazers_count || 0,
           author: repo.owner?.login || "",
+          repo: {
+            fullName: repo.full_name,
+            stars: repo.stargazers_count,
+            description: repo.description,
+            language: repo.language,
+            createdAt: repo.created_at,
+            pushedAt: repo.pushed_at,
+            starsToday: null,
+          },
         }),
       );
     }
@@ -224,6 +234,7 @@ async function fetchGitHubTrending() {
   const blocks = html.match(/<article class="Box-row">[\s\S]*?<\/article>/g) || [];
   const now = new Date().toISOString();
   const items = [];
+  const headers = process.env.GITHUB_TOKEN ? { authorization: `Bearer ${process.env.GITHUB_TOKEN}` } : {};
 
   for (const block of blocks) {
     const name = block.match(/<h2[^>]*>[\s\S]*?href="\/([^"/]+\/[^"/]+)"/);
@@ -247,11 +258,49 @@ async function fetchGitHubTrending() {
         publishedAt: now,
         excerpt: `${description}${lang ? ` · ${lang}` : ""} · 今日 +${starsToday} star`,
         heat: starsToday,
+        repo: {
+          fullName,
+          stars: null,
+          description,
+          language: lang,
+          createdAt: null,
+          pushedAt: null,
+          starsToday,
+        },
       }),
     );
   }
 
-  return items.slice(0, 12);
+  const enriched = await Promise.all(items.map(async (item) => {
+    try {
+      const repo = await fetchJSON(`https://api.github.com/repos/${item.repo.fullName}`, { headers }, 12000);
+      return {
+        ...item,
+        repo: {
+          ...item.repo,
+          stars: repo.stargazers_count,
+          description: repo.description || item.repo.description,
+          language: repo.language || item.repo.language,
+          createdAt: repo.created_at,
+          pushedAt: repo.pushed_at,
+        },
+      };
+    } catch {
+      return item;
+    }
+  }));
+  return enriched.slice(0, 12);
+}
+
+export async function collectGitHub() {
+  const results = await Promise.allSettled([fetchGitHub(), fetchGitHubTrending()]);
+  const items = [];
+  const errors = [];
+  results.forEach((result, index) => {
+    if (result.status === "fulfilled") items.push(...result.value);
+    else errors.push({ source: index === 0 ? "GitHub 新项目" : "GitHub 热榜", message: sourceErrorMessage(result.reason) });
+  });
+  return { items, errors };
 }
 
 async function fetchWeibo() {

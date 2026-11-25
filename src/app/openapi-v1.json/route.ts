@@ -48,6 +48,7 @@ export function GET() {
       "/api/v1/events.json": { get: { summary: "事件时间线", responses: { "200": { description: "事件列表" } } } },
       "/api/v1/weekly/latest.json": { get: { summary: "最新周报", responses: { "200": { description: "周报对象" } } } },
       "/api/v1/source-health.json": { get: { summary: "来源健康", responses: { "200": { description: "渠道状态" } } } },
+      "/api/v1/github-trends.json": { get: { summary: "GitHub AI Star 增速", responses: { "200": { description: "项目快照与精确增速" } } } },
     },
   }, { headers: { "cache-control": "public, max-age=300", "access-control-allow-origin": "*" } });
 }
