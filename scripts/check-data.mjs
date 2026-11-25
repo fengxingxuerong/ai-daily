@@ -73,6 +73,70 @@ const ReportMetaSchema = z.object({
   generatedBy: z.enum(["llm", "fallback"]),
 });
 
+const InsightItemSchema = ReportItemSchema.extend({
+  date: z.string().regex(DATE_KEY),
+  key: z.string().min(1),
+  correction: ReportItemSchema.shape.correction.nullable(),
+});
+
+const WeeklyInsightSchema = z.object({
+  weekStart: z.string().regex(DATE_KEY),
+  weekEnd: z.string().regex(DATE_KEY),
+  headline: z.string().min(2),
+  overview: z.string().min(10),
+  itemCount: z.number().int().min(0),
+  categories: z.record(z.string(), z.number().int().min(0)),
+  topItems: z.array(InsightItemSchema),
+});
+
+const TrendInsightSchema = z.object({
+  topic: z.string().min(1),
+  count: z.number().int().min(0),
+  previousCount: z.number().int().min(0),
+  change: z.number().int(),
+  score: z.number(),
+});
+
+const EventInsightSchema = z.object({
+  id: z.string().min(1),
+  title: z.string().min(1),
+  summary: z.string().min(1),
+  firstSeenAt: timestamp,
+  lastSeenAt: timestamp,
+  sourceCount: z.number().int().min(1),
+  sources: z.array(z.string().min(1)),
+  heat: z.number(),
+  items: z.array(InsightItemSchema).min(1),
+});
+
+const InsightsSchema = z.object({
+  generatedAt: timestamp,
+  weekly: z.array(WeeklyInsightSchema),
+  trends: z.array(TrendInsightSchema),
+  events: z.array(EventInsightSchema),
+});
+
+const SourceHealthSchema = z.object({
+  updatedAt: timestamp,
+  sources: z.array(z.object({
+    id: z.string().min(1),
+    name: z.string().min(1),
+    active: z.boolean(),
+    status: z.enum(["healthy", "degraded", "failed"]),
+    lastAttemptAt: timestamp,
+    lastSuccessAt: timestamp.nullable(),
+    lastError: z.string().nullable(),
+    consecutiveFailures: z.number().int().min(0),
+    totalAttempts: z.number().int().min(0),
+    totalSuccesses: z.number().int().min(0),
+    successRate: z.number().min(0).max(1),
+    fetched: z.number().int().min(0),
+    relevantCount: z.number().int().min(0),
+    aiRatio: z.number().min(0).max(1),
+    durationMs: z.number().int().min(0),
+  })),
+});
+
 const WeightsSchema = z.record(z.string(), z.number().min(0).max(1));
 
 const ConfigSchema = z.object({
@@ -141,6 +205,7 @@ const MetaSchema = z.object({
     fetched: z.number().int().min(0),
     selected: z.number().int().min(0),
     errors: z.number().int().min(0),
+    failedSources: z.array(z.string()).optional(),
     generatedBy: z.enum(["llm", "fallback"]),
   }).optional(),
 });
@@ -194,12 +259,16 @@ export function validateDataset(dataDir = path.join(ROOT, "data")) {
   const leaderboard = read("leaderboard.json", null);
   const meta = read("meta.json", null);
   const index = read(path.join("reports", "index.json"), null);
+  const insights = read("insights.json", null);
+  const sourceHealth = read("source-health.json", null);
 
   if (!config) problems.push("config.json: 缺失或不是合法 JSON");
   if (!modelsDoc) problems.push("models.json: 缺失或不是合法 JSON");
   if (!leaderboard) problems.push("leaderboard.json: 缺失或不是合法 JSON");
   if (!meta) problems.push("meta.json: 缺失或不是合法 JSON");
   if (!index) problems.push("reports/index.json: 缺失或不是合法 JSON");
+  if (!insights) problems.push("insights.json: 缺失或不是合法 JSON");
+  if (!sourceHealth) problems.push("source-health.json: 缺失或不是合法 JSON");
   if (problems.length) return { errors: problems, warnings };
 
   collectIssues("config.json", ConfigSchema, config, problems);
@@ -207,6 +276,21 @@ export function validateDataset(dataDir = path.join(ROOT, "data")) {
   collectIssues("leaderboard.json", LeaderboardSchema, leaderboard, problems);
   collectIssues("meta.json", MetaSchema, meta, problems);
   collectIssues("reports/index.json", z.array(ReportMetaSchema), index, problems);
+  collectIssues("insights.json", InsightsSchema, insights, problems);
+  collectIssues("source-health.json", SourceHealthSchema, sourceHealth, problems);
+
+  const sourceIds = new Set();
+  for (const source of sourceHealth?.sources || []) {
+    if (sourceIds.has(source.id)) problems.push(`source-health.json → ${source.id}: 渠道 id 重复`);
+    sourceIds.add(source.id);
+    if (source.relevantCount > source.fetched) problems.push(`source-health.json → ${source.id}: relevantCount 不能大于 fetched`);
+    if (source.totalSuccesses > source.totalAttempts) problems.push(`source-health.json → ${source.id}: totalSuccesses 不能大于 totalAttempts`);
+  }
+  for (const event of insights?.events || []) {
+    for (const item of event.items) {
+      if (item.key !== `${item.date}:${item.id}`) problems.push(`insights.json → ${event.id}: 条目 key 与 date/id 不一致`);
+    }
+  }
 
   const weightSum = BENCHMARK_KEYS.reduce((sum, key) => sum + (Number(config.weights?.[key]) || 0), 0);
   if (Math.abs(weightSum - 1) > 0.001) problems.push(`config.json → weights: 三项权重和为 ${weightSum.toFixed(3)}，应为 1`);

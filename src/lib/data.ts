@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import type { Leaderboard, ModelEntry, Report, ReportMeta, SiteConfig, SiteMeta, WatchlistModel } from "./types";
+import type { Insights, Leaderboard, LibraryItem, ModelEntry, Report, ReportMeta, SiteConfig, SiteMeta, SourceHealth, WatchlistModel } from "./types";
 import { DIMENSIONS, buildBoards, withBenchmarks } from "./scoring";
 
 const DATA_DIR = path.join(process.cwd(), "data");
@@ -74,6 +74,36 @@ export function getReport(date: string): Report | null {
 export function getLatestReport(): Report | null {
   const reports = getReports();
   return reports.length ? getReport(reports[0].date) : null;
+}
+
+export function getAllItems(limitReports = 30): LibraryItem[] {
+  return getReports()
+    .slice(0, limitReports)
+    .flatMap((entry) => {
+      const report = getReport(entry.date);
+      if (!report) return [];
+      return report.items.map((item) => ({ ...item, date: report.date, key: `${report.date}:${item.id}` }));
+    })
+    .sort((a, b) => b.date.localeCompare(a.date) || b.importance - a.importance);
+}
+
+export function getRecentItems(options: { source?: string; days?: number; limit?: number } = {}): LibraryItem[] {
+  const days = options.days ?? 7;
+  const cutoff = new Date();
+  cutoff.setUTCDate(cutoff.getUTCDate() - days + 1);
+  const cutoffDate = cutoff.toISOString().slice(0, 10);
+  return getAllItems(60)
+    .filter((item) => item.date >= cutoffDate)
+    .filter((item) => !options.source || item.source === options.source)
+    .slice(0, options.limit ?? 100);
+}
+
+export function getInsights(): Insights {
+  return readJSON<Insights>(path.join(DATA_DIR, "insights.json"), { generatedAt: "", weekly: [], trends: [], events: [] });
+}
+
+export function getSourceHealth(): SourceHealth {
+  return readJSON<SourceHealth>(path.join(DATA_DIR, "source-health.json"), { updatedAt: "", sources: [] });
 }
 
 export function getLeaderboard(): Leaderboard {

@@ -50,6 +50,73 @@ export interface Report {
   };
 }
 
+export interface LibraryItem extends ReportItem {
+  date: string;
+  key: string;
+}
+
+export interface SourceHealthEntry {
+  id: string;
+  name: string;
+  active: boolean;
+  status: "healthy" | "degraded" | "failed";
+  lastAttemptAt: string;
+  lastSuccessAt: string | null;
+  lastError: string | null;
+  consecutiveFailures: number;
+  totalAttempts: number;
+  totalSuccesses: number;
+  successRate: number;
+  fetched: number;
+  relevantCount: number;
+  aiRatio: number;
+  durationMs: number;
+}
+
+export interface SourceHealth {
+  updatedAt: string;
+  sources: SourceHealthEntry[];
+}
+
+export interface InsightItem extends LibraryItem {}
+
+export interface WeeklyInsight {
+  weekStart: string;
+  weekEnd: string;
+  headline: string;
+  overview: string;
+  itemCount: number;
+  categories: Record<string, number>;
+  topItems: InsightItem[];
+}
+
+export interface TrendInsight {
+  topic: string;
+  count: number;
+  previousCount: number;
+  change: number;
+  score: number;
+}
+
+export interface EventInsight {
+  id: string;
+  title: string;
+  summary: string;
+  firstSeenAt: string;
+  lastSeenAt: string;
+  sourceCount: number;
+  sources: string[];
+  heat: number;
+  items: InsightItem[];
+}
+
+export interface Insights {
+  generatedAt: string;
+  weekly: WeeklyInsight[];
+  trends: TrendInsight[];
+  events: EventInsight[];
+}
+
 export interface ReportMeta {
   date: string;
   headline: string;
@@ -144,6 +211,7 @@ export interface SiteMeta {
     fetched: number;
     selected: number;
     errors: number;
+    failedSources?: string[];
     generatedBy: "llm" | "fallback";
   };
 }

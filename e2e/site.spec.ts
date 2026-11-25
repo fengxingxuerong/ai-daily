@@ -11,6 +11,11 @@ function collectErrors(page: Page) {
 }
 
 async function expectNoSeriousA11yIssues(page: Page) {
+  await page.evaluate(() => Promise.all(
+    document.getAnimations()
+      .filter((animation) => animation.effect?.getComputedTiming().iterations !== Infinity)
+      .map((animation) => animation.finished.catch(() => undefined)),
+  ));
   const result = await new AxeBuilder({ page }).analyze();
   const serious = result.violations.filter((violation) => ["serious", "critical"].includes(violation.impact || ""));
   expect(serious.map((violation) => ({
@@ -100,4 +105,102 @@ test("缺失归档显示可恢复的 404 页面", async ({ page }) => {
   await expect(page.getByRole("link", { name: "回到今日日报" })).toBeVisible();
   await page.screenshot({ path: "shots/e2e/not-found.png" });
   expect(errors.filter((message) => !message.includes("404 (Not Found)"))).toEqual([]);
+});
+
+test("资讯搜索、来源筛选、收藏与本地导入导出", async ({ page }) => {
+  const errors = collectErrors(page);
+  await page.goto("/");
+  const originalCount = await page.locator(".feed-item").count();
+  const firstTitle = await page.locator(".feed-title").first().innerText();
+  await page.getByLabel("筛选资讯").fill(firstTitle.slice(0, 12));
+  await expect(page.locator(".feed-item").first()).toBeVisible();
+  expect(await page.locator(".feed-item").count()).toBeLessThanOrEqual(originalCount);
+  await page.getByLabel("筛选资讯").fill("");
+  const sourceSelect = page.getByLabel("按来源筛选");
+  const sourceValue = await sourceSelect.locator("option").nth(1).getAttribute("value");
+  await sourceSelect.selectOption(sourceValue!);
+  await expect(page.locator(".feed-item").first()).toBeVisible();
+
+  const firstBookmark = page.locator(".inline-bookmark").first();
+  await firstBookmark.click();
+  await expect(firstBookmark).toHaveAttribute("aria-pressed", "true");
+  const stored = await page.evaluate(() => window.localStorage.getItem("ai-daily-library-v1"));
+  expect(stored).toBeTruthy();
+
+  await page.getByRole("button", { name: /搜索，⌘K/ }).click();
+  const dialog = page.getByRole("dialog", { name: "搜索与阅读工具" });
+  await expect(dialog).toBeVisible();
+  await dialog.getByRole("tab", { name: /收藏 1/ }).click();
+  await expect(dialog.locator(".library-result")).toHaveCount(1);
+  const downloadPromise = page.waitForEvent("download");
+  await dialog.getByRole("button", { name: "导出" }).click();
+  expect((await downloadPromise).suggestedFilename()).toMatch(/^ai-daily-reading-.*\.json$/);
+  await dialog.getByRole("button", { name: "关闭搜索与阅读工具" }).click();
+
+  await page.evaluate(() => window.localStorage.removeItem("ai-daily-library-v1"));
+  await page.reload();
+  await page.getByRole("button", { name: /搜索，⌘K/ }).click();
+  await expect(page.getByRole("tab", { name: /收藏 0/ })).toBeVisible();
+  await page.locator('input[type="file"]').setInputFiles({ name: "reading.json", mimeType: "application/json", buffer: Buffer.from(stored!) });
+  await expect(page.getByRole("tab", { name: /收藏 1/ })).toBeVisible();
+  await page.keyboard.press("Escape");
+  await expect(page.getByRole("dialog", { name: "搜索与阅读工具" })).toBeHidden();
+  await page.keyboard.press("Control+k");
+  await expect(page.getByRole("dialog", { name: "搜索与阅读工具" })).toBeVisible();
+  await page.screenshot({ path: "shots/e2e/library-command.png" });
+  expect(errors).toEqual([]);
+});
+
+test("B 站、周报、趋势与渠道健康页面可用", async ({ page }) => {
+  const errors = collectErrors(page);
+  for (const [route, heading] of [
+    ["/bilibili", "B 站 AI 频道"],
+    ["/weekly", "本周必读"],
+    ["/trends", "哪些话题正在升温"],
+    ["/status", "渠道与运行状态"],
+  ] as const) {
+    await page.goto(route);
+    await expect(page.getByRole("heading", { name: heading }).first()).toBeVisible();
+  }
+  await page.goto("/trends");
+  await expectNoSeriousA11yIssues(page);
+  await page.screenshot({ path: "shots/e2e/trends-desktop.png", fullPage: true });
+  await page.goto("/status");
+  await expectNoSeriousA11yIssues(page);
+  await page.screenshot({ path: "shots/e2e/source-health.png", fullPage: true });
+  expect(errors).toEqual([]);
+});
+
+test("公开 JSON API、llms.txt、OpenAPI 与 MCP 只读工具", async ({ request }) => {
+  const latest = await request.get("/api/v1/daily/latest.json");
+  expect(latest.ok()).toBe(true);
+  expect((await latest.json()).items.length).toBeGreaterThan(0);
+
+  const items = await request.get("/api/v1/items.json?q=AI&days=30&limit=5");
+  expect(items.ok()).toBe(true);
+  const itemBody = await items.json();
+  expect(itemBody.count).toBeLessThanOrEqual(5);
+  expect(itemBody.items.length).toBe(itemBody.count);
+
+  for (const route of ["/api/v1/trends.json", "/api/v1/events.json", "/api/v1/weekly/latest.json", "/api/v1/source-health.json", "/openapi-v1.json"]) {
+    expect((await request.get(route)).ok()).toBe(true);
+  }
+  const category = await request.get(`/api/v1/category/${encodeURIComponent("智能体")}.json`);
+  expect(category.ok()).toBe(true);
+
+  const llms = await request.get("/llms.txt");
+  expect(llms.ok()).toBe(true);
+  expect(await llms.text()).toContain("/api/mcp");
+
+  const init = await request.post("/api/mcp", { data: { jsonrpc: "2.0", id: 1, method: "initialize", params: { protocolVersion: "2024-11-05" } } });
+  expect(init.ok()).toBe(true);
+  expect((await init.json()).result.serverInfo.name).toBe("ai-daily");
+
+  const list = await request.post("/api/mcp", { data: { jsonrpc: "2.0", id: 2, method: "tools/list" } });
+  expect((await list.json()).result.tools.map((tool: { name: string }) => tool.name)).toContain("search_news");
+
+  const call = await request.post("/api/mcp", { data: { jsonrpc: "2.0", id: 3, method: "tools/call", params: { name: "search_news", arguments: { q: "AI", days: 30, limit: 3 } } } });
+  const callBody = await call.json();
+  expect(callBody.result.isError).toBe(false);
+  expect(JSON.parse(callBody.result.content[0].text).length).toBeLessThanOrEqual(3);
 });

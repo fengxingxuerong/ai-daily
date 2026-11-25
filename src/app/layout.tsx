@@ -3,7 +3,8 @@ import "./globals.css";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { Assistant } from "@/components/Assistant";
-import { getMeta } from "@/lib/data";
+import { getAllItems, getMeta } from "@/lib/data";
+import { LibraryProvider } from "@/components/NewsLibrary";
 import { SITE_DESCRIPTION, SITE_LOCALE, SITE_NAME, SITE_TAGLINE, SITE_URL } from "@/lib/site";
 
 const TITLE = `${SITE_NAME} · ${SITE_TAGLINE}`;
@@ -56,14 +57,17 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   const meta = getMeta();
+  const libraryItems = getAllItems();
   return (
     <html lang="zh-CN">
       <body>
         <div className="site-bg" aria-hidden="true" />
-        <SiteHeader lastReportDate={meta.lastReportDate} />
-        <main>{children}</main>
-        <SiteFooter lastUpdated={meta.lastRunAt} />
-        <Assistant />
+        <LibraryProvider items={libraryItems}>
+          <SiteHeader lastReportDate={meta.lastReportDate} />
+          <main>{children}</main>
+          <SiteFooter lastUpdated={meta.lastRunAt} />
+          <Assistant />
+        </LibraryProvider>
       </body>
     </html>
   );

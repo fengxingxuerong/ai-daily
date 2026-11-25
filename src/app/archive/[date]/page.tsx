@@ -112,7 +112,7 @@ export default async function ReportDetailPage({ params }: PageProps) {
         <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_320px]">
           <div className="min-w-0">
             <SectionTitle index="02" title="全部条目" desc={`共 ${report.items.length} 条，按影响度排序。`} />
-            <ReportFeed items={report.items} />
+            <ReportFeed items={report.items} date={report.date} />
           </div>
           <aside className="flex flex-col gap-4 lg:sticky lg:top-[84px] lg:self-start">
             <MiniLeaderboard models={models} />

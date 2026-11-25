@@ -22,6 +22,12 @@ const RSS_FEEDS = [
   { id: "verge", name: "The Verge AI", url: "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", filter: false, limit: 6 },
 ];
 
+function sourceErrorMessage(error) {
+  return String(error?.message || error)
+    .replace(/https?:\/\/\S+/gi, "[url]")
+    .slice(0, 240);
+}
+
 function makeItem(partial) {
   const url = canonicalUrl(partial.url);
   return {
@@ -299,74 +305,84 @@ async function fetchRSSFeed(feed) {
     );
 }
 
-async function fetchRSSHub() {
-  const base = (process.env.RSSHUB_BASE || "").replace(/\/+$/, "");
-  if (!base) return [];
-  const routes = [
-    { route: "/zhihu/hotlist", name: "知乎热榜", filter: true, limit: 8 },
-    { route: "/twitter/user/OpenAI", name: "X · OpenAI", filter: false, limit: 5 },
-    { route: "/twitter/user/AnthropicAI", name: "X · Anthropic", filter: false, limit: 5 },
-    { route: "/twitter/user/GoogleDeepMind", name: "X · DeepMind", filter: false, limit: 5 },
-    { route: "/twitter/user/Kimi_Moonshot", name: "X · Kimi", filter: false, limit: 5 },
-  ];
-  const results = await Promise.allSettled(
-    routes.map(async (route) => {
-      const xml = await fetchText(`${base}${route.route}`, {}, 18000);
-      const parsed = parseFeed(xml);
-      return parsed.items
-        .filter((entry) => entry.title && entry.link && (!route.filter || isAIRelevant(entry.title, entry.description)))
-        .slice(0, route.limit)
-        .map((entry) =>
-          makeItem({
-            source: route.route.includes("twitter") ? "x" : "zhihu",
-            sourceName: route.name,
-            title: entry.title,
-            url: entry.link,
-            publishedAt: parseDateSafe(entry.pubDate),
-            excerpt: entry.description,
-            author: entry.author,
-          }),
-        );
-    }),
-  );
-  const items = [];
-  for (const result of results) {
-    if (result.status === "fulfilled") items.push(...result.value);
-  }
-  return items;
-}
-
 export async function collectAll() {
   const errors = [];
-  const items = [];
-
+  const sourceRuns = [];
   const tasks = [
-    { name: "bilibili", run: fetchBilibili },
-    { name: "hackernews", run: fetchHackerNews },
-    { name: "arxiv", run: fetchArxiv },
-    { name: "github", run: fetchGitHub },
-    { name: "github-trending", run: fetchGitHubTrending },
-    { name: "weibo", run: fetchWeibo },
-    { name: "rss", run: async () => {
-      const results = await Promise.allSettled(RSS_FEEDS.map((feed) => fetchRSSFeed(feed)));
-      const collected = [];
-      results.forEach((result, index) => {
-        if (result.status === "fulfilled") collected.push(...result.value);
-        else errors.push({ source: RSS_FEEDS[index].name, message: String(result.reason?.message || result.reason) });
-      });
-      return collected;
-    } },
-    { name: "rsshub", run: fetchRSSHub },
+    { id: "bilibili", name: "B 站", run: fetchBilibili },
+    { id: "hackernews", name: "Hacker News", run: fetchHackerNews },
+    { id: "arxiv", name: "arXiv", run: fetchArxiv },
+    { id: "github", name: "GitHub 新项目", run: fetchGitHub },
+    { id: "github-trending", name: "GitHub 热榜", run: fetchGitHubTrending },
+    { id: "weibo", name: "微博热搜", run: fetchWeibo },
+    ...RSS_FEEDS.map((feed) => ({ id: feed.id, name: feed.name, run: () => fetchRSSFeed(feed) })),
   ];
 
-  const results = await Promise.allSettled(tasks.map((task) => task.run()));
-  results.forEach((result, index) => {
-    if (result.status === "fulfilled") {
-      items.push(...result.value);
-    } else {
-      errors.push({ source: tasks[index].name, message: String(result.reason?.message || result.reason) });
+  const rsshubBase = (process.env.RSSHUB_BASE || "").replace(/\/+$/, "");
+  if (rsshubBase) {
+    const routes = [
+      { route: "/zhihu/hotlist", name: "知乎热榜" },
+      { route: "/twitter/user/OpenAI", name: "X · OpenAI" },
+      { route: "/twitter/user/AnthropicAI", name: "X · Anthropic" },
+      { route: "/twitter/user/GoogleDeepMind", name: "X · DeepMind" },
+      { route: "/twitter/user/Kimi_Moonshot", name: "X · Kimi" },
+    ];
+    for (const route of routes) {
+      tasks.push({
+        id: `rsshub:${route.route}`,
+        name: route.name,
+        run: async () => {
+          const xml = await fetchText(`${rsshubBase}${route.route}`, {}, 18000);
+          const parsed = parseFeed(xml);
+          return parsed.items
+            .filter((entry) => entry.title && entry.link && (!route.route.includes("zhihu") || isAIRelevant(entry.title, entry.description)))
+            .slice(0, route.route.includes("twitter") ? 5 : 8)
+            .map((entry) =>
+              makeItem({
+                source: route.route.includes("twitter") ? "x" : "zhihu",
+                sourceName: route.name,
+                title: entry.title,
+                url: entry.link,
+                publishedAt: parseDateSafe(entry.pubDate),
+                excerpt: entry.description,
+                author: entry.author,
+              }),
+            );
+        },
+      });
     }
-  });
+  }
 
-  return { items, errors };
+  async function runTask(task) {
+    const startedAt = Date.now();
+    try {
+      const collected = await task.run();
+      const relevantCount = collected.filter((item) => isAIRelevant(item.title, item.excerpt)).length;
+      sourceRuns.push({
+        id: task.id,
+        name: task.name,
+        status: collected.length ? "healthy" : "degraded",
+        fetched: collected.length,
+        relevantCount,
+        durationMs: Date.now() - startedAt,
+      });
+      return collected;
+    } catch (error) {
+      const message = sourceErrorMessage(error);
+      sourceRuns.push({
+        id: task.id,
+        name: task.name,
+        status: "failed",
+        fetched: 0,
+        relevantCount: 0,
+        durationMs: Date.now() - startedAt,
+        error: message,
+      });
+      errors.push({ source: task.name, message });
+      return [];
+    }
+  }
+
+  const results = await Promise.all(tasks.map(runTask));
+  return { items: results.flat(), errors, sourceRuns };
 }

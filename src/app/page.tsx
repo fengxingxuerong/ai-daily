@@ -78,7 +78,7 @@ export default function HomePage() {
               title="全部资讯"
               desc={`共 ${report.items.length} 条，按影响度排序。点击标题跳转原文。`}
             />
-            <ReportFeed items={report.items} />
+            <ReportFeed items={report.items} date={report.date} />
           </div>
 
           <aside className="no-scrollbar flex flex-col gap-4 lg:sticky lg:top-[84px] lg:max-h-[calc(100vh-100px)] lg:self-start lg:overflow-y-auto lg:pb-4">

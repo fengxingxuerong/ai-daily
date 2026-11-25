@@ -6,7 +6,12 @@
 - **九个分类**：模型发布、产品应用、开源项目、研究论文、行业动态、教程观点、硬件算力、智能体、免费资源
 - **旗舰矩阵**：只收录三项成绩齐全的当前旗舰，采用 FrontierCode-AA 2.0 代码、HLE-Diamond 推理、AutomationBench-AA 工具调用三项独立评测
 - **可追溯**：每项分数保存原始指标、模型版本、评测模式、来源 URL 与日期；缺少同套件成绩的型号进入 watchlist，LLM 不参与评分
-- **全自动**：GitHub Actions 每日抓取 → 写 JSON → 提交 → Vercel 自动构建
+- **全自动**：GitHub Actions 每日抓取 → 写 JSON → 提交 → 连接 Vercel 后自动构建
+- **搜索与阅读**：全文搜索、⌘K、来源/时间/分类筛选、收藏、已读、历史与本地导入导出
+- **B 站频道**：最近七天 AI 视频聚合，每日保留 2 个入选名额
+- **周报与趋势**：每周简报、话题升温、跨来源事件时间线
+- **开放数据**：公开 JSON API、OpenAPI、`llms.txt` 与只读 MCP
+- **渠道健康**：逐源成功率、AI 含量、连续失败与最近成功时间
 - **站内更新**：直接对助手说“更新今天的 AI 日报”，任务完成后页面自动刷新
 
 ## 快速开始
@@ -43,6 +48,8 @@ npm run build                 # 生产构建（会自动跑数据校验）
 npm run check                 # typecheck + 数据校验 + 单测，提交前跑这个
 npm run check:data            # 只校验 data/ 的自洽性
 npm run check:freshness       # 校验当天日报、运行时间、来源错误与降级状态
+npm run insights:build        # 从现有日报重算周报、话题趋势与事件时间线
+npm run sources:check         # 试抓全部渠道并更新 source-health.json；有失败时退出 1
 npm test                      # 只跑单测
 npm run check:e2e             # 构建后用真实浏览器跑首页、助手、移动端、接口与无障碍门禁
 ```
@@ -61,10 +68,11 @@ npm run check:e2e             # 构建后用真实浏览器跑首页、助手、
 
 `check-data.mjs` 校验的内容：
 
-- `config` / `models` / `leaderboard` / `meta` / `reports` 的 schema（zod），以及三项权重和为 1、模型 id 不重复、来源字段齐全；
+- `config` / `models` / `leaderboard` / `meta` / `reports` / `insights` / `source-health` 的 schema（zod），以及三项权重和为 1、模型 id 不重复、来源字段齐全；
 - 每个基准分数必须来自 `artificialanalysis.ai`，并标为 `independent-evaluation`；只接受 FrontierCode-AA 2.0、HLE-Diamond、AutomationBench-AA，且排名模型必须三项齐全；
 - `leaderboard.json` 的行数、rank、score、coverage 必须与 `models.json` 重算值一致；
-- 日报与索引双向对应，`itemCount` / `headline` / `stats.selected` 对得上，`topStoryIds` 都在 items 里，条目按 importance 降序。
+- 日报与索引双向对应，`itemCount` / `headline` / `stats.selected` 对得上，`topStoryIds` 都在 items 里，条目按 importance 降序；
+- 源健康计数、成功率、AI 比例自洽；事件条目 `key` 必须等于 `date:id`。
 
 基准结果超过 180 天未更新会报警告但不阻断，页面会保留观测日期。`prebuild` 已挂上 `check:data`，Vercel 构建时坏数据会直接失败而不是静默出空白页。每日工作流在提交前额外运行 `check:freshness`：默认要求 30 小时内生成当天日报、最多 2 个来源错误且不能意外降级到自动摘录；不达标时工作流失败并保留线上旧页面。
 
@@ -135,6 +143,8 @@ data/
   models.json            # 模型基线数据（站点唯一事实来源）
   leaderboard.json        # 由 models.json 重算的榜单快照
   meta.json              # 最近运行状态
+  insights.json         # 周报、话题趋势与事件时间线
+  source-health.json    # 逐源抓取健康快照
   reports/
     index.json           # 日报索引
     YYYY-MM-DD.json      # 每日日报
@@ -142,6 +152,8 @@ scripts/
   pipeline.mjs           # 主流程：抓取 → 选稿 → 日报 → 榜单
   check-data.mjs         # 数据结构与跨文件一致性
   check-freshness.mjs    # 当天日报、来源健康与降级门禁
+  check-sources.mjs      # 逐源试抓与健康快照
+  build-insights.mjs     # 周报、趋势与事件时间线重算
   lib/sources.mjs        # 抓取调度与统一 item 结构
   lib/bilibili.mjs       # B 站热榜 / 搜索
   lib/feeds.mjs          # RSS / Atom 解析
@@ -216,6 +228,29 @@ LICENSE                  # MIT 许可证
   author: ""
 }
 ```
+
+## 搜索、B 站与趋势
+
+- 顶部“搜索”或 `Ctrl/⌘ + K` 打开跨归档全文搜索；信息流支持来源、时间范围与分类筛选。
+- 收藏、已读和阅读历史只保存在当前浏览器，可在搜索面板导入/导出 JSON，不需要账号。
+- `/bilibili` 展示最近七天通过 AI 相关性筛选的 B 站内容；pipeline 在候选有效时保留至少 2 个 B 站名额。
+- `/weekly` 生成按原文链接去重的每周简报；`/trends` 展示近七天话题变化与跨来源事件时间线。
+- `/status` 展示逐源抓取状态、条数、AI 含量、历史成功率、连续失败和最后成功时间。
+
+## 公开 API 与 MCP
+
+所有接口只读、无需 Key，返回公开日报数据，不包含凭证、日志或用户阅读状态：
+
+- `GET /api/v1/daily/latest.json`
+- `GET /api/v1/items.json?q=agent&days=7&limit=20`
+- `GET /api/v1/category/{category}.json`
+- `GET /api/v1/trends.json`
+- `GET /api/v1/events.json`
+- `GET /api/v1/weekly/latest.json`
+- `GET /api/v1/source-health.json`
+- `GET /openapi-v1.json`：OpenAPI 3.1 描述
+- `GET /llms.txt`：Agent 接入说明
+- `POST /api/mcp`：Streamable HTTP MCP，工具包括 `get_latest_daily`、`search_news`、`get_trends`、`get_weekly`、`get_source_health`
 
 ## 纠错与隐私
 

@@ -21,7 +21,9 @@ import {
   writeJSON,
 } from "./lib/utils.mjs";
 import { collectAll } from "./lib/sources.mjs";
-import { applyQuotas, applyReliabilityCaps, collapseEvents, entitiesOf } from "./lib/editorial.mjs";
+import { applyQuotas, applyReliabilityCaps, applySourceMinimums, collapseEvents, entitiesOf } from "./lib/editorial.mjs";
+import { mergeSourceHealth } from "./lib/source-health.mjs";
+import { buildInsights } from "./lib/intelligence.mjs";
 import { chatJSON, hasLLM, llmLabel } from "./lib/llm.mjs";
 import { SummaryItemSchema } from "./lib/schemas.mjs";
 import { DIMENSIONS, buildBoards, defaultInsight, withBenchmarks } from "./lib/leaderboard.mjs";
@@ -40,6 +42,7 @@ const config = readJSON(filePath("data/config.json"), {
 });
 const modelsDoc = readJSON(filePath("data/models.json"), { models: [] });
 const meta = readJSON(filePath("data/meta.json"), {});
+const sourceHealth = readJSON(filePath("data/source-health.json"), { sources: [] });
 
 function rankCandidates(items) {
   const now = Date.now();
@@ -179,7 +182,12 @@ ${JSON.stringify(chunk.map(compactCandidate))}`;
   merged.sort((a, b) => b.importance - a.importance);
   const collapsed = collapseEvents(merged);
   const capped = applyReliabilityCaps(collapsed);
-  const selected = applyQuotas(capped, config.maxReportItems || 24);
+  const selected = applySourceMinimums(
+    applyQuotas(capped, config.maxReportItems || 24),
+    capped,
+    config.maxReportItems || 24,
+    { bilibili: 2 },
+  );
   if (!selected.length) throw new Error("LLM 未返回任何有效条目");
 
   let headline = selected[0].title;
@@ -254,7 +262,8 @@ ${JSON.stringify(selected.map((item) => ({ id: item.id, title: item.title, summa
 }
 
 function buildFallbackReport({ candidates, fetched, error }) {
-  const picked = candidates.slice(0, Math.min(18, config.maxReportItems || 24));
+  const max = config.maxReportItems || 24;
+  const picked = applySourceMinimums(candidates.slice(0, Math.min(18, max)), candidates, max, { bilibili: 2 });
   const items = picked.map((item, index) => {
     const text = `${item.title} ${item.excerpt}`;
     const tags = [...new Set(matchedTerms(text))].slice(0, 3);
@@ -306,7 +315,7 @@ async function main() {
   console.log(`\n=== AI 日报流水线 · ${date} ===`);
   console.log(`[env] 编辑模型：${llmLabel()}${dryRun ? " · DRY RUN" : ""}`);
 
-  const { items: rawItems, errors } = await collectAll();
+  const { items: rawItems, errors, sourceRuns } = await collectAll();
   for (const error of errors) console.warn(`[fetch] ${error.source} 失败：${error.message}`);
 
   const deduped = dedupeItems(rawItems.filter((item) => item.title && item.url));
@@ -334,6 +343,13 @@ async function main() {
   if (!dryRun) {
     writeJSON(filePath("data/reports", `${date}.json`), report);
     updateReportIndex(report);
+    const reportIndex = readJSON(filePath("data/reports/index.json"), []);
+    const reports = reportIndex
+      .slice(0, 60)
+      .map((entry) => readJSON(filePath("data/reports", `${entry.date}.json`), null))
+      .filter(Boolean);
+    writeJSON(filePath("data/source-health.json"), mergeSourceHealth(sourceHealth, sourceRuns, nowISO()));
+    writeJSON(filePath("data/insights.json"), buildInsights(reports));
   }
   console.log(`[report] ${report.items.length} 条 · ${report.generatedBy} · ${truncate(report.headline, 40)}`);
   console.log(`[top] ${report.items.slice(0, 5).map((item) => item.title).join(" | ")}`);
@@ -358,6 +374,7 @@ async function main() {
       fetched: rawItems.length,
       selected: report.items.length,
       errors: errors.length,
+      failedSources: errors.map((error) => error.source),
       generatedBy: report.generatedBy,
     },
     lastModelsUpdate: modelsDoc.updatedAt,
@@ -367,7 +384,7 @@ async function main() {
   console.log(`[models] 基准矩阵 ${models.length} 个模型 · 完整覆盖 ${models.filter((model) => model.overall !== null).length} 个`);
   console.log(`[done] ${((Date.now() - startedAt) / 1000).toFixed(1)}s`);
   if (dryRun) console.log("[dry-run] 未写入任何文件\n");
-  else console.log(`[write] data/reports/${date}.json · data/leaderboard.json\n`);
+  else console.log(`[write] data/reports/${date}.json · data/leaderboard.json · data/source-health.json · data/insights.json\n`);
 }
 
 main().catch((error) => {

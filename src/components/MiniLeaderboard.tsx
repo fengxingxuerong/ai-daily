@@ -67,6 +67,10 @@ export function SourceBreakdown({ sourceCounts }: { sourceCounts: Record<string,
         <p className="side-title">本期来源</p>
         <span className="mono text-[9px] text-[var(--dim)]">{entries.length} 个</span>
       </div>
+      <Link href="/status" className="mono mt-4 flex items-center justify-between border-t border-[var(--line)] pt-3 text-[10px] tracking-[0.1em] text-[var(--muted)] transition-colors hover:text-[var(--acid)]">
+        <span>查看全部渠道健康</span>
+        <span>→</span>
+      </Link>
       <div className="mt-3 space-y-2.5">
         {entries.map(([name, count]) => (
           <div key={name} className="flex items-center gap-3">

@@ -102,6 +102,8 @@ function fixture(mutate) {
       lastModelsUpdate: "2026-11-25",
       lastRun: { fetched: 10, selected: 2, errors: 0, generatedBy: "llm" },
     },
+    "insights.json": { generatedAt: "2026-11-25T00:00:00.000Z", weekly: [], trends: [], events: [] },
+    "source-health.json": { updatedAt: "2026-11-25T00:00:00.000Z", sources: [] },
     "reports/index.json": [{ date: "2026-11-24", headline: "测试头条标题", itemCount: 2, generatedAt: "2026-11-23T22:34:13.299Z", generatedBy: "llm" }],
     "reports/2026-11-24.json": report,
   };
@@ -248,4 +250,33 @@ test("勘误说明过短或时间非法会被拦下", () => {
     io.write("reports/2026-11-24.json", report);
   });
   assert.ok(invalidTime.errors.some((error) => /correction\.correctedAt/.test(error)), invalidTime.errors.join("\n"));
+});
+
+test("源健康条目计数与历史成功率必须自洽", () => {
+  const { errors } = fixture((io) => {
+    const health = io.read("source-health.json");
+    health.sources = [{
+      id: "rss", name: "RSS", active: true, status: "healthy", lastAttemptAt: "2026-11-25T08:00:00.000Z",
+      lastSuccessAt: "2026-11-25T08:00:00.000Z", lastError: null, consecutiveFailures: 0,
+      totalAttempts: 1, totalSuccesses: 1, successRate: 1, fetched: 1, relevantCount: 2, aiRatio: 2, durationMs: 10,
+    }];
+    io.write("source-health.json", health);
+  });
+  assert.ok(errors.some((error) => /relevantCount 不能大于 fetched/.test(error)), errors.join("\n"));
+  assert.ok(errors.some((error) => /aiRatio/.test(error)), errors.join("\n"));
+});
+
+test("事件条目 key 必须与日期和 id 一致", () => {
+  const { errors } = fixture((io) => {
+    const report = io.read("reports/2026-11-24.json");
+    const source = report.items[0];
+    const insights = io.read("insights.json");
+    insights.events = [{
+      id: "event-1", title: source.title, summary: source.summary, firstSeenAt: report.generatedAt, lastSeenAt: report.generatedAt,
+      sourceCount: 1, sources: [source.sourceName], heat: 80,
+      items: [{ ...source, date: report.date, key: "wrong", correction: null }],
+    }];
+    io.write("insights.json", insights);
+  });
+  assert.ok(errors.some((error) => /条目 key 与 date\/id 不一致/.test(error)), errors.join("\n"));
 });

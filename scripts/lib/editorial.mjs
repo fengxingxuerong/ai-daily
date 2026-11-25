@@ -172,6 +172,26 @@ export const FAMILY_CAPS = { github: 8 };
  * 先按来源/分类/平台族配额挑；人数不足 18 条时用 overflow 补齐，但补齐阶段仍守一条软上限
  * （分类配额的 2 倍），否则单一分类会靠补齐把配额架空。最后截到 max。
  */
+export function applySourceMinimums(selected, allItems, max, minimums = {}) {
+  const result = [...selected];
+  for (const [source, minimum] of Object.entries(minimums)) {
+    const candidates = allItems
+      .filter((item) => item.source === source && !result.some((picked) => picked.id === item.id))
+      .sort((a, b) => b.importance - a.importance);
+    for (const candidate of candidates) {
+      const count = result.filter((item) => item.source === source).length;
+      if (count >= minimum) break;
+      if (result.length >= max) {
+        const replaceAt = result.findLastIndex((item) => item.source !== source);
+        if (replaceAt < 0) break;
+        result.splice(replaceAt, 1);
+      }
+      result.push(candidate);
+    }
+  }
+  return result.sort((a, b) => b.importance - a.importance).slice(0, max);
+}
+
 export function applyQuotas(items, max) {
   const sourceCount = {};
   const categoryCount = {};

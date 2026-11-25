@@ -1,11 +1,11 @@
 {
-  "lastRunAt": "2026-11-24T19:05:55.014Z",
-  "lastReportDate": "2026-11-25",
+  "lastRunAt": "2026-11-25T17:37:53.862Z",
+  "lastReportDate": "2026-11-26",
   "lastModelsUpdate": "2026-11-25",
   "lastRun": {
-    "fetched": 172,
-    "selected": 23,
-    "errors": 0,
+    "fetched": 160,
+    "selected": 21,
+    "errors": 1,
     "generatedBy": "llm"
   }
 }

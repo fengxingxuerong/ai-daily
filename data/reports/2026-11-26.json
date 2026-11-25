@@ -1,0 +1,458 @@
+{
+  "date": "2026-11-26",
+  "generatedAt": "2026-11-25T17:37:53.850Z",
+  "generatedBy": "llm",
+  "model": "bailu-2.8",
+  "headline": "模型架构求变，Agent 工具链密集开源",
+  "overview": "今天的主线是「底座」与「工具」同时推进：GLM-5.4 以循环 Transformer 架构切入通用编码，开源侧则集中出现 magpie、Vercel ui、agent-autoloop 等把编码 Agent 接入多模型、驱动界面的项目。产业面，英伟达芯片流向 Megaspeed 的调查与 AI 数据中心建设放缓，提示算力扩张正遭遇合规与资金双重约束。需要保留的是：GLM-5.4 目前仅有标题级信息，基准成绩与开放方式均未确认；Tidal 禁 AI 音乐的执行细则、Mac 推理引擎的速度对比也均为单方说法，不宜当作定论。",
+  "topStoryIds": [
+    "5094532b4e2e",
+    "9edbb62c9bcf",
+    "0365ec89c7e5"
+  ],
+  "items": [
+    {
+      "id": "5094532b4e2e",
+      "title": "GLM-5.4 发布：首个循环 Transformer 主攻通用编码",
+      "summary": "GLM-5.4 发布，官方称这是团队首个循环 Transformer 架构，方向是通用编码能力。候选信息仅有标题，具体基准成绩与开放方式仍待确认。",
+      "category": "模型发布",
+      "tags": [
+        "GLM",
+        "循环Transformer",
+        "编码"
+      ],
+      "importance": 88,
+      "editorNote": "循环架构能否兑现编码增益待验证",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://z.ai/blog/glm-5.4",
+      "originalTitle": "GLM-5.4: Toward generalized coding with our first loop transformer",
+      "publishedAt": "2026-11-23T10:06:43Z",
+      "heat": 1175,
+      "thumbnail": null
+    },
+    {
+      "id": "9edbb62c9bcf",
+      "title": "英伟达芯片流向 Megaspeed 受查，黄仁勋待回应",
+      "summary": "TechCrunch 报道称，调查核心在于英伟达是否知晓这批芯片的最终流向，以及黄仁勋与 Megaspeed 一位高管的关系，是否让公司有理由怀疑其给出的保证。",
+      "category": "行业动态",
+      "tags": [
+        "英伟达",
+        "芯片",
+        "合规"
+      ],
+      "importance": 88,
+      "editorNote": "关注点从算力技术转向合规与知情责任",
+      "source": "rss",
+      "sourceName": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed",
+      "originalTitle": "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed",
+      "publishedAt": "2026-11-25T13:00:00.000Z",
+      "heat": 0,
+      "thumbnail": null,
+      "alsoReportedBy": [
+        "B 站热榜"
+      ]
+    },
+    {
+      "id": "0365ec89c7e5",
+      "title": "magpie：菜单栏统一调度各家编码 Agent",
+      "summary": "开源工具 magpie 用 Go 编写，可在菜单栏把 Codex、Claude Code 等编码 Agent 接到 DeepSeek、Kimi 等不同模型上，GitHub 星标已超 4.1 万。",
+      "category": "智能体",
+      "tags": [
+        "编码Agent",
+        "模型路由",
+        "开源工具"
+      ],
+      "importance": 84,
+      "editorNote": "多模型混用变简单，稳定性待验证",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/yetone/magpie",
+      "originalTitle": "yetone/magpie · Every agent's model. One place. Codex on DeepSeek, Claude C…",
+      "publishedAt": "2026-11-25T17:17:31Z",
+      "heat": 41431,
+      "thumbnail": null
+    },
+    {
+      "id": "b145c01d75a1",
+      "title": "谷歌开源 Agent 软件设计评审插件",
+      "summary": "谷歌开源 elephant-goldfish-model 插件，用 Agent 辅助软件设计与评审，Python 实现，GitHub 星标约 2.3 万。",
+      "category": "开源项目",
+      "tags": [
+        "Google",
+        "Agent",
+        "软件工程"
+      ],
+      "importance": 76,
+      "editorNote": "大厂出手做 Agent 工程化，值得一看",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/google/elephant-goldfish-model",
+      "originalTitle": "google/elephant-goldfish-model · Open-source plugin for designing and reviewing software wit…",
+      "publishedAt": "2026-11-25T16:52:54Z",
+      "heat": 22962,
+      "thumbnail": null
+    },
+    {
+      "id": "28175a595e60",
+      "title": "亚马逊与 Meta 洽谈解除 Muse 购物智能体封禁",
+      "summary": "据报道，亚马逊正与 Meta 洽谈，拟结束对购物智能体 Muse 长达两个月的封堵，谈判核心是智能体在电商平台上的行为规则与权限边界。",
+      "category": "智能体",
+      "tags": [
+        "智能体",
+        "电商",
+        "Meta",
+        "平台规则"
+      ],
+      "importance": 74,
+      "editorNote": "智能体进电商，规则博弈才刚开始",
+      "source": "rss",
+      "sourceName": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse",
+      "originalTitle": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
+      "publishedAt": "2026-11-25T14:10:18.000Z",
+      "heat": 0,
+      "thumbnail": null
+    },
+    {
+      "id": "81ecb7742efe",
+      "title": "NariQ让Qwen3.8-27B以3bit运行",
+      "summary": "NariQ 将 Qwen3.8-27B 量化到 3 bit 或更低，称在 Agent、数学、多语言推理与图像理解任务中接近 BF16 质量。作者称这是首个 10GB 文件内的该级量化。",
+      "category": "研究论文",
+      "tags": [
+        "量化",
+        "Qwen",
+        "推理成本"
+      ],
+      "importance": 71,
+      "editorNote": "小量化模型继续压低本地部署门槛。",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF",
+      "originalTitle": "NariQ: BF16-level Qwen3.8-27B in a 10 GB file",
+      "publishedAt": "2026-11-23T13:42:38Z",
+      "heat": 195,
+      "thumbnail": null
+    },
+    {
+      "id": "983a3c8a0a32",
+      "title": "开源项目收录 170+ 免费编码模型，支持 CLI 安装",
+      "summary": "GitHub 项目 vava-nessa/free-coding-models 汇总 15 家以上提供方的 170 多个免费编码 LLM，支持实时查找、基准测试与命令行安装，已获约 2900 星。",
+      "category": "免费资源",
+      "tags": [
+        "免费模型",
+        "编码模型",
+        "CLI"
+      ],
+      "importance": 71,
+      "editorNote": "清单实用，但模型质量仍需自行验证",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/vava-nessa/free-coding-models",
+      "originalTitle": "vava-nessa/free-coding-models · Find, benchmark and install in CLI 170+ FREE coding LLM mod…",
+      "publishedAt": "2026-11-23T04:31:35Z",
+      "heat": 2949,
+      "thumbnail": null
+    },
+    {
+      "id": "97c28dfefe84",
+      "title": "dsh-Go：把 DeepSeek Harness 装进手机",
+      "summary": "开源项目 dsh-Go 用 Dart 编写，让 DeepSeek Harness 在手机本机运行，也可远程操控电脑，GitHub 星标约 3.2 万。",
+      "category": "产品应用",
+      "tags": [
+        "DeepSeek",
+        "移动端",
+        "远程控制"
+      ],
+      "importance": 70,
+      "editorNote": "手机端跑 Agent，续航与体验是关键",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "originalTitle": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "publishedAt": "2026-11-25T14:58:28Z",
+      "heat": 31886,
+      "thumbnail": null
+    },
+    {
+      "id": "f6730ac844fe",
+      "title": "AI 数据中心建设变难，neocloud 厂商承压",
+      "summary": "TechCrunch 报道，英伟达明确不会为尚未就绪的 AI 数据中心兜底，同时 neocloud 厂商面临工期延误与债务成本上升，扩张节奏受到挤压。",
+      "category": "硬件算力",
+      "tags": [
+        "数据中心",
+        "算力",
+        "英伟达",
+        "neocloud"
+      ],
+      "importance": 70,
+      "editorNote": "算力扩张从抢卡转向拼资金与工程",
+      "source": "rss",
+      "sourceName": "TechCrunch AI",
+      "url": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it",
+      "originalTitle": "AI data centers are becoming harder to build, and neoclouds are feeling it",
+      "publishedAt": "2026-11-25T15:41:43.000Z",
+      "heat": 0,
+      "thumbnail": null
+    },
+    {
+      "id": "45e2e7f383aa",
+      "title": "智元灵心平台一年孵化超 3 万个机器人智能体",
+      "summary": "智元推出具身智能生态技术体系 AIMA，并称灵心平台一年内孵化超 3 万个机器人智能体，主打零基础开发与开放生态。",
+      "category": "智能体",
+      "tags": [
+        "具身智能",
+        "智能体",
+        "智元",
+        "开发平台"
+      ],
+      "importance": 68,
+      "editorNote": "数量可观，实际落地质量仍待观察",
+      "source": "rss",
+      "sourceName": "量子位",
+      "url": "https://www.qbitai.com/2026/11/512715.html",
+      "originalTitle": "零基础也能做开发，智元灵心平台一年孵化超3万个机器人智能体",
+      "publishedAt": "2026-11-25T14:32:57.000Z",
+      "heat": 0,
+      "thumbnail": null
+    },
+    {
+      "id": "6cd333e9aa7f",
+      "title": "Vercel开源ui库让Agent驱动下一代UI",
+      "summary": "Vercel Labs 发布 TypeScript 开源项目 ui，为 AI Agent 提供构建并驱动用户界面的行为库。项目面向下一代人机交互，目前 GitHub 星标约 7466。",
+      "category": "智能体",
+      "tags": [
+        "Vercel",
+        "Agent UI",
+        "开源"
+      ],
+      "importance": 62,
+      "editorNote": "关注 Agent 从调用工具到驱动界面的延伸。",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/vercel-labs/ui",
+      "originalTitle": "vercel-labs/ui · A library of behaviors for agents to build and drive the ne…",
+      "publishedAt": "2026-11-25T16:39:47Z",
+      "heat": 7466,
+      "thumbnail": null
+    },
+    {
+      "id": "676bccdabb36",
+      "title": "AIChipBench：评测 LLM 智能体做 AI 加速器设计",
+      "summary": "arXiv 论文提出 AIChipBench，用基准测试评估 LLM 智能体自动完成 AI 加速器设计的能力，并指出硬件状态更新错误可能延迟多步才暴露。",
+      "category": "研究论文",
+      "tags": [
+        "基准测试",
+        "芯片设计",
+        "智能体",
+        "arXiv"
+      ],
+      "importance": 60,
+      "editorNote": "把芯片设计纳入 Agent 评测，值得关注",
+      "source": "arxiv",
+      "sourceName": "arXiv",
+      "url": "https://arxiv.org/abs/2611.33093v1",
+      "originalTitle": "AIChipBench: Benchmarking LLM Agents for Automated AI Accelerator Design",
+      "publishedAt": "2026-11-24T18:28:41.000Z",
+      "heat": 0,
+      "thumbnail": null
+    },
+    {
+      "id": "315b1944e606",
+      "title": "ARTEX成社区接管版AI渗透测试系统",
+      "summary": "BaaRai 维护的 ARTEX 定位为可自托管、模型无关的 AI 自主渗透测试系统，强调证据支撑的发现。项目采用 AGPL-3.0，目前星标约 20357。",
+      "category": "开源项目",
+      "tags": [
+        "安全测试",
+        "开源",
+        "Agent"
+      ],
+      "importance": 58,
+      "editorNote": "安全 Agent 赛道热度继续上升。",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "originalTitle": "BaaRai/ARTEX · Actively maintained ARTEX: AI autonomous penetration testin…",
+      "publishedAt": "2026-11-24T19:49:01Z",
+      "heat": 20357,
+      "thumbnail": null
+    },
+    {
+      "id": "43d2fbf28dd4",
+      "title": "Carry：把各家 AI 对话存成本地 Markdown",
+      "summary": "Show HN 项目 Carry 可自动把 Gemini、ChatGPT、Claude、Grok 的对话保存为本地文件夹中的 Markdown，支持跨应用搜索与一键交接。",
+      "category": "产品应用",
+      "tags": [
+        "对话存档",
+        "本地优先",
+        "Markdown"
+      ],
+      "importance": 57,
+      "editorNote": "数据自主可控，但依赖各站页面结构",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://carry.md/",
+      "originalTitle": "Show HN: Carry – Save every AI conversations as Markdown, in a folder you Own",
+      "publishedAt": "2026-11-25T03:19:02Z",
+      "heat": 26,
+      "thumbnail": null,
+      "alsoReportedBy": [
+        "GitHub 新项目"
+      ]
+    },
+    {
+      "id": "68333e3ed4d2",
+      "title": "论文用 U 统计量改进 GRPO 推理训练",
+      "summary": "arXiv 论文针对 DeepSeek 提出后被广泛采用的 GRPO 及其众多变体，聚焦其中关键的组大小问题，提出基于 U 统计量的方法，用于训练大推理模型与智能体。",
+      "category": "研究论文",
+      "tags": [
+        "GRPO",
+        "强化学习",
+        "推理模型"
+      ],
+      "importance": 56,
+      "editorNote": "GRPO 变体泛滥，组大小的理论解释仍稀缺",
+      "source": "arxiv",
+      "sourceName": "arXiv",
+      "url": "https://arxiv.org/abs/2611.33064v1",
+      "originalTitle": "U-Statistics-Powered LLM Reasoning",
+      "publishedAt": "2026-11-24T18:05:01.000Z",
+      "heat": 0,
+      "thumbnail": null
+    },
+    {
+      "id": "969dd462482a",
+      "title": "agent-autoloop让命令行Agent后台自主跟进",
+      "summary": "KKKKhazix 开源 TypeScript 项目 agent-autoloop，让命令行 Agent 在后台自动接单并持续跟进，仅在不确定事项上发送卡片请求决策。项目星标约 6543。",
+      "category": "智能体",
+      "tags": [
+        "CLI Agent",
+        "自动化",
+        "开源"
+      ],
+      "importance": 55,
+      "editorNote": "后台代理的人机交接点值得关注。",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/KKKKhazix/agent-autoloop",
+      "originalTitle": "KKKKhazix/agent-autoloop · 让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
+      "publishedAt": "2026-11-25T02:00:44Z",
+      "heat": 6543,
+      "thumbnail": null
+    },
+    {
+      "id": "e213ef04a870",
+      "title": "Tidal 宣布禁止 AI 生成音乐上架",
+      "summary": "音乐流媒体 Tidal 宣布禁止 AI 生成音乐，成为又一家对生成式音频明确设限的平台，具体执行细则与识别方式尚未在讨论中展开。",
+      "category": "行业动态",
+      "tags": [
+        "版权",
+        "音乐",
+        "平台政策"
+      ],
+      "importance": 54,
+      "editorNote": "平台划线容易，识别执行才是难点",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://variety.com/2026/music/news/tidal-bans-ai-generated-music-1236956924",
+      "originalTitle": "Tidal bans AI-generated music",
+      "publishedAt": "2026-11-24T16:12:38Z",
+      "heat": 334,
+      "thumbnail": null
+    },
+    {
+      "id": "4f0ed76760ef",
+      "title": "本地 AI 入门指南：Inkling、Qwen 与 Unsloth",
+      "summary": "一篇面向新手的教程介绍如何用 Inkling、Qwen 与 Unsloth 在本地跑模型，覆盖环境准备与微调流程，在 Hacker News 获得较高讨论热度。",
+      "category": "教程观点",
+      "tags": [
+        "本地部署",
+        "Qwen",
+        "微调",
+        "教程"
+      ],
+      "importance": 50,
+      "editorNote": "适合作为本地部署的第一份清单",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
+      "originalTitle": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
+      "publishedAt": "2026-11-22T21:01:16Z",
+      "heat": 774,
+      "thumbnail": null
+    },
+    {
+      "id": "bbef1e94d167",
+      "title": "Claude Code可用代码生成99种电影风格",
+      "summary": "lemomo-ai 发布 lemo-opuscar，为 Claude Code 提供 99 种即用电影风格，每种包含风格提示词与 Claude Opus 5.5 生成的代码演示片。项目星标约 21026。",
+      "category": "开源项目",
+      "tags": [
+        "Claude Code",
+        "创意工具",
+        "开源"
+      ],
+      "importance": 49,
+      "editorNote": "代码生成视频风格化仍是演示属性。",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50630809",
+      "originalTitle": "Ask HN: Anthropic is accusing my company of distilling. How can I prove I'm not?",
+      "publishedAt": "2026-11-24T16:45:44Z",
+      "heat": 414,
+      "thumbnail": null
+    },
+    {
+      "id": "03e058b51ab2",
+      "title": "Mac本地推理引擎宣称快于llama.cpp",
+      "summary": "开发者发布 Mac 本地推理引擎，称运行 Inkling 2 Mini 时快于 llama.cpp、vllm-metal 和 mlx-lm。项目免费、私有，适合本地小模型推理场景。",
+      "category": "免费资源",
+      "tags": [
+        "Mac",
+        "本地推理",
+        "开源"
+      ],
+      "importance": 42,
+      "editorNote": "需独立复测才能确认性能优势。",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://www.subconscious.dev/local",
+      "originalTitle": "Show HN: Run Inkling 2 Mini on Mac Faster Than Anywhere Else",
+      "publishedAt": "2026-11-25T17:05:52Z",
+      "heat": 4,
+      "thumbnail": null
+    },
+    {
+      "id": "929f2b2360df",
+      "title": "Vibe coding 冲击乐器圈，合成器走向开源",
+      "summary": "The Verge 报道，强力的 vibe coding 智能体与 Reverse Engineer Anything 等工具在音乐硬件圈引发混乱，厂商被迫应对，Roland 等公司已开始作出回应。",
+      "category": "行业动态",
+      "tags": [
+        "vibe coding",
+        "开源硬件",
+        "合成器"
+      ],
+      "importance": 42,
+      "editorNote": "智能体降低逆向门槛，法律边界待厘清",
+      "source": "rss",
+      "sourceName": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware",
+      "originalTitle": "Has vibe coding made open source the new normal for synths?",
+      "publishedAt": "2026-11-25T13:00:00.000Z",
+      "heat": 0,
+      "thumbnail": null
+    }
+  ],
+  "stats": {
+    "fetched": 160,
+    "selected": 21,
+    "sources": {
+      "Hacker News": 7,
+      "TechCrunch AI": 3,
+      "GitHub 新项目": 7,
+      "量子位": 1,
+      "arXiv": 2,
+      "The Verge AI": 1
+    }
+  }
+}

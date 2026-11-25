@@ -2,11 +2,14 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { LibraryTrigger } from "./NewsLibrary";
 
 const NAV = [
   { href: "/", label: "今日日报" },
+  { href: "/bilibili", label: "B 站" },
   { href: "/models", label: "模型矩阵" },
   { href: "/leaderboard", label: "基准榜单" },
+  { href: "/trends", label: "趋势" },
   { href: "/archive", label: "归档" },
   { href: "/about", label: "关于" },
 ];
@@ -40,11 +43,14 @@ export function SiteHeader({ lastReportDate }: { lastReportDate: string | null }
           ))}
         </nav>
 
-        <div className="hidden shrink-0 items-center gap-2.5 md:flex">
-          <span className="live-dot" />
-          <span className="mono text-[10px] tracking-[0.08em] text-[var(--dim)]">
-            {lastReportDate ? `编辑部 ${lastReportDate.replaceAll("-", ".")}` : "等待首期"}
-          </span>
+        <div className="flex shrink-0 items-center gap-2.5">
+          <LibraryTrigger />
+          <div className="hidden items-center gap-2.5 lg:flex">
+            <span className="live-dot" />
+            <span className="mono text-[10px] tracking-[0.08em] text-[var(--dim)]">
+              {lastReportDate ? `编辑部 ${lastReportDate.replaceAll("-", ".")}` : "等待首期"}
+            </span>
+          </div>
         </div>
       </div>
     </header>

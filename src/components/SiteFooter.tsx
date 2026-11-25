@@ -20,8 +20,11 @@ export function SiteFooter({ lastUpdated }: { lastUpdated: string | null }) {
             <p className="kicker">导航</p>
             <div className="mt-3 flex flex-col gap-2.5">
               <Link href="/" className="footer-link">今日日报</Link>
+              <Link href="/bilibili" className="footer-link">B 站 AI 频道</Link>
+              <Link href="/trends" className="footer-link">趋势与事件</Link>
+              <Link href="/weekly" className="footer-link">每周简报</Link>
+              <Link href="/status" className="footer-link">渠道健康</Link>
               <Link href="/models" className="footer-link">权威基准矩阵</Link>
-              <Link href="/leaderboard" className="footer-link">基准榜单</Link>
               <Link href="/archive" className="footer-link">历史归档</Link>
             </div>
           </div>
@@ -56,7 +59,7 @@ export function SiteFooter({ lastUpdated }: { lastUpdated: string | null }) {
             © 2026 AI DAILY · AUTOMATED BY LLM
           </p>
           <p className="mono text-[10px] tracking-[0.08em] text-[var(--dim)]">
-            BUILT WITH NEXT.JS · DEPLOYED ON VERCEL
+            BUILT WITH NEXT.JS · POWERED BY GITHUB ACTIONS
           </p>
         </div>
       </div>

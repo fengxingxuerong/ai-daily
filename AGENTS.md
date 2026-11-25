@@ -16,7 +16,9 @@
 - 分数必须标为 `independent-evaluation`，并保存版本、模式、来源 URL、观测日期和抓取日期。
 - 不混用厂商自报、旧型号或不同 harness 分数；`models` 中的型号必须三项齐全，否则移入 `watchlist`。
 - 缺失成绩不能按 0 处理，也不能参与综合排名。
-- `scripts/check-data.mjs` 是数据门禁：只允许 `artificialanalysis.ai`，模型更新时间必须与 `meta.json` 一致。
+- `scripts/check-data.mjs` 是数据门禁：只允许 `artificialanalysis.ai`，模型更新时间必须与 `meta.json` 一致；`insights.json` 与 `source-health.json` 是必需产物。
+- pipeline 必须同步生成日报、索引、榜单、逐源健康和 insights；`npm run insights:build` 可纯本地重算周报/趋势/事件，`npm run sources:check` 会真实试抓并更新健康快照。
+- B 站候选有效时，最终日报至少保留 2 个 B 站条目；不得把空结果伪装成已入选。
 - 日报勘误通过条目上的 `correction: { note, correctedAt }` 留痕，保留原摘要与原文链接，不提供免认证编辑接口。
 - `scripts/check-freshness.mjs` 是发布门禁：默认要求 30 小时内的当天日报、最多 2 个来源错误且拒绝意外降级；每日工作流必须在提交前运行。
 - LLM 不参与模型评分，也不得根据新闻加减分。
@@ -25,6 +27,8 @@
 - 助手更新指令必须走确定性意图识别和 `/api/assistant/refresh`，不能让 LLM 自称已更新。更新任务每个 IP 10 分钟一次，本地同时只允许一个任务；线上默认走 GitHub Actions。
 - 助手聊天和刷新 POST 必须校验同源。本地限流可用内存；Vercel 必须配置 Upstash Redis REST，未配置、配置不完整或存储不可用时失败关闭。
 - 助手问题和最近六轮历史会外发所选模型服务商，界面必须保留隐私提示；不得声称服务商不会留存或训练。
+- 收藏、已读和阅读历史只能存浏览器 localStorage，并提供导入/导出；不得引入账号或上传用户阅读状态。
+- `/api/v1/*`、`/openapi-v1.json`、`/llms.txt`、`/api/mcp` 只读公开数据，不得返回 Key、日志、私有配置或编辑能力。
 
 ## 页面与组件
 
@@ -61,6 +65,9 @@
 | 类型、数据、单测全绿 | `npm run check` |
 | 生产构建可产出 | `npm run build` |
 | 当天日报与来源健康 | `npm run check:freshness` + `tests/freshness.test.mjs` |
+| 逐源健康与 insights 自洽 | `scripts/check-data.mjs` + `tests/intelligence.test.mjs` |
+| B 站最小配额 | `applySourceMinimums` + `tests/intelligence.test.mjs` |
+| 搜索、收藏与公开 API | `e2e/site.spec.ts` + `tests/intelligence.test.mjs` |
 | 生产限流不静默降级 | `src/lib/assistant-rate-limit.ts` + `tests/assistant.test.mjs` |
 | 页面无回归与严重无障碍问题 | `npm run check:e2e` + `shots/e2e/` |
 | 勘误结构合法 | `scripts/check-data.mjs` + `tests/dataset.test.mjs` |
