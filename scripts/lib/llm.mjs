@@ -4,6 +4,9 @@ const BASE_URL = (process.env.LLM_BASE_URL || "").replace(/\/+$/, "");
 const API_KEY = process.env.LLM_API_KEY || "";
 export const LLM_MODEL = process.env.LLM_MODEL || "bailu-2.8";
 
+// 单次请求超时。上游偶发排队，给足余量；可用 LLM_TIMEOUT_MS 覆盖。
+const REQUEST_TIMEOUT_MS = Number(process.env.LLM_TIMEOUT_MS || 180_000);
+
 export function hasLLM() {
   return Boolean(BASE_URL && API_KEY);
 }
@@ -53,7 +56,7 @@ export async function chatJSON({ system, user, maxTokens = 6000, temperature = 0
   let lastError;
   for (let attempt = 1; attempt <= 3; attempt += 1) {
     const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), 240000);
+    const timer = setTimeout(() => controller.abort(), REQUEST_TIMEOUT_MS);
     const startedAt = Date.now();
     try {
       const response = await fetch(endpoint, {
@@ -82,7 +85,10 @@ export async function chatJSON({ system, user, maxTokens = 6000, temperature = 0
       return extractJSON(content);
     } catch (error) {
       lastError = error;
-      const retryable = error.retryable !== false;
+      // 超时不重试：单次已等待 REQUEST_TIMEOUT_MS，重试只会把整批拖到 job 超时。
+      const timedOut = error.name === "AbortError";
+      if (timedOut) error.message = `LLM 请求超过 ${REQUEST_TIMEOUT_MS / 1000}s 未返回`;
+      const retryable = !timedOut && error.retryable !== false;
       if (attempt < 3 && retryable) {
         const wait = attempt * 2500;
         console.warn(`[llm:${label}] attempt ${attempt} failed: ${error.message}. retry in ${wait}ms`);
