@@ -10,7 +10,7 @@ export function MiniLeaderboard({ models, limit = 3 }: { models: ModelEntry[]; l
     <div className="side-card">
       <div className="flex items-center justify-between">
         <p className="side-title">旗舰基准覆盖</p>
-        <span className="mono text-[9px] text-[var(--dim)]">官方发布</span>
+        <span className="mono text-[9px] text-[var(--dim)]">独立评测</span>
       </div>
 
       <div className="mt-4 grid grid-cols-3 divide-x divide-[var(--line)]">

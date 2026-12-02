@@ -25,6 +25,7 @@ export const metadata: Metadata = {
     canonical: "/",
     types: {
       "application/rss+xml": [{ url: "/feed.xml", title: `${SITE_NAME} · RSS` }],
+      "application/feed+json": [{ url: "/feeds/items.json", title: `${SITE_NAME} · JSON Feed` }],
     },
   },
   openGraph: {
@@ -61,10 +62,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="zh-CN">
       <body>
+        <a className="skip-link" href="#main-content">跳到主要内容</a>
         <div className="site-bg" aria-hidden="true" />
         <LibraryProvider items={libraryItems}>
           <SiteHeader lastReportDate={meta.lastReportDate} />
-          <main>{children}</main>
+          <main id="main-content">{children}</main>
           <SiteFooter lastUpdated={meta.lastRunAt} />
           <Assistant />
         </LibraryProvider>

@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
-import { getAllItems, getGithubTrends, getInsights, getLatestReport, getSourceHealth } from "@/lib/data";
-import { filterLibraryItems } from "@/lib/news-query";
+import { getAllItems, getGithubTrends, getInsights, getLatestReport, getSourceHealth, getReport, getReports, getModels, getLeaderboard, getWatchlist } from "@/lib/data";
+import { parseNewsQuery, queryLibraryItems, getNewsFacets, integerParam } from "@/lib/news-query";
 
 export const dynamic = "force-dynamic";
 
@@ -23,6 +23,10 @@ const tools = [
         category: { type: "string", maxLength: 80 },
         days: { type: "integer", minimum: 0, maximum: 30 },
         limit: { type: "integer", minimum: 1, maximum: 50 },
+        include: { type: "string", maxLength: 300, description: "逗号分隔，匹配任一关键词" },
+        exclude: { type: "string", maxLength: 300, description: "逗号分隔，排除命中词" },
+        sort: { type: "string", enum: ["newest", "importance"] },
+        offset: { type: "integer", minimum: 0, maximum: 100000 },
       },
       additionalProperties: false,
     },
@@ -32,7 +36,14 @@ const tools = [
   { name: "get_weekly", description: "读取最新每周简报", inputSchema: { type: "object", properties: {}, additionalProperties: false } },
   { name: "get_source_health", description: "读取资讯渠道健康状态", inputSchema: { type: "object", properties: {}, additionalProperties: false } },
   { name: "get_github_trends", description: "读取 GitHub AI 项目总 Star 与精确增速", inputSchema: { type: "object", properties: {}, additionalProperties: false } },
+  { name: "get_daily", description: "按日期读取日报；不传日期时读取最新一期", inputSchema: { type: "object", properties: { date: { type: "string", pattern: "^\\d{4}-\\d{2}-\\d{2}$" } }, additionalProperties: false } },
+  { name: "list_reports", description: "分页读取历史日报目录", inputSchema: { type: "object", properties: { limit: { type: "integer", minimum: 1, maximum: 100 }, offset: { type: "integer", minimum: 0, maximum: 100000 } }, additionalProperties: false } },
+  { name: "get_facets", description: "读取可用分类、来源和标签及条数", inputSchema: { type: "object", properties: {}, additionalProperties: false } },
+  { name: "get_models", description: "读取带来源的模型成绩与待评测型号；缺项不补零", inputSchema: { type: "object", properties: {}, additionalProperties: false } },
+  { name: "get_leaderboard", description: "读取独立评测榜单、维度与权重", inputSchema: { type: "object", properties: {}, additionalProperties: false } },
 ];
+
+tools.push({ ...tools.find((tool) => tool.name === "search_news")!, name: "search_news_page", description: "分页搜索资讯，返回 total、hasMore 与 nextOffset；默认不限天数" });
 
 function rpc(body: unknown, status = 200) {
   return NextResponse.json(body, { status, headers: { ...cors, "cache-control": "no-store" } });
@@ -48,17 +59,34 @@ function callTool(name: string, args: Record<string, unknown>) {
     if (!report) throw new Error("日报尚未生成");
     return report;
   }
-  if (name === "search_news") {
-    const limit = Number.isInteger(args.limit) ? Math.min(50, Math.max(1, Number(args.limit))) : 20;
-    const days = Number.isInteger(args.days) ? Math.min(30, Math.max(0, Number(args.days))) : 7;
-    return filterLibraryItems(getAllItems(60), {
-      q: typeof args.q === "string" ? args.q.slice(0, 100) : "",
-      source: typeof args.source === "string" ? args.source.slice(0, 80) : "",
-      category: typeof args.category === "string" ? args.category.slice(0, 80) : "",
-      days,
-      limit,
-    });
+  if (name === "search_news" || name === "search_news_page") {
+    const params = new URLSearchParams({ limit: "20", days: name === "search_news" ? "7" : "0" });
+    for (const [key, value] of Object.entries(args)) {
+      if (typeof value !== "string" && typeof value !== "number") throw new Error("查询参数必须是字符串或数字");
+      params.set(key, String(value));
+    }
+    const query = parseNewsQuery(params);
+    if (!query) throw new Error("查询参数无效");
+    query.limit = Math.min(query.limit || 20, 50);
+    const result = queryLibraryItems(getAllItems(60), query);
+    return name === "search_news" ? result.items : result;
   }
+  if (name === "get_daily") {
+    if (args.date !== undefined && (typeof args.date !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(args.date))) throw new Error("日期格式应为 YYYY-MM-DD");
+    const report = typeof args.date === "string" ? getReport(args.date) : getLatestReport();
+    if (!report) throw new Error("这期日报不存在");
+    return report;
+  }
+  if (name === "list_reports") {
+    const limit = integerParam(args.limit === undefined ? null : String(args.limit), 30, 1, 100);
+    const offset = integerParam(args.offset === undefined ? null : String(args.offset), 0, 0, 100000);
+    if (limit === null || offset === null) throw new Error("分页参数无效");
+    const reports = getReports();
+    return { total: reports.length, count: reports.slice(offset, offset + limit).length, offset, limit, hasMore: offset + limit < reports.length, reports: reports.slice(offset, offset + limit) };
+  }
+  if (name === "get_facets") return getNewsFacets(getAllItems(60));
+  if (name === "get_models") return { models: getModels(), watchlist: getWatchlist() };
+  if (name === "get_leaderboard") return getLeaderboard();
   if (name === "get_trends") return getInsights().trends;
   if (name === "get_events") return getInsights().events;
   if (name === "get_weekly") {

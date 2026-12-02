@@ -6,7 +6,8 @@ import type { LibraryItem } from "@/lib/types";
 const STORAGE_KEY = "ai-daily-library-v1";
 
 type HistoryEntry = { key: string; readAt: string };
-type ReadingState = { bookmarks: string[]; read: string[]; history: HistoryEntry[] };
+type ReadingPreferences = { include: string; exclude: string; density: "compact" | "comfortable" };
+type ReadingState = { bookmarks: string[]; read: string[]; history: HistoryEntry[]; preferences: ReadingPreferences };
 type LibraryMode = "all" | "bookmarks" | "history";
 
 type LibraryContextValue = {
@@ -16,9 +17,12 @@ type LibraryContextValue = {
   isRead: (key: string) => boolean;
   markRead: (key: string) => void;
   toggleBookmark: (key: string) => void;
+  setReadMany: (keys: string[], read: boolean) => void;
+  setPreferences: (preferences: Partial<ReadingPreferences>) => void;
 };
 
-const emptyState: ReadingState = { bookmarks: [], read: [], history: [] };
+const defaultPreferences: ReadingPreferences = { include: "", exclude: "", density: "compact" };
+const emptyState: ReadingState = { bookmarks: [], read: [], history: [], preferences: defaultPreferences };
 const LibraryContext = createContext<LibraryContextValue | null>(null);
 
 function stringArray(value: unknown): string[] {
@@ -33,7 +37,12 @@ function parseState(value: unknown): ReadingState | null {
         .filter((item): item is HistoryEntry => Boolean(item && typeof item.key === "string" && typeof item.readAt === "string"))
         .slice(0, 500)
     : [];
-  return { bookmarks: stringArray(raw.bookmarks), read: stringArray(raw.read), history };
+  const preferences = raw.preferences;
+  return { bookmarks: stringArray(raw.bookmarks), read: stringArray(raw.read), history, preferences: {
+    include: typeof preferences?.include === "string" ? preferences.include.slice(0, 300) : "",
+    exclude: typeof preferences?.exclude === "string" ? preferences.exclude.slice(0, 300) : "",
+    density: preferences?.density === "comfortable" ? "comfortable" : "compact",
+  } };
 }
 
 export function LibraryProvider({ items, children }: { items: LibraryItem[]; children: ReactNode }) {
@@ -42,6 +51,7 @@ export function LibraryProvider({ items, children }: { items: LibraryItem[]; chi
   const [isOpen, setOpen] = useState(false);
   const [query, setQuery] = useState("");
   const [mode, setMode] = useState<LibraryMode>("all");
+  const [storageUnavailable, setStorageUnavailable] = useState(false);
   const dialogRef = useRef<HTMLDialogElement>(null);
   const fileRef = useRef<HTMLInputElement>(null);
 
@@ -51,6 +61,7 @@ export function LibraryProvider({ items, children }: { items: LibraryItem[]; chi
       setState(stored ? parseState(JSON.parse(stored)) || emptyState : emptyState);
     } catch {
       setState(emptyState);
+      setStorageUnavailable(true);
     } finally {
       setHydrated(true);
     }
@@ -58,7 +69,11 @@ export function LibraryProvider({ items, children }: { items: LibraryItem[]; chi
 
   useEffect(() => {
     if (!hydrated) return;
-    window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    try {
+      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    } catch {
+      setStorageUnavailable(true);
+    }
   }, [hydrated, state]);
 
   useEffect(() => {
@@ -98,6 +113,17 @@ export function LibraryProvider({ items, children }: { items: LibraryItem[]; chi
     }));
   }, []);
 
+  const setReadMany = useCallback((keys: string[], read: boolean) => {
+    const selected = new Set(keys);
+    setState((current) => ({ ...current, read: read
+      ? [...new Set([...keys, ...current.read])].slice(0, 1000)
+      : current.read.filter((key) => !selected.has(key)) }));
+  }, []);
+
+  const setPreferences = useCallback((preferences: Partial<ReadingPreferences>) => {
+    setState((current) => ({ ...current, preferences: { ...current.preferences, ...preferences } }));
+  }, []);
+
   const value = useMemo<LibraryContextValue>(
     () => ({
       open: () => setOpen(true),
@@ -106,8 +132,10 @@ export function LibraryProvider({ items, children }: { items: LibraryItem[]; chi
       isRead: (key) => state.read.includes(key),
       markRead,
       toggleBookmark,
+      setReadMany,
+      setPreferences,
     }),
-    [markRead, state, toggleBookmark],
+    [markRead, state, toggleBookmark, setReadMany, setPreferences],
   );
 
   const itemMap = useMemo(() => new Map(items.map((item) => [item.key, item])), [items]);
@@ -225,7 +253,7 @@ export function LibraryProvider({ items, children }: { items: LibraryItem[]; chi
             {!results.length ? <p className="py-12 text-center text-sm text-[var(--muted)]">没有匹配的资讯。</p> : null}
           </div>
           <div className="library-footer">
-            <span className="mono text-[9px] text-[var(--dim)]">数据只保存在当前浏览器</span>
+            <span className="text-[11px] text-[var(--muted)]">{storageUnavailable ? "浏览器未允许本地保存，可导出备份" : "阅读记录与偏好只保存在当前浏览器"}</span>
             <div className="flex gap-2">
               <button type="button" className="chip" onClick={() => fileRef.current?.click()}>导入</button>
               <button type="button" className="chip" onClick={exportState}>导出</button>

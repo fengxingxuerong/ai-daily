@@ -1,138 +1,91 @@
 import Link from "next/link";
-import { getLatestReport, getModels, getReports } from "@/lib/data";
-import { formatDateTime, issueNumber } from "@/lib/format";
+import { getLatestReport, getModels, getReports, getInsights, getSourceHealth } from "@/lib/data";
+import { formatDateTime, formatDateCN, issueNumber } from "@/lib/format";
 import { EmptyState, SectionTitle } from "@/components/Layout";
 import { BenchmarkShowcase } from "@/components/BenchmarkShowcase";
-import { MiniLeaderboard, SourceBreakdown } from "@/components/MiniLeaderboard";
+import { MiniLeaderboard } from "@/components/MiniLeaderboard";
 import { ReportFeed } from "@/components/ReportFeed";
 import { StoryCard } from "@/components/StoryCard";
+import { IssueActions } from "@/components/IssueActions";
+import { EditionOverview } from "@/components/EditionOverview";
 import type { ReportItem } from "@/lib/types";
 
 export default function HomePage() {
   const report = getLatestReport();
-  if (!report) {
-    return (
-      <EmptyState
-        title="还没有生成第一期日报"
-        desc="先配置 .env.local 中的 LLM_API_KEY，然后运行一次抓取流水线，页面就会自动出现。"
-      />
-    );
-  }
-
+  if (!report) return <EmptyState title="还没有生成第一期日报" desc="先配置 .env.local 中的 LLM_API_KEY，然后运行一次抓取流水线，页面就会自动出现。" />;
   const models = getModels();
   const reports = getReports();
-  const [year, month, day] = report.date.split("-");
-  const topStories = report.topStoryIds
-    .map((id) => report.items.find((item) => item.id === id))
-    .filter((item): item is ReportItem => Boolean(item));
+  const insights = getInsights();
+  const health = getSourceHealth();
+  const activeSources = health.sources.filter((source) => source.active);
+  const healthySources = activeSources.filter((source) => source.status === "healthy").length;
+  const topStories = report.topStoryIds.map((id) => report.items.find((item) => item.id === id)).filter((item): item is ReportItem => Boolean(item));
   const stories = (topStories.length ? topStories : report.items.slice(0, 3)).slice(0, 3);
-  const sourceCount = Object.keys(report.stats.sources).length;
+  const minutes = Math.max(1, Math.ceil(report.items.reduce((sum, item) => sum + item.title.length + item.summary.length, 0) / 450));
+  const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Shanghai", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+  const stale = report.date !== today;
 
-  return (
-    <div>
-      <section className="shell pt-10 sm:pt-14">
-        <div className="hero rise">
-          <div className="hero-date" aria-hidden="true">
-            {month}.{day}
-          </div>
-          <div className="flex flex-wrap items-center gap-3">
-            <span className="kicker">AI DAILY · ISSUE {issueNumber(reports.length)}</span>
-            <span className="ref-badge">{report.generatedBy === "llm" ? "LLM 自动编辑" : "自动摘录模式"}</span>
-          </div>
-          <h1 className="hero-title mt-6">{report.headline}</h1>
-          <p className="hero-overview">{report.overview}</p>
-          <div className="hero-meta">
-            <span>{year}.{month}.{day}</span>
-            <span>{report.items.length} 条精选</span>
-            <span>{sourceCount} 个来源</span>
-            <span>抓取 {report.stats.fetched} 条</span>
-            <span>生成于 {formatDateTime(report.generatedAt)}</span>
-            <span>{report.generatedBy === "llm" ? `主编 ${report.model}` : "未接入编辑模型"}</span>
-          </div>
+  return <div className="daily-home">
+    <section className="shell edition-header">
+      <div className="edition-masthead">
+        <div><span className="mono">第 {issueNumber(reports.length)} 期</span><time dateTime={report.date}>{formatDateCN(report.date)}</time></div>
+        <div><Link href="/weekly">每周简报</Link><Link href="/subscribe">订阅与开放接口</Link></div>
+      </div>
+      <div className="edition-intro">
+        <div className="edition-main">
+          <h1>{report.headline}</h1>
+          <EditionOverview text={report.overview} />
+          <div className="edition-byline"><span>{report.items.length} 条精选</span><span>{Object.keys(report.stats.sources).length} 个来源</span><span>{report.generatedBy === "llm" ? "模型编辑" : "自动摘录"}</span><span>生成于 {formatDateTime(report.generatedAt)}</span></div>
         </div>
-      </section>
+        <IssueActions date={report.date} ids={report.items.map((item) => item.id)} minutes={minutes} />
+      </div>
+      {stale ? <p className="edition-notice">当前展示最新已生成的 {report.date} 期。<Link href="/status">查看更新状态</Link></p> : null}
+    </section>
 
-      <section className="shell mt-14">
-        <SectionTitle
-          index="01"
-          title="今日必读"
-          desc="按影响度与信息增量选出的三条，不代表投资或采购建议。"
-          right={
-            <Link href={`/archive/${report.date}`} className="mono text-[10px] tracking-[0.1em] text-[var(--muted)] transition-colors hover:text-[var(--acid)]">
-              本期固定链接 →
-            </Link>
-          }
-        />
-        <div className="grid gap-4 md:grid-cols-3">
-          {stories.map((item, index) => (
-            <StoryCard key={item.id} item={item} index={index} />
-          ))}
+    <section className="shell edition-highlights" aria-labelledby="highlights-title">
+      <div className="edition-section-heading"><h2 id="highlights-title">本期重点</h2><Link href={`/archive/${report.date}`}>本期固定链接 <span aria-hidden="true">↗</span></Link></div>
+      <div className="front-stories">
+        {stories.map((item, index) => <StoryCard key={item.id} item={item} index={index} date={report.date} variant={index === 0 ? "lead" : "brief"} />)}
+      </div>
+    </section>
+
+    <section id="news-feed" className="shell edition-news">
+      <div className="edition-content-grid">
+        <div className="min-w-0">
+          <SectionTitle title="资讯编辑台" desc="按你的关注筛选，读完的留在记录里。点击标题阅读原文。" />
+          <ReportFeed items={report.items} date={report.date} />
         </div>
-      </section>
+        <aside className="edition-rail" aria-label="趋势、基准与订阅">
+          {insights.trends.length ? <section className="rail-section">
+            <div className="rail-heading"><h2>七日话题</h2><Link href="/trends">全部趋势</Link></div>
+            <p className="rail-caption">截至 {insights.generatedAt.slice(0, 10)} 的归档统计</p>
+            <ol className="rail-trends">{insights.trends.slice(0, 5).map((trend, index) => <li key={trend.topic}>
+              <span className="mono rail-rank">{String(index + 1).padStart(2, "0")}</span>
+              <Link href={`/subscribe?include=${encodeURIComponent(trend.topic)}`}>{trend.topic}</Link>
+              <span className="mono">{trend.count} 条</span><span className="mono rail-change">{trend.change > 0 ? "+" : ""}{trend.change}</span>
+            </li>)}</ol>
+          </section> : null}
+          <MiniLeaderboard models={models} />
+          <section className="rail-section">
+            <h2>把日报带走</h2><p>在阅读器里订阅关注的话题，或下载摘要保存到笔记。</p>
+            <Link href="/subscribe" className="rail-action">定制 RSS / JSON Feed <span aria-hidden="true">↗</span></Link>
+            <div className="rail-link-row"><a href="/feed.xml">整期 RSS</a><a href="/feeds.opml">OPML</a><a href={`/api/v1/daily/${report.date}.md`}>Markdown</a></div>
+          </section>
+          <section className="rail-section">
+            <div className="rail-heading"><h2>来源与状态</h2><Link href="/status">查看详情</Link></div>
+            <p>{healthySources} / {activeSources.length} 个启用渠道在最近一次采集中正常。</p>
+            <p className="rail-caption">{Object.entries(report.stats.sources).sort((a, b) => b[1] - a[1]).slice(0, 4).map(([name, count]) => `${name} ${count}`).join(" · ")}</p>
+          </section>
+          {reports.length > 1 ? <section className="rail-section"><h2>往期回看</h2>{reports.slice(1, 4).map((entry) => <Link key={entry.date} href={`/archive/${entry.date}`} className="rail-archive"><time className="mono">{entry.date}</time><span>{entry.headline}</span></Link>)}</section> : null}
+        </aside>
+      </div>
+    </section>
 
-      <section className="shell mt-16">
-        <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_320px]">
-          <div className="min-w-0">
-            <SectionTitle
-              index="02"
-              title="全部资讯"
-              desc={`共 ${report.items.length} 条，按影响度排序。点击标题跳转原文。`}
-            />
-            <ReportFeed items={report.items} date={report.date} />
-          </div>
-
-          <aside className="no-scrollbar flex flex-col gap-4 lg:sticky lg:top-[84px] lg:max-h-[calc(100vh-100px)] lg:self-start lg:overflow-y-auto lg:pb-4">
-            <MiniLeaderboard models={models} />
-            <SourceBreakdown sourceCounts={report.stats.sources} />
-            <div className="side-card">
-              <p className="side-title">这个站点怎么运转</p>
-              <p className="mt-3 text-[12px] leading-6 text-[var(--muted)]">
-                每天 07:00 自动抓取公开来源，去重后交给 LLM 选稿、写摘要。模型矩阵只使用可追溯的公开基准，不由 LLM 调分。
-              </p>
-              <Link href="/about" className="mono mt-4 inline-flex text-[10px] tracking-[0.1em] text-[var(--acid)]">
-                查看流水线 →
-              </Link>
-            </div>
-          </aside>
-        </div>
-      </section>
-
-      <section className="shell mt-20">
-        <div className="card relative overflow-hidden p-7 sm:p-9">
-          <div
-            className="pointer-events-none absolute -right-24 -top-24 h-64 w-64 rounded-full opacity-60 blur-3xl"
-            style={{ background: "radial-gradient(circle, rgba(217,255,67,0.18), transparent 70%)" }}
-            aria-hidden="true"
-          />
-          <div className="relative grid gap-10 md:grid-cols-[1.1fr_1fr]">
-            <div>
-              <p className="kicker">MODEL INTELLIGENCE</p>
-              <h2 className="mt-4 max-w-[420px] text-[clamp(26px,3.4vw,38px)] font-semibold leading-[1.15] tracking-[-0.035em]">
-                哪个模型，在哪些基准上更强？
-              </h2>
-              <p className="mt-4 max-w-[440px] text-[13px] leading-7 text-[var(--muted)]">
-                代码、推理、工具调用分开看。每项分数都保留官方来源、评测模式和日期；没有权威数据的维度直接留空，不猜分。
-              </p>
-              <div className="mt-6 flex flex-wrap gap-3">
-                <Link
-                  href="/models"
-                  className="inline-flex items-center gap-2 rounded-full bg-[var(--acid)] px-4 py-2 text-[12px] font-semibold text-[#080809] transition-opacity hover:opacity-90"
-                >
-                  打开能力矩阵 <span>→</span>
-                </Link>
-                <Link
-                  href="/leaderboard"
-                  className="inline-flex items-center gap-2 rounded-full border border-[var(--line-2)] px-4 py-2 text-[12px] text-[var(--muted)] transition-colors hover:text-[var(--text)]"
-                >
-                  看基准榜单
-                </Link>
-              </div>
-            </div>
-
-            <BenchmarkShowcase models={models} />
-          </div>
-        </div>
-      </section>
-    </div>
-  );
+    <section className="shell edition-benchmarks">
+      <div className="benchmark-intro">
+        <div><h2>从资讯，到模型选择。</h2><p>代码、推理、工具调用分开看。每项成绩保留独立评测来源、模式和日期，缺少成绩的型号不参与综合排名。</p><div className="rail-link-row"><Link href="/models">打开能力矩阵</Link><Link href="/leaderboard">查看基准榜单</Link></div></div>
+        <BenchmarkShowcase models={models} />
+      </div>
+    </section>
+  </div>;
 }

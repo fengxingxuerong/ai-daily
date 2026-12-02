@@ -1,8 +1,10 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import type { ReportItem } from "@/lib/types";
+import type { ReportItem, LibraryItem } from "@/lib/types";
 import { formatTime } from "@/lib/format";
+import { queryLibraryItems } from "@/lib/news-query";
+import { itemsMarkdown } from "@/lib/exports";
 import { CategoryTag, SourceMark } from "./Badges";
 import { useLibrary } from "./NewsLibrary";
 
@@ -15,7 +17,11 @@ export function ReportFeed({ items, showFilters = true, date = "" }: { items: Fe
   const [query, setQuery] = useState("");
   const [source, setSource] = useState(ALL);
   const [timeRange, setTimeRange] = useState("all");
-  const { isBookmarked, isRead, markRead, toggleBookmark } = useLibrary();
+  const [reading, setReading] = useState("all");
+  const [sort, setSort] = useState<"importance" | "newest">("importance");
+  const [undoKeys, setUndoKeys] = useState<string[]>([]);
+  const { isBookmarked, isRead, markRead, toggleBookmark, state, setReadMany, setPreferences } = useLibrary();
+  const preferences = state.preferences;
   const keyOf = (item: FeedItem) => item.key || `${item.date || date}:${item.id}`;
 
   const categories = useMemo(() => {
@@ -26,23 +32,33 @@ export function ReportFeed({ items, showFilters = true, date = "" }: { items: Fe
   const sources = useMemo(() => [...new Set(items.map((item) => item.sourceName))].sort((a, b) => a.localeCompare(b, "zh-CN")), [items]);
 
   const filtered = useMemo(() => {
-    const normalized = query.trim().toLowerCase();
-    const now = Date.now();
-    const windowHours = timeRange === "24h" ? 24 : timeRange === "72h" ? 72 : timeRange === "7d" ? 168 : null;
-    return items.filter((item) => {
-      if (active !== ALL && item.category !== active) return false;
-      if (source !== ALL && item.sourceName !== source) return false;
-      if (windowHours) {
-        const published = Date.parse(item.publishedAt || `${item.date || date || "1970-01-01"}T00:00:00+08:00`);
-        if (!Number.isFinite(published) || now - published > windowHours * 3_600_000) return false;
-      }
-      if (!normalized) return true;
-      return [item.title, item.summary, item.sourceName, item.category, item.editorNote, ...(item.tags || [])]
-        .join(" ")
-        .toLowerCase()
-        .includes(normalized);
-    });
-  }, [active, date, items, query, source, timeRange]);
+    const pool: LibraryItem[] = items.map((item) => ({ ...item, date: item.date || date, key: item.key || `${item.date || date}:${item.id}` }));
+    return queryLibraryItems(pool, { q: query, category: active === ALL ? "" : active, source: source === ALL ? "" : source,
+      days: timeRange === "all" ? 0 : Number(timeRange), include: preferences.include, exclude: preferences.exclude, sort, limit: 200,
+    }).items.filter((item) => reading === "unread" ? !state.read.includes(item.key) : reading === "bookmarks" ? state.bookmarks.includes(item.key) : true);
+  }, [active, date, items, query, source, timeRange, preferences.include, preferences.exclude, reading, sort, state.read, state.bookmarks]);
+
+  const subscriptionParams = new URLSearchParams();
+  if (query) subscriptionParams.set("q", query);
+  if (source !== ALL) subscriptionParams.set("source", source);
+  if (active !== ALL) subscriptionParams.set("category", active);
+  if (preferences.include) subscriptionParams.set("include", preferences.include);
+  if (preferences.exclude) subscriptionParams.set("exclude", preferences.exclude);
+  if (timeRange !== "all") subscriptionParams.set("days", timeRange);
+
+  const exportMarkdown = () => {
+    const url = URL.createObjectURL(new Blob([itemsMarkdown(filtered, `AI 日报 · ${date || "阅读清单"}`)], { type: "text/markdown;charset=utf-8" }));
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = `ai-daily-${date || "selection"}.md`;
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  };
+
+  const resetFilters = () => {
+    setQuery(""); setSource(ALL); setActive(ALL); setTimeRange("all"); setReading("all");
+    setPreferences({ include: "", exclude: "" });
+  };
 
   const countFor = (category: string) =>
     category === ALL ? items.length : items.filter((item) => item.category === category).length;
@@ -51,7 +67,7 @@ export function ReportFeed({ items, showFilters = true, date = "" }: { items: Fe
     <div>
       {showFilters ? (
         <div className="feed-tools">
-          <div className="grid gap-2 sm:grid-cols-[minmax(0,1fr)_170px_130px]">
+          <div className="feed-search-grid">
             <input
               value={query}
               onChange={(event) => setQuery(event.target.value)}
@@ -65,9 +81,9 @@ export function ReportFeed({ items, showFilters = true, date = "" }: { items: Fe
             </select>
             <select value={timeRange} onChange={(event) => setTimeRange(event.target.value)} aria-label="按时间筛选" className="feed-control">
               <option value="all">全部时间</option>
-              <option value="24h">最近 24 小时</option>
-              <option value="72h">最近 72 小时</option>
-              <option value="7d">最近 7 天</option>
+              <option value="1">最近 1 天</option>
+              <option value="3">最近 3 天</option>
+              <option value="7">最近 7 天</option>
             </select>
           </div>
           <div className="no-scrollbar -mx-1 mt-2 flex items-center gap-2 overflow-x-auto px-1 py-2">
@@ -85,16 +101,50 @@ export function ReportFeed({ items, showFilters = true, date = "" }: { items: Fe
               </button>
             ))}
           </div>
+          <div className="feed-reading-tools">
+            <div className="reading-switch" role="group" aria-label="阅读状态筛选">
+              {[["all", "全部资讯"], ["unread", "未读"], ["bookmarks", "已收藏"]].map(([value, label]) => (
+                <button key={value} type="button" aria-pressed={reading === value} onClick={() => setReading(value)}>{label}</button>
+              ))}
+            </div>
+            <div className="feed-view-tools">
+              <select value={sort} onChange={(event) => setSort(event.target.value as typeof sort)} aria-label="资讯排序" className="feed-control">
+                <option value="importance">影响度优先</option><option value="newest">最新发布优先</option>
+              </select>
+              <button type="button" className="text-control" aria-pressed={preferences.density === "compact"} onClick={() => setPreferences({ density: preferences.density === "compact" ? "comfortable" : "compact" })}>紧凑阅读</button>
+            </div>
+          </div>
+          <details className="feed-preferences">
+            <summary>关注与排除{preferences.include || preferences.exclude ? " · 已启用" : ""}</summary>
+            <div className="preference-grid">
+              <label>关注关键词<input className="feed-control" value={preferences.include} maxLength={300} placeholder="例如 Agent, Claude；匹配任一词" onChange={(event) => setPreferences({ include: event.target.value })} /></label>
+              <label>排除关键词<input className="feed-control" value={preferences.exclude} maxLength={300} placeholder="例如 融资, 招聘；命中即隐藏" onChange={(event) => setPreferences({ exclude: event.target.value })} /></label>
+            </div>
+            <p>用逗号分隔；只在当前浏览器保存，可随阅读记录导出。</p>
+          </details>
         </div>
       ) : null}
 
-      <div className="feed">
+      {showFilters ? <div className="feed-actions">
+        <span aria-live="polite">{filtered.length} 条资讯 · {filtered.filter((item) => !isRead(item.key)).length} 条未读</span>
+        <div>
+          <button type="button" className="text-control" disabled={!filtered.some((item) => !isRead(item.key))} onClick={() => {
+            const keys = filtered.filter((item) => !isRead(item.key)).map((item) => item.key);
+            setUndoKeys(keys); setReadMany(keys, true);
+          }}>全部标为已读</button>
+          <button type="button" className="text-control" disabled={!filtered.length} onClick={exportMarkdown}>导出 Markdown</button>
+          <a className="text-control" href={`/subscribe?${subscriptionParams}`}>订阅此筛选</a>
+        </div>
+      </div> : null}
+      {undoKeys.length ? <div className="feed-undo" role="status">已将 {undoKeys.length} 条标为已读。<button type="button" className="text-control" onClick={() => { setReadMany(undoKeys, false); setUndoKeys([]); }}>撤销</button></div> : null}
+
+      <div className="feed" data-density={preferences.density}>
         {filtered.map((item, index) => {
           const key = keyOf(item);
           const bookmarked = isBookmarked(key);
           const read = isRead(key);
           return (
-            <article key={item.id} className="feed-item group">
+            <article key={key} id={item.id} className="feed-item group" data-read={read}>
               <div className="feed-index">{String(index + 1).padStart(2, "0")}</div>
 
               <div className="min-w-0">
@@ -118,6 +168,7 @@ export function ReportFeed({ items, showFilters = true, date = "" }: { items: Fe
                   >
                     {bookmarked ? "已收藏" : "收藏"}
                   </button>
+                  <button type="button" className="text-control read-control" onClick={() => setReadMany([key], !read)} aria-label={`${read ? "标为未读" : "标为已读"}：${item.title}`}>{read ? "标为未读" : "标为已读"}</button>
                 </div>
 
                 <a href={item.url} target="_blank" rel="noopener noreferrer" className="block" onClick={() => markRead(key)}>
@@ -131,7 +182,7 @@ export function ReportFeed({ items, showFilters = true, date = "" }: { items: Fe
                   ) : null}
                   {item.editorNote ? <p className="editor-note">“{item.editorNote}”</p> : null}
                   {item.tags.length ? (
-                    <div className="mt-3 flex flex-wrap gap-1.5">
+                    <div className="feed-tags mt-3 flex flex-wrap gap-1.5">
                       {item.tags.slice(0, 4).map((tag) => <span key={tag} className="tag">{tag}</span>)}
                     </div>
                   ) : null}
@@ -149,7 +200,7 @@ export function ReportFeed({ items, showFilters = true, date = "" }: { items: Fe
       </div>
 
       {!filtered.length ? (
-        <p className="py-16 text-center text-sm text-[var(--muted)]">没有匹配的资讯，试试清空搜索或切换筛选条件。</p>
+        <div className="feed-empty"><p>{reading === "unread" ? "当前筛选下的资讯都已读完。" : "没有匹配的资讯，试试调整关键词或来源。"}</p><button type="button" className="text-control" onClick={resetFilters}>重置所有筛选</button></div>
       ) : (
         <p className="mono mt-3 text-[9px] text-[var(--dim)]">显示 {filtered.length} / {items.length} 条</p>
       )}

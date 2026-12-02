@@ -12,6 +12,12 @@ import type { ReportItem } from "@/lib/types";
 
 type PageProps = { params: Promise<{ date: string }> };
 
+// JSON-LD 内联进 <script> 前必须转义 `<`：标题来自抓取内容与模型改写，
+// 一旦出现 `</script>` 就会提前闭合标签。
+function serializeJsonLd(value: unknown): string {
+  return JSON.stringify(value).replace(/</g, "\\u003c");
+}
+
 export function generateStaticParams() {
   return getReports().map((report) => ({ date: report.date }));
 }
@@ -76,7 +82,7 @@ export default async function ReportDetailPage({ params }: PageProps) {
 
   return (
     <div>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(jsonLd) }} />
       <section className="shell pt-10 sm:pt-14">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <Link href="/archive" className="mono text-[10px] tracking-[0.12em] text-[var(--muted)] transition-colors hover:text-[var(--acid)]">
@@ -103,7 +109,7 @@ export default async function ReportDetailPage({ params }: PageProps) {
         <SectionTitle index="01" title="当日重点" desc="按影响度与信息增量选出的三条。" />
         <div className="grid gap-4 md:grid-cols-3">
           {stories.map((item, storyIndex) => (
-            <StoryCard key={item.id} item={item} index={storyIndex} />
+            <StoryCard key={item.id} item={item} index={storyIndex} date={report.date} />
           ))}
         </div>
       </section>

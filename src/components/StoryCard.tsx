@@ -1,9 +1,13 @@
+"use client";
+
 import type { ReportItem } from "@/lib/types";
 import { CategoryTag, SourceMark } from "./Badges";
+import { useLibrary } from "./NewsLibrary";
 
-export function StoryCard({ item, index }: { item: ReportItem; index: number }) {
+export function StoryCard({ item, index, date, variant = "default" }: { item: ReportItem & { date?: string }; index: number; date?: string; variant?: "default" | "lead" | "brief" }) {
+  const { markRead } = useLibrary();
   return (
-    <a href={item.url} target="_blank" rel="noopener noreferrer" className="story-card group">
+    <a href={item.url} target="_blank" rel="noopener noreferrer" className={`story-card group story-${variant}`} onClick={() => { if (date || item.date) markRead(`${date || item.date}:${item.id}`); }}>
       <div className="flex items-start justify-between">
         <span className="story-rank">0{index + 1} / 必读</span>
         <SourceMark source={item.source} sourceName={item.sourceName} />

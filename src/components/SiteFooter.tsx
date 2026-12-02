@@ -27,6 +27,7 @@ export function SiteFooter({ lastUpdated }: { lastUpdated: string | null }) {
               <Link href="/status" className="footer-link">渠道健康</Link>
               <Link href="/models" className="footer-link">权威基准矩阵</Link>
               <Link href="/archive" className="footer-link">历史归档</Link>
+              <Link href="/subscribe" className="footer-link">订阅与开放接口</Link>
             </div>
           </div>
 

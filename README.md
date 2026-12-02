@@ -15,6 +15,10 @@
 - **开放数据**：公开 JSON API、OpenAPI、`llms.txt` 与只读 MCP
 - **渠道健康**：逐源成功率、AI 含量、连续失败与最近成功时间
 - **站内更新**：直接对助手说“更新今天的 AI 日报”，任务完成后页面自动刷新
+- **阅读编辑台**：未读/收藏视图、关注与排除词、影响度/时间排序、紧凑/舒适阅读、批量已读与撤销；偏好只存当前浏览器
+- **订阅中心**：`/subscribe` 可视化生成逐条 RSS / JSON Feed，下载 OPML、Markdown，预览筛选结果并试用 API
+
+本次与六个开源竞品的能力对照、已落地功能和剩余差距，见 [竞品对照](docs/competitor-review.md)。
 
 ## 快速开始
 
@@ -258,6 +262,12 @@ LICENSE                  # MIT 许可证
 
 - `GET /api/v1/daily/latest.json`
 - `GET /api/v1/items.json?q=agent&days=7&limit=20`
+- `GET /api/v1/items.json?include=Agent,Claude&exclude=招聘&sort=importance&limit=20&offset=0`：分页，返回 total / count / hasMore / nextOffset
+- `GET /api/v1/reports.json?limit=30&offset=0`：日报目录
+- `GET /api/v1/daily/{YYYY-MM-DD}.json`：历史日报
+- `GET /api/v1/daily/latest.md` 或 `/api/v1/daily/{YYYY-MM-DD}.md`：Markdown 摘要
+- `GET /api/v1/facets.json`：分类、来源与标签
+- `GET /api/v1/models.json`、`GET /api/v1/leaderboard.json`：带来源的模型成绩与独立榜单
 - `GET /api/v1/category/{category}.json`
 - `GET /api/v1/trends.json`
 - `GET /api/v1/events.json`
@@ -267,6 +277,10 @@ LICENSE                  # MIT 许可证
 - `GET /openapi-v1.json`：OpenAPI 3.1 描述
 - `GET /llms.txt`：Agent 接入说明
 - `POST /api/mcp`：Streamable HTTP MCP，工具包括 `get_latest_daily`、`search_news`、`get_trends`、`get_events`、`get_weekly`、`get_source_health`、`get_github_trends`
+
+MCP 另提供 `get_daily`、`list_reports`、`get_facets`、`get_models`、`get_leaderboard`、`search_news_page`。旧 `search_news` 保持数组返回值，新分页工具返回总数和后续页游标（offset）。
+
+`/feed.xml` 仍按每期日报订阅；`/feeds/items.xml` 为逐条 RSS 2.0，`/feeds/items.json` 为 JSON Feed 1.1，均支持同一组查询条件；`/feeds.opml` 可把本站分类目录一次导入阅读器。查询覆盖最近 60 期；`days` 按北京时间自然日计算，0 表示不限制天数。关注词与排除词用逗号分隔、忽略大小写，最多各 20 个词；关注词匹配任一词，排除词命中任一词即隐藏。公开订阅不包含个人收藏或已读状态。
 
 ## 每日更新通知
 

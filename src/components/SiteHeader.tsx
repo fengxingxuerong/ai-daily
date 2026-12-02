@@ -12,6 +12,7 @@ const NAV = [
   { href: "/leaderboard", label: "基准榜单" },
   { href: "/trends", label: "趋势" },
   { href: "/archive", label: "归档" },
+  { href: "/subscribe", label: "订阅" },
   { href: "/about", label: "关于" },
 ];
 
