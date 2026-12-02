@@ -1,0 +1,370 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T09:38:26.645Z",
+  "generatedBy": "llm",
+  "model": "bailu-2.8",
+  "headline": "智能体技能包扎堆开源，模型发布转向审慎",
+  "overview": "今日主线是开源与工程化的密集落地：智能体技能包、可续跑框架、免费模型清单扎堆上榜，模型侧则有万亿参数开源模型和 GLM-5.4 API 上线。但关键信息缺失：模型名、许可协议、定价与上下文长度均未披露，不宜当作定论。另一条线是合规收紧：Anthropic 暂缓部分先进模型发布，Character.AI 因处置未成年人聊天记录遭 42 位州总检察长起诉。个别条目来自视频平台，属经验分享，非可核实事实。",
+  "topStoryIds": [
+    "2046f5e50faf",
+    "792c999d46c6",
+    "e83100c36b7a",
+    "6711c1befe5c"
+  ],
+  "items": [
+    {
+      "id": "2046f5e50faf",
+      "title": "Superpowers 智能体技能框架开源",
+      "summary": "GitHub 项目 obra/superpowers 发布智能体技能框架与软件开发方法，强调可实际落地。项目以 Shell 为主，12 月 2 日单日新增 1022 star。",
+      "category": "智能体",
+      "tags": [
+        "智能体",
+        "技能框架",
+        "开源"
+      ],
+      "importance": 88,
+      "editorNote": "看点是与开发流程结合，需验证稳定性。",
+      "source": "github",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/obra/superpowers",
+      "originalTitle": "obra/superpowers · An agentic skills framework & software development meth…",
+      "publishedAt": "2026-12-02T09:28:36.721Z",
+      "heat": 1022,
+      "thumbnail": null
+    },
+    {
+      "id": "05ce2220cc64",
+      "title": "永久免费 LLM API 清单更新",
+      "summary": "GitHub 项目 awesome-free-llm-apis 汇总永久免费 LLM API 与 API Key 清单，已获 14574 star。清单适合快速试用，但额度与稳定性需以服务商实时政策为准。",
+      "category": "免费资源",
+      "tags": [
+        "免费API",
+        "LLM",
+        "资源清单"
+      ],
+      "importance": 85,
+      "editorNote": "清单实用，免费额度与稳定性待核实。",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/mnfst/awesome-free-llm-apis",
+      "originalTitle": "mnfst/awesome-free-llm-apis · List of Permanent Free LLM API (API Keys)",
+      "publishedAt": "2026-12-01T12:20:58Z",
+      "heat": 14574,
+      "thumbnail": null
+    },
+    {
+      "id": "792c999d46c6",
+      "title": "「云计算一哥」开源首个大模型：万亿参数",
+      "summary": "量子位报道，被称为「云计算一哥」的厂商发布首个开源大模型，参数规模达万亿级，推理速度标称 2200 Token/s；原文未披露模型名与许可协议。",
+      "category": "模型发布",
+      "tags": [
+        "开源模型",
+        "万亿参数",
+        "推理速度"
+      ],
+      "importance": 85,
+      "editorNote": "万亿参数开源罕见，许可与实测仍待验证",
+      "source": "rss",
+      "sourceName": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514404.html",
+      "originalTitle": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+      "publishedAt": "2026-12-02T06:22:10.000Z",
+      "heat": 0,
+      "thumbnail": null
+    },
+    {
+      "id": "1555ed6bcb12",
+      "title": "两小时从零训练 64M 大模型",
+      "summary": "GitHub 项目 minimind 提供从零训练 64M 大模型的教程与代码，称两小时可完成；以 Python 实现，单日新增 699 star。",
+      "category": "开源项目",
+      "tags": [
+        "大模型",
+        "训练",
+        "开源"
+      ],
+      "importance": 83,
+      "editorNote": "适合教学练手，64M 模型能力有限。",
+      "source": "github",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/jingyaogong/minimind",
+      "originalTitle": "jingyaogong/minimind · 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scra…",
+      "publishedAt": "2026-12-02T09:28:36.721Z",
+      "heat": 699,
+      "thumbnail": null
+    },
+    {
+      "id": "e83100c36b7a",
+      "title": "GLM-5.4 API 上线 Z.ai 平台",
+      "summary": "智谱 GLM-5.4 的 API 已在 Z.ai API 平台开放调用，开发者可直接接入。官方暂未公布定价、上下文长度与基准成绩等细节。",
+      "category": "模型发布",
+      "tags": [
+        "GLM-5.4",
+        "智谱",
+        "API"
+      ],
+      "importance": 82,
+      "editorNote": "版本号跳得快，能力与价格仍待官方披露",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://docs.z.ai/guides/llm/glm-5.4",
+      "originalTitle": "GLM-5.4 API Now Available on Z.ai API Platform",
+      "publishedAt": "2026-12-02T08:24:05Z",
+      "heat": 3,
+      "thumbnail": null
+    },
+    {
+      "id": "c6524b3bb676",
+      "title": "Claude BugHunter 安全技能包开源",
+      "summary": "Claude Code 技能包 Claude-BugHunter 开源，面向漏洞挖掘与红队测试，含 85 技能、16 命令、681 报告模式，覆盖 24 类漏洞；单日增 1587 star。",
+      "category": "智能体",
+      "tags": [
+        "智能体",
+        "安全",
+        "Claude Code"
+      ],
+      "importance": 80,
+      "editorNote": "技能数量多，实际使用需筛选验证。",
+      "source": "github",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "originalTitle": "elementalsouls/Claude-BugHunter · A Claude Code skill bundle for bug hunting and external…",
+      "publishedAt": "2026-12-02T09:28:36.721Z",
+      "heat": 1587,
+      "thumbnail": null
+    },
+    {
+      "id": "6711c1befe5c",
+      "title": "Anthropic 暂停发布先进模型以强化安全",
+      "summary": "Anthropic 表示将暂缓部分先进模型的发布，先完善安全评估与防护措施。报道未说明涉及哪些型号、推迟多久，也未给出明确时间表。",
+      "category": "行业动态",
+      "tags": [
+        "Anthropic",
+        "模型安全",
+        "发布策略"
+      ],
+      "importance": 78,
+      "editorNote": "安全优先的表态，实际影响取决于推迟时长",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
+      "originalTitle": "Anthropic is pausing the release of advanced AI models to improve safety",
+      "publishedAt": "2026-11-30T17:23:22Z",
+      "heat": 50,
+      "thumbnail": null
+    },
+    {
+      "id": "45c1bbf9abb4",
+      "title": "英伟达更新旗舰开源模型，主攻Coding与Agent",
+      "summary": "黄仁勋缺席 GTC，英伟达仍更新旗舰开源模型，重点强化 Coding 与 Agent 能力；文中还提到明年计划把 72 颗 Rubin 送入太空。",
+      "category": "模型发布",
+      "tags": [
+        "英伟达",
+        "开源模型",
+        "代码生成"
+      ],
+      "importance": 78,
+      "editorNote": "开源权重继续加码，Agent 能力是重点",
+      "source": "rss",
+      "sourceName": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514331.html",
+      "originalTitle": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+      "publishedAt": "2026-12-02T00:05:16.000Z",
+      "heat": 0,
+      "thumbnail": null
+    },
+    {
+      "id": "7c028fb6c42e",
+      "title": "Character.AI 拟拍卖 210 万未成年人聊天记录",
+      "summary": "Character.AI 计划拍卖约 210 万个未成年人账户的聊天记录，42 位州总检察长联合起诉要求叫停。争议焦点是未成年人数据能否作为资产处置。",
+      "category": "行业动态",
+      "tags": [
+        "Character.AI",
+        "数据隐私",
+        "监管"
+      ],
+      "importance": 74,
+      "editorNote": "未成年人数据被当资产，合规红线再收紧",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general",
+      "originalTitle": "Character.AI to auction chats from 2.1M minors’ accounts, 42 AGs sue to stop it",
+      "publishedAt": "2026-12-01T21:20:50Z",
+      "heat": 44,
+      "thumbnail": null
+    },
+    {
+      "id": "983a3c8a0a32",
+      "title": "开源项目汇总 170+ 免费编码模型，可 CLI 安装",
+      "summary": "GitHub 项目 vava-nessa/free-coding-models 汇总 15 家以上提供商的 170 多个免费编码大模型，支持在命令行检索、跑分对比并直接安装，已获约 2900 星。",
+      "category": "免费资源",
+      "tags": [
+        "免费模型",
+        "编码模型",
+        "CLI"
+      ],
+      "importance": 72,
+      "editorNote": "免费额度分散各家，实测跑分比清单更有用",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/vava-nessa/free-coding-models",
+      "originalTitle": "vava-nessa/free-coding-models · Find, benchmark and install in CLI 170+ FREE coding LLM mod…",
+      "publishedAt": "2026-11-30T04:31:32Z",
+      "heat": 2962,
+      "thumbnail": null
+    },
+    {
+      "id": "a20805e4e2a8",
+      "title": "Claude 与 GPT 提示缓存时长成本对比",
+      "summary": "Hacker News 讨论 Claude 的 5 分钟提示缓存与 GPT 的 30 分钟缓存，关注请求暂停带来的成本差异。原文未给出具体价格与实验数据，影响需以官方计费为准。",
+      "category": "行业动态",
+      "tags": [
+        "提示缓存",
+        "成本",
+        "Claude"
+      ],
+      "importance": 70,
+      "editorNote": "仅标题信息，缺少具体成本与实测。",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "originalTitle": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "publishedAt": "2026-12-01T16:27:59Z",
+      "heat": 399,
+      "thumbnail": null
+    },
+    {
+      "id": "97830c9e507e",
+      "title": "英伟达：2030 年前在以色列部署超 20 万块 GPU",
+      "summary": "英伟达称到 2030 年将在以色列的 AI 站点部署超过 20 万块 GPU，用于支撑当地数据中心与算力需求。报道未披露具体型号与投资规模。",
+      "category": "硬件算力",
+      "tags": [
+        "英伟达",
+        "GPU",
+        "算力"
+      ],
+      "importance": 66,
+      "editorNote": "算力扩张继续，落地节奏与型号仍是空白",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30",
+      "originalTitle": "Nvidia says more than 200k GPUs to be deployed at AI sites in Israel by 2030",
+      "publishedAt": "2026-11-30T21:43:30Z",
+      "heat": 35,
+      "thumbnail": null
+    },
+    {
+      "id": "75a6d5a8e62e",
+      "title": "Troupekit：崩溃后可续跑的 Rust 智能体框架",
+      "summary": "开源项目 Troupekit 用 Rust 实现 LLM 智能体框架，主打任务在进程崩溃后可恢复续跑，面向长流程与多步工具调用场景。项目刚发布，成熟度待验证。",
+      "category": "智能体",
+      "tags": [
+        "Rust",
+        "Agent框架",
+        "开源"
+      ],
+      "importance": 58,
+      "editorNote": "崩溃续跑是长任务真痛点，生态尚在起步",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://troupekit.org/",
+      "originalTitle": "Troupekit: Open-Source Rust Framework for LLM Agents That Resume After a Crash",
+      "publishedAt": "2026-12-02T09:19:54Z",
+      "heat": 1,
+      "thumbnail": null
+    },
+    {
+      "id": "56ed04547c65",
+      "title": "OpenAI 与 Netomi 合作，企业级智能体落地",
+      "summary": "OpenAI 发布客户案例：Netomi 的 Agentic Digital Experience Studio 基于 OpenAI 前沿模型，为企业构建随客户探索而动态变化的数字体验。",
+      "category": "智能体",
+      "tags": [
+        "企业智能体",
+        "OpenAI",
+        "客户体验"
+      ],
+      "importance": 55,
+      "editorNote": "厂商案例稿，缺少量化效果数据",
+      "source": "rss",
+      "sourceName": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "originalTitle": "Netomi unlocks the agentic web for the enterprise",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "heat": 0,
+      "thumbnail": null
+    },
+    {
+      "id": "ae43ef34ad90",
+      "title": "开源交互式教程：58 个实验覆盖大模型全栈",
+      "summary": "GitHub 项目 Fazmin/AILearningGuide 提供桌面端交互教程，含 58 个实验，覆盖机器学习基础、Transformer、RAG、智能体、微调与量化，TypeScript 实现，约 276 星。",
+      "category": "开源项目",
+      "tags": [
+        "教程",
+        "RAG",
+        "微调"
+      ],
+      "importance": 52,
+      "editorNote": "实验覆盖面广，深度与维护频率需观察",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/Fazmin/AILearningGuide",
+      "originalTitle": "Fazmin/AILearningGuide · Interactive desktop app with 58 labs covering ML fundamenta…",
+      "publishedAt": "2026-11-28T23:29:23Z",
+      "heat": 276,
+      "thumbnail": null
+    },
+    {
+      "id": "0d9a182cbc98",
+      "title": "拆解 RAG 数据底座：解析、切片、归属、入库",
+      "summary": "B 站技术分享拆解文档入库四步：OCR 对印刷体、表格、手写与印章的能力边界，按语义切片的四条规则，以及为何必须同时保存原文、切片与位置信息。",
+      "category": "教程观点",
+      "tags": [
+        "RAG",
+        "OCR",
+        "数据治理",
+        "待核实"
+      ],
+      "importance": 48,
+      "editorNote": "归属与溯源常被忽略，恰是 RAG 效果分水岭",
+      "source": "bilibili",
+      "sourceName": "B 站搜索",
+      "url": "https://www.bilibili.com/video/BV1Xm1kzgENL",
+      "originalTitle": "文件里的数据怎么接：让 大模型 读得到、引得出、说得清｜ AI 时代的数据底座重构 03 讲",
+      "publishedAt": "2026-12-02T09:25:52.000Z",
+      "heat": 0,
+      "thumbnail": "https://i1.hdslb.com/bfs/archive/64e7aa2f79f39631660ceb01c857d8e1d9c5f9d6.jpg",
+      "unverified": true
+    },
+    {
+      "id": "5f928b9035f4",
+      "title": "用 Perfetto、SQL 与 AI 智能体定位安卓内存泄漏",
+      "summary": "一篇工程实践文章介绍如何结合 Perfetto 抓取、SQL 查询与 AI 智能体分析，定位并修复 Android 应用中的内存泄漏问题。",
+      "category": "教程观点",
+      "tags": [
+        "Android",
+        "内存泄漏",
+        "调试"
+      ],
+      "importance": 45,
+      "editorNote": "工具链组合实用，可复用到其他性能排查",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://perfetto.dev/blog/hunting-android-memory-leaks",
+      "originalTitle": "Finding and fixing Android memory leaks with Perfetto, SQL, and AI agents",
+      "publishedAt": "2026-11-30T16:07:12Z",
+      "heat": 26,
+      "thumbnail": null
+    }
+  ],
+  "stats": {
+    "fetched": 140,
+    "selected": 17,
+    "sources": {
+      "GitHub 热榜": 3,
+      "GitHub 新项目": 3,
+      "量子位": 2,
+      "Hacker News": 7,
+      "OpenAI": 1,
+      "B 站搜索": 1
+    }
+  }
+}
