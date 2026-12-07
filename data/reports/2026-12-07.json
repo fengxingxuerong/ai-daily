@@ -1,0 +1,361 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T02:28:48.506Z",
+  "generatedBy": "fallback",
+  "model": "auto-extract",
+  "headline": "英伟达AI服务器全面暂停出货：数据中心现金流危机加剧｜显卡日报12月7日",
+  "overview": "编辑模型本次不可用（未配置 LLM_API_KEY）。以下按热度与时效排序，保留原始标题与摘要，仅作速览；下一期会自动恢复为完整日报。",
+  "topStoryIds": [
+    "a7e6f7242bc3",
+    "d98472028de2",
+    "b01295803dfe"
+  ],
+  "items": [
+    {
+      "id": "a7e6f7242bc3",
+      "title": "英伟达AI服务器全面暂停出货：数据中心现金流危机加剧｜显卡日报12月7日",
+      "originalTitle": "英伟达AI服务器全面暂停出货：数据中心现金流危机加剧｜显卡日报12月7日",
+      "summary": "日报有用记得关注哦，你的鼓励真的很重要",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1bFCgzKEfm",
+      "publishedAt": "2026-12-06T15:00:00.000Z",
+      "tags": [
+        "ai",
+        "英伟达"
+      ],
+      "category": "硬件算力",
+      "importance": 92,
+      "heat": 362353,
+      "thumbnail": "https://i2.hdslb.com/bfs/archive/2534736709c72e6d10813e8279b0da54f991e4d9.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "d98472028de2",
+      "title": "wrong-nebula/forma · A 1.2 MB pure-Rust rewrite of headless Blender built for A…",
+      "originalTitle": "wrong-nebula/forma · A 1.2 MB pure-Rust rewrite of headless Blender built for AI…",
+      "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server · Rust · ★ 11350",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/wrong-nebula/forma",
+      "publishedAt": "2026-12-06T19:17:18Z",
+      "tags": [
+        "ai",
+        "agent",
+        "mcp"
+      ],
+      "category": "开源项目",
+      "importance": 90,
+      "heat": 11350,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "b01295803dfe",
+      "title": "unslothai/unsloth · Local UI to run and train LLMs and diffusion models. Su…",
+      "originalTitle": "unslothai/unsloth · Local UI to run and train LLMs and diffusion models. Su…",
+      "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. · Python · 今日 +476 star",
+      "source": "github",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/unslothai/unsloth",
+      "publishedAt": "2026-12-07T02:28:46.546Z",
+      "tags": [
+        "ai",
+        "llm",
+        "deepseek"
+      ],
+      "category": "开源项目",
+      "importance": 88,
+      "heat": 476,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "f2155f2e5494",
+      "title": "Ebony-Vinyl/dsh-our-free-model · 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepS…",
+      "originalTitle": "Ebony-Vinyl/dsh-our-free-model · 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flas…",
+      "summary": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "publishedAt": "2026-12-06T11:58:33Z",
+      "tags": [
+        "deepseek",
+        "kimi"
+      ],
+      "category": "开源项目",
+      "importance": 85,
+      "heat": 95300,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "b05ceac2f48e",
+      "title": "rehan-remade/universal-modder · Point Claude at any game. Skills, tools and the…",
+      "originalTitle": "rehan-remade/universal-modder · Point Claude at any game. Skills, tools and the fal MCP tha…",
+      "summary": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/a…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/rehan-remade/universal-modder",
+      "publishedAt": "2026-12-07T00:41:12Z",
+      "tags": [
+        "claude",
+        "mcp"
+      ],
+      "category": "开源项目",
+      "importance": 83,
+      "heat": 10083,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "97c28dfefe84",
+      "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "originalTitle": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 39669",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "publishedAt": "2026-12-07T02:28:22Z",
+      "tags": [
+        "deepseek"
+      ],
+      "category": "开源项目",
+      "importance": 81,
+      "heat": 39669,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "f72111f2a530",
+      "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+      "originalTitle": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+      "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 10900",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/wangzan101/Mika",
+      "publishedAt": "2026-12-06T17:53:06Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 79,
+      "heat": 10900,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "315b1944e606",
+      "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
+      "originalTitle": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
+      "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. ·…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "publishedAt": "2026-12-07T01:19:50Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "开源项目",
+      "importance": 77,
+      "heat": 33502,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "b086318dbacd",
+      "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+      "originalTitle": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+      "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10209",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/mdiri-ai/SoduWork",
+      "publishedAt": "2026-12-06T13:29:09Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 74,
+      "heat": 10209,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "b32ec0eab6b6",
+      "title": "tangency-labs/solidcraft · SolidCraft: an open-source parametric 3D CAD applica…",
+      "originalTitle": "tangency-labs/solidcraft · SolidCraft: an open-source parametric 3D CAD application bu…",
+      "summary": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP. · Rust · ★ 20196",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/tangency-labs/solidcraft",
+      "publishedAt": "2026-12-07T02:28:43Z",
+      "tags": [
+        "mcp"
+      ],
+      "category": "开源项目",
+      "importance": 72,
+      "heat": 20196,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "e45fed453524",
+      "title": "Louis-CFM/coucou · A tiny friend in your Mac's notch and on your iPhone that k…",
+      "originalTitle": "Louis-CFM/coucou · A tiny friend in your Mac's notch and on your iPhone that k…",
+      "summary": "A tiny friend in your Mac's notch and on your iPhone that keeps an eye on your AI coding agents: Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more.…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/Louis-CFM/coucou",
+      "publishedAt": "2026-12-04T18:29:53Z",
+      "tags": [
+        "ai",
+        "claude",
+        "gemini"
+      ],
+      "category": "开源项目",
+      "importance": 70,
+      "heat": 7602,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "8129f68e2603",
+      "title": "erkamyaman/rust-anything · Rewrite your app in Rust, piece by piece, checked ag…",
+      "originalTitle": "erkamyaman/rust-anything · Rewrite your app in Rust, piece by piece, checked against t…",
+      "summary": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Ko…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "publishedAt": "2026-12-07T02:28:19Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "开源项目",
+      "importance": 68,
+      "heat": 14715,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "bca476fd3463",
+      "title": "Niko1221/Strata · Big AI models on any consumer hardware: one-click insta…",
+      "originalTitle": "Niko1221/Strata · Big AI models on any consumer hardware: one-click insta…",
+      "summary": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware…",
+      "source": "github",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/Niko1221/Strata",
+      "publishedAt": "2026-12-07T02:28:46.546Z",
+      "tags": [
+        "ai",
+        "nvidia"
+      ],
+      "category": "开源项目",
+      "importance": 66,
+      "heat": 1170,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "05ce2220cc64",
+      "title": "mnfst/awesome-free-llm-apis · List of Permanent Free LLM API (API Keys)",
+      "originalTitle": "mnfst/awesome-free-llm-apis · List of Permanent Free LLM API (API Keys)",
+      "summary": "List of Permanent Free LLM API (API Keys) · JavaScript · ★ 14809",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/mnfst/awesome-free-llm-apis",
+      "publishedAt": "2026-12-06T19:47:42Z",
+      "tags": [
+        "llm"
+      ],
+      "category": "免费资源",
+      "importance": 63,
+      "heat": 14809,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "6cd333e9aa7f",
+      "title": "vercel-labs/ui · A library of behaviors for agents to build and drive the ne…",
+      "originalTitle": "vercel-labs/ui · A library of behaviors for agents to build and drive the ne…",
+      "summary": "A library of behaviors for agents to build and drive the next generation of user interfaces. · TypeScript · ★ 8694",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/vercel-labs/ui",
+      "publishedAt": "2026-12-07T00:33:08Z",
+      "tags": [
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 61,
+      "heat": 8694,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "969dd462482a",
+      "title": "KKKKhazix/agent-autoloop · 让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
+      "originalTitle": "KKKKhazix/agent-autoloop · 让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
+      "summary": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。 · TypeScript · ★ 7181",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/KKKKhazix/agent-autoloop",
+      "publishedAt": "2026-12-07T01:28:14Z",
+      "tags": [
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 59,
+      "heat": 7181,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "810a8bd0aaf7",
+      "title": "【本家投稿】幽灵列车 (Ghost Train) / 初音ミク・重音テト",
+      "originalTitle": "【本家投稿】幽灵列车 (Ghost Train) / 初音ミク・重音テト",
+      "summary": "#HatsuneMiku #KasaneTeto #ghosttrain \"幽灵列车，即将出发!” For cover: https://drive.google.com/drive/folders/1yNhMCqvF1EQRrVZZ2yew1kOWk4m28ipB?usp=sharing [Credits] Mus…",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1gukYzeEaa",
+      "publishedAt": "2026-12-05T11:16:31.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 57,
+      "heat": 679160,
+      "thumbnail": "https://i2.hdslb.com/bfs/archive/32e1b6a48f97ccb862ca16878442d626878a324f.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "d41cb98c070c",
+      "title": "Infisical/infisical · Infisical is the open-source platform for securing secr…",
+      "originalTitle": "Infisical/infisical · Infisical is the open-source platform for securing secr…",
+      "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. · TypeScript · 今日 +702 star",
+      "source": "github",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/Infisical/infisical",
+      "publishedAt": "2026-12-07T02:28:46.546Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 55,
+      "heat": 702,
+      "thumbnail": null,
+      "editorNote": ""
+    }
+  ],
+  "stats": {
+    "fetched": 169,
+    "selected": 18,
+    "sources": {
+      "B 站热榜": 2,
+      "GitHub 新项目": 13,
+      "GitHub 热榜": 3
+    }
+  }
+}
