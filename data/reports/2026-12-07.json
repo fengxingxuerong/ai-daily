@@ -1,40 +1,21 @@
 {
   "date": "2026-12-07",
-  "generatedAt": "2026-12-07T02:28:48.506Z",
+  "generatedAt": "2026-12-07T03:56:44.483Z",
   "generatedBy": "fallback",
   "model": "auto-extract",
-  "headline": "英伟达AI服务器全面暂停出货：数据中心现金流危机加剧｜显卡日报12月7日",
+  "headline": "wrong-nebula/forma · A 1.2 MB pure-Rust rewrite of headless Blender built for A…",
   "overview": "编辑模型本次不可用（未配置 LLM_API_KEY）。以下按热度与时效排序，保留原始标题与摘要，仅作速览；下一期会自动恢复为完整日报。",
   "topStoryIds": [
-    "a7e6f7242bc3",
     "d98472028de2",
-    "b01295803dfe"
+    "b01295803dfe",
+    "f2155f2e5494"
   ],
   "items": [
-    {
-      "id": "a7e6f7242bc3",
-      "title": "英伟达AI服务器全面暂停出货：数据中心现金流危机加剧｜显卡日报12月7日",
-      "originalTitle": "英伟达AI服务器全面暂停出货：数据中心现金流危机加剧｜显卡日报12月7日",
-      "summary": "日报有用记得关注哦，你的鼓励真的很重要",
-      "source": "bilibili",
-      "sourceName": "B 站热榜",
-      "url": "https://www.bilibili.com/video/BV1bFCgzKEfm",
-      "publishedAt": "2026-12-06T15:00:00.000Z",
-      "tags": [
-        "ai",
-        "英伟达"
-      ],
-      "category": "硬件算力",
-      "importance": 92,
-      "heat": 362353,
-      "thumbnail": "https://i2.hdslb.com/bfs/archive/2534736709c72e6d10813e8279b0da54f991e4d9.jpg",
-      "editorNote": ""
-    },
     {
       "id": "d98472028de2",
       "title": "wrong-nebula/forma · A 1.2 MB pure-Rust rewrite of headless Blender built for A…",
       "originalTitle": "wrong-nebula/forma · A 1.2 MB pure-Rust rewrite of headless Blender built for AI…",
-      "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server · Rust · ★ 11350",
+      "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server · Rust · ★ 11471",
       "source": "github",
       "sourceName": "GitHub 新项目",
       "url": "https://github.com/wrong-nebula/forma",
@@ -45,8 +26,8 @@
         "mcp"
       ],
       "category": "开源项目",
-      "importance": 90,
-      "heat": 11350,
+      "importance": 92,
+      "heat": 11471,
       "thumbnail": null,
       "editorNote": ""
     },
@@ -58,14 +39,14 @@
       "source": "github",
       "sourceName": "GitHub 热榜",
       "url": "https://github.com/unslothai/unsloth",
-      "publishedAt": "2026-12-07T02:28:46.546Z",
+      "publishedAt": "2026-12-07T03:56:43.340Z",
       "tags": [
         "ai",
         "llm",
         "deepseek"
       ],
       "category": "开源项目",
-      "importance": 88,
+      "importance": 90,
       "heat": 476,
       "thumbnail": null,
       "editorNote": ""
@@ -84,8 +65,27 @@
         "kimi"
       ],
       "category": "开源项目",
+      "importance": 88,
+      "heat": 95352,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "b086318dbacd",
+      "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+      "originalTitle": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+      "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10212",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/mdiri-ai/SoduWork",
+      "publishedAt": "2026-12-07T03:33:43Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "开源项目",
       "importance": 85,
-      "heat": 95300,
+      "heat": 10212,
       "thumbnail": null,
       "editorNote": ""
     },
@@ -104,7 +104,7 @@
       ],
       "category": "开源项目",
       "importance": 83,
-      "heat": 10083,
+      "heat": 10084,
       "thumbnail": null,
       "editorNote": ""
     },
@@ -112,17 +112,17 @@
       "id": "97c28dfefe84",
       "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
       "originalTitle": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-      "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 39669",
+      "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 39720",
       "source": "github",
       "sourceName": "GitHub 新项目",
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "publishedAt": "2026-12-07T02:28:22Z",
+      "publishedAt": "2026-12-07T03:55:56Z",
       "tags": [
         "deepseek"
       ],
       "category": "开源项目",
       "importance": 81,
-      "heat": 39669,
+      "heat": 39720,
       "thumbnail": null,
       "editorNote": ""
     },
@@ -130,7 +130,7 @@
       "id": "f72111f2a530",
       "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
       "originalTitle": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
-      "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 10900",
+      "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 10909",
       "source": "github",
       "sourceName": "GitHub 新项目",
       "url": "https://github.com/wangzan101/Mika",
@@ -141,7 +141,7 @@
       ],
       "category": "开源项目",
       "importance": 79,
-      "heat": 10900,
+      "heat": 10909,
       "thumbnail": null,
       "editorNote": ""
     },
@@ -159,26 +159,7 @@
       ],
       "category": "开源项目",
       "importance": 77,
-      "heat": 33502,
-      "thumbnail": null,
-      "editorNote": ""
-    },
-    {
-      "id": "b086318dbacd",
-      "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
-      "originalTitle": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
-      "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10209",
-      "source": "github",
-      "sourceName": "GitHub 新项目",
-      "url": "https://github.com/mdiri-ai/SoduWork",
-      "publishedAt": "2026-12-06T13:29:09Z",
-      "tags": [
-        "ai",
-        "agent"
-      ],
-      "category": "开源项目",
-      "importance": 74,
-      "heat": 10209,
+      "heat": 33539,
       "thumbnail": null,
       "editorNote": ""
     },
@@ -186,17 +167,35 @@
       "id": "b32ec0eab6b6",
       "title": "tangency-labs/solidcraft · SolidCraft: an open-source parametric 3D CAD applica…",
       "originalTitle": "tangency-labs/solidcraft · SolidCraft: an open-source parametric 3D CAD application bu…",
-      "summary": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP. · Rust · ★ 20196",
+      "summary": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP. · Rust · ★ 20207",
       "source": "github",
       "sourceName": "GitHub 新项目",
       "url": "https://github.com/tangency-labs/solidcraft",
-      "publishedAt": "2026-12-07T02:28:43Z",
+      "publishedAt": "2026-12-07T03:56:35Z",
       "tags": [
         "mcp"
       ],
       "category": "开源项目",
+      "importance": 74,
+      "heat": 20207,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "8129f68e2603",
+      "title": "erkamyaman/rust-anything · Rewrite your app in Rust, piece by piece, checked ag…",
+      "originalTitle": "erkamyaman/rust-anything · Rewrite your app in Rust, piece by piece, checked against t…",
+      "summary": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Ko…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "publishedAt": "2026-12-07T03:56:00Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "开源项目",
       "importance": 72,
-      "heat": 20196,
+      "heat": 14733,
       "thumbnail": null,
       "editorNote": ""
     },
@@ -221,24 +220,6 @@
       "editorNote": ""
     },
     {
-      "id": "8129f68e2603",
-      "title": "erkamyaman/rust-anything · Rewrite your app in Rust, piece by piece, checked ag…",
-      "originalTitle": "erkamyaman/rust-anything · Rewrite your app in Rust, piece by piece, checked against t…",
-      "summary": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Ko…",
-      "source": "github",
-      "sourceName": "GitHub 新项目",
-      "url": "https://github.com/erkamyaman/rust-anything",
-      "publishedAt": "2026-12-07T02:28:19Z",
-      "tags": [
-        "ai"
-      ],
-      "category": "开源项目",
-      "importance": 68,
-      "heat": 14715,
-      "thumbnail": null,
-      "editorNote": ""
-    },
-    {
       "id": "bca476fd3463",
       "title": "Niko1221/Strata · Big AI models on any consumer hardware: one-click insta…",
       "originalTitle": "Niko1221/Strata · Big AI models on any consumer hardware: one-click insta…",
@@ -246,13 +227,13 @@
       "source": "github",
       "sourceName": "GitHub 热榜",
       "url": "https://github.com/Niko1221/Strata",
-      "publishedAt": "2026-12-07T02:28:46.546Z",
+      "publishedAt": "2026-12-07T03:56:43.340Z",
       "tags": [
         "ai",
         "nvidia"
       ],
       "category": "开源项目",
-      "importance": 66,
+      "importance": 68,
       "heat": 1170,
       "thumbnail": null,
       "editorNote": ""
@@ -261,7 +242,7 @@
       "id": "05ce2220cc64",
       "title": "mnfst/awesome-free-llm-apis · List of Permanent Free LLM API (API Keys)",
       "originalTitle": "mnfst/awesome-free-llm-apis · List of Permanent Free LLM API (API Keys)",
-      "summary": "List of Permanent Free LLM API (API Keys) · JavaScript · ★ 14809",
+      "summary": "List of Permanent Free LLM API (API Keys) · JavaScript · ★ 14810",
       "source": "github",
       "sourceName": "GitHub 新项目",
       "url": "https://github.com/mnfst/awesome-free-llm-apis",
@@ -270,8 +251,8 @@
         "llm"
       ],
       "category": "免费资源",
-      "importance": 63,
-      "heat": 14809,
+      "importance": 66,
+      "heat": 14810,
       "thumbnail": null,
       "editorNote": ""
     },
@@ -279,7 +260,7 @@
       "id": "6cd333e9aa7f",
       "title": "vercel-labs/ui · A library of behaviors for agents to build and drive the ne…",
       "originalTitle": "vercel-labs/ui · A library of behaviors for agents to build and drive the ne…",
-      "summary": "A library of behaviors for agents to build and drive the next generation of user interfaces. · TypeScript · ★ 8694",
+      "summary": "A library of behaviors for agents to build and drive the next generation of user interfaces. · TypeScript · ★ 8696",
       "source": "github",
       "sourceName": "GitHub 新项目",
       "url": "https://github.com/vercel-labs/ui",
@@ -288,8 +269,8 @@
         "agent"
       ],
       "category": "开源项目",
-      "importance": 61,
-      "heat": 8694,
+      "importance": 63,
+      "heat": 8696,
       "thumbnail": null,
       "editorNote": ""
     },
@@ -297,7 +278,7 @@
       "id": "969dd462482a",
       "title": "KKKKhazix/agent-autoloop · 让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
       "originalTitle": "KKKKhazix/agent-autoloop · 让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
-      "summary": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。 · TypeScript · ★ 7181",
+      "summary": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。 · TypeScript · ★ 7185",
       "source": "github",
       "sourceName": "GitHub 新项目",
       "url": "https://github.com/KKKKhazix/agent-autoloop",
@@ -306,8 +287,27 @@
         "agent"
       ],
       "category": "开源项目",
+      "importance": 61,
+      "heat": 7185,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "d41cb98c070c",
+      "title": "Infisical/infisical · Infisical is the open-source platform for securing secr…",
+      "originalTitle": "Infisical/infisical · Infisical is the open-source platform for securing secr…",
+      "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. · TypeScript · 今日 +702 star",
+      "source": "github",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/Infisical/infisical",
+      "publishedAt": "2026-12-07T03:56:43.340Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "开源项目",
       "importance": 59,
-      "heat": 7181,
+      "heat": 702,
       "thumbnail": null,
       "editorNote": ""
     },
@@ -325,37 +325,36 @@
       ],
       "category": "产品应用",
       "importance": 57,
-      "heat": 679160,
+      "heat": 686147,
       "thumbnail": "https://i2.hdslb.com/bfs/archive/32e1b6a48f97ccb862ca16878442d626878a324f.jpg",
       "editorNote": ""
     },
     {
-      "id": "d41cb98c070c",
-      "title": "Infisical/infisical · Infisical is the open-source platform for securing secr…",
-      "originalTitle": "Infisical/infisical · Infisical is the open-source platform for securing secr…",
-      "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. · TypeScript · 今日 +702 star",
-      "source": "github",
-      "sourceName": "GitHub 热榜",
-      "url": "https://github.com/Infisical/infisical",
-      "publishedAt": "2026-12-07T02:28:46.546Z",
+      "id": "056e0a75e9d8",
+      "title": "255人混战！玩家做的战地1离线人机补丁太牛了！",
+      "originalTitle": "255人混战！玩家做的战地1离线人机补丁太牛了！",
+      "summary": "感谢B站网友bili_19547018715制作的神补丁， 直接爽玩了也不担心服务器， 平时有小孩来的话直接开这个给他玩！ 分享大神的补丁： 通过网盘分享的文件：bf1_retail_3779779_bot 链接: https://pan.baidu.com/s/1ocvVfGrzgpNMdp7HauUnig?pwd…",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1oikhzTEA8",
+      "publishedAt": "2026-12-05T07:41:19.000Z",
       "tags": [
-        "ai",
-        "agent"
+        "ai"
       ],
-      "category": "开源项目",
+      "category": "硬件算力",
       "importance": 55,
-      "heat": 702,
-      "thumbnail": null,
+      "heat": 769678,
+      "thumbnail": "https://i1.hdslb.com/bfs/archive/1db8f59a76735c759cdbdd57715f1e22212da4bb.jpg",
       "editorNote": ""
     }
   ],
   "stats": {
-    "fetched": 169,
+    "fetched": 167,
     "selected": 18,
     "sources": {
-      "B 站热榜": 2,
       "GitHub 新项目": 13,
-      "GitHub 热榜": 3
+      "GitHub 热榜": 3,
+      "B 站热榜": 2
     }
   }
 }
