@@ -1,15 +1,16 @@
 {
-  "generatedAt": "2026-12-07T03:56:44.495Z",
+  "generatedAt": "2026-12-08T07:59:07.336Z",
   "weekly": [
     {
       "weekStart": "2026-12-07",
       "weekEnd": "2026-12-13",
       "headline": "wrong-nebula/forma · A 1.2 MB pure-Rust rewrite of headless Blender built for A…",
-      "overview": "本周收录 18 条去重资讯，主要集中在开源项目；以下按影响度选出最值得回看的条目。",
-      "itemCount": 18,
+      "overview": "本周收录 28 条去重资讯，主要集中在开源项目；以下按影响度选出最值得回看的条目。",
+      "itemCount": 28,
       "categories": {
-        "开源项目": 15,
-        "产品应用": 1,
+        "开源项目": 20,
+        "产品应用": 4,
+        "模型发布": 2,
         "免费资源": 1,
         "硬件算力": 1
       },
@@ -37,15 +38,37 @@
           "correction": null
         },
         {
-          "date": "2026-12-07",
+          "date": "2026-12-08",
+          "id": "e327d0bf7b2b",
+          "key": "2026-12-08:e327d0bf7b2b",
+          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust rewrite of headless Blender built for…",
+          "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server · Rust · ★ 13183",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "publishedAt": "2026-12-08T06:28:12Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent",
+            "mcp"
+          ],
+          "importance": 92,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-08",
           "id": "b01295803dfe",
-          "key": "2026-12-07:b01295803dfe",
+          "key": "2026-12-08:b01295803dfe",
           "title": "unslothai/unsloth · Local UI to run and train LLMs and diffusion models. Su…",
-          "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. · Python · 今日 +476 star",
+          "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. · Python · 今日 +483 star",
           "source": "github",
           "sourceName": "GitHub 热榜",
           "url": "https://github.com/unslothai/unsloth",
-          "publishedAt": "2026-12-07T03:56:43.340Z",
+          "publishedAt": "2026-12-08T07:59:06.167Z",
           "category": "开源项目",
           "tags": [
             "ai",
@@ -80,19 +103,38 @@
           "correction": null
         },
         {
-          "date": "2026-12-07",
-          "id": "b086318dbacd",
-          "key": "2026-12-07:b086318dbacd",
-          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
-          "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10212",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/mdiri-ai/SoduWork",
-          "publishedAt": "2026-12-07T03:33:43Z",
-          "category": "开源项目",
+          "date": "2026-12-08",
+          "id": "6e1411e7568d",
+          "key": "2026-12-08:6e1411e7568d",
+          "title": "《无限大》游戏内容介绍",
+          "summary": "《无限大》游戏内容介绍 你将在故事模式中展开前所未有的冒险，探索丰富的游戏玩法。新启、凌云两座城市将等待你的到来。 《无限大》将于2027年1月15日全球全平台同步上线。 ———————————— 更多关于《无限大》的资讯请关注＞＞https://www.biligame.com/detail/?id=110895",
+          "source": "bilibili",
+          "sourceName": "B 站热榜",
+          "url": "https://www.bilibili.com/video/BV1QWkXzdEAe",
+          "publishedAt": "2026-12-08T01:09:51.000Z",
+          "category": "模型发布",
           "tags": [
-            "ai",
-            "agent"
+            "ai"
+          ],
+          "importance": 88,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-08",
+          "id": "281a9cbf88c8",
+          "key": "2026-12-08:281a9cbf88c8",
+          "title": "《归环》「再日谈测试」招募实机PV",
+          "summary": "《归环》「再日谈测试」招募开启 点击填写招募问卷：https://act-web.biligame.com/act-server/wj-h5/KP_QUE_Z_2026113086061 点击预约：https://www.biligame.com/detail/?id=112227 欢迎回来，归还者。 循环即将重启，…",
+          "source": "bilibili",
+          "sourceName": "B 站热榜",
+          "url": "https://www.bilibili.com/video/BV1gE1Wz7EwV",
+          "publishedAt": "2026-12-08T01:00:00.000Z",
+          "category": "产品应用",
+          "tags": [
+            "ai"
           ],
           "importance": 85,
           "editorNote": "",
@@ -101,19 +143,19 @@
           "correction": null
         },
         {
-          "date": "2026-12-07",
-          "id": "b05ceac2f48e",
-          "key": "2026-12-07:b05ceac2f48e",
-          "title": "rehan-remade/universal-modder · Point Claude at any game. Skills, tools and the…",
-          "summary": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/a…",
+          "date": "2026-12-08",
+          "id": "f72111f2a530",
+          "key": "2026-12-08:f72111f2a530",
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 10996",
           "source": "github",
           "sourceName": "GitHub 新项目",
-          "url": "https://github.com/rehan-remade/universal-modder",
-          "publishedAt": "2026-12-07T00:41:12Z",
+          "url": "https://github.com/wangzan101/Mika",
+          "publishedAt": "2026-12-08T07:55:06Z",
           "category": "开源项目",
           "tags": [
-            "claude",
-            "mcp"
+            "ai",
+            "agent"
           ],
           "importance": 83,
           "editorNote": "",
@@ -122,61 +164,21 @@
           "correction": null
         },
         {
-          "date": "2026-12-07",
-          "id": "97c28dfefe84",
-          "key": "2026-12-07:97c28dfefe84",
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 39720",
+          "date": "2026-12-08",
+          "id": "b086318dbacd",
+          "key": "2026-12-08:b086318dbacd",
+          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+          "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10304",
           "source": "github",
           "sourceName": "GitHub 新项目",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "publishedAt": "2026-12-07T03:55:56Z",
-          "category": "开源项目",
-          "tags": [
-            "deepseek"
-          ],
-          "importance": 81,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-07",
-          "id": "f72111f2a530",
-          "key": "2026-12-07:f72111f2a530",
-          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
-          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 10909",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/wangzan101/Mika",
-          "publishedAt": "2026-12-06T17:53:06Z",
+          "url": "https://github.com/mdiri-ai/SoduWork",
+          "publishedAt": "2026-12-08T07:46:34Z",
           "category": "开源项目",
           "tags": [
             "ai",
             "agent"
           ],
-          "importance": 79,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-07",
-          "id": "315b1944e606",
-          "key": "2026-12-07:315b1944e606",
-          "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
-          "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. ·…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/BaaRai/ARTEX",
-          "publishedAt": "2026-12-07T01:19:50Z",
-          "category": "开源项目",
-          "tags": [
-            "ai"
-          ],
-          "importance": 77,
+          "importance": 81,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -583,27 +585,41 @@
   "trends": [
     {
       "topic": "ai",
+      "count": 26,
+      "previousCount": 0,
+      "change": 26,
+      "score": 78
+    },
+    {
+      "topic": "agent",
       "count": 11,
       "previousCount": 0,
       "change": 11,
       "score": 33
     },
     {
-      "topic": "agent",
+      "topic": "mcp",
       "count": 6,
       "previousCount": 0,
       "change": 6,
       "score": 18
     },
     {
-      "topic": "deepseek",
-      "count": 3,
+      "topic": "claude",
+      "count": 5,
       "previousCount": 0,
-      "change": 3,
-      "score": 9
+      "change": 5,
+      "score": 15
     },
     {
-      "topic": "mcp",
+      "topic": "deepseek",
+      "count": 5,
+      "previousCount": 0,
+      "change": 5,
+      "score": 15
+    },
+    {
+      "topic": "llm",
       "count": 3,
       "previousCount": 0,
       "change": 3,
@@ -612,8 +628,8 @@
     {
       "topic": "开源",
       "count": 3,
-      "previousCount": 13,
-      "change": -10,
+      "previousCount": 11,
+      "change": -8,
       "score": 6
     },
     {
@@ -624,14 +640,7 @@
       "score": 6
     },
     {
-      "topic": "claude",
-      "count": 2,
-      "previousCount": 0,
-      "change": 2,
-      "score": 6
-    },
-    {
-      "topic": "llm",
+      "topic": "nvidia",
       "count": 2,
       "previousCount": 0,
       "change": 2,
@@ -647,8 +656,8 @@
     {
       "topic": "英伟达",
       "count": 2,
-      "previousCount": 3,
-      "change": -1,
+      "previousCount": 2,
+      "change": 0,
       "score": 4
     },
     {
@@ -680,14 +689,7 @@
       "score": 3
     },
     {
-      "topic": "调试",
-      "count": 1,
-      "previousCount": 0,
-      "change": 1,
-      "score": 3
-    },
-    {
-      "topic": "发布策略",
+      "topic": "待核实",
       "count": 1,
       "previousCount": 0,
       "change": 1,
@@ -1287,6 +1289,450 @@
       ]
     },
     {
+      "id": "d98472028de2",
+      "title": "wrong-nebula/forma · A 1.2 MB pure-Rust rewrite of headless Blender built for A…",
+      "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server · Rust · ★ 11471",
+      "firstSeenAt": "2026-12-06T19:17:18Z",
+      "lastSeenAt": "2026-12-08T06:28:12Z",
+      "sourceCount": 1,
+      "sources": [
+        "GitHub 新项目"
+      ],
+      "heat": 187,
+      "evidence": [
+        {
+          "title": "wrong-nebula/forma · A 1.2 MB pure-Rust rewrite of headless Blender built for A…",
+          "url": "https://github.com/wrong-nebula/forma",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust rewrite of headless Blender built for…",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-08"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-06T19:17:18Z",
+        "lastSeenAt": "2026-12-08T06:28:12Z",
+        "sourceCount": 1,
+        "updateCount": 2
+      },
+      "impact": [
+        "采用成本与迁移",
+        "维护活跃度与社区"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "Release 与提交活跃度",
+        "真实采用案例"
+      ],
+      "items": [
+        {
+          "date": "2026-12-07",
+          "id": "d98472028de2",
+          "key": "2026-12-07:d98472028de2",
+          "title": "wrong-nebula/forma · A 1.2 MB pure-Rust rewrite of headless Blender built for A…",
+          "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server · Rust · ★ 11471",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/wrong-nebula/forma",
+          "publishedAt": "2026-12-06T19:17:18Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent",
+            "mcp"
+          ],
+          "importance": 92,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-08",
+          "id": "e327d0bf7b2b",
+          "key": "2026-12-08:e327d0bf7b2b",
+          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust rewrite of headless Blender built for…",
+          "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server · Rust · ★ 13183",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "publishedAt": "2026-12-08T06:28:12Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent",
+            "mcp"
+          ],
+          "importance": 92,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
+      "id": "b01295803dfe",
+      "title": "unslothai/unsloth · Local UI to run and train LLMs and diffusion models. Su…",
+      "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. · Python · 今日 +476 star",
+      "firstSeenAt": "2026-12-07T03:56:43.340Z",
+      "lastSeenAt": "2026-12-08T07:59:06.167Z",
+      "sourceCount": 1,
+      "sources": [
+        "GitHub 热榜"
+      ],
+      "heat": 183,
+      "evidence": [
+        {
+          "title": "unslothai/unsloth · Local UI to run and train LLMs and diffusion models. Su…",
+          "url": "https://github.com/unslothai/unsloth",
+          "sourceName": "GitHub 热榜",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "unslothai/unsloth · Local UI to run and train LLMs and diffusion models. Su…",
+          "url": "https://github.com/unslothai/unsloth",
+          "sourceName": "GitHub 热榜",
+          "date": "2026-12-08"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-07T03:56:43.340Z",
+        "lastSeenAt": "2026-12-08T07:59:06.167Z",
+        "sourceCount": 1,
+        "updateCount": 2
+      },
+      "impact": [
+        "采用成本与迁移",
+        "维护活跃度与社区"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "Release 与提交活跃度",
+        "真实采用案例"
+      ],
+      "items": [
+        {
+          "date": "2026-12-07",
+          "id": "b01295803dfe",
+          "key": "2026-12-07:b01295803dfe",
+          "title": "unslothai/unsloth · Local UI to run and train LLMs and diffusion models. Su…",
+          "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. · Python · 今日 +476 star",
+          "source": "github",
+          "sourceName": "GitHub 热榜",
+          "url": "https://github.com/unslothai/unsloth",
+          "publishedAt": "2026-12-07T03:56:43.340Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "deepseek"
+          ],
+          "importance": 90,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-08",
+          "id": "b01295803dfe",
+          "key": "2026-12-08:b01295803dfe",
+          "title": "unslothai/unsloth · Local UI to run and train LLMs and diffusion models. Su…",
+          "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. · Python · 今日 +483 star",
+          "source": "github",
+          "sourceName": "GitHub 热榜",
+          "url": "https://github.com/unslothai/unsloth",
+          "publishedAt": "2026-12-08T07:59:06.167Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "deepseek"
+          ],
+          "importance": 90,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
+      "id": "b086318dbacd",
+      "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+      "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10212",
+      "firstSeenAt": "2026-12-07T03:33:43Z",
+      "lastSeenAt": "2026-12-08T07:46:34Z",
+      "sourceCount": 1,
+      "sources": [
+        "GitHub 新项目"
+      ],
+      "heat": 169,
+      "evidence": [
+        {
+          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+          "url": "https://github.com/mdiri-ai/SoduWork",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+          "url": "https://github.com/mdiri-ai/SoduWork",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-08"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-07T03:33:43Z",
+        "lastSeenAt": "2026-12-08T07:46:34Z",
+        "sourceCount": 1,
+        "updateCount": 2
+      },
+      "impact": [
+        "采用成本与迁移",
+        "维护活跃度与社区"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "Release 与提交活跃度",
+        "真实采用案例"
+      ],
+      "items": [
+        {
+          "date": "2026-12-07",
+          "id": "b086318dbacd",
+          "key": "2026-12-07:b086318dbacd",
+          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+          "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10212",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/mdiri-ai/SoduWork",
+          "publishedAt": "2026-12-07T03:33:43Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "importance": 85,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-08",
+          "id": "b086318dbacd",
+          "key": "2026-12-08:b086318dbacd",
+          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+          "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10304",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/mdiri-ai/SoduWork",
+          "publishedAt": "2026-12-08T07:46:34Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "importance": 81,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
+      "id": "f72111f2a530",
+      "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+      "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 10909",
+      "firstSeenAt": "2026-12-06T17:53:06Z",
+      "lastSeenAt": "2026-12-08T07:55:06Z",
+      "sourceCount": 1,
+      "sources": [
+        "GitHub 新项目"
+      ],
+      "heat": 165,
+      "evidence": [
+        {
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "url": "https://github.com/wangzan101/Mika",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "url": "https://github.com/wangzan101/Mika",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-08"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-06T17:53:06Z",
+        "lastSeenAt": "2026-12-08T07:55:06Z",
+        "sourceCount": 1,
+        "updateCount": 2
+      },
+      "impact": [
+        "采用成本与迁移",
+        "维护活跃度与社区"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "Release 与提交活跃度",
+        "真实采用案例"
+      ],
+      "items": [
+        {
+          "date": "2026-12-07",
+          "id": "f72111f2a530",
+          "key": "2026-12-07:f72111f2a530",
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 10909",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/wangzan101/Mika",
+          "publishedAt": "2026-12-06T17:53:06Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "importance": 79,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-08",
+          "id": "f72111f2a530",
+          "key": "2026-12-08:f72111f2a530",
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 10996",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/wangzan101/Mika",
+          "publishedAt": "2026-12-08T07:55:06Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "importance": 83,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
+      "id": "b05ceac2f48e",
+      "title": "rehan-remade/universal-modder · Point Claude at any game. Skills, tools and the…",
+      "summary": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/a…",
+      "firstSeenAt": "2026-12-07T00:41:12Z",
+      "lastSeenAt": "2026-12-08T06:28:28Z",
+      "sourceCount": 1,
+      "sources": [
+        "GitHub 新项目"
+      ],
+      "heat": 165,
+      "evidence": [
+        {
+          "title": "rehan-remade/universal-modder · Point Claude at any game. Skills, tools and the…",
+          "url": "https://github.com/rehan-remade/universal-modder",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "rehan-remade/universal-modder · Point Claude at any game. Skills, tools and the…",
+          "url": "https://github.com/rehan-remade/universal-modder",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-08"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-07T00:41:12Z",
+        "lastSeenAt": "2026-12-08T06:28:28Z",
+        "sourceCount": 1,
+        "updateCount": 2
+      },
+      "impact": [
+        "采用成本与迁移",
+        "维护活跃度与社区"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "Release 与提交活跃度",
+        "真实采用案例"
+      ],
+      "items": [
+        {
+          "date": "2026-12-07",
+          "id": "b05ceac2f48e",
+          "key": "2026-12-07:b05ceac2f48e",
+          "title": "rehan-remade/universal-modder · Point Claude at any game. Skills, tools and the…",
+          "summary": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/a…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/rehan-remade/universal-modder",
+          "publishedAt": "2026-12-07T00:41:12Z",
+          "category": "开源项目",
+          "tags": [
+            "claude",
+            "mcp"
+          ],
+          "importance": 83,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-08",
+          "id": "b05ceac2f48e",
+          "key": "2026-12-08:b05ceac2f48e",
+          "title": "rehan-remade/universal-modder · Point Claude at any game. Skills, tools and the…",
+          "summary": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/a…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/rehan-remade/universal-modder",
+          "publishedAt": "2026-12-08T06:28:28Z",
+          "category": "开源项目",
+          "tags": [
+            "claude",
+            "mcp"
+          ],
+          "importance": 79,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
       "id": "4f0ed76760ef",
       "title": "本地 AI 入门指南：Inkling、Qwen 与 Unsloth",
       "summary": "Hacker News 上流传的入门教程，介绍用 Inkling、Qwen 与 Unsloth 在本地运行模型的流程，面向初次尝试本地部署的开发者。",
@@ -1399,6 +1845,92 @@
           ],
           "importance": 50,
           "editorNote": "适合作为本地部署的第一份清单",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
+      "id": "97c28dfefe84",
+      "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 39720",
+      "firstSeenAt": "2026-12-07T03:55:56Z",
+      "lastSeenAt": "2026-12-08T07:57:25Z",
+      "sourceCount": 1,
+      "sources": [
+        "GitHub 新项目"
+      ],
+      "heat": 156,
+      "evidence": [
+        {
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-08"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-07T03:55:56Z",
+        "lastSeenAt": "2026-12-08T07:57:25Z",
+        "sourceCount": 1,
+        "updateCount": 2
+      },
+      "impact": [
+        "采用成本与迁移",
+        "维护活跃度与社区"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "Release 与提交活跃度",
+        "真实采用案例"
+      ],
+      "items": [
+        {
+          "date": "2026-12-07",
+          "id": "97c28dfefe84",
+          "key": "2026-12-07:97c28dfefe84",
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 39720",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "publishedAt": "2026-12-07T03:55:56Z",
+          "category": "开源项目",
+          "tags": [
+            "deepseek"
+          ],
+          "importance": 81,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-08",
+          "id": "97c28dfefe84",
+          "key": "2026-12-08:97c28dfefe84",
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 40501",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "publishedAt": "2026-12-08T07:57:25Z",
+          "category": "开源项目",
+          "tags": [
+            "deepseek"
+          ],
+          "importance": 72,
+          "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
           "correction": null
@@ -1869,6 +2401,92 @@
       ]
     },
     {
+      "id": "315b1944e606",
+      "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
+      "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. ·…",
+      "firstSeenAt": "2026-12-07T01:19:50Z",
+      "lastSeenAt": "2026-12-08T02:33:57Z",
+      "sourceCount": 1,
+      "sources": [
+        "GitHub 新项目"
+      ],
+      "heat": 148,
+      "evidence": [
+        {
+          "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-08"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-07T01:19:50Z",
+        "lastSeenAt": "2026-12-08T02:33:57Z",
+        "sourceCount": 1,
+        "updateCount": 2
+      },
+      "impact": [
+        "采用成本与迁移",
+        "维护活跃度与社区"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "Release 与提交活跃度",
+        "真实采用案例"
+      ],
+      "items": [
+        {
+          "date": "2026-12-07",
+          "id": "315b1944e606",
+          "key": "2026-12-07:315b1944e606",
+          "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
+          "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. ·…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "publishedAt": "2026-12-07T01:19:50Z",
+          "category": "开源项目",
+          "tags": [
+            "ai"
+          ],
+          "importance": 77,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-08",
+          "id": "315b1944e606",
+          "key": "2026-12-08:315b1944e606",
+          "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
+          "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. ·…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "publishedAt": "2026-12-08T02:33:57Z",
+          "category": "开源项目",
+          "tags": [
+            "ai"
+          ],
+          "importance": 68,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
       "id": "983a3c8a0a32",
       "title": "开源项目收录 170+ 免费编码模型，支持 CLI 安装",
       "summary": "GitHub 项目 vava-nessa/free-coding-models 汇总 15 家以上提供方的 170 多个免费编码 LLM，支持实时查找、基准测试与命令行安装，已获约 2900 星。",
@@ -1952,6 +2570,180 @@
           ],
           "importance": 72,
           "editorNote": "免费额度分散各家，实测跑分比清单更有用",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
+      "id": "b32ec0eab6b6",
+      "title": "tangency-labs/solidcraft · SolidCraft: an open-source parametric 3D CAD applica…",
+      "summary": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP. · Rust · ★ 20207",
+      "firstSeenAt": "2026-12-07T03:56:35Z",
+      "lastSeenAt": "2026-12-08T07:57:03Z",
+      "sourceCount": 1,
+      "sources": [
+        "GitHub 新项目"
+      ],
+      "heat": 143,
+      "evidence": [
+        {
+          "title": "tangency-labs/solidcraft · SolidCraft: an open-source parametric 3D CAD applica…",
+          "url": "https://github.com/tangency-labs/solidcraft",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "tangency-labs/solidcraft · SolidCraft: an open-source parametric 3D CAD applica…",
+          "url": "https://github.com/tangency-labs/solidcraft",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-08"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-07T03:56:35Z",
+        "lastSeenAt": "2026-12-08T07:57:03Z",
+        "sourceCount": 1,
+        "updateCount": 2
+      },
+      "impact": [
+        "采用成本与迁移",
+        "维护活跃度与社区"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "Release 与提交活跃度",
+        "真实采用案例"
+      ],
+      "items": [
+        {
+          "date": "2026-12-07",
+          "id": "b32ec0eab6b6",
+          "key": "2026-12-07:b32ec0eab6b6",
+          "title": "tangency-labs/solidcraft · SolidCraft: an open-source parametric 3D CAD applica…",
+          "summary": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP. · Rust · ★ 20207",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/tangency-labs/solidcraft",
+          "publishedAt": "2026-12-07T03:56:35Z",
+          "category": "开源项目",
+          "tags": [
+            "mcp"
+          ],
+          "importance": 74,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-08",
+          "id": "b32ec0eab6b6",
+          "key": "2026-12-08:b32ec0eab6b6",
+          "title": "tangency-labs/solidcraft · SolidCraft: an open-source parametric 3D CAD applica…",
+          "summary": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP. · Rust · ★ 20432",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/tangency-labs/solidcraft",
+          "publishedAt": "2026-12-08T07:57:03Z",
+          "category": "开源项目",
+          "tags": [
+            "mcp"
+          ],
+          "importance": 66,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
+      "id": "bca476fd3463",
+      "title": "Niko1221/Strata · Big AI models on any consumer hardware: one-click insta…",
+      "summary": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware…",
+      "firstSeenAt": "2026-12-07T03:56:43.340Z",
+      "lastSeenAt": "2026-12-08T07:59:06.167Z",
+      "sourceCount": 1,
+      "sources": [
+        "GitHub 热榜"
+      ],
+      "heat": 141,
+      "evidence": [
+        {
+          "title": "Niko1221/Strata · Big AI models on any consumer hardware: one-click insta…",
+          "url": "https://github.com/Niko1221/Strata",
+          "sourceName": "GitHub 热榜",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Niko1221/Strata · Big AI models on any consumer hardware: one-click insta…",
+          "url": "https://github.com/Niko1221/Strata",
+          "sourceName": "GitHub 热榜",
+          "date": "2026-12-08"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-07T03:56:43.340Z",
+        "lastSeenAt": "2026-12-08T07:59:06.167Z",
+        "sourceCount": 1,
+        "updateCount": 2
+      },
+      "impact": [
+        "采用成本与迁移",
+        "维护活跃度与社区"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "Release 与提交活跃度",
+        "真实采用案例"
+      ],
+      "items": [
+        {
+          "date": "2026-12-07",
+          "id": "bca476fd3463",
+          "key": "2026-12-07:bca476fd3463",
+          "title": "Niko1221/Strata · Big AI models on any consumer hardware: one-click insta…",
+          "summary": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware…",
+          "source": "github",
+          "sourceName": "GitHub 热榜",
+          "url": "https://github.com/Niko1221/Strata",
+          "publishedAt": "2026-12-07T03:56:43.340Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "nvidia"
+          ],
+          "importance": 68,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-08",
+          "id": "bca476fd3463",
+          "key": "2026-12-08:bca476fd3463",
+          "title": "Niko1221/Strata · Big AI models on any consumer hardware: one-click insta…",
+          "summary": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware…",
+          "source": "github",
+          "sourceName": "GitHub 热榜",
+          "url": "https://github.com/Niko1221/Strata",
+          "publishedAt": "2026-12-08T07:59:06.167Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "nvidia"
+          ],
+          "importance": 70,
+          "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
           "correction": null
@@ -2141,122 +2933,58 @@
       ]
     },
     {
-      "id": "d98472028de2",
-      "title": "wrong-nebula/forma · A 1.2 MB pure-Rust rewrite of headless Blender built for A…",
-      "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server · Rust · ★ 11471",
-      "firstSeenAt": "2026-12-06T19:17:18Z",
-      "lastSeenAt": "2026-12-06T19:17:18Z",
+      "id": "6e1411e7568d",
+      "title": "《无限大》游戏内容介绍",
+      "summary": "《无限大》游戏内容介绍 你将在故事模式中展开前所未有的冒险，探索丰富的游戏玩法。新启、凌云两座城市将等待你的到来。 《无限大》将于2027年1月15日全球全平台同步上线。 ———————————— 更多关于《无限大》的资讯请关注＞＞https://www.biligame.com/detail/?id=110895",
+      "firstSeenAt": "2026-12-08T01:09:51.000Z",
+      "lastSeenAt": "2026-12-08T01:09:51.000Z",
       "sourceCount": 1,
       "sources": [
-        "GitHub 新项目"
+        "B 站热榜"
       ],
-      "heat": 92,
+      "heat": 88,
       "evidence": [
         {
-          "title": "wrong-nebula/forma · A 1.2 MB pure-Rust rewrite of headless Blender built for A…",
-          "url": "https://github.com/wrong-nebula/forma",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-07"
+          "title": "《无限大》游戏内容介绍",
+          "url": "https://www.bilibili.com/video/BV1QWkXzdEAe",
+          "sourceName": "B 站热榜",
+          "date": "2026-12-08"
         }
       ],
       "context": {
-        "firstSeenAt": "2026-12-06T19:17:18Z",
-        "lastSeenAt": "2026-12-06T19:17:18Z",
+        "firstSeenAt": "2026-12-08T01:09:51.000Z",
+        "lastSeenAt": "2026-12-08T01:09:51.000Z",
         "sourceCount": 1,
         "updateCount": 1
       },
       "impact": [
-        "采用成本与迁移",
-        "维护活跃度与社区"
+        "能力与基准变化",
+        "开放方式与生态"
       ],
       "judgment": {
         "level": "single-source",
         "text": "单一来源观察，暂不作为已证实行业结论。"
       },
       "nextSignal": [
-        "Release 与提交活跃度",
-        "真实采用案例"
+        "官方基准与模型卡",
+        "价格、上下文与开放时间"
       ],
       "items": [
         {
-          "date": "2026-12-07",
-          "id": "d98472028de2",
-          "key": "2026-12-07:d98472028de2",
-          "title": "wrong-nebula/forma · A 1.2 MB pure-Rust rewrite of headless Blender built for A…",
-          "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server · Rust · ★ 11471",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/wrong-nebula/forma",
-          "publishedAt": "2026-12-06T19:17:18Z",
-          "category": "开源项目",
+          "date": "2026-12-08",
+          "id": "6e1411e7568d",
+          "key": "2026-12-08:6e1411e7568d",
+          "title": "《无限大》游戏内容介绍",
+          "summary": "《无限大》游戏内容介绍 你将在故事模式中展开前所未有的冒险，探索丰富的游戏玩法。新启、凌云两座城市将等待你的到来。 《无限大》将于2027年1月15日全球全平台同步上线。 ———————————— 更多关于《无限大》的资讯请关注＞＞https://www.biligame.com/detail/?id=110895",
+          "source": "bilibili",
+          "sourceName": "B 站热榜",
+          "url": "https://www.bilibili.com/video/BV1QWkXzdEAe",
+          "publishedAt": "2026-12-08T01:09:51.000Z",
+          "category": "模型发布",
           "tags": [
-            "ai",
-            "agent",
-            "mcp"
+            "ai"
           ],
-          "importance": 92,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
-      "id": "b01295803dfe",
-      "title": "unslothai/unsloth · Local UI to run and train LLMs and diffusion models. Su…",
-      "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. · Python · 今日 +476 star",
-      "firstSeenAt": "2026-12-07T03:56:43.340Z",
-      "lastSeenAt": "2026-12-07T03:56:43.340Z",
-      "sourceCount": 1,
-      "sources": [
-        "GitHub 热榜"
-      ],
-      "heat": 90,
-      "evidence": [
-        {
-          "title": "unslothai/unsloth · Local UI to run and train LLMs and diffusion models. Su…",
-          "url": "https://github.com/unslothai/unsloth",
-          "sourceName": "GitHub 热榜",
-          "date": "2026-12-07"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-07T03:56:43.340Z",
-        "lastSeenAt": "2026-12-07T03:56:43.340Z",
-        "sourceCount": 1,
-        "updateCount": 1
-      },
-      "impact": [
-        "采用成本与迁移",
-        "维护活跃度与社区"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "Release 与提交活跃度",
-        "真实采用案例"
-      ],
-      "items": [
-        {
-          "date": "2026-12-07",
-          "id": "b01295803dfe",
-          "key": "2026-12-07:b01295803dfe",
-          "title": "unslothai/unsloth · Local UI to run and train LLMs and diffusion models. Su…",
-          "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. · Python · 今日 +476 star",
-          "source": "github",
-          "sourceName": "GitHub 热榜",
-          "url": "https://github.com/unslothai/unsloth",
-          "publishedAt": "2026-12-07T03:56:43.340Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "deepseek"
-          ],
-          "importance": 90,
+          "importance": 88,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -2327,57 +3055,56 @@
       ]
     },
     {
-      "id": "b086318dbacd",
-      "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
-      "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10212",
-      "firstSeenAt": "2026-12-07T03:33:43Z",
-      "lastSeenAt": "2026-12-07T03:33:43Z",
+      "id": "281a9cbf88c8",
+      "title": "《归环》「再日谈测试」招募实机PV",
+      "summary": "《归环》「再日谈测试」招募开启 点击填写招募问卷：https://act-web.biligame.com/act-server/wj-h5/KP_QUE_Z_2026113086061 点击预约：https://www.biligame.com/detail/?id=112227 欢迎回来，归还者。 循环即将重启，…",
+      "firstSeenAt": "2026-12-08T01:00:00.000Z",
+      "lastSeenAt": "2026-12-08T01:00:00.000Z",
       "sourceCount": 1,
       "sources": [
-        "GitHub 新项目"
+        "B 站热榜"
       ],
       "heat": 85,
       "evidence": [
         {
-          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
-          "url": "https://github.com/mdiri-ai/SoduWork",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-07"
+          "title": "《归环》「再日谈测试」招募实机PV",
+          "url": "https://www.bilibili.com/video/BV1gE1Wz7EwV",
+          "sourceName": "B 站热榜",
+          "date": "2026-12-08"
         }
       ],
       "context": {
-        "firstSeenAt": "2026-12-07T03:33:43Z",
-        "lastSeenAt": "2026-12-07T03:33:43Z",
+        "firstSeenAt": "2026-12-08T01:00:00.000Z",
+        "lastSeenAt": "2026-12-08T01:00:00.000Z",
         "sourceCount": 1,
         "updateCount": 1
       },
       "impact": [
-        "采用成本与迁移",
-        "维护活跃度与社区"
+        "使用流程",
+        "商业化与合规"
       ],
       "judgment": {
         "level": "single-source",
         "text": "单一来源观察，暂不作为已证实行业结论。"
       },
       "nextSignal": [
-        "Release 与提交活跃度",
-        "真实采用案例"
+        "真实用户反馈",
+        "定价、权限与合规说明"
       ],
       "items": [
         {
-          "date": "2026-12-07",
-          "id": "b086318dbacd",
-          "key": "2026-12-07:b086318dbacd",
-          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
-          "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10212",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/mdiri-ai/SoduWork",
-          "publishedAt": "2026-12-07T03:33:43Z",
-          "category": "开源项目",
+          "date": "2026-12-08",
+          "id": "281a9cbf88c8",
+          "key": "2026-12-08:281a9cbf88c8",
+          "title": "《归环》「再日谈测试」招募实机PV",
+          "summary": "《归环》「再日谈测试」招募开启 点击填写招募问卷：https://act-web.biligame.com/act-server/wj-h5/KP_QUE_Z_2026113086061 点击预约：https://www.biligame.com/detail/?id=112227 欢迎回来，归还者。 循环即将重启，…",
+          "source": "bilibili",
+          "sourceName": "B 站热榜",
+          "url": "https://www.bilibili.com/video/BV1gE1Wz7EwV",
+          "publishedAt": "2026-12-08T01:00:00.000Z",
+          "category": "产品应用",
           "tags": [
-            "ai",
-            "agent"
+            "ai"
           ],
           "importance": 85,
           "editorNote": "",
@@ -2512,127 +3239,6 @@
       ]
     },
     {
-      "id": "b05ceac2f48e",
-      "title": "rehan-remade/universal-modder · Point Claude at any game. Skills, tools and the…",
-      "summary": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/a…",
-      "firstSeenAt": "2026-12-07T00:41:12Z",
-      "lastSeenAt": "2026-12-07T00:41:12Z",
-      "sourceCount": 1,
-      "sources": [
-        "GitHub 新项目"
-      ],
-      "heat": 83,
-      "evidence": [
-        {
-          "title": "rehan-remade/universal-modder · Point Claude at any game. Skills, tools and the…",
-          "url": "https://github.com/rehan-remade/universal-modder",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-07"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-07T00:41:12Z",
-        "lastSeenAt": "2026-12-07T00:41:12Z",
-        "sourceCount": 1,
-        "updateCount": 1
-      },
-      "impact": [
-        "采用成本与迁移",
-        "维护活跃度与社区"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "Release 与提交活跃度",
-        "真实采用案例"
-      ],
-      "items": [
-        {
-          "date": "2026-12-07",
-          "id": "b05ceac2f48e",
-          "key": "2026-12-07:b05ceac2f48e",
-          "title": "rehan-remade/universal-modder · Point Claude at any game. Skills, tools and the…",
-          "summary": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/a…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/rehan-remade/universal-modder",
-          "publishedAt": "2026-12-07T00:41:12Z",
-          "category": "开源项目",
-          "tags": [
-            "claude",
-            "mcp"
-          ],
-          "importance": 83,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
-      "id": "97c28dfefe84",
-      "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-      "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 39720",
-      "firstSeenAt": "2026-12-07T03:55:56Z",
-      "lastSeenAt": "2026-12-07T03:55:56Z",
-      "sourceCount": 1,
-      "sources": [
-        "GitHub 新项目"
-      ],
-      "heat": 81,
-      "evidence": [
-        {
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-07"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-07T03:55:56Z",
-        "lastSeenAt": "2026-12-07T03:55:56Z",
-        "sourceCount": 1,
-        "updateCount": 1
-      },
-      "impact": [
-        "采用成本与迁移",
-        "维护活跃度与社区"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "Release 与提交活跃度",
-        "真实采用案例"
-      ],
-      "items": [
-        {
-          "date": "2026-12-07",
-          "id": "97c28dfefe84",
-          "key": "2026-12-07:97c28dfefe84",
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 39720",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "publishedAt": "2026-12-07T03:55:56Z",
-          "category": "开源项目",
-          "tags": [
-            "deepseek"
-          ],
-          "importance": 81,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
       "id": "c6524b3bb676",
       "title": "Claude BugHunter 安全技能包开源",
       "summary": "Claude Code 技能包 Claude-BugHunter 开源，面向漏洞挖掘与红队测试，含 85 技能、16 命令、681 报告模式，覆盖 24 类漏洞；单日增 1587 star。",
@@ -2688,67 +3294,6 @@
           ],
           "importance": 80,
           "editorNote": "技能数量多，实际使用需筛选验证。",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
-      "id": "f72111f2a530",
-      "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
-      "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 10909",
-      "firstSeenAt": "2026-12-06T17:53:06Z",
-      "lastSeenAt": "2026-12-06T17:53:06Z",
-      "sourceCount": 1,
-      "sources": [
-        "GitHub 新项目"
-      ],
-      "heat": 79,
-      "evidence": [
-        {
-          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
-          "url": "https://github.com/wangzan101/Mika",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-07"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-06T17:53:06Z",
-        "lastSeenAt": "2026-12-06T17:53:06Z",
-        "sourceCount": 1,
-        "updateCount": 1
-      },
-      "impact": [
-        "采用成本与迁移",
-        "维护活跃度与社区"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "Release 与提交活跃度",
-        "真实采用案例"
-      ],
-      "items": [
-        {
-          "date": "2026-12-07",
-          "id": "f72111f2a530",
-          "key": "2026-12-07:f72111f2a530",
-          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
-          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 10909",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/wangzan101/Mika",
-          "publishedAt": "2026-12-06T17:53:06Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "agent"
-          ],
-          "importance": 79,
-          "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
           "correction": null
@@ -2880,54 +3425,54 @@
       ]
     },
     {
-      "id": "315b1944e606",
-      "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
-      "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. ·…",
-      "firstSeenAt": "2026-12-07T01:19:50Z",
-      "lastSeenAt": "2026-12-07T01:19:50Z",
+      "id": "b220cb3f9fe5",
+      "title": "莱文特：AI创造新理论，击破ABC猜想等八大难题",
+      "summary": "-",
+      "firstSeenAt": "2026-12-08T03:01:33.000Z",
+      "lastSeenAt": "2026-12-08T03:01:33.000Z",
       "sourceCount": 1,
       "sources": [
-        "GitHub 新项目"
+        "B 站热榜"
       ],
       "heat": 77,
       "evidence": [
         {
-          "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
-          "url": "https://github.com/BaaRai/ARTEX",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-07"
+          "title": "莱文特：AI创造新理论，击破ABC猜想等八大难题",
+          "url": "https://www.bilibili.com/video/BV1NFkozZEzF",
+          "sourceName": "B 站热榜",
+          "date": "2026-12-08"
         }
       ],
       "context": {
-        "firstSeenAt": "2026-12-07T01:19:50Z",
-        "lastSeenAt": "2026-12-07T01:19:50Z",
+        "firstSeenAt": "2026-12-08T03:01:33.000Z",
+        "lastSeenAt": "2026-12-08T03:01:33.000Z",
         "sourceCount": 1,
         "updateCount": 1
       },
       "impact": [
-        "采用成本与迁移",
-        "维护活跃度与社区"
+        "使用流程",
+        "商业化与合规"
       ],
       "judgment": {
         "level": "single-source",
         "text": "单一来源观察，暂不作为已证实行业结论。"
       },
       "nextSignal": [
-        "Release 与提交活跃度",
-        "真实采用案例"
+        "真实用户反馈",
+        "定价、权限与合规说明"
       ],
       "items": [
         {
-          "date": "2026-12-07",
-          "id": "315b1944e606",
-          "key": "2026-12-07:315b1944e606",
-          "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
-          "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. ·…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/BaaRai/ARTEX",
-          "publishedAt": "2026-12-07T01:19:50Z",
-          "category": "开源项目",
+          "date": "2026-12-08",
+          "id": "b220cb3f9fe5",
+          "key": "2026-12-08:b220cb3f9fe5",
+          "title": "莱文特：AI创造新理论，击破ABC猜想等八大难题",
+          "summary": "-",
+          "source": "bilibili",
+          "sourceName": "B 站热榜",
+          "url": "https://www.bilibili.com/video/BV1NFkozZEzF",
+          "publishedAt": "2026-12-08T03:01:33.000Z",
+          "category": "产品应用",
           "tags": [
             "ai"
           ],
@@ -2940,27 +3485,27 @@
       ]
     },
     {
-      "id": "b32ec0eab6b6",
-      "title": "tangency-labs/solidcraft · SolidCraft: an open-source parametric 3D CAD applica…",
-      "summary": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP. · Rust · ★ 20207",
-      "firstSeenAt": "2026-12-07T03:56:35Z",
-      "lastSeenAt": "2026-12-07T03:56:35Z",
+      "id": "bcd40df6379f",
+      "title": "jackwener/OpenCLI · Make Any Website your CLI & automate your logged-in Chr…",
+      "summary": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.…",
+      "firstSeenAt": "2026-12-08T07:59:06.167Z",
+      "lastSeenAt": "2026-12-08T07:59:06.167Z",
       "sourceCount": 1,
       "sources": [
-        "GitHub 新项目"
+        "GitHub 热榜"
       ],
       "heat": 74,
       "evidence": [
         {
-          "title": "tangency-labs/solidcraft · SolidCraft: an open-source parametric 3D CAD applica…",
-          "url": "https://github.com/tangency-labs/solidcraft",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-07"
+          "title": "jackwener/OpenCLI · Make Any Website your CLI & automate your logged-in Chr…",
+          "url": "https://github.com/jackwener/OpenCLI",
+          "sourceName": "GitHub 热榜",
+          "date": "2026-12-08"
         }
       ],
       "context": {
-        "firstSeenAt": "2026-12-07T03:56:35Z",
-        "lastSeenAt": "2026-12-07T03:56:35Z",
+        "firstSeenAt": "2026-12-08T07:59:06.167Z",
+        "lastSeenAt": "2026-12-08T07:59:06.167Z",
         "sourceCount": 1,
         "updateCount": 1
       },
@@ -2978,18 +3523,20 @@
       ],
       "items": [
         {
-          "date": "2026-12-07",
-          "id": "b32ec0eab6b6",
-          "key": "2026-12-07:b32ec0eab6b6",
-          "title": "tangency-labs/solidcraft · SolidCraft: an open-source parametric 3D CAD applica…",
-          "summary": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP. · Rust · ★ 20207",
+          "date": "2026-12-08",
+          "id": "bcd40df6379f",
+          "key": "2026-12-08:bcd40df6379f",
+          "title": "jackwener/OpenCLI · Make Any Website your CLI & automate your logged-in Chr…",
+          "summary": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.…",
           "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/tangency-labs/solidcraft",
-          "publishedAt": "2026-12-07T03:56:35Z",
+          "sourceName": "GitHub 热榜",
+          "url": "https://github.com/jackwener/OpenCLI",
+          "publishedAt": "2026-12-08T07:59:06.167Z",
           "category": "开源项目",
           "tags": [
-            "mcp"
+            "ai",
+            "claude",
+            "agent"
           ],
           "importance": 74,
           "editorNote": "",
@@ -3429,317 +3976,6 @@
           ],
           "importance": 71,
           "editorNote": "小量化模型继续压低本地部署门槛。",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
-      "id": "e45fed453524",
-      "title": "Louis-CFM/coucou · A tiny friend in your Mac's notch and on your iPhone that k…",
-      "summary": "A tiny friend in your Mac's notch and on your iPhone that keeps an eye on your AI coding agents: Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more.…",
-      "firstSeenAt": "2026-12-04T18:29:53Z",
-      "lastSeenAt": "2026-12-04T18:29:53Z",
-      "sourceCount": 1,
-      "sources": [
-        "GitHub 新项目"
-      ],
-      "heat": 70,
-      "evidence": [
-        {
-          "title": "Louis-CFM/coucou · A tiny friend in your Mac's notch and on your iPhone that k…",
-          "url": "https://github.com/Louis-CFM/coucou",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-07"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-04T18:29:53Z",
-        "lastSeenAt": "2026-12-04T18:29:53Z",
-        "sourceCount": 1,
-        "updateCount": 1
-      },
-      "impact": [
-        "采用成本与迁移",
-        "维护活跃度与社区"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "Release 与提交活跃度",
-        "真实采用案例"
-      ],
-      "items": [
-        {
-          "date": "2026-12-07",
-          "id": "e45fed453524",
-          "key": "2026-12-07:e45fed453524",
-          "title": "Louis-CFM/coucou · A tiny friend in your Mac's notch and on your iPhone that k…",
-          "summary": "A tiny friend in your Mac's notch and on your iPhone that keeps an eye on your AI coding agents: Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more.…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/Louis-CFM/coucou",
-          "publishedAt": "2026-12-04T18:29:53Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "claude",
-            "gemini"
-          ],
-          "importance": 70,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
-      "id": "a20805e4e2a8",
-      "title": "Claude 与 GPT 提示缓存时长成本对比",
-      "summary": "Hacker News 讨论 Claude 的 5 分钟提示缓存与 GPT 的 30 分钟缓存，关注请求暂停带来的成本差异。原文未给出具体价格与实验数据，影响需以官方计费为准。",
-      "firstSeenAt": "2026-12-01T16:27:59Z",
-      "lastSeenAt": "2026-12-01T16:27:59Z",
-      "sourceCount": 1,
-      "sources": [
-        "Hacker News"
-      ],
-      "heat": 70,
-      "evidence": [
-        {
-          "title": "Claude 与 GPT 提示缓存时长成本对比",
-          "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-          "sourceName": "Hacker News",
-          "date": "2026-12-02"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-01T16:27:59Z",
-        "lastSeenAt": "2026-12-01T16:27:59Z",
-        "sourceCount": 1,
-        "updateCount": 1
-      },
-      "impact": [
-        "市场与供应链",
-        "竞争格局"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "官方或当事人回应",
-        "后续财务与业务数据"
-      ],
-      "items": [
-        {
-          "date": "2026-12-02",
-          "id": "a20805e4e2a8",
-          "key": "2026-12-02:a20805e4e2a8",
-          "title": "Claude 与 GPT 提示缓存时长成本对比",
-          "summary": "Hacker News 讨论 Claude 的 5 分钟提示缓存与 GPT 的 30 分钟缓存，关注请求暂停带来的成本差异。原文未给出具体价格与实验数据，影响需以官方计费为准。",
-          "source": "hackernews",
-          "sourceName": "Hacker News",
-          "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-          "publishedAt": "2026-12-01T16:27:59Z",
-          "category": "行业动态",
-          "tags": [
-            "提示缓存",
-            "成本",
-            "Claude"
-          ],
-          "importance": 70,
-          "editorNote": "仅标题信息，缺少具体成本与实测。",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
-      "id": "f6730ac844fe",
-      "title": "AI 数据中心建设变难，neocloud 厂商承压",
-      "summary": "TechCrunch 报道，英伟达明确不会为尚未就绪的 AI 数据中心兜底，同时 neocloud 厂商面临工期延误与债务成本上升，扩张节奏受到挤压。",
-      "firstSeenAt": "2026-11-25T15:41:43.000Z",
-      "lastSeenAt": "2026-11-25T15:41:43.000Z",
-      "sourceCount": 1,
-      "sources": [
-        "TechCrunch AI"
-      ],
-      "heat": 70,
-      "evidence": [
-        {
-          "title": "AI 数据中心建设变难，neocloud 厂商承压",
-          "url": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it",
-          "sourceName": "TechCrunch AI",
-          "date": "2026-11-26"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-11-25T15:41:43.000Z",
-        "lastSeenAt": "2026-11-25T15:41:43.000Z",
-        "sourceCount": 1,
-        "updateCount": 1
-      },
-      "impact": [
-        "供给与成本",
-        "性能与能效"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "实测吞吐与能效",
-        "供货与交付周期"
-      ],
-      "items": [
-        {
-          "date": "2026-11-26",
-          "id": "f6730ac844fe",
-          "key": "2026-11-26:f6730ac844fe",
-          "title": "AI 数据中心建设变难，neocloud 厂商承压",
-          "summary": "TechCrunch 报道，英伟达明确不会为尚未就绪的 AI 数据中心兜底，同时 neocloud 厂商面临工期延误与债务成本上升，扩张节奏受到挤压。",
-          "source": "rss",
-          "sourceName": "TechCrunch AI",
-          "url": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it",
-          "publishedAt": "2026-11-25T15:41:43.000Z",
-          "category": "硬件算力",
-          "tags": [
-            "数据中心",
-            "算力",
-            "英伟达",
-            "neocloud"
-          ],
-          "importance": 70,
-          "editorNote": "算力扩张从抢卡转向拼资金与工程",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
-      "id": "bca476fd3463",
-      "title": "Niko1221/Strata · Big AI models on any consumer hardware: one-click insta…",
-      "summary": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware…",
-      "firstSeenAt": "2026-12-07T03:56:43.340Z",
-      "lastSeenAt": "2026-12-07T03:56:43.340Z",
-      "sourceCount": 1,
-      "sources": [
-        "GitHub 热榜"
-      ],
-      "heat": 68,
-      "evidence": [
-        {
-          "title": "Niko1221/Strata · Big AI models on any consumer hardware: one-click insta…",
-          "url": "https://github.com/Niko1221/Strata",
-          "sourceName": "GitHub 热榜",
-          "date": "2026-12-07"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-07T03:56:43.340Z",
-        "lastSeenAt": "2026-12-07T03:56:43.340Z",
-        "sourceCount": 1,
-        "updateCount": 1
-      },
-      "impact": [
-        "采用成本与迁移",
-        "维护活跃度与社区"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "Release 与提交活跃度",
-        "真实采用案例"
-      ],
-      "items": [
-        {
-          "date": "2026-12-07",
-          "id": "bca476fd3463",
-          "key": "2026-12-07:bca476fd3463",
-          "title": "Niko1221/Strata · Big AI models on any consumer hardware: one-click insta…",
-          "summary": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware…",
-          "source": "github",
-          "sourceName": "GitHub 热榜",
-          "url": "https://github.com/Niko1221/Strata",
-          "publishedAt": "2026-12-07T03:56:43.340Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "nvidia"
-          ],
-          "importance": 68,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
-      "id": "45e2e7f383aa",
-      "title": "智元灵心平台一年孵化超 3 万个机器人智能体",
-      "summary": "智元推出具身智能生态技术体系 AIMA，并称灵心平台一年内孵化超 3 万个机器人智能体，主打零基础开发与开放生态。",
-      "firstSeenAt": "2026-11-25T14:32:57.000Z",
-      "lastSeenAt": "2026-11-25T14:32:57.000Z",
-      "sourceCount": 1,
-      "sources": [
-        "量子位"
-      ],
-      "heat": 68,
-      "evidence": [
-        {
-          "title": "智元灵心平台一年孵化超 3 万个机器人智能体",
-          "url": "https://www.qbitai.com/2026/11/512715.html",
-          "sourceName": "量子位",
-          "date": "2026-11-26"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-11-25T14:32:57.000Z",
-        "lastSeenAt": "2026-11-25T14:32:57.000Z",
-        "sourceCount": 1,
-        "updateCount": 1
-      },
-      "impact": [
-        "开发与协作流程",
-        "权限、可靠性与成本"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "真实任务成功率",
-        "权限边界与人工接管机制"
-      ],
-      "items": [
-        {
-          "date": "2026-11-26",
-          "id": "45e2e7f383aa",
-          "key": "2026-11-26:45e2e7f383aa",
-          "title": "智元灵心平台一年孵化超 3 万个机器人智能体",
-          "summary": "智元推出具身智能生态技术体系 AIMA，并称灵心平台一年内孵化超 3 万个机器人智能体，主打零基础开发与开放生态。",
-          "source": "rss",
-          "sourceName": "量子位",
-          "url": "https://www.qbitai.com/2026/11/512715.html",
-          "publishedAt": "2026-11-25T14:32:57.000Z",
-          "category": "智能体",
-          "tags": [
-            "具身智能",
-            "智能体",
-            "智元",
-            "开发平台"
-          ],
-          "importance": 68,
-          "editorNote": "数量可观，实际落地质量仍待观察",
           "alsoReportedBy": [],
           "unverified": false,
           "correction": null
