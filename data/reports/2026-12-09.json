@@ -1,0 +1,369 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T07:25:40.047Z",
+  "generatedBy": "fallback",
+  "model": "auto-extract",
+  "headline": "Louis-CFM/coucou · A tiny friend in your Mac's notch and on your iPhone that k…",
+  "overview": "编辑模型本次不可用（未配置 LLM_API_KEY）。以下按热度与时效排序，保留原始标题与摘要，仅作速览；下一期会自动恢复为完整日报。",
+  "topStoryIds": [
+    "e45fed453524",
+    "e327d0bf7b2b",
+    "bcd40df6379f"
+  ],
+  "items": [
+    {
+      "id": "e45fed453524",
+      "title": "Louis-CFM/coucou · A tiny friend in your Mac's notch and on your iPhone that k…",
+      "originalTitle": "Louis-CFM/coucou · A tiny friend in your Mac's notch and on your iPhone that k…",
+      "summary": "A tiny friend in your Mac's notch and on your iPhone that keeps an eye on your AI coding agents: Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more.…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/Louis-CFM/coucou",
+      "publishedAt": "2026-12-09T07:09:15Z",
+      "tags": [
+        "ai",
+        "claude",
+        "gemini"
+      ],
+      "category": "开源项目",
+      "importance": 92,
+      "heat": 7625,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "e327d0bf7b2b",
+      "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+      "originalTitle": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an ind…",
+      "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 14363",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "publishedAt": "2026-12-09T06:19:52Z",
+      "tags": [
+        "ai",
+        "agent",
+        "mcp"
+      ],
+      "category": "开源项目",
+      "importance": 90,
+      "heat": 14363,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "bcd40df6379f",
+      "title": "jackwener/OpenCLI · Make Any Website your CLI & automate your logged-in Chr…",
+      "originalTitle": "jackwener/OpenCLI · Make Any Website your CLI & automate your logged-in Chr…",
+      "summary": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.…",
+      "source": "github",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "publishedAt": "2026-12-09T07:25:34.863Z",
+      "tags": [
+        "ai",
+        "claude",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 88,
+      "heat": 575,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "b01295803dfe",
+      "title": "unslothai/unsloth · Local UI to run and train LLMs and diffusion models. Su…",
+      "originalTitle": "unslothai/unsloth · Local UI to run and train LLMs and diffusion models. Su…",
+      "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. · Python · 今日 +465 star",
+      "source": "github",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/unslothai/unsloth",
+      "publishedAt": "2026-12-09T07:25:34.863Z",
+      "tags": [
+        "ai",
+        "llm",
+        "deepseek"
+      ],
+      "category": "开源项目",
+      "importance": 85,
+      "heat": 465,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "fe600d001857",
+      "title": "《原神》达妮卡角色PV——「冰锋海」",
+      "originalTitle": "《原神》达妮卡角色PV——「冰锋海」",
+      "summary": "在跨越了恐惧、渺小与迷茫后，人类在短暂的生命中铸造根基。 远望梦想，再踏入风浪之中。 中文CV： 达妮卡——朱婧 安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——刘校妤 日文CV： 达妮卡——原由实 安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——户松遥 《原神》bilibili服下载地址： https://www.biligame…",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1sgCczqEZx",
+      "publishedAt": "2026-12-09T04:00:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 83,
+      "heat": 650641,
+      "thumbnail": "https://i1.hdslb.com/bfs/archive/032eebf9bfb5b051de1522b6e1c4a7299988ccbb.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "a519f60a2170",
+      "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+      "originalTitle": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self…",
+      "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "publishedAt": "2026-12-08T19:26:15Z",
+      "tags": [
+        "ai",
+        "llm",
+        "qwen"
+      ],
+      "category": "开源项目",
+      "importance": 81,
+      "heat": 6776,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "b086318dbacd",
+      "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+      "originalTitle": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+      "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10325",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/mdiri-ai/SoduWork",
+      "publishedAt": "2026-12-09T07:12:08Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 79,
+      "heat": 10325,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "f72111f2a530",
+      "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+      "originalTitle": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+      "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 11065",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/wangzan101/Mika",
+      "publishedAt": "2026-12-09T06:25:10Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 77,
+      "heat": 11065,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "b05ceac2f48e",
+      "title": "rehan-remade/universal-modder · Point Claude at any game. Skills, tools and the…",
+      "originalTitle": "rehan-remade/universal-modder · Point Claude at any game. Skills, tools and the fal MCP tha…",
+      "summary": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/a…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/rehan-remade/universal-modder",
+      "publishedAt": "2026-12-09T06:34:31Z",
+      "tags": [
+        "claude",
+        "mcp"
+      ],
+      "category": "开源项目",
+      "importance": 74,
+      "heat": 10113,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "c289dc3d991e",
+      "title": "ruvnet/ruflo · 🌊 The original agent harness. Deploy intelligent multi…",
+      "originalTitle": "ruvnet/ruflo · 🌊 The original agent harness. Deploy intelligent multi…",
+      "summary": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive…",
+      "source": "github",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/ruvnet/ruflo",
+      "publishedAt": "2026-12-09T07:25:34.863Z",
+      "tags": [
+        "ai",
+        "claude",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 72,
+      "heat": 129,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "97c28dfefe84",
+      "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "originalTitle": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 41164",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "publishedAt": "2026-12-09T07:18:53Z",
+      "tags": [
+        "deepseek"
+      ],
+      "category": "开源项目",
+      "importance": 70,
+      "heat": 41164,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "39a6cfc0a703",
+      "title": "QingYunA/answer-me-with-html · Answer me with HTML — an agent skill that answer…",
+      "originalTitle": "QingYunA/answer-me-with-html · Answer me with HTML — an agent skill that answers hard ques…",
+      "summary": "Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。 · JavaScript · ★ 6890",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/QingYunA/answer-me-with-html",
+      "publishedAt": "2026-12-09T04:12:43Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 68,
+      "heat": 6890,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "5a5425d0a25e",
+      "title": "microsoft/FreeHand · An agent harness that leaves the decisions to the model: o…",
+      "originalTitle": "microsoft/FreeHand · An agent harness that leaves the decisions to the model: on…",
+      "summary": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost a…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/microsoft/FreeHand",
+      "publishedAt": "2026-12-08T23:59:19Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 66,
+      "heat": 8675,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "c76ae3362f17",
+      "title": "Ask HN: I'm burned out",
+      "originalTitle": "Ask HN: I'm burned out",
+      "summary": "I don't think I'm alone, or at least I don't want to think that I am, when I say that I'm equally excited about all the things that AI, agentic coding, and fro…",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50808749",
+      "publishedAt": "2026-12-08T14:25:02Z",
+      "tags": [
+        "ai",
+        "agent",
+        "agentic"
+      ],
+      "category": "智能体",
+      "importance": 63,
+      "heat": 814,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "b32ec0eab6b6",
+      "title": "tangency-labs/solidcraft · SolidCraft: an open-source parametric 3D CAD applica…",
+      "originalTitle": "tangency-labs/solidcraft · SolidCraft: an open-source parametric 3D CAD application bu…",
+      "summary": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP. · Rust · ★ 20637",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/tangency-labs/solidcraft",
+      "publishedAt": "2026-12-09T07:17:50Z",
+      "tags": [
+        "mcp"
+      ],
+      "category": "开源项目",
+      "importance": 61,
+      "heat": 20637,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "eddf5469be0b",
+      "title": "【自制ai动画】聊斋系列之《陆判》（上）",
+      "originalTitle": "【自制ai动画】聊斋系列之《陆判》（上）",
+      "summary": "本片取材自《聊斋志异》陆判，这次写个男鬼，不写女鬼了，嘿嘿。 原著写的是：书生朱尔旦胆大背回十王殿的陆判神像，与阴间陆判官结为酒友；陆判先为他剖腹换“慧心”，使其文思大进、科举连捷，后又为其妻换美人头，却牵出吴侍御之女命案，最终真相大白、两家结为翁婿；朱尔旦死后在阴间为官仍回家教子的爽文故事，没错，这个故事就是古代版…",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV15ikQzZET6",
+      "publishedAt": "2026-12-08T04:00:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 59,
+      "heat": 853814,
+      "thumbnail": "https://i1.hdslb.com/bfs/archive/a320f0d362484d59229c336e000bdbd4ae1c38cd.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "bdd1a50a905b",
+      "title": "《癫佬外传2》季终【AI全民制作人】",
+      "originalTitle": "《癫佬外传2》季终【AI全民制作人】",
+      "summary": "王大根将不会在复仇者联盟5中回归",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1n8kdzEEZk",
+      "publishedAt": "2026-12-08T03:20:01.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 57,
+      "heat": 1584378,
+      "thumbnail": "https://i2.hdslb.com/bfs/archive/36417b0e4f6a97027b6bda5fe2f510d5e1f7b52c.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "680e7772fc60",
+      "title": "fengyiqicoder/awesome-fable-5.2 · Games, 3D worlds and web pages built with Cla…",
+      "originalTitle": "fengyiqicoder/awesome-fable-5.2 · Games, 3D worlds and web pages built with Claude Fable 5.2…",
+      "summary": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 304 live works (every link checked) + 175 video demos, each with a GIF…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/fengyiqicoder/awesome-fable-5.2",
+      "publishedAt": "2026-12-09T05:46:32Z",
+      "tags": [
+        "ai",
+        "claude"
+      ],
+      "category": "开源项目",
+      "importance": 55,
+      "heat": 2319,
+      "thumbnail": null,
+      "editorNote": ""
+    }
+  ],
+  "stats": {
+    "fetched": 171,
+    "selected": 18,
+    "sources": {
+      "GitHub 新项目": 11,
+      "GitHub 热榜": 3,
+      "B 站热榜": 3,
+      "Hacker News": 1
+    }
+  }
+}
