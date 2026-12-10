@@ -1,0 +1,363 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T10:59:29.239Z",
+  "generatedBy": "fallback",
+  "model": "auto-extract",
+  "headline": "Louis-CFM/coucou · A tiny friend in your Mac's notch and on your iPhone that k…",
+  "overview": "编辑模型本次不可用（未配置 LLM_API_KEY）。以下按热度与时效排序，保留原始标题与摘要，仅作速览；下一期会自动恢复为完整日报。",
+  "topStoryIds": [
+    "e45fed453524",
+    "27841687e7bc",
+    "e327d0bf7b2b"
+  ],
+  "items": [
+    {
+      "id": "e45fed453524",
+      "title": "Louis-CFM/coucou · A tiny friend in your Mac's notch and on your iPhone that k…",
+      "originalTitle": "Louis-CFM/coucou · A tiny friend in your Mac's notch and on your iPhone that k…",
+      "summary": "A tiny friend in your Mac's notch and on your iPhone that keeps an eye on your AI coding agents: Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more.…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/Louis-CFM/coucou",
+      "publishedAt": "2026-12-10T10:51:13Z",
+      "tags": [
+        "ai",
+        "claude",
+        "gemini"
+      ],
+      "category": "开源项目",
+      "importance": 92,
+      "heat": 7640,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "27841687e7bc",
+      "title": "langbot-app/LangBot · Production-grade platform for building agentic IM bots…",
+      "originalTitle": "langbot-app/LangBot · Production-grade platform for building agentic IM bots…",
+      "summary": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信,…",
+      "source": "github",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/langbot-app/LangBot",
+      "publishedAt": "2026-12-10T10:59:27.474Z",
+      "tags": [
+        "gpt",
+        "chatgpt",
+        "claude"
+      ],
+      "category": "开源项目",
+      "importance": 90,
+      "heat": 265,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "e327d0bf7b2b",
+      "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+      "originalTitle": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an ind…",
+      "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 16577",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "publishedAt": "2026-12-09T18:40:26Z",
+      "tags": [
+        "ai",
+        "agent",
+        "mcp"
+      ],
+      "category": "开源项目",
+      "importance": 88,
+      "heat": 16577,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "c9d29fe58c3a",
+      "title": "《原神》安娜丝塔夏角色PV——「一夜安眠」",
+      "originalTitle": "《原神》安娜丝塔夏角色PV——「一夜安眠」",
+      "summary": "极夜如未融冰，折射着遥远黎明的光。 为那些徘徊在苦寒与仇恨之中的生命，带来一夜安眠。 中文CV： 「丑角」皮耶罗——符冲 安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——刘校妤 日文CV： 「丑角」皮耶罗——间宫康弘 安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——户松遥 《原神》bilibili服下载地址： https://www…",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV15dCizXEmN",
+      "publishedAt": "2026-12-10T04:00:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 85,
+      "heat": 1576357,
+      "thumbnail": "https://i0.hdslb.com/bfs/archive/3dce24b7e6ec5c1f3538a73aae01a71d12774f48.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "f72111f2a530",
+      "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+      "originalTitle": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+      "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 11200",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/wangzan101/Mika",
+      "publishedAt": "2026-12-10T10:25:50Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 83,
+      "heat": 11200,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "b086318dbacd",
+      "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+      "originalTitle": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+      "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10403",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/mdiri-ai/SoduWork",
+      "publishedAt": "2026-12-10T10:03:17Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 81,
+      "heat": 10403,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "c4764ac37ccd",
+      "title": "mksglu/context-mode · Free, local plugin that keeps tool output out of your c…",
+      "originalTitle": "mksglu/context-mode · Free, local plugin that keeps tool output out of your c…",
+      "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Cla…",
+      "source": "github",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/mksglu/context-mode",
+      "publishedAt": "2026-12-10T10:59:27.474Z",
+      "tags": [
+        "claude",
+        "gemini",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 79,
+      "heat": 114,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "b05ceac2f48e",
+      "title": "rehan-remade/universal-modder · Point Claude at any game. Skills, tools and the…",
+      "originalTitle": "rehan-remade/universal-modder · Point Claude at any game. Skills, tools and the fal MCP tha…",
+      "summary": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/a…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/rehan-remade/universal-modder",
+      "publishedAt": "2026-12-10T06:34:27Z",
+      "tags": [
+        "claude",
+        "mcp"
+      ],
+      "category": "开源项目",
+      "importance": 77,
+      "heat": 10137,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "97c28dfefe84",
+      "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "originalTitle": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 43005",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "publishedAt": "2026-12-10T10:57:53Z",
+      "tags": [
+        "deepseek"
+      ],
+      "category": "开源项目",
+      "importance": 74,
+      "heat": 43005,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "46f7a7493729",
+      "title": "《异环》异能者群像丨造访格赫罗斯岛",
+      "originalTitle": "《异环》异能者群像丨造访格赫罗斯岛",
+      "summary": "海特洛的夜晚不再平静，新的坐标已经亮起。 来吧，鉴定师，我们就在这里等你。 超自然都市开放世界RPG《异环》全新版本「绯愿的终幕曲」即将开启！立刻下载>>>https://www.biligame.com/detail/?id=111795",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV13DkZzkE2w",
+      "publishedAt": "2026-12-09T12:10:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "模型发布",
+      "importance": 72,
+      "heat": 1336147,
+      "thumbnail": "https://i1.hdslb.com/bfs/archive/8d49dca8b967dea7b1786ead60a7b62d4e1ce43d.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "f80b340320a7",
+      "title": "《异环》1.6版本前瞻特别节目回顾",
+      "originalTitle": "《异环》1.6版本前瞻特别节目回顾",
+      "summary": "《异环》1.6版本「绯愿的终幕曲」将于12月17日版本更新后开启！立刻下载>>>https://www.biligame.com/detail/?id=111795 1.6版本前瞻特别节目现已结束，感谢各位鉴定师的收看~",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV13DkZzkEDD",
+      "publishedAt": "2026-12-09T12:05:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "模型发布",
+      "importance": 70,
+      "heat": 696417,
+      "thumbnail": "https://i2.hdslb.com/bfs/archive/d1578ac0e1afa5aa83ee238140ae0afff303e5e9.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "bd46ad277088",
+      "title": "十五五，中国如何把工业优势变成AI优势？",
+      "originalTitle": "十五五，中国如何把工业优势变成AI优势？",
+      "summary": "一键三连，推荐给更多朋友！！",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV16NCizoEcW",
+      "publishedAt": "2026-12-09T09:52:44.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "教程观点",
+      "importance": 68,
+      "heat": 1329980,
+      "thumbnail": "https://i2.hdslb.com/bfs/archive/cba734dce3e2ff9ad2ac10ec40ebac1789854250.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "73868a328db0",
+      "title": "“我能听见旁白在说什么，可它……好没素质！”（圣诞小剧场～）",
+      "originalTitle": "“我能听见旁白在说什么，可它……好没素质！”（圣诞小剧场～）",
+      "summary": "打打闹闹的四区之家，又度过了你死我活的一天。【本作品由OiiOii AI制作】",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1rFCizcEfG",
+      "publishedAt": "2026-12-09T10:09:48.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 66,
+      "heat": 596812,
+      "thumbnail": "https://i2.hdslb.com/bfs/archive/c7caa305778a08616f2a46f46699728a9397b4b3.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "119b418afea5",
+      "title": "Show HN: FolioWiki – LLM wiki in Git with real-time editing and MCP for agents",
+      "originalTitle": "Show HN: FolioWiki – LLM wiki in Git with real-time editing and MCP for agents",
+      "summary": "Hi HN, I'm Sergii, a YC Startup School 2018 alum, now building AI startups. For five years our team kept its knowledge in Confluence, but when we started using…",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://github.com/evergreen-it-dev/folio",
+      "publishedAt": "2026-12-10T08:43:11Z",
+      "tags": [
+        "ai",
+        "llm",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 63,
+      "heat": 2,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "b32ec0eab6b6",
+      "title": "tangency-labs/solidcraft · SolidCraft: an open-source parametric 3D CAD applica…",
+      "originalTitle": "tangency-labs/solidcraft · SolidCraft: an open-source parametric 3D CAD application bu…",
+      "summary": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP. · Rust · ★ 20823",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/tangency-labs/solidcraft",
+      "publishedAt": "2026-12-10T10:57:25Z",
+      "tags": [
+        "mcp"
+      ],
+      "category": "开源项目",
+      "importance": 61,
+      "heat": 20823,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "c79e047c405e",
+      "title": "沈腾·斯内普在霍格沃茨的第一堂课",
+      "originalTitle": "沈腾·斯内普在霍格沃茨的第一堂课",
+      "summary": "AI二创，仅供娱乐 原素材来源：电影《哈利波特与魔法石》00:53:19-00:56:46 斯内普的魔药课片段 这期做的是剧情二创，希望大家喜欢！",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1uPCvzzEGC",
+      "publishedAt": "2026-12-09T04:41:36.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 59,
+      "heat": 4521867,
+      "thumbnail": "https://i2.hdslb.com/bfs/archive/ce7369b28d2107cb813849df6fdcc08b6ddc59bb.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "8129f68e2603",
+      "title": "erkamyaman/rust-anything · Rewrite your app in Rust, piece by piece, checked ag…",
+      "originalTitle": "erkamyaman/rust-anything · Rewrite your app in Rust, piece by piece, checked against t…",
+      "summary": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Ko…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "publishedAt": "2026-12-10T08:33:37Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "开源项目",
+      "importance": 57,
+      "heat": 15797,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "26124ff4aaac",
+      "title": "hindsightai/hindsight · Hindsight: Agent Memory That Learns",
+      "originalTitle": "hindsightai/hindsight · Hindsight: Agent Memory That Learns",
+      "summary": "Hindsight: Agent Memory That Learns · Python · 今日 +1573 star",
+      "source": "github",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/hindsightai/hindsight",
+      "publishedAt": "2026-12-10T10:59:27.474Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 55,
+      "heat": 1573,
+      "thumbnail": null,
+      "editorNote": ""
+    }
+  ],
+  "stats": {
+    "fetched": 172,
+    "selected": 18,
+    "sources": {
+      "GitHub 新项目": 8,
+      "GitHub 热榜": 3,
+      "B 站热榜": 6,
+      "Hacker News": 1
+    }
+  }
+}
