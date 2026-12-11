@@ -1,0 +1,111 @@
+From f20d6fb92db6af15e9c9e9e1ffd90e318276f735 Mon Sep 17 00:00:00 2001
+From: fengxingxuerong <feixingxuerong333@gmail.com>
+Date: Fri, 11 Dec 2026 17:51:45 +0000
+Subject: [PATCH] fix(fallback): select degraded-report items by source quotas,
+ not raw heat
+
+buildFallbackReport sliced the top 18 by rankScore, so GitHub heat crowded out every other source (2026-12-11 report: 15 GitHub + 3 Bilibili; reproduced 2026-12-12: 16/18 GitHub despite healthy HN/arXiv/Chinese-media fetches). Route fallback selection through the same applyQuotas + bilibili-minimum path as the LLM report via selectFallbackItems. After fix, a live fallback run yields GitHub 8 / Hacker News 4 / Bilibili 6 of 18. Tests 93 -> 94, all pass; production build passes.
+---
+ scripts/lib/editorial.mjs | 15 +++++++++++++++
+ scripts/pipeline.mjs      |  9 +++++++--
+ tests/editorial.test.mjs  | 31 ++++++++++++++++++++++++++++++-
+ 3 files changed, 52 insertions(+), 3 deletions(-)
+
+diff --git a/scripts/lib/editorial.mjs b/scripts/lib/editorial.mjs
+index eb08336..0be3dd8 100644
+--- a/scripts/lib/editorial.mjs
++++ b/scripts/lib/editorial.mjs
+@@ -234,3 +234,18 @@ export function applyQuotas(items, max) {
+     .slice(0, max)
+     .sort((a, b) => b.importance - a.importance);
+ }
++
++/**
++ * 降级摘录（fallback）的选稿：与 LLM 路径同一套配额，而不是按热度直切前 18。
++ * 直切时 GitHub 热度量级碾压其他源，实测 18 条里 16 条 GitHub（HN/arXiv/中文媒体
++ * 明明抓取健康却一条不剩），日报退化成 GitHub 榜单。候选需带 category，
++ * 排序权重用 rankScore（热度+时效），没有则退回 importance。
++ */
++export function selectFallbackItems(candidates, max) {
++  const target = Math.min(18, max);
++  const enriched = candidates.map((item) => ({
++    ...item,
++    importance: item.rankScore ?? item.importance ?? 0,
++  }));
++  return applySourceMinimums(applyQuotas(enriched, target), enriched, target, { bilibili: 2 });
++}
+diff --git a/scripts/pipeline.mjs b/scripts/pipeline.mjs
+index cedcbfe..61087dc 100644
+--- a/scripts/pipeline.mjs
++++ b/scripts/pipeline.mjs
+@@ -21,7 +21,7 @@ import {
+   writeJSON,
+ } from "./lib/utils.mjs";
+ import { collectAll } from "./lib/sources.mjs";
+-import { applyQuotas, applyReliabilityCaps, applySourceMinimums, collapseEvents, entitiesOf } from "./lib/editorial.mjs";
++import { applyQuotas, applyReliabilityCaps, applySourceMinimums, collapseEvents, entitiesOf, selectFallbackItems } from "./lib/editorial.mjs";
+ import { mergeSourceHealth } from "./lib/source-health.mjs";
+ import { buildInsights } from "./lib/intelligence.mjs";
+ import { buildGithubTrends } from "./lib/github-trends.mjs";
+@@ -265,7 +265,12 @@ ${JSON.stringify(selected.map((item) => ({ id: item.id, title: item.title, summa
+ 
+ function buildFallbackReport({ candidates, fetched, error }) {
+   const max = config.maxReportItems || 24;
+-  const picked = applySourceMinimums(candidates.slice(0, Math.min(18, max)), candidates, max, { bilibili: 2 });
++  // 配额选稿需要 category：候选池只有原始字段，先按标题/摘录猜分类再进配额。
++  const categorized = candidates.map((item) => ({
++    ...item,
++    category: guessCategory(`${item.title} ${item.excerpt}`, item.source),
++  }));
++  const picked = selectFallbackItems(categorized, max);
+   const items = picked.map((item, index) => {
+     const text = `${item.title} ${item.excerpt}`;
+     const tags = [...new Set(matchedTerms(text))].slice(0, 3);
+diff --git a/tests/editorial.test.mjs b/tests/editorial.test.mjs
+index a384856..db046e1 100644
+--- a/tests/editorial.test.mjs
++++ b/tests/editorial.test.mjs
+@@ -1,6 +1,6 @@
+ import test from "node:test";
+ import assert from "node:assert/strict";
+-import { applyQuotas, applyReliabilityCaps, bigramSimilarity, collapseEvents, sameEvent } from "../scripts/lib/editorial.mjs";
++import { applyQuotas, applyReliabilityCaps, bigramSimilarity, collapseEvents, sameEvent, selectFallbackItems } from "../scripts/lib/editorial.mjs";
+ 
+ function item(overrides) {
+   return {
+@@ -166,3 +166,32 @@ test("applyQuotas：总量不足下限时全收，不报错", () => {
+ test("applyQuotas：空输入返回空数组", () => {
+   assert.deepEqual(applyQuotas([], 24), []);
+ });
++
++test("selectFallbackItems：GitHub 热度碾压时仍守平台族上限，不退化成 GitHub 榜单", () => {
++  // 复现 2026-12-11/12 降级日报：按热度直切前 18 时 16 条 GitHub，
++  // HN/arXiv/中文媒体抓取健康却一条不剩。配额选稿后 GitHub 合计 ≤8。
++  const candidates = [
++    ...Array.from({ length: 30 }, (_, index) =>
++      item({ id: `g${index}`, source: "github", sourceName: index % 2 ? "GitHub 热榜" : "GitHub 新项目", category: "开源项目", rankScore: 100 - index }),
++    ),
++    ...Array.from({ length: 10 }, (_, index) =>
++      item({ id: `h${index}`, source: "hackernews", sourceName: "Hacker News", category: "行业动态", rankScore: 60 - index }),
++    ),
++    ...Array.from({ length: 8 }, (_, index) =>
++      item({ id: `a${index}`, source: "arxiv", sourceName: "arXiv", category: "研究论文", rankScore: 55 - index }),
++    ),
++    ...Array.from({ length: 5 }, (_, index) =>
++      item({ id: `b${index}`, source: "bilibili", sourceName: "B 站热榜", category: "产品应用", rankScore: 50 - index }),
++    ),
++    ...Array.from({ length: 6 }, (_, index) =>
++      item({ id: `q${index}`, source: "rss", sourceName: "量子位", category: "模型发布", rankScore: 58 - index }),
++    ),
++  ];
++
++  const picked = selectFallbackItems(candidates, 24);
++
++  assert.equal(picked.length, 18);
++  assert.ok(picked.filter((entry) => entry.source === "github").length <= 8, "GitHub 两榜合计不超过族上限 8");
++  assert.ok(picked.filter((entry) => entry.source === "bilibili").length >= 2, "B 站最小配额 2");
++  assert.ok(new Set(picked.map((entry) => entry.source)).size >= 4, "至少覆盖 4 个来源族");
++});
+-- 
+2.43.0
+
