@@ -21,7 +21,7 @@ import {
   writeJSON,
 } from "./lib/utils.mjs";
 import { collectAll } from "./lib/sources.mjs";
-import { applyQuotas, applyReliabilityCaps, applySourceMinimums, collapseEvents, entitiesOf } from "./lib/editorial.mjs";
+import { applyQuotas, applyReliabilityCaps, applySourceMinimums, collapseEvents, entitiesOf, selectFallbackItems } from "./lib/editorial.mjs";
 import { mergeSourceHealth } from "./lib/source-health.mjs";
 import { buildInsights } from "./lib/intelligence.mjs";
 import { buildGithubTrends } from "./lib/github-trends.mjs";
@@ -265,7 +265,12 @@ ${JSON.stringify(selected.map((item) => ({ id: item.id, title: item.title, summa
 
 function buildFallbackReport({ candidates, fetched, error }) {
   const max = config.maxReportItems || 24;
-  const picked = applySourceMinimums(candidates.slice(0, Math.min(18, max)), candidates, max, { bilibili: 2 });
+  // 配额选稿需要 category：候选池只有原始字段，先按标题/摘录猜分类再进配额。
+  const categorized = candidates.map((item) => ({
+    ...item,
+    category: guessCategory(`${item.title} ${item.excerpt}`, item.source),
+  }));
+  const picked = selectFallbackItems(categorized, max);
   const items = picked.map((item, index) => {
     const text = `${item.title} ${item.excerpt}`;
     const tags = [...new Set(matchedTerms(text))].slice(0, 3);

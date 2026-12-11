@@ -234,3 +234,18 @@ export function applyQuotas(items, max) {
     .slice(0, max)
     .sort((a, b) => b.importance - a.importance);
 }
+
+/**
+ * 降级摘录（fallback）的选稿：与 LLM 路径同一套配额，而不是按热度直切前 18。
+ * 直切时 GitHub 热度量级碾压其他源，实测 18 条里 16 条 GitHub（HN/arXiv/中文媒体
+ * 明明抓取健康却一条不剩），日报退化成 GitHub 榜单。候选需带 category，
+ * 排序权重用 rankScore（热度+时效），没有则退回 importance。
+ */
+export function selectFallbackItems(candidates, max) {
+  const target = Math.min(18, max);
+  const enriched = candidates.map((item) => ({
+    ...item,
+    importance: item.rankScore ?? item.importance ?? 0,
+  }));
+  return applySourceMinimums(applyQuotas(enriched, target), enriched, target, { bilibili: 2 });
+}

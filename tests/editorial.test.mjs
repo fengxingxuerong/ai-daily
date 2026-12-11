@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { applyQuotas, applyReliabilityCaps, bigramSimilarity, collapseEvents, sameEvent } from "../scripts/lib/editorial.mjs";
+import { applyQuotas, applyReliabilityCaps, bigramSimilarity, collapseEvents, sameEvent, selectFallbackItems } from "../scripts/lib/editorial.mjs";
 
 function item(overrides) {
   return {
@@ -165,4 +165,33 @@ test("applyQuotas：总量不足下限时全收，不报错", () => {
 
 test("applyQuotas：空输入返回空数组", () => {
   assert.deepEqual(applyQuotas([], 24), []);
+});
+
+test("selectFallbackItems：GitHub 热度碾压时仍守平台族上限，不退化成 GitHub 榜单", () => {
+  // 复现 2026-12-11/12 降级日报：按热度直切前 18 时 16 条 GitHub，
+  // HN/arXiv/中文媒体抓取健康却一条不剩。配额选稿后 GitHub 合计 ≤8。
+  const candidates = [
+    ...Array.from({ length: 30 }, (_, index) =>
+      item({ id: `g${index}`, source: "github", sourceName: index % 2 ? "GitHub 热榜" : "GitHub 新项目", category: "开源项目", rankScore: 100 - index }),
+    ),
+    ...Array.from({ length: 10 }, (_, index) =>
+      item({ id: `h${index}`, source: "hackernews", sourceName: "Hacker News", category: "行业动态", rankScore: 60 - index }),
+    ),
+    ...Array.from({ length: 8 }, (_, index) =>
+      item({ id: `a${index}`, source: "arxiv", sourceName: "arXiv", category: "研究论文", rankScore: 55 - index }),
+    ),
+    ...Array.from({ length: 5 }, (_, index) =>
+      item({ id: `b${index}`, source: "bilibili", sourceName: "B 站热榜", category: "产品应用", rankScore: 50 - index }),
+    ),
+    ...Array.from({ length: 6 }, (_, index) =>
+      item({ id: `q${index}`, source: "rss", sourceName: "量子位", category: "模型发布", rankScore: 58 - index }),
+    ),
+  ];
+
+  const picked = selectFallbackItems(candidates, 24);
+
+  assert.equal(picked.length, 18);
+  assert.ok(picked.filter((entry) => entry.source === "github").length <= 8, "GitHub 两榜合计不超过族上限 8");
+  assert.ok(picked.filter((entry) => entry.source === "bilibili").length >= 2, "B 站最小配额 2");
+  assert.ok(new Set(picked.map((entry) => entry.source)).size >= 4, "至少覆盖 4 个来源族");
 });
