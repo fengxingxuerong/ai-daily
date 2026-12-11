@@ -12,7 +12,14 @@ export function hasLLM() {
 }
 
 export function llmLabel() {
-  return hasLLM() ? `${LLM_MODEL} @ ${new URL(BASE_URL).host}` : "未配置（使用自动摘录模式）";
+  if (!hasLLM()) return "未配置（使用自动摘录模式）";
+  // BASE_URL 配错（如漏写 https://）时不能在这里抛错把整条流水线打死：
+  // 日志标签降级显示原文，真正的请求失败会走 fallback 摘录。
+  try {
+    return `${LLM_MODEL} @ ${new URL(BASE_URL).host}`;
+  } catch {
+    return `${LLM_MODEL} @ ${BASE_URL}（LLM_BASE_URL 不是合法 URL）`;
+  }
 }
 
 export function extractJSON(text) {

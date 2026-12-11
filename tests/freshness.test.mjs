@@ -82,3 +82,43 @@ test("空条目、缺失报告和未来时间都会失败", () => {
   assert.equal(future.ok, false);
   assert.ok(future.errors.some((message) => message.includes("未来时间")));
 });
+
+test("meta 记 llm 但日报本体是 fallback 时仍拒绝，且标记不一致报错", () => {
+  const input = fixture({
+    index: [{ date: expectedDate, generatedBy: "fallback" }],
+    report: { date: expectedDate, generatedAt: "2026-11-25T07:00:00.000Z", generatedBy: "fallback" },
+  });
+  const result = evaluateFreshness(input);
+  assert.equal(result.ok, false);
+  assert.ok(result.errors.some((message) => message.includes("generatedBy 三处不一致")));
+  assert.ok(result.errors.some((message) => message.includes("降级摘录")));
+  // 显式允许摘录也不能掩盖标记错位。
+  assert.equal(evaluateFreshness({ ...input, allowFallback: true }).ok, false);
+});
+
+test("未知 generatedBy 报错，三处一致的 fallback 显式允许后通过", () => {
+  const unknown = evaluateFreshness(fixture({
+    report: { date: expectedDate, generatedAt: "2026-11-25T07:00:00.000Z", generatedBy: "manual" },
+  }));
+  assert.equal(unknown.ok, false);
+  assert.ok(unknown.errors.some((message) => message.includes("应为 llm 或 fallback")));
+
+  const consistent = fixture({
+    meta: { lastReportDate: expectedDate, lastRunAt: "2026-11-25T07:00:00.000Z", lastRun: { selected: 20, errors: 0, generatedBy: "fallback" } },
+    index: [{ date: expectedDate, generatedBy: "fallback" }],
+    report: { date: expectedDate, generatedAt: "2026-11-25T07:00:00.000Z", generatedBy: "fallback" },
+  });
+  assert.equal(evaluateFreshness({ ...consistent, allowFallback: true }).ok, true);
+});
+
+test("当天日报缺失且降级时给出可执行的下一步提示", () => {
+  const result = evaluateFreshness(fixture({
+    meta: { lastReportDate: "2026-11-24", lastRunAt: "2026-11-24T07:00:00.000Z", lastRun: { selected: 20, errors: 0, generatedBy: "fallback" } },
+    index: [{ date: "2026-11-24", generatedBy: "fallback" }],
+    report: null,
+  }));
+  assert.equal(result.ok, false);
+  assert.ok(result.hints.some((message) => message.includes("Daily AI Report")));
+  assert.ok(result.hints.some((message) => message.includes("LLM_API_KEY")));
+  assert.deepEqual(evaluateFreshness(fixture()).hints, []);
+});

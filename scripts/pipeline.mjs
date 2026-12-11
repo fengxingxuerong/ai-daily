@@ -339,7 +339,9 @@ async function main() {
       report = buildFallbackReport({ candidates, fetched: rawItems.length, error: error.message });
     }
   } else {
-    report = buildFallbackReport({ candidates, fetched: rawItems.length, error: "未配置 LLM_API_KEY" });
+    // hasLLM 同时要求地址与密钥，降级原因要说清到底缺哪个，别误导排查。
+    const missing = [!process.env.LLM_BASE_URL && "LLM_BASE_URL", !process.env.LLM_API_KEY && "LLM_API_KEY"].filter(Boolean).join(" / ");
+    report = buildFallbackReport({ candidates, fetched: rawItems.length, error: `未配置 ${missing}` });
   }
 
   if (!dryRun) {
