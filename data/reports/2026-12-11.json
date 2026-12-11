@@ -1,0 +1,365 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T11:53:18.391Z",
+  "generatedBy": "fallback",
+  "model": "auto-extract",
+  "headline": "langbot-app/LangBot · AI agents that work in your chats - 让 AI 在对话里干活 / Workf…",
+  "overview": "编辑模型本次不可用（未配置 LLM_API_KEY）。以下按热度与时效排序，保留原始标题与摘要，仅作速览；下一期会自动恢复为完整日报。",
+  "topStoryIds": [
+    "27841687e7bc",
+    "9a2d977585a6",
+    "c4764ac37ccd"
+  ],
+  "items": [
+    {
+      "id": "27841687e7bc",
+      "title": "langbot-app/LangBot · AI agents that work in your chats - 让 AI 在对话里干活 / Workf…",
+      "originalTitle": "langbot-app/LangBot · AI agents that work in your chats - 让 AI 在对话里干活 / Workf…",
+      "summary": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉…",
+      "source": "github",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/langbot-app/LangBot",
+      "publishedAt": "2026-12-11T11:53:17.679Z",
+      "tags": [
+        "ai",
+        "gpt",
+        "chatgpt"
+      ],
+      "category": "开源项目",
+      "importance": 92,
+      "heat": 1555,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "9a2d977585a6",
+      "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+      "originalTitle": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+      "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/nexu-io/opengame",
+      "publishedAt": "2026-12-11T11:44:46Z",
+      "tags": [
+        "ai",
+        "claude",
+        "deepseek"
+      ],
+      "category": "开源项目",
+      "importance": 90,
+      "heat": 6679,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "c4764ac37ccd",
+      "title": "mksglu/context-mode · Free, local plugin that keeps tool output out of your c…",
+      "originalTitle": "mksglu/context-mode · Free, local plugin that keeps tool output out of your c…",
+      "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Cla…",
+      "source": "github",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/mksglu/context-mode",
+      "publishedAt": "2026-12-11T11:53:17.679Z",
+      "tags": [
+        "claude",
+        "gemini",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 88,
+      "heat": 469,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "e327d0bf7b2b",
+      "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+      "originalTitle": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an ind…",
+      "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 17980",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "publishedAt": "2026-12-10T19:12:43Z",
+      "tags": [
+        "ai",
+        "agent",
+        "mcp"
+      ],
+      "category": "开源项目",
+      "importance": 85,
+      "heat": 17980,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "ed165e7d3bab",
+      "title": "《明日方舟：终末地》TGA2026宣传PV",
+      "originalTitle": "《明日方舟：终末地》TGA2026宣传PV",
+      "summary": "欢迎回到罗德岛，管理员。 ---------------- 《明日方舟：终末地》2.0全新篇章即将开启 前往下载：https://www.biligame.com/detail?id=108406",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1VeCWzJEgS",
+      "publishedAt": "2026-12-11T02:39:06.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 83,
+      "heat": 1376057,
+      "thumbnail": "https://i0.hdslb.com/bfs/archive/a911ae6d4cc4d4850c23c75f8225f1c5bf7590c0.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "f6c93cd5158f",
+      "title": "KKKKhazix/khazix-skills · 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、st…",
+      "originalTitle": "KKKKhazix/khazix-skills · 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、stor…",
+      "summary": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents · Python · 今日…",
+      "source": "github",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "publishedAt": "2026-12-11T11:53:17.679Z",
+      "tags": [
+        "ai",
+        "claude",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 81,
+      "heat": 175,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "b086318dbacd",
+      "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+      "originalTitle": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+      "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10480",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/mdiri-ai/SoduWork",
+      "publishedAt": "2026-12-11T11:50:45Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 79,
+      "heat": 10480,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "a519f60a2170",
+      "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+      "originalTitle": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self…",
+      "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "publishedAt": "2026-12-10T17:46:27Z",
+      "tags": [
+        "ai",
+        "llm",
+        "qwen"
+      ],
+      "category": "开源项目",
+      "importance": 77,
+      "heat": 7030,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "f72111f2a530",
+      "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+      "originalTitle": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+      "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 11253",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/wangzan101/Mika",
+      "publishedAt": "2026-12-11T10:01:16Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 74,
+      "heat": 11253,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "b05ceac2f48e",
+      "title": "rehan-remade/universal-modder · Point Claude at any game. Skills, tools and the…",
+      "originalTitle": "rehan-remade/universal-modder · Point Claude at any game. Skills, tools and the fal MCP tha…",
+      "summary": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/a…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/rehan-remade/universal-modder",
+      "publishedAt": "2026-12-11T06:33:39Z",
+      "tags": [
+        "claude",
+        "mcp"
+      ],
+      "category": "开源项目",
+      "importance": 72,
+      "heat": 10143,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "97c28dfefe84",
+      "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "originalTitle": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 45702",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "publishedAt": "2026-12-11T11:47:59Z",
+      "tags": [
+        "deepseek"
+      ],
+      "category": "开源项目",
+      "importance": 70,
+      "heat": 45702,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "40efb8629112",
+      "title": "《无礼治无理》1-4合集【AI月月抢位赛】",
+      "originalTitle": "《无礼治无理》1-4合集【AI月月抢位赛】",
+      "summary": "本片核心内容为拒绝以貌取人。女主是一个热心肠，正直的女大学生。碰到各种不公、不文明事件都会运用自己认为不是特别礼貌的方式和平的守护社会文明秩序。",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1EVC7zzEFw",
+      "publishedAt": "2026-12-10T09:04:25.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 68,
+      "heat": 3583074,
+      "thumbnail": "https://i0.hdslb.com/bfs/archive/06ce0e5ebcc81aca153653fbf1496d2c3fc654c4.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "b32ec0eab6b6",
+      "title": "tangency-labs/solidcraft · SolidCraft: an open-source parametric 3D CAD applica…",
+      "originalTitle": "tangency-labs/solidcraft · SolidCraft: an open-source parametric 3D CAD application bu…",
+      "summary": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP. · Rust · ★ 20973",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/tangency-labs/solidcraft",
+      "publishedAt": "2026-12-11T11:51:01Z",
+      "tags": [
+        "mcp"
+      ],
+      "category": "开源项目",
+      "importance": 66,
+      "heat": 20973,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "c9d29fe58c3a",
+      "title": "《原神》安娜丝塔夏角色PV——「一夜安眠」",
+      "originalTitle": "《原神》安娜丝塔夏角色PV——「一夜安眠」",
+      "summary": "极夜如未融冰，折射着遥远黎明的光。 为那些徘徊在苦寒与仇恨之中的生命，带来一夜安眠。 中文CV： 「丑角」皮耶罗——符冲 安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——刘校妤 日文CV： 「丑角」皮耶罗——间宫康弘 安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——户松遥 《原神》bilibili服下载地址： https://www…",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV15dCizXEmN",
+      "publishedAt": "2026-12-10T04:00:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 63,
+      "heat": 2689338,
+      "thumbnail": "https://i0.hdslb.com/bfs/archive/3dce24b7e6ec5c1f3538a73aae01a71d12774f48.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "8129f68e2603",
+      "title": "erkamyaman/rust-anything · Rewrite your app in Rust, piece by piece, checked ag…",
+      "originalTitle": "erkamyaman/rust-anything · Rewrite your app in Rust, piece by piece, checked against t…",
+      "summary": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Ko…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "publishedAt": "2026-12-11T09:41:41Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "开源项目",
+      "importance": 61,
+      "heat": 16054,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "05ce2220cc64",
+      "title": "mnfst/awesome-free-llm-apis · List of Permanent Free LLM API (API Keys)",
+      "originalTitle": "mnfst/awesome-free-llm-apis · List of Permanent Free LLM API (API Keys)",
+      "summary": "List of Permanent Free LLM API (API Keys) · JavaScript · ★ 15054",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/mnfst/awesome-free-llm-apis",
+      "publishedAt": "2026-12-11T08:43:06Z",
+      "tags": [
+        "llm"
+      ],
+      "category": "免费资源",
+      "importance": 59,
+      "heat": 15054,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "355f527f248d",
+      "title": "XiaomingX/ai-money-maker-handbook · ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ulti…",
+      "originalTitle": "XiaomingX/ai-money-maker-handbook · ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide t…",
+      "summary": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some e…",
+      "source": "github",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "publishedAt": "2026-12-11T11:53:17.679Z",
+      "tags": [
+        "ai",
+        "rag"
+      ],
+      "category": "开源项目",
+      "importance": 57,
+      "heat": 1312,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "26124ff4aaac",
+      "title": "hindsightai/hindsight · Hindsight: Agent Memory That Learns",
+      "originalTitle": "hindsightai/hindsight · Hindsight: Agent Memory That Learns",
+      "summary": "Hindsight: Agent Memory That Learns · Python · 今日 +1288 star",
+      "source": "github",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/hindsightai/hindsight",
+      "publishedAt": "2026-12-11T11:53:17.679Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 55,
+      "heat": 1288,
+      "thumbnail": null,
+      "editorNote": ""
+    }
+  ],
+  "stats": {
+    "fetched": 174,
+    "selected": 18,
+    "sources": {
+      "GitHub 热榜": 5,
+      "GitHub 新项目": 10,
+      "B 站热榜": 3
+    }
+  }
+}
