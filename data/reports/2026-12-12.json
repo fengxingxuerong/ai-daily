@@ -1,0 +1,367 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T12:05:03.745Z",
+  "generatedBy": "fallback",
+  "model": "auto-extract",
+  "headline": "langbot-app/LangBot · AI agents that work in your chats - 让 AI 在对话里干活 / Workf…",
+  "overview": "编辑模型本次不可用（未配置 LLM_API_KEY）。以下按热度与时效排序，保留原始标题与摘要，仅作速览；下一期会自动恢复为完整日报。",
+  "topStoryIds": [
+    "27841687e7bc",
+    "9a2d977585a6",
+    "e327d0bf7b2b"
+  ],
+  "items": [
+    {
+      "id": "27841687e7bc",
+      "title": "langbot-app/LangBot · AI agents that work in your chats - 让 AI 在对话里干活 / Workf…",
+      "originalTitle": "langbot-app/LangBot · AI agents that work in your chats - 让 AI 在对话里干活 / Workf…",
+      "summary": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉…",
+      "source": "github",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/langbot-app/LangBot",
+      "publishedAt": "2026-12-12T12:05:01.320Z",
+      "tags": [
+        "ai",
+        "gpt",
+        "chatgpt"
+      ],
+      "category": "开源项目",
+      "importance": 92,
+      "heat": 926,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "9a2d977585a6",
+      "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+      "originalTitle": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+      "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/nexu-io/opengame",
+      "publishedAt": "2026-12-12T12:01:50Z",
+      "tags": [
+        "ai",
+        "claude",
+        "deepseek"
+      ],
+      "category": "开源项目",
+      "importance": 90,
+      "heat": 6750,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "e327d0bf7b2b",
+      "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+      "originalTitle": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an ind…",
+      "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 18832",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "publishedAt": "2026-12-12T10:35:12Z",
+      "tags": [
+        "ai",
+        "agent",
+        "mcp"
+      ],
+      "category": "开源项目",
+      "importance": 88,
+      "heat": 18832,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "c4764ac37ccd",
+      "title": "mksglu/context-mode · Free, local plugin that keeps tool output out of your c…",
+      "originalTitle": "mksglu/context-mode · Free, local plugin that keeps tool output out of your c…",
+      "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Cla…",
+      "source": "github",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/mksglu/context-mode",
+      "publishedAt": "2026-12-12T12:05:01.320Z",
+      "tags": [
+        "claude",
+        "gemini",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 85,
+      "heat": 1273,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "a519f60a2170",
+      "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+      "originalTitle": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self…",
+      "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "publishedAt": "2026-12-12T06:34:40Z",
+      "tags": [
+        "ai",
+        "llm",
+        "qwen"
+      ],
+      "category": "开源项目",
+      "importance": 83,
+      "heat": 7090,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "b086318dbacd",
+      "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+      "originalTitle": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+      "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10496",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/mdiri-ai/SoduWork",
+      "publishedAt": "2026-12-12T11:21:24Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 81,
+      "heat": 10496,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "80bf46b609cf",
+      "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
+      "originalTitle": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
+      "summary": "全程使用Claude Fable 5.2开发~ 三连+关注即可畅玩所有模式！ 游玩链接：https://www.bilibili.com/toy/potatoepic",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1AcC4zzEhA",
+      "publishedAt": "2026-12-11T09:00:00.000Z",
+      "tags": [
+        "ai",
+        "claude"
+      ],
+      "category": "产品应用",
+      "importance": 79,
+      "heat": 291748,
+      "thumbnail": "https://i2.hdslb.com/bfs/archive/8e424e77ce8d616eae8b480ad92a337ac064295b.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "97c28dfefe84",
+      "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "originalTitle": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 48358",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "publishedAt": "2026-12-12T12:02:49Z",
+      "tags": [
+        "deepseek"
+      ],
+      "category": "开源项目",
+      "importance": 77,
+      "heat": 48358,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "b05ceac2f48e",
+      "title": "rehan-remade/universal-modder · Point Claude at any game. Skills, tools and the…",
+      "originalTitle": "rehan-remade/universal-modder · Point Claude at any game. Skills, tools and the fal MCP tha…",
+      "summary": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/a…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/rehan-remade/universal-modder",
+      "publishedAt": "2026-12-12T06:30:56Z",
+      "tags": [
+        "claude",
+        "mcp"
+      ],
+      "category": "开源项目",
+      "importance": 74,
+      "heat": 10150,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "f7b879940f6a",
+      "title": "《鸣潮：永明的烬焰》PV｜Time to Dream",
+      "originalTitle": "《鸣潮：永明的烬焰》PV｜Time to Dream",
+      "summary": "奔向太阳吧，一切才刚开始。 穿过美丽的谎言，仍不断追寻真相。 我已在梦的尽头望见一切， 在那尽头，我们并不孤单。 《鸣潮：永明的烬焰》全新年度篇章12月22日正式开启！ 《鸣潮》先约电台EP4.0《Time to Dream》由先行公约特邀音乐人@ALI_official 及 Lotus Juice 呈现，即将于各平…",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV13PCxzUEV9",
+      "publishedAt": "2026-12-11T12:55:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "模型发布",
+      "importance": 72,
+      "heat": 1443991,
+      "thumbnail": "https://i0.hdslb.com/bfs/archive/12fa54a7d6eafb785bf9c5f07e046a979d2d678f.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "ed165e7d3bab",
+      "title": "《明日方舟：终末地》TGA2026宣传PV",
+      "originalTitle": "《明日方舟：终末地》TGA2026宣传PV",
+      "summary": "欢迎回到罗德岛，管理员。 ---------------- 《明日方舟：终末地》2.0全新篇章即将开启 前往下载：https://www.biligame.com/detail?id=108406",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1VeCWzJEgS",
+      "publishedAt": "2026-12-11T02:39:06.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 70,
+      "heat": 1732087,
+      "thumbnail": "https://i0.hdslb.com/bfs/archive/a911ae6d4cc4d4850c23c75f8225f1c5bf7590c0.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "c1f065810919",
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "originalTitle": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "summary": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "publishedAt": "2026-12-11T12:28:05Z",
+      "tags": [
+        "ai",
+        "llm"
+      ],
+      "category": "产品应用",
+      "importance": 68,
+      "heat": 2003,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "cc50b22b4dfd",
+      "title": "躲雨。然后遇到两个丈母娘。《春物》AI动画",
+      "originalTitle": "躲雨。然后遇到两个丈母娘。《春物》AI动画",
+      "summary": "娱乐向。 求投币，攒币做留美线 ！TAT",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1pMCJzDEYL",
+      "publishedAt": "2026-12-10T11:54:55.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 66,
+      "heat": 687479,
+      "thumbnail": "https://i0.hdslb.com/bfs/archive/e11a505fa83381309b575614565c5ec2a1c1656b.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "76f15a916573",
+      "title": "付费AI短剧",
+      "originalTitle": "付费AI短剧",
+      "summary": "付费AI短剧",
+      "source": "weibo",
+      "sourceName": "微博热搜",
+      "url": "https://s.weibo.com/weibo?q=%23%E4%BB%98%E8%B4%B9AI%E7%9F%AD%E5%89%A7%23",
+      "publishedAt": null,
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 63,
+      "heat": 296326,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "9188379ed663",
+      "title": "广电支持平台做付费AI短剧",
+      "originalTitle": "广电支持平台做付费AI短剧",
+      "summary": "广电支持平台做付费AI短剧",
+      "source": "weibo",
+      "sourceName": "微博热搜",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%B9%BF%E7%94%B5%E6%94%AF%E6%8C%81%E5%B9%B3%E5%8F%B0%E5%81%9A%E4%BB%98%E8%B4%B9AI%E7%9F%AD%E5%89%A7%23",
+      "publishedAt": null,
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 61,
+      "heat": 166374,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "746366fda007",
+      "title": "Inside Nvidia and Microsoft's fight against open-weight AI rules",
+      "originalTitle": "Inside Nvidia and Microsoft's fight against open-weight AI rules",
+      "summary": "Inside Nvidia and Microsoft's fight against open-weight AI rules",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://www.politico.com/news/2026/12/10/nvidia-microsoft-tech-execs-against-new-ai-rules-01203888",
+      "publishedAt": "2026-12-11T03:02:37Z",
+      "tags": [
+        "ai",
+        "nvidia"
+      ],
+      "category": "硬件算力",
+      "importance": 59,
+      "heat": 46,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "27d1cb96a513",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "originalTitle": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "summary": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "publishedAt": "2026-12-11T09:13:04Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "开源项目",
+      "importance": 57,
+      "heat": 123,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "c76ae3362f17",
+      "title": "Ask HN: I'm burned out",
+      "originalTitle": "Ask HN: I'm burned out",
+      "summary": "I don't think I'm alone, or at least I don't want to think that I am, when I say that I'm equally excited about all the things that AI, agentic coding, and fro…",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50808749",
+      "publishedAt": "2026-12-08T14:25:02Z",
+      "tags": [
+        "ai",
+        "agent",
+        "agentic"
+      ],
+      "category": "智能体",
+      "importance": 55,
+      "heat": 1155,
+      "thumbnail": null,
+      "editorNote": ""
+    }
+  ],
+  "stats": {
+    "fetched": 175,
+    "selected": 18,
+    "sources": {
+      "GitHub 热榜": 2,
+      "GitHub 新项目": 6,
+      "B 站热榜": 4,
+      "Hacker News": 4,
+      "微博热搜": 2
+    }
+  }
+}
