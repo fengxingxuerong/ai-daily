@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { applyQuotas, applyReliabilityCaps, bigramSimilarity, collapseEvents, sameEvent, selectFallbackItems } from "../scripts/lib/editorial.mjs";
+import { applyQuotas, applyReliabilityCaps, bigramSimilarity, collapseEvents, sameEvent, selectCandidatePool, selectFallbackItems } from "../scripts/lib/editorial.mjs";
 
 function item(overrides) {
   return {
@@ -194,4 +194,28 @@ test("selectFallbackItems：GitHub 热度碾压时仍守平台族上限，不退
   assert.ok(picked.filter((entry) => entry.source === "github").length <= 8, "GitHub 两榜合计不超过族上限 8");
   assert.ok(picked.filter((entry) => entry.source === "bilibili").length >= 2, "B 站最小配额 2");
   assert.ok(new Set(picked.map((entry) => entry.source)).size >= 4, "至少覆盖 4 个来源族");
+});
+
+test("selectCandidatePool：heat=0 的来源靠保底进池，不被热度碾出 top60", () => {
+  // 2026-12-13 实测：GitHub/HN/B 站热度分碾压，arXiv/RSS 最佳条目
+  // 排名 65-123，直切 top60 时整类来源进不了池、配额形同虚设。
+  const ranked = [
+    ...Array.from({ length: 80 }, (_, i) =>
+      item({ id: `g${i}`, source: "github", sourceName: "GitHub 新项目", rankScore: 90 - i * 0.1 }),
+    ),
+    ...Array.from({ length: 10 }, (_, i) =>
+      item({ id: `a${i}`, source: "arxiv", sourceName: "arXiv", rankScore: 50 - i }),
+    ),
+    ...Array.from({ length: 6 }, (_, i) =>
+      item({ id: `q${i}`, source: "rss", sourceName: "量子位", rankScore: 48 - i }),
+    ),
+  ].sort((x, y) => y.rankScore - x.rankScore);
+
+  const pool = selectCandidatePool(ranked, 60);
+  assert.equal(pool.length, 60);
+  assert.equal(pool.filter((entry) => entry.sourceName === "arXiv").length, 3, "arXiv 保底 3 条");
+  assert.equal(pool.filter((entry) => entry.sourceName === "量子位").length, 3, "量子位保底 3 条");
+  const scores = pool.map((entry) => entry.rankScore);
+  assert.deepEqual(scores, [...scores].sort((x, y) => y - x), "池内仍按 rankScore 降序");
+  assert.equal(selectCandidatePool(ranked.slice(0, 5), 60).length, 5, "总量不足时全收");
 });

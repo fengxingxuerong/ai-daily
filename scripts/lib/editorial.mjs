@@ -241,6 +241,46 @@ export function applyQuotas(items, max) {
  * 明明抓取健康却一条不剩），日报退化成 GitHub 榜单。候选需带 category，
  * 排序权重用 rankScore（热度+时效），没有则退回 importance。
  */
+/**
+ * 候选池截断：先给每个来源保底名额，再按 rankScore 补满。
+ *
+ * rankScore 的热度项最高 26 分，而 RSS/arXiv 条目 heat 恒为 0——
+ * 2026-12-13 实测 162 条抓取里，量子位/OpenAI/DeepMind/TechCrunch/arXiv
+ * 的最佳条目排名 65–123 名，直切 top60 时整类来源永远进不了池，
+ * SOURCE_CAPS 里给它们留的配额形同虚设，LLM 与 fallback 两条路径
+ * 都只能从 GitHub/HN/B 站里选。保底按「每源第 k 名轮流进」，
+ * 来源再多也不会被先到的大源占满；补满阶段仍按总分。
+ */
+export function selectCandidatePool(ranked, size = 60, perSourceReserve = 3) {
+  if (ranked.length <= size) return [...ranked];
+  const bySource = new Map();
+  for (const item of ranked) {
+    const list = bySource.get(item.sourceName) || [];
+    list.push(item);
+    bySource.set(item.sourceName, list);
+  }
+  const picked = [];
+  const pickedIds = new Set();
+  for (let depth = 0; depth < perSourceReserve && picked.length < size; depth += 1) {
+    for (const list of bySource.values()) {
+      if (picked.length >= size) break;
+      const item = list[depth];
+      if (item && !pickedIds.has(item.id)) {
+        picked.push(item);
+        pickedIds.add(item.id);
+      }
+    }
+  }
+  for (const item of ranked) {
+    if (picked.length >= size) break;
+    if (!pickedIds.has(item.id)) {
+      picked.push(item);
+      pickedIds.add(item.id);
+    }
+  }
+  return picked.sort((a, b) => (b.rankScore ?? 0) - (a.rankScore ?? 0));
+}
+
 export function selectFallbackItems(candidates, max) {
   const target = Math.min(18, max);
   const enriched = candidates.map((item) => ({

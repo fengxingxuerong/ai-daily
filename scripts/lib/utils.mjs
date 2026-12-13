@@ -156,9 +156,15 @@ const ENTITIES = {
 };
 
 export function decodeEntities(input = "") {
-  return input
-    .replace(/&#x([0-9a-f]+);/gi, (_, hex) => String.fromCodePoint(parseInt(hex, 16)))
-    .replace(/&#(\d+);/g, (_, num) => String.fromCodePoint(Number(num)))
+  // 源站正文是不可信输入：&#x110000; 这类越界码点会让 fromCodePoint 抛
+  // RangeError，把整源抓取打死。越界/代理区码点原样保留，不抛错。
+  const fromCode = (code, raw) =>
+    code >= 0 && code <= 0x10ffff && !(code >= 0xd800 && code <= 0xdfff)
+      ? String.fromCodePoint(code)
+      : raw;
+  return String(input)
+    .replace(/&#x([0-9a-f]+);/gi, (raw, hex) => fromCode(parseInt(hex, 16), raw))
+    .replace(/&#(\d+);/g, (raw, num) => fromCode(Number(num), raw))
     .replace(/&([a-z]+);/gi, (match, name) => ENTITIES[name.toLowerCase()] ?? match);
 }
 
@@ -175,7 +181,10 @@ export function stripHtml(input = "") {
 
 export function truncate(input = "", max = 200) {
   const text = String(input).trim();
-  return text.length > max ? text.slice(0, max - 1).trimEnd() + "…" : text;
+  if (max <= 0) return "";
+  if (text.length <= max) return text;
+  // 按码点切，避免把 emoji 的代理对劈成孤立代理写进 JSON。
+  return [...text].slice(0, max - 1).join("").trimEnd() + "…";
 }
 
 export function canonicalUrl(input = "") {
@@ -252,14 +261,41 @@ export function isoFromUnix(seconds) {
   return new Date(n * 1000).toISOString();
 }
 
+/**
+ * 英文术语必须按词界命中，不能裸子串：裸 includes 时 "ai" 命中
+ * available / trailer / daily，"rag" 命中 storage / dragon，
+ * B 站/HN/微博的 AI 相关过滤和 relevance 打分全被污染（2026-12-13 实测：
+ * 19 条 B 站候选 0 条被过滤，游戏 PV 靠 excerpt 里的英文词混入日报）。
+ * 允许复数 s 与数字后缀（agents / GPT4 / Qwen3 仍算命中），
+ * 中文术语无词界概念，保持子串。
+ */
+const AI_TERM_MATCHERS = AI_TERMS.map((term) => {
+  if (!/^[\x00-\x7f]+$/.test(term)) return (haystack) => haystack.includes(term);
+  const escaped = term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const pattern = new RegExp(`(?<![a-z])${escaped}(?:s|\\d+)?(?![a-z])`);
+  return (haystack) => pattern.test(haystack);
+});
+
 export function isAIRelevant(...texts) {
   const haystack = texts.filter(Boolean).join(" ").toLowerCase();
-  return AI_TERMS.some((term) => haystack.includes(term));
+  return AI_TERM_MATCHERS.some((match) => match(haystack));
 }
 
 export function matchedTerms(text = "") {
-  const haystack = text.toLowerCase();
-  return AI_TERMS.filter((term) => haystack.includes(term));
+  const haystack = String(text ?? "").toLowerCase();
+  return AI_TERMS.filter((_, index) => AI_TERM_MATCHERS[index](haystack));
+}
+
+/** YYYY-MM-DD 且是真实存在的日期（2026-02-30 / 2026-13-99 不算）。 */
+export function isValidDateKey(value) {
+  if (typeof value !== "string") return false;
+  const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(value);
+  if (!match) return false;
+  const [year, month, day] = match.slice(1).map(Number);
+  const date = new Date(Date.UTC(year, month - 1, day));
+  return (
+    date.getUTCFullYear() === year && date.getUTCMonth() === month - 1 && date.getUTCDate() === day
+  );
 }
 
 export function guessCategory(text = "", source = "") {
