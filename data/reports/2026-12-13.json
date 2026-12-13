@@ -1,0 +1,367 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T09:53:45.192Z",
+  "generatedBy": "fallback",
+  "model": "auto-extract",
+  "headline": "langbot-app/LangBot · AI agents that work in your chats - 让 AI 在对话里干活 / Workf…",
+  "overview": "编辑模型本次不可用（未配置 LLM_API_KEY）。以下按热度与时效排序，保留原始标题与摘要，仅作速览；下一期会自动恢复为完整日报。",
+  "topStoryIds": [
+    "27841687e7bc",
+    "9a2d977585a6",
+    "e327d0bf7b2b"
+  ],
+  "items": [
+    {
+      "id": "27841687e7bc",
+      "title": "langbot-app/LangBot · AI agents that work in your chats - 让 AI 在对话里干活 / Workf…",
+      "originalTitle": "langbot-app/LangBot · AI agents that work in your chats - 让 AI 在对话里干活 / Workf…",
+      "summary": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉…",
+      "source": "github",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/langbot-app/LangBot",
+      "publishedAt": "2026-12-13T09:53:43.828Z",
+      "tags": [
+        "ai",
+        "gpt",
+        "chatgpt"
+      ],
+      "category": "开源项目",
+      "importance": 92,
+      "heat": 927,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "9a2d977585a6",
+      "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+      "originalTitle": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+      "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/nexu-io/opengame",
+      "publishedAt": "2026-12-13T09:45:56Z",
+      "tags": [
+        "ai",
+        "claude",
+        "deepseek"
+      ],
+      "category": "开源项目",
+      "importance": 90,
+      "heat": 6796,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "e327d0bf7b2b",
+      "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+      "originalTitle": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an ind…",
+      "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 21483",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "publishedAt": "2026-12-13T08:51:39Z",
+      "tags": [
+        "ai",
+        "agent",
+        "mcp"
+      ],
+      "category": "开源项目",
+      "importance": 88,
+      "heat": 21483,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "c4764ac37ccd",
+      "title": "mksglu/context-mode · Free, local plugin that keeps tool output out of your c…",
+      "originalTitle": "mksglu/context-mode · Free, local plugin that keeps tool output out of your c…",
+      "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Cla…",
+      "source": "github",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/mksglu/context-mode",
+      "publishedAt": "2026-12-13T09:53:43.828Z",
+      "tags": [
+        "claude",
+        "gemini",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 85,
+      "heat": 1274,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "a519f60a2170",
+      "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+      "originalTitle": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self…",
+      "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "publishedAt": "2026-12-13T06:28:08Z",
+      "tags": [
+        "ai",
+        "llm",
+        "qwen"
+      ],
+      "category": "开源项目",
+      "importance": 83,
+      "heat": 7233,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "f72111f2a530",
+      "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+      "originalTitle": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+      "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 11336",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/wangzan101/Mika",
+      "publishedAt": "2026-12-13T08:20:44Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 81,
+      "heat": 11336,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "b086318dbacd",
+      "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+      "originalTitle": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+      "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10520",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/mdiri-ai/SoduWork",
+      "publishedAt": "2026-12-13T06:42:51Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 79,
+      "heat": 10520,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "b05ceac2f48e",
+      "title": "rehan-remade/universal-modder · Point Claude at any game. Skills, tools and the…",
+      "originalTitle": "rehan-remade/universal-modder · Point Claude at any game. Skills, tools and the fal MCP tha…",
+      "summary": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/a…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/rehan-remade/universal-modder",
+      "publishedAt": "2026-12-13T06:31:02Z",
+      "tags": [
+        "claude",
+        "mcp"
+      ],
+      "category": "开源项目",
+      "importance": 77,
+      "heat": 10165,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "2e9de697b666",
+      "title": "【AI娘在大学】9~12集合集篇【AI整活放映厅】",
+      "originalTitle": "【AI娘在大学】9~12集合集篇【AI整活放映厅】",
+      "summary": "原AI娘常服人物形象及锚点设计除mimo外均来自@ZipZipPipe，mimo人物形象设计来自@由丶，AI娘睡衣形象及羽绒服形象均为个人在原图基础上再次创作，step及longcat和盘古人物形象为个人设计，感谢压压管和由丶开源",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1TZywz7EAK",
+      "publishedAt": "2026-12-12T12:30:50.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "开源项目",
+      "importance": 74,
+      "heat": 847993,
+      "thumbnail": "https://i1.hdslb.com/bfs/archive/035e965b19077705d04ef389af061082322c2a82.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "face681851d9",
+      "title": "姐，我们不偷油，有热水吗？【AI整活放映厅】",
+      "originalTitle": "姐，我们不偷油，有热水吗？【AI整活放映厅】",
+      "summary": "视频内容仅供娱乐，不代表对任何AI产品的商业评价或技术评测。角色形象参考来自b站up： @ZipZipPipe @这个刀子真甜 @上善无形 @沉默寡言佰佰佰",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1UeyAzQEdi",
+      "publishedAt": "2026-12-12T09:45:55.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "研究论文",
+      "importance": 72,
+      "heat": 697617,
+      "thumbnail": "https://i2.hdslb.com/bfs/archive/59ec225c904f7a34884cc0192ebebec68374b0aa.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "748b1a0dedb8",
+      "title": "为什么美国宁可逼出中国自研，也要卡死英伟达？｜脱下皮衣的黄仁勋是英伟达 2.0 的启幕",
+      "originalTitle": "为什么美国宁可逼出中国自研，也要卡死英伟达？｜脱下皮衣的黄仁勋是英伟达 2.0 的启幕",
+      "summary": "好痛苦，55分钟缩减到25分钟。 黄仁勋三部曲终章完稿啦 三期三个不同角度的分析 【BGM 版权署名】 \"Scheming Weasel (faster version)\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attr…",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV11EyFzKEWv",
+      "publishedAt": "2026-12-12T00:40:09.000Z",
+      "tags": [
+        "英伟达"
+      ],
+      "category": "硬件算力",
+      "importance": 70,
+      "heat": 913062,
+      "thumbnail": "https://i2.hdslb.com/bfs/archive/d038fa5f786d8265c494e61e4f8df5c67324b20e.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "80bf46b609cf",
+      "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
+      "originalTitle": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
+      "summary": "全程使用Claude Fable 5.2开发~ 三连+关注即可畅玩所有模式！ 游玩链接：https://www.bilibili.com/toy/potatoepic",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1AcC4zzEhA",
+      "publishedAt": "2026-12-11T09:00:00.000Z",
+      "tags": [
+        "ai",
+        "claude"
+      ],
+      "category": "产品应用",
+      "importance": 68,
+      "heat": 453266,
+      "thumbnail": "https://i2.hdslb.com/bfs/archive/8e424e77ce8d616eae8b480ad92a337ac064295b.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "c1f065810919",
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "originalTitle": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "summary": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "publishedAt": "2026-12-11T12:28:05Z",
+      "tags": [
+        "ai",
+        "llm"
+      ],
+      "category": "产品应用",
+      "importance": 66,
+      "heat": 2084,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "21cc8ca3bcda",
+      "title": "Show HN: No Slop UI",
+      "originalTitle": "Show HN: No Slop UI",
+      "summary": "My frustration with sloppy UIs done by (mostly) by ai agents I use, but also by myself because I'm anything but a great UI designer, led me to create this skil…",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://no-slop-ui.dev/",
+      "publishedAt": "2026-12-12T12:34:40Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "智能体",
+      "importance": 63,
+      "heat": 169,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "0e3a2b00618a",
+      "title": "AI短剧编剧不想做鄙视链底端",
+      "originalTitle": "AI短剧编剧不想做鄙视链底端",
+      "summary": "AI短剧编剧不想做鄙视链底端",
+      "source": "weibo",
+      "sourceName": "微博热搜",
+      "url": "https://s.weibo.com/weibo?q=%23AI%E7%9F%AD%E5%89%A7%E7%BC%96%E5%89%A7%E4%B8%8D%E6%83%B3%E5%81%9A%E9%84%99%E8%A7%86%E9%93%BE%E5%BA%95%E7%AB%AF%23",
+      "publishedAt": null,
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 61,
+      "heat": 207079,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "48495126149e",
+      "title": "女主是真人男主是AI",
+      "originalTitle": "女主是真人男主是AI",
+      "summary": "女主是真人男主是AI",
+      "source": "weibo",
+      "sourceName": "微博热搜",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E4%B8%BB%E6%98%AF%E7%9C%9F%E4%BA%BA%E7%94%B7%E4%B8%BB%E6%98%AFAI%23",
+      "publishedAt": null,
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 59,
+      "heat": 206541,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "b9789c552a0a",
+      "title": "Show HN: Hacker News Power Tools",
+      "originalTitle": "Show HN: Hacker News Power Tools",
+      "summary": "I built this because its fun and useful. I hope many of you found it useful as well (pre-reqsuisite: Tampermonkey) dark theme AI Summaries using in built-brows…",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://veeragoni.github.io/hackernews-powertools",
+      "publishedAt": "2026-12-12T17:58:30Z",
+      "tags": [
+        "ai",
+        "hugging face"
+      ],
+      "category": "产品应用",
+      "importance": 57,
+      "heat": 39,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "5756eef17ec6",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "originalTitle": "Search smuggling: AI rigs its research to prove its point",
+      "summary": "Search smuggling: AI rigs its research to prove its point",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+      "publishedAt": "2026-12-12T06:09:21Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 55,
+      "heat": 731,
+      "thumbnail": null,
+      "editorNote": ""
+    }
+  ],
+  "stats": {
+    "fetched": 173,
+    "selected": 18,
+    "sources": {
+      "GitHub 热榜": 2,
+      "GitHub 新项目": 6,
+      "B 站热榜": 4,
+      "Hacker News": 4,
+      "微博热搜": 2
+    }
+  }
+}

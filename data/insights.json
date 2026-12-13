@@ -1,20 +1,21 @@
 {
-  "generatedAt": "2026-12-12T12:05:03.749Z",
+  "generatedAt": "2026-12-13T09:53:45.196Z",
   "weekly": [
     {
       "weekStart": "2026-12-07",
       "weekEnd": "2026-12-13",
       "headline": "wrong-nebula/forma · A 1.2 MB pure-Rust rewrite of headless Blender built for A…",
-      "overview": "本周收录 58 条去重资讯，主要集中在开源项目；以下按影响度选出最值得回看的条目。",
-      "itemCount": 58,
+      "overview": "本周收录 66 条去重资讯，主要集中在开源项目；以下按影响度选出最值得回看的条目。",
+      "itemCount": 66,
       "categories": {
-        "开源项目": 31,
-        "产品应用": 17,
+        "开源项目": 32,
+        "产品应用": 21,
         "模型发布": 5,
-        "硬件算力": 2,
+        "硬件算力": 3,
+        "智能体": 2,
         "教程观点": 1,
         "免费资源": 1,
-        "智能体": 1
+        "研究论文": 1
       },
       "topItems": [
         {
@@ -62,15 +63,15 @@
           "correction": null
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-13",
           "id": "27841687e7bc",
-          "key": "2026-12-12:27841687e7bc",
+          "key": "2026-12-13:27841687e7bc",
           "title": "langbot-app/LangBot · AI agents that work in your chats - 让 AI 在对话里干活 / Workf…",
           "summary": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉…",
           "source": "github",
           "sourceName": "GitHub 热榜",
           "url": "https://github.com/langbot-app/LangBot",
-          "publishedAt": "2026-12-12T12:05:01.320Z",
+          "publishedAt": "2026-12-13T09:53:43.828Z",
           "category": "开源项目",
           "tags": [
             "ai",
@@ -84,15 +85,15 @@
           "correction": null
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-13",
           "id": "9a2d977585a6",
-          "key": "2026-12-12:9a2d977585a6",
+          "key": "2026-12-13:9a2d977585a6",
           "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
           "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
           "source": "github",
           "sourceName": "GitHub 新项目",
           "url": "https://github.com/nexu-io/opengame",
-          "publishedAt": "2026-12-12T12:01:50Z",
+          "publishedAt": "2026-12-13T09:45:56Z",
           "category": "开源项目",
           "tags": [
             "ai",
@@ -127,15 +128,15 @@
           "correction": null
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-13",
           "id": "e327d0bf7b2b",
-          "key": "2026-12-12:e327d0bf7b2b",
+          "key": "2026-12-13:e327d0bf7b2b",
           "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
-          "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 18832",
+          "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 21483",
           "source": "github",
           "sourceName": "GitHub 新项目",
           "url": "https://github.com/wrong-nebula/sculta",
-          "publishedAt": "2026-12-12T10:35:12Z",
+          "publishedAt": "2026-12-13T08:51:39Z",
           "category": "开源项目",
           "tags": [
             "ai",
@@ -591,76 +592,76 @@
   "trends": [
     {
       "topic": "ai",
-      "count": 82,
+      "count": 97,
       "previousCount": 0,
-      "change": 82,
-      "score": 246
+      "change": 97,
+      "score": 291
     },
     {
       "topic": "agent",
-      "count": 35,
+      "count": 40,
       "previousCount": 0,
-      "change": 35,
-      "score": 105
+      "change": 40,
+      "score": 120
     },
     {
       "topic": "claude",
-      "count": 22,
+      "count": 26,
       "previousCount": 0,
-      "change": 22,
-      "score": 66
+      "change": 26,
+      "score": 78
     },
     {
       "topic": "mcp",
-      "count": 17,
+      "count": 19,
       "previousCount": 0,
-      "change": 17,
-      "score": 51
+      "change": 19,
+      "score": 57
     },
     {
       "topic": "deepseek",
+      "count": 13,
+      "previousCount": 0,
+      "change": 13,
+      "score": 39
+    },
+    {
+      "topic": "llm",
       "count": 12,
       "previousCount": 0,
       "change": 12,
       "score": 36
     },
     {
-      "topic": "llm",
-      "count": 10,
-      "previousCount": 0,
-      "change": 10,
-      "score": 30
-    },
-    {
       "topic": "gemini",
-      "count": 6,
+      "count": 7,
       "previousCount": 0,
-      "change": 6,
-      "score": 18
+      "change": 7,
+      "score": 21
     },
     {
       "topic": "chatgpt",
-      "count": 3,
+      "count": 4,
       "previousCount": 0,
-      "change": 3,
-      "score": 9
+      "change": 4,
+      "score": 12
     },
     {
       "topic": "gpt",
-      "count": 3,
+      "count": 4,
       "previousCount": 0,
-      "change": 3,
-      "score": 9
-    },
-    {
-      "topic": "nvidia",
-      "count": 3,
-      "previousCount": 0,
-      "change": 3,
-      "score": 9
+      "change": 4,
+      "score": 12
     },
     {
       "topic": "qwen",
+      "count": 4,
+      "previousCount": 0,
+      "change": 4,
+      "score": 12
+    },
+    {
+      "topic": "nvidia",
       "count": 3,
       "previousCount": 0,
       "change": 3,
@@ -672,6 +673,13 @@
       "previousCount": 0,
       "change": 2,
       "score": 6
+    },
+    {
+      "topic": "hugging face",
+      "count": 1,
+      "previousCount": 0,
+      "change": 1,
+      "score": 3
     },
     {
       "topic": "kimi",
@@ -686,6 +694,13 @@
       "previousCount": 0,
       "change": 1,
       "score": 3
+    },
+    {
+      "topic": "英伟达",
+      "count": 1,
+      "previousCount": 2,
+      "change": -1,
+      "score": 2
     }
   ],
   "events": [
@@ -694,12 +709,12 @@
       "title": "wrong-nebula/forma · A 1.2 MB pure-Rust rewrite of headless Blender built for A…",
       "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server · Rust · ★ 11471",
       "firstSeenAt": "2026-12-06T19:17:18Z",
-      "lastSeenAt": "2026-12-12T10:35:12Z",
+      "lastSeenAt": "2026-12-13T08:51:39Z",
       "sourceCount": 1,
       "sources": [
         "GitHub 新项目"
       ],
-      "heat": 550,
+      "heat": 641,
       "evidence": [
         {
           "title": "wrong-nebula/forma · A 1.2 MB pure-Rust rewrite of headless Blender built for A…",
@@ -736,13 +751,19 @@
           "url": "https://github.com/wrong-nebula/sculta",
           "sourceName": "GitHub 新项目",
           "date": "2026-12-12"
+        },
+        {
+          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-13"
         }
       ],
       "context": {
         "firstSeenAt": "2026-12-06T19:17:18Z",
-        "lastSeenAt": "2026-12-12T10:35:12Z",
+        "lastSeenAt": "2026-12-13T08:51:39Z",
         "sourceCount": 1,
-        "updateCount": 6
+        "updateCount": 7
       },
       "impact": [
         "采用成本与迁移",
@@ -888,6 +909,28 @@
           "alsoReportedBy": [],
           "unverified": false,
           "correction": null
+        },
+        {
+          "date": "2026-12-13",
+          "id": "e327d0bf7b2b",
+          "key": "2026-12-13:e327d0bf7b2b",
+          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+          "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 21483",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "publishedAt": "2026-12-13T08:51:39Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent",
+            "mcp"
+          ],
+          "importance": 88,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
         }
       ]
     },
@@ -896,12 +939,12 @@
       "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
       "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10212",
       "firstSeenAt": "2026-12-07T03:33:43Z",
-      "lastSeenAt": "2026-12-12T11:21:24Z",
+      "lastSeenAt": "2026-12-13T06:42:51Z",
       "sourceCount": 1,
       "sources": [
         "GitHub 新项目"
       ],
-      "heat": 501,
+      "heat": 583,
       "evidence": [
         {
           "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
@@ -938,13 +981,19 @@
           "url": "https://github.com/mdiri-ai/SoduWork",
           "sourceName": "GitHub 新项目",
           "date": "2026-12-12"
+        },
+        {
+          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+          "url": "https://github.com/mdiri-ai/SoduWork",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-13"
         }
       ],
       "context": {
         "firstSeenAt": "2026-12-07T03:33:43Z",
-        "lastSeenAt": "2026-12-12T11:21:24Z",
+        "lastSeenAt": "2026-12-13T06:42:51Z",
         "sourceCount": 1,
-        "updateCount": 6
+        "updateCount": 7
       },
       "impact": [
         "采用成本与迁移",
@@ -1084,6 +1133,27 @@
           "alsoReportedBy": [],
           "unverified": false,
           "correction": null
+        },
+        {
+          "date": "2026-12-13",
+          "id": "b086318dbacd",
+          "key": "2026-12-13:b086318dbacd",
+          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+          "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10520",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/mdiri-ai/SoduWork",
+          "publishedAt": "2026-12-13T06:42:51Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "importance": 79,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
         }
       ]
     },
@@ -1092,12 +1162,12 @@
       "title": "rehan-remade/universal-modder · Point Claude at any game. Skills, tools and the…",
       "summary": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/a…",
       "firstSeenAt": "2026-12-07T00:41:12Z",
-      "lastSeenAt": "2026-12-12T06:30:56Z",
+      "lastSeenAt": "2026-12-13T06:31:02Z",
       "sourceCount": 1,
       "sources": [
         "GitHub 新项目"
       ],
-      "heat": 474,
+      "heat": 554,
       "evidence": [
         {
           "title": "rehan-remade/universal-modder · Point Claude at any game. Skills, tools and the…",
@@ -1134,13 +1204,19 @@
           "url": "https://github.com/rehan-remade/universal-modder",
           "sourceName": "GitHub 新项目",
           "date": "2026-12-12"
+        },
+        {
+          "title": "rehan-remade/universal-modder · Point Claude at any game. Skills, tools and the…",
+          "url": "https://github.com/rehan-remade/universal-modder",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-13"
         }
       ],
       "context": {
         "firstSeenAt": "2026-12-07T00:41:12Z",
-        "lastSeenAt": "2026-12-12T06:30:56Z",
+        "lastSeenAt": "2026-12-13T06:31:02Z",
         "sourceCount": 1,
-        "updateCount": 6
+        "updateCount": 7
       },
       "impact": [
         "采用成本与迁移",
@@ -1276,6 +1352,223 @@
             "mcp"
           ],
           "importance": 74,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-13",
+          "id": "b05ceac2f48e",
+          "key": "2026-12-13:b05ceac2f48e",
+          "title": "rehan-remade/universal-modder · Point Claude at any game. Skills, tools and the…",
+          "summary": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/a…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/rehan-remade/universal-modder",
+          "publishedAt": "2026-12-13T06:31:02Z",
+          "category": "开源项目",
+          "tags": [
+            "claude",
+            "mcp"
+          ],
+          "importance": 77,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
+      "id": "f72111f2a530",
+      "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+      "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 10909",
+      "firstSeenAt": "2026-12-06T17:53:06Z",
+      "lastSeenAt": "2026-12-13T08:20:44Z",
+      "sourceCount": 1,
+      "sources": [
+        "GitHub 新项目"
+      ],
+      "heat": 492,
+      "evidence": [
+        {
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "url": "https://github.com/wangzan101/Mika",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "url": "https://github.com/wangzan101/Mika",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "url": "https://github.com/wangzan101/Mika",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "url": "https://github.com/wangzan101/Mika",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "url": "https://github.com/wangzan101/Mika",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "url": "https://github.com/wangzan101/Mika",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-13"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-06T17:53:06Z",
+        "lastSeenAt": "2026-12-13T08:20:44Z",
+        "sourceCount": 1,
+        "updateCount": 6
+      },
+      "impact": [
+        "采用成本与迁移",
+        "维护活跃度与社区"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "Release 与提交活跃度",
+        "真实采用案例"
+      ],
+      "items": [
+        {
+          "date": "2026-12-07",
+          "id": "f72111f2a530",
+          "key": "2026-12-07:f72111f2a530",
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 10909",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/wangzan101/Mika",
+          "publishedAt": "2026-12-06T17:53:06Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "importance": 79,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-08",
+          "id": "f72111f2a530",
+          "key": "2026-12-08:f72111f2a530",
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 10996",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/wangzan101/Mika",
+          "publishedAt": "2026-12-08T07:55:06Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "importance": 83,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-09",
+          "id": "f72111f2a530",
+          "key": "2026-12-09:f72111f2a530",
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 11065",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/wangzan101/Mika",
+          "publishedAt": "2026-12-09T06:25:10Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "importance": 77,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-10",
+          "id": "f72111f2a530",
+          "key": "2026-12-10:f72111f2a530",
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 11200",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/wangzan101/Mika",
+          "publishedAt": "2026-12-10T10:25:50Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "importance": 83,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-11",
+          "id": "f72111f2a530",
+          "key": "2026-12-11:f72111f2a530",
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 11253",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/wangzan101/Mika",
+          "publishedAt": "2026-12-11T10:01:16Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "importance": 74,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-13",
+          "id": "f72111f2a530",
+          "key": "2026-12-13:f72111f2a530",
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 11336",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/wangzan101/Mika",
+          "publishedAt": "2026-12-13T08:20:44Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "importance": 81,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -1474,53 +1767,47 @@
       ]
     },
     {
-      "id": "f72111f2a530",
-      "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
-      "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 10909",
-      "firstSeenAt": "2026-12-06T17:53:06Z",
-      "lastSeenAt": "2026-12-11T10:01:16Z",
+      "id": "c4764ac37ccd",
+      "title": "mksglu/context-mode · Free, local plugin that keeps tool output out of your c…",
+      "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Cla…",
+      "firstSeenAt": "2026-12-10T10:59:27.474Z",
+      "lastSeenAt": "2026-12-13T09:53:43.828Z",
       "sourceCount": 1,
       "sources": [
-        "GitHub 新项目"
+        "GitHub 热榜"
       ],
-      "heat": 408,
+      "heat": 346,
       "evidence": [
         {
-          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
-          "url": "https://github.com/wangzan101/Mika",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-07"
-        },
-        {
-          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
-          "url": "https://github.com/wangzan101/Mika",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
-          "url": "https://github.com/wangzan101/Mika",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-09"
-        },
-        {
-          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
-          "url": "https://github.com/wangzan101/Mika",
-          "sourceName": "GitHub 新项目",
+          "title": "mksglu/context-mode · Free, local plugin that keeps tool output out of your c…",
+          "url": "https://github.com/mksglu/context-mode",
+          "sourceName": "GitHub 热榜",
           "date": "2026-12-10"
         },
         {
-          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
-          "url": "https://github.com/wangzan101/Mika",
-          "sourceName": "GitHub 新项目",
+          "title": "mksglu/context-mode · Free, local plugin that keeps tool output out of your c…",
+          "url": "https://github.com/mksglu/context-mode",
+          "sourceName": "GitHub 热榜",
           "date": "2026-12-11"
+        },
+        {
+          "title": "mksglu/context-mode · Free, local plugin that keeps tool output out of your c…",
+          "url": "https://github.com/mksglu/context-mode",
+          "sourceName": "GitHub 热榜",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "mksglu/context-mode · Free, local plugin that keeps tool output out of your c…",
+          "url": "https://github.com/mksglu/context-mode",
+          "sourceName": "GitHub 热榜",
+          "date": "2026-12-13"
         }
       ],
       "context": {
-        "firstSeenAt": "2026-12-06T17:53:06Z",
-        "lastSeenAt": "2026-12-11T10:01:16Z",
+        "firstSeenAt": "2026-12-10T10:59:27.474Z",
+        "lastSeenAt": "2026-12-13T09:53:43.828Z",
         "sourceCount": 1,
-        "updateCount": 5
+        "updateCount": 4
       },
       "impact": [
         "采用成本与迁移",
@@ -1536,18 +1823,19 @@
       ],
       "items": [
         {
-          "date": "2026-12-07",
-          "id": "f72111f2a530",
-          "key": "2026-12-07:f72111f2a530",
-          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
-          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 10909",
+          "date": "2026-12-10",
+          "id": "c4764ac37ccd",
+          "key": "2026-12-10:c4764ac37ccd",
+          "title": "mksglu/context-mode · Free, local plugin that keeps tool output out of your c…",
+          "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Cla…",
           "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/wangzan101/Mika",
-          "publishedAt": "2026-12-06T17:53:06Z",
+          "sourceName": "GitHub 热榜",
+          "url": "https://github.com/mksglu/context-mode",
+          "publishedAt": "2026-12-10T10:59:27.474Z",
           "category": "开源项目",
           "tags": [
-            "ai",
+            "claude",
+            "gemini",
             "agent"
           ],
           "importance": 79,
@@ -1557,84 +1845,66 @@
           "correction": null
         },
         {
-          "date": "2026-12-08",
-          "id": "f72111f2a530",
-          "key": "2026-12-08:f72111f2a530",
-          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
-          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 10996",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/wangzan101/Mika",
-          "publishedAt": "2026-12-08T07:55:06Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "agent"
-          ],
-          "importance": 83,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-09",
-          "id": "f72111f2a530",
-          "key": "2026-12-09:f72111f2a530",
-          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
-          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 11065",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/wangzan101/Mika",
-          "publishedAt": "2026-12-09T06:25:10Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "agent"
-          ],
-          "importance": 77,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-10",
-          "id": "f72111f2a530",
-          "key": "2026-12-10:f72111f2a530",
-          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
-          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 11200",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/wangzan101/Mika",
-          "publishedAt": "2026-12-10T10:25:50Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "agent"
-          ],
-          "importance": 83,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
           "date": "2026-12-11",
-          "id": "f72111f2a530",
-          "key": "2026-12-11:f72111f2a530",
-          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
-          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 11253",
+          "id": "c4764ac37ccd",
+          "key": "2026-12-11:c4764ac37ccd",
+          "title": "mksglu/context-mode · Free, local plugin that keeps tool output out of your c…",
+          "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Cla…",
           "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/wangzan101/Mika",
-          "publishedAt": "2026-12-11T10:01:16Z",
+          "sourceName": "GitHub 热榜",
+          "url": "https://github.com/mksglu/context-mode",
+          "publishedAt": "2026-12-11T11:53:17.679Z",
           "category": "开源项目",
           "tags": [
-            "ai",
+            "claude",
+            "gemini",
             "agent"
           ],
-          "importance": 74,
+          "importance": 88,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-12",
+          "id": "c4764ac37ccd",
+          "key": "2026-12-12:c4764ac37ccd",
+          "title": "mksglu/context-mode · Free, local plugin that keeps tool output out of your c…",
+          "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Cla…",
+          "source": "github",
+          "sourceName": "GitHub 热榜",
+          "url": "https://github.com/mksglu/context-mode",
+          "publishedAt": "2026-12-12T12:05:01.320Z",
+          "category": "开源项目",
+          "tags": [
+            "claude",
+            "gemini",
+            "agent"
+          ],
+          "importance": 85,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-13",
+          "id": "c4764ac37ccd",
+          "key": "2026-12-13:c4764ac37ccd",
+          "title": "mksglu/context-mode · Free, local plugin that keeps tool output out of your c…",
+          "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Cla…",
+          "source": "github",
+          "sourceName": "GitHub 热榜",
+          "url": "https://github.com/mksglu/context-mode",
+          "publishedAt": "2026-12-13T09:53:43.828Z",
+          "category": "开源项目",
+          "tags": [
+            "claude",
+            "gemini",
+            "agent"
+          ],
+          "importance": 85,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -1799,6 +2069,388 @@
             "mcp"
           ],
           "importance": 66,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
+      "id": "a519f60a2170",
+      "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+      "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+      "firstSeenAt": "2026-12-08T19:26:15Z",
+      "lastSeenAt": "2026-12-13T06:28:08Z",
+      "sourceCount": 1,
+      "sources": [
+        "GitHub 新项目"
+      ],
+      "heat": 333,
+      "evidence": [
+        {
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-13"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-08T19:26:15Z",
+        "lastSeenAt": "2026-12-13T06:28:08Z",
+        "sourceCount": 1,
+        "updateCount": 4
+      },
+      "impact": [
+        "采用成本与迁移",
+        "维护活跃度与社区"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "Release 与提交活跃度",
+        "真实采用案例"
+      ],
+      "items": [
+        {
+          "date": "2026-12-09",
+          "id": "a519f60a2170",
+          "key": "2026-12-09:a519f60a2170",
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "publishedAt": "2026-12-08T19:26:15Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "qwen"
+          ],
+          "importance": 81,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-11",
+          "id": "a519f60a2170",
+          "key": "2026-12-11:a519f60a2170",
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "publishedAt": "2026-12-10T17:46:27Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "qwen"
+          ],
+          "importance": 77,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-12",
+          "id": "a519f60a2170",
+          "key": "2026-12-12:a519f60a2170",
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "publishedAt": "2026-12-12T06:34:40Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "qwen"
+          ],
+          "importance": 83,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-13",
+          "id": "a519f60a2170",
+          "key": "2026-12-13:a519f60a2170",
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "publishedAt": "2026-12-13T06:28:08Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "qwen"
+          ],
+          "importance": 83,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
+      "id": "27841687e7bc",
+      "title": "langbot-app/LangBot · AI agents that work in your chats - 让 AI 在对话里干活 / Workf…",
+      "summary": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉…",
+      "firstSeenAt": "2026-12-11T11:53:17.679Z",
+      "lastSeenAt": "2026-12-13T09:53:43.828Z",
+      "sourceCount": 1,
+      "sources": [
+        "GitHub 热榜"
+      ],
+      "heat": 282,
+      "evidence": [
+        {
+          "title": "langbot-app/LangBot · AI agents that work in your chats - 让 AI 在对话里干活 / Workf…",
+          "url": "https://github.com/langbot-app/LangBot",
+          "sourceName": "GitHub 热榜",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "langbot-app/LangBot · AI agents that work in your chats - 让 AI 在对话里干活 / Workf…",
+          "url": "https://github.com/langbot-app/LangBot",
+          "sourceName": "GitHub 热榜",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "langbot-app/LangBot · AI agents that work in your chats - 让 AI 在对话里干活 / Workf…",
+          "url": "https://github.com/langbot-app/LangBot",
+          "sourceName": "GitHub 热榜",
+          "date": "2026-12-13"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-11T11:53:17.679Z",
+        "lastSeenAt": "2026-12-13T09:53:43.828Z",
+        "sourceCount": 1,
+        "updateCount": 3
+      },
+      "impact": [
+        "采用成本与迁移",
+        "维护活跃度与社区"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "Release 与提交活跃度",
+        "真实采用案例"
+      ],
+      "items": [
+        {
+          "date": "2026-12-11",
+          "id": "27841687e7bc",
+          "key": "2026-12-11:27841687e7bc",
+          "title": "langbot-app/LangBot · AI agents that work in your chats - 让 AI 在对话里干活 / Workf…",
+          "summary": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉…",
+          "source": "github",
+          "sourceName": "GitHub 热榜",
+          "url": "https://github.com/langbot-app/LangBot",
+          "publishedAt": "2026-12-11T11:53:17.679Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "gpt",
+            "chatgpt"
+          ],
+          "importance": 92,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-12",
+          "id": "27841687e7bc",
+          "key": "2026-12-12:27841687e7bc",
+          "title": "langbot-app/LangBot · AI agents that work in your chats - 让 AI 在对话里干活 / Workf…",
+          "summary": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉…",
+          "source": "github",
+          "sourceName": "GitHub 热榜",
+          "url": "https://github.com/langbot-app/LangBot",
+          "publishedAt": "2026-12-12T12:05:01.320Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "gpt",
+            "chatgpt"
+          ],
+          "importance": 92,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-13",
+          "id": "27841687e7bc",
+          "key": "2026-12-13:27841687e7bc",
+          "title": "langbot-app/LangBot · AI agents that work in your chats - 让 AI 在对话里干活 / Workf…",
+          "summary": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉…",
+          "source": "github",
+          "sourceName": "GitHub 热榜",
+          "url": "https://github.com/langbot-app/LangBot",
+          "publishedAt": "2026-12-13T09:53:43.828Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "gpt",
+            "chatgpt"
+          ],
+          "importance": 92,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
+      "id": "9a2d977585a6",
+      "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+      "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
+      "firstSeenAt": "2026-12-11T11:44:46Z",
+      "lastSeenAt": "2026-12-13T09:45:56Z",
+      "sourceCount": 1,
+      "sources": [
+        "GitHub 新项目"
+      ],
+      "heat": 276,
+      "evidence": [
+        {
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "url": "https://github.com/nexu-io/opengame",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "url": "https://github.com/nexu-io/opengame",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "url": "https://github.com/nexu-io/opengame",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-13"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-11T11:44:46Z",
+        "lastSeenAt": "2026-12-13T09:45:56Z",
+        "sourceCount": 1,
+        "updateCount": 3
+      },
+      "impact": [
+        "采用成本与迁移",
+        "维护活跃度与社区"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "Release 与提交活跃度",
+        "真实采用案例"
+      ],
+      "items": [
+        {
+          "date": "2026-12-11",
+          "id": "9a2d977585a6",
+          "key": "2026-12-11:9a2d977585a6",
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/nexu-io/opengame",
+          "publishedAt": "2026-12-11T11:44:46Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "claude",
+            "deepseek"
+          ],
+          "importance": 90,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-12",
+          "id": "9a2d977585a6",
+          "key": "2026-12-12:9a2d977585a6",
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/nexu-io/opengame",
+          "publishedAt": "2026-12-12T12:01:50Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "claude",
+            "deepseek"
+          ],
+          "importance": 90,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-13",
+          "id": "9a2d977585a6",
+          "key": "2026-12-13:9a2d977585a6",
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/nexu-io/opengame",
+          "publishedAt": "2026-12-13T09:45:56Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "claude",
+            "deepseek"
+          ],
+          "importance": 90,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -2161,242 +2813,6 @@
       ]
     },
     {
-      "id": "c4764ac37ccd",
-      "title": "mksglu/context-mode · Free, local plugin that keeps tool output out of your c…",
-      "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Cla…",
-      "firstSeenAt": "2026-12-10T10:59:27.474Z",
-      "lastSeenAt": "2026-12-12T12:05:01.320Z",
-      "sourceCount": 1,
-      "sources": [
-        "GitHub 热榜"
-      ],
-      "heat": 258,
-      "evidence": [
-        {
-          "title": "mksglu/context-mode · Free, local plugin that keeps tool output out of your c…",
-          "url": "https://github.com/mksglu/context-mode",
-          "sourceName": "GitHub 热榜",
-          "date": "2026-12-10"
-        },
-        {
-          "title": "mksglu/context-mode · Free, local plugin that keeps tool output out of your c…",
-          "url": "https://github.com/mksglu/context-mode",
-          "sourceName": "GitHub 热榜",
-          "date": "2026-12-11"
-        },
-        {
-          "title": "mksglu/context-mode · Free, local plugin that keeps tool output out of your c…",
-          "url": "https://github.com/mksglu/context-mode",
-          "sourceName": "GitHub 热榜",
-          "date": "2026-12-12"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-10T10:59:27.474Z",
-        "lastSeenAt": "2026-12-12T12:05:01.320Z",
-        "sourceCount": 1,
-        "updateCount": 3
-      },
-      "impact": [
-        "采用成本与迁移",
-        "维护活跃度与社区"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "Release 与提交活跃度",
-        "真实采用案例"
-      ],
-      "items": [
-        {
-          "date": "2026-12-10",
-          "id": "c4764ac37ccd",
-          "key": "2026-12-10:c4764ac37ccd",
-          "title": "mksglu/context-mode · Free, local plugin that keeps tool output out of your c…",
-          "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Cla…",
-          "source": "github",
-          "sourceName": "GitHub 热榜",
-          "url": "https://github.com/mksglu/context-mode",
-          "publishedAt": "2026-12-10T10:59:27.474Z",
-          "category": "开源项目",
-          "tags": [
-            "claude",
-            "gemini",
-            "agent"
-          ],
-          "importance": 79,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-11",
-          "id": "c4764ac37ccd",
-          "key": "2026-12-11:c4764ac37ccd",
-          "title": "mksglu/context-mode · Free, local plugin that keeps tool output out of your c…",
-          "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Cla…",
-          "source": "github",
-          "sourceName": "GitHub 热榜",
-          "url": "https://github.com/mksglu/context-mode",
-          "publishedAt": "2026-12-11T11:53:17.679Z",
-          "category": "开源项目",
-          "tags": [
-            "claude",
-            "gemini",
-            "agent"
-          ],
-          "importance": 88,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-12",
-          "id": "c4764ac37ccd",
-          "key": "2026-12-12:c4764ac37ccd",
-          "title": "mksglu/context-mode · Free, local plugin that keeps tool output out of your c…",
-          "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Cla…",
-          "source": "github",
-          "sourceName": "GitHub 热榜",
-          "url": "https://github.com/mksglu/context-mode",
-          "publishedAt": "2026-12-12T12:05:01.320Z",
-          "category": "开源项目",
-          "tags": [
-            "claude",
-            "gemini",
-            "agent"
-          ],
-          "importance": 85,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
-      "id": "a519f60a2170",
-      "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-      "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
-      "firstSeenAt": "2026-12-08T19:26:15Z",
-      "lastSeenAt": "2026-12-12T06:34:40Z",
-      "sourceCount": 1,
-      "sources": [
-        "GitHub 新项目"
-      ],
-      "heat": 247,
-      "evidence": [
-        {
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-09"
-        },
-        {
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-11"
-        },
-        {
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-12"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-08T19:26:15Z",
-        "lastSeenAt": "2026-12-12T06:34:40Z",
-        "sourceCount": 1,
-        "updateCount": 3
-      },
-      "impact": [
-        "采用成本与迁移",
-        "维护活跃度与社区"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "Release 与提交活跃度",
-        "真实采用案例"
-      ],
-      "items": [
-        {
-          "date": "2026-12-09",
-          "id": "a519f60a2170",
-          "key": "2026-12-09:a519f60a2170",
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "publishedAt": "2026-12-08T19:26:15Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "qwen"
-          ],
-          "importance": 81,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-11",
-          "id": "a519f60a2170",
-          "key": "2026-12-11:a519f60a2170",
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "publishedAt": "2026-12-10T17:46:27Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "qwen"
-          ],
-          "importance": 77,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-12",
-          "id": "a519f60a2170",
-          "key": "2026-12-12:a519f60a2170",
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "publishedAt": "2026-12-12T06:34:40Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "qwen"
-          ],
-          "importance": 83,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
       "id": "f2155f2e5494",
       "title": "免登录免 Key 插件可调用 DeepSeek V4.1 等模型",
       "summary": "该项目称在 dsh 安装插件后无需登录、注册或填 API Key，即可不限量使用 DeepSeek V4.1 Flash、Kimi K3 等前沿模型。此类免费通道的稳定性与合规性存疑，建议谨慎。",
@@ -2752,6 +3168,131 @@
       ]
     },
     {
+      "id": "fd0b5d6ed721",
+      "title": "英伟达恢复黄仁勋全部职务，盘前大涨31%",
+      "summary": "11 月 23 日晚英伟达公告恢复黄仁勋总裁、CEO 及董事会成员职务，纳斯达克盘前涨 7%，英伟达盘前涨 31%。视频称特朗普力挺是关键，后续影响仍待观察。",
+      "firstSeenAt": "2026-11-23T15:47:24.000Z",
+      "lastSeenAt": "2026-12-12T00:40:09.000Z",
+      "sourceCount": 3,
+      "sources": [
+        "B 站热榜",
+        "微博热搜",
+        "TechCrunch AI"
+      ],
+      "heat": 229,
+      "evidence": [
+        {
+          "title": "英伟达恢复黄仁勋全部职务，盘前大涨31%",
+          "url": "https://www.bilibili.com/video/BV1CVyXzJEab",
+          "sourceName": "B 站热榜",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "英伟达芯片流向 Megaspeed 受查，黄仁勋待回应",
+          "url": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed",
+          "sourceName": "TechCrunch AI",
+          "date": "2026-11-26"
+        },
+        {
+          "title": "为什么美国宁可逼出中国自研，也要卡死英伟达？｜脱下皮衣的黄仁勋是英伟达 2.0 的启幕",
+          "url": "https://www.bilibili.com/video/BV11EyFzKEWv",
+          "sourceName": "B 站热榜",
+          "date": "2026-12-13"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-23T15:47:24.000Z",
+        "lastSeenAt": "2026-12-12T00:40:09.000Z",
+        "sourceCount": 3,
+        "updateCount": 3
+      },
+      "impact": [
+        "市场与供应链",
+        "竞争格局",
+        "供给与成本"
+      ],
+      "judgment": {
+        "level": "unverified",
+        "text": "含未核实社交信号，结论需等待官方或媒体佐证。"
+      },
+      "nextSignal": [
+        "官方或当事人回应",
+        "后续财务与业务数据",
+        "实测吞吐与能效"
+      ],
+      "items": [
+        {
+          "date": "2026-11-24",
+          "id": "fd0b5d6ed721",
+          "key": "2026-11-24:fd0b5d6ed721",
+          "title": "英伟达恢复黄仁勋全部职务，盘前大涨31%",
+          "summary": "11 月 23 日晚英伟达公告恢复黄仁勋总裁、CEO 及董事会成员职务，纳斯达克盘前涨 7%，英伟达盘前涨 31%。视频称特朗普力挺是关键，后续影响仍待观察。",
+          "source": "bilibili",
+          "sourceName": "B 站热榜",
+          "url": "https://www.bilibili.com/video/BV1CVyXzJEab",
+          "publishedAt": "2026-11-23T15:47:24.000Z",
+          "category": "行业动态",
+          "tags": [
+            "英伟达",
+            "人事变动",
+            "美股",
+            "待核实"
+          ],
+          "importance": 65,
+          "editorNote": "人事反转背后的政策风险信号",
+          "alsoReportedBy": [
+            "微博热搜"
+          ],
+          "unverified": true,
+          "correction": null
+        },
+        {
+          "date": "2026-11-26",
+          "id": "9edbb62c9bcf",
+          "key": "2026-11-26:9edbb62c9bcf",
+          "title": "英伟达芯片流向 Megaspeed 受查，黄仁勋待回应",
+          "summary": "TechCrunch 报道称，调查核心在于英伟达是否知晓这批芯片的最终流向，以及黄仁勋与 Megaspeed 一位高管的关系，是否让公司有理由怀疑其给出的保证。",
+          "source": "rss",
+          "sourceName": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed",
+          "publishedAt": "2026-11-25T13:00:00.000Z",
+          "category": "行业动态",
+          "tags": [
+            "英伟达",
+            "芯片",
+            "合规"
+          ],
+          "importance": 88,
+          "editorNote": "关注点从算力技术转向合规与知情责任",
+          "alsoReportedBy": [
+            "B 站热榜"
+          ],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-13",
+          "id": "748b1a0dedb8",
+          "key": "2026-12-13:748b1a0dedb8",
+          "title": "为什么美国宁可逼出中国自研，也要卡死英伟达？｜脱下皮衣的黄仁勋是英伟达 2.0 的启幕",
+          "summary": "好痛苦，55分钟缩减到25分钟。 黄仁勋三部曲终章完稿啦 三期三个不同角度的分析 【BGM 版权署名】 \"Scheming Weasel (faster version)\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attr…",
+          "source": "bilibili",
+          "sourceName": "B 站热榜",
+          "url": "https://www.bilibili.com/video/BV11EyFzKEWv",
+          "publishedAt": "2026-12-12T00:40:09.000Z",
+          "category": "硬件算力",
+          "tags": [
+            "英伟达"
+          ],
+          "importance": 70,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
       "id": "8129f68e2603",
       "title": "erkamyaman/rust-anything · Rewrite your app in Rust, piece by piece, checked ag…",
       "summary": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Ko…",
@@ -2975,186 +3516,6 @@
           ],
           "importance": 55,
           "editorNote": "后台代理的人机交接点值得关注。",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
-      "id": "27841687e7bc",
-      "title": "langbot-app/LangBot · AI agents that work in your chats - 让 AI 在对话里干活 / Workf…",
-      "summary": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉…",
-      "firstSeenAt": "2026-12-11T11:53:17.679Z",
-      "lastSeenAt": "2026-12-12T12:05:01.320Z",
-      "sourceCount": 1,
-      "sources": [
-        "GitHub 热榜"
-      ],
-      "heat": 187,
-      "evidence": [
-        {
-          "title": "langbot-app/LangBot · AI agents that work in your chats - 让 AI 在对话里干活 / Workf…",
-          "url": "https://github.com/langbot-app/LangBot",
-          "sourceName": "GitHub 热榜",
-          "date": "2026-12-11"
-        },
-        {
-          "title": "langbot-app/LangBot · AI agents that work in your chats - 让 AI 在对话里干活 / Workf…",
-          "url": "https://github.com/langbot-app/LangBot",
-          "sourceName": "GitHub 热榜",
-          "date": "2026-12-12"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-11T11:53:17.679Z",
-        "lastSeenAt": "2026-12-12T12:05:01.320Z",
-        "sourceCount": 1,
-        "updateCount": 2
-      },
-      "impact": [
-        "采用成本与迁移",
-        "维护活跃度与社区"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "Release 与提交活跃度",
-        "真实采用案例"
-      ],
-      "items": [
-        {
-          "date": "2026-12-11",
-          "id": "27841687e7bc",
-          "key": "2026-12-11:27841687e7bc",
-          "title": "langbot-app/LangBot · AI agents that work in your chats - 让 AI 在对话里干活 / Workf…",
-          "summary": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉…",
-          "source": "github",
-          "sourceName": "GitHub 热榜",
-          "url": "https://github.com/langbot-app/LangBot",
-          "publishedAt": "2026-12-11T11:53:17.679Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "gpt",
-            "chatgpt"
-          ],
-          "importance": 92,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-12",
-          "id": "27841687e7bc",
-          "key": "2026-12-12:27841687e7bc",
-          "title": "langbot-app/LangBot · AI agents that work in your chats - 让 AI 在对话里干活 / Workf…",
-          "summary": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉…",
-          "source": "github",
-          "sourceName": "GitHub 热榜",
-          "url": "https://github.com/langbot-app/LangBot",
-          "publishedAt": "2026-12-12T12:05:01.320Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "gpt",
-            "chatgpt"
-          ],
-          "importance": 92,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
-      "id": "9a2d977585a6",
-      "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-      "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
-      "firstSeenAt": "2026-12-11T11:44:46Z",
-      "lastSeenAt": "2026-12-12T12:01:50Z",
-      "sourceCount": 1,
-      "sources": [
-        "GitHub 新项目"
-      ],
-      "heat": 183,
-      "evidence": [
-        {
-          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-          "url": "https://github.com/nexu-io/opengame",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-11"
-        },
-        {
-          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-          "url": "https://github.com/nexu-io/opengame",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-12"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-11T11:44:46Z",
-        "lastSeenAt": "2026-12-12T12:01:50Z",
-        "sourceCount": 1,
-        "updateCount": 2
-      },
-      "impact": [
-        "采用成本与迁移",
-        "维护活跃度与社区"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "Release 与提交活跃度",
-        "真实采用案例"
-      ],
-      "items": [
-        {
-          "date": "2026-12-11",
-          "id": "9a2d977585a6",
-          "key": "2026-12-11:9a2d977585a6",
-          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/nexu-io/opengame",
-          "publishedAt": "2026-12-11T11:44:46Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "claude",
-            "deepseek"
-          ],
-          "importance": 90,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-12",
-          "id": "9a2d977585a6",
-          "key": "2026-12-12:9a2d977585a6",
-          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/nexu-io/opengame",
-          "publishedAt": "2026-12-12T12:01:50Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "claude",
-            "deepseek"
-          ],
-          "importance": 90,
-          "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
           "correction": null
@@ -3457,103 +3818,6 @@
       ]
     },
     {
-      "id": "fd0b5d6ed721",
-      "title": "英伟达恢复黄仁勋全部职务，盘前大涨31%",
-      "summary": "11 月 23 日晚英伟达公告恢复黄仁勋总裁、CEO 及董事会成员职务，纳斯达克盘前涨 7%，英伟达盘前涨 31%。视频称特朗普力挺是关键，后续影响仍待观察。",
-      "firstSeenAt": "2026-11-23T15:47:24.000Z",
-      "lastSeenAt": "2026-11-25T13:00:00.000Z",
-      "sourceCount": 3,
-      "sources": [
-        "B 站热榜",
-        "微博热搜",
-        "TechCrunch AI"
-      ],
-      "heat": 156,
-      "evidence": [
-        {
-          "title": "英伟达恢复黄仁勋全部职务，盘前大涨31%",
-          "url": "https://www.bilibili.com/video/BV1CVyXzJEab",
-          "sourceName": "B 站热榜",
-          "date": "2026-11-24"
-        },
-        {
-          "title": "英伟达芯片流向 Megaspeed 受查，黄仁勋待回应",
-          "url": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed",
-          "sourceName": "TechCrunch AI",
-          "date": "2026-11-26"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-11-23T15:47:24.000Z",
-        "lastSeenAt": "2026-11-25T13:00:00.000Z",
-        "sourceCount": 3,
-        "updateCount": 2
-      },
-      "impact": [
-        "市场与供应链",
-        "竞争格局"
-      ],
-      "judgment": {
-        "level": "unverified",
-        "text": "含未核实社交信号，结论需等待官方或媒体佐证。"
-      },
-      "nextSignal": [
-        "官方或当事人回应",
-        "后续财务与业务数据"
-      ],
-      "items": [
-        {
-          "date": "2026-11-24",
-          "id": "fd0b5d6ed721",
-          "key": "2026-11-24:fd0b5d6ed721",
-          "title": "英伟达恢复黄仁勋全部职务，盘前大涨31%",
-          "summary": "11 月 23 日晚英伟达公告恢复黄仁勋总裁、CEO 及董事会成员职务，纳斯达克盘前涨 7%，英伟达盘前涨 31%。视频称特朗普力挺是关键，后续影响仍待观察。",
-          "source": "bilibili",
-          "sourceName": "B 站热榜",
-          "url": "https://www.bilibili.com/video/BV1CVyXzJEab",
-          "publishedAt": "2026-11-23T15:47:24.000Z",
-          "category": "行业动态",
-          "tags": [
-            "英伟达",
-            "人事变动",
-            "美股",
-            "待核实"
-          ],
-          "importance": 65,
-          "editorNote": "人事反转背后的政策风险信号",
-          "alsoReportedBy": [
-            "微博热搜"
-          ],
-          "unverified": true,
-          "correction": null
-        },
-        {
-          "date": "2026-11-26",
-          "id": "9edbb62c9bcf",
-          "key": "2026-11-26:9edbb62c9bcf",
-          "title": "英伟达芯片流向 Megaspeed 受查，黄仁勋待回应",
-          "summary": "TechCrunch 报道称，调查核心在于英伟达是否知晓这批芯片的最终流向，以及黄仁勋与 Megaspeed 一位高管的关系，是否让公司有理由怀疑其给出的保证。",
-          "source": "rss",
-          "sourceName": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed",
-          "publishedAt": "2026-11-25T13:00:00.000Z",
-          "category": "行业动态",
-          "tags": [
-            "英伟达",
-            "芯片",
-            "合规"
-          ],
-          "importance": 88,
-          "editorNote": "关注点从算力技术转向合规与知情责任",
-          "alsoReportedBy": [
-            "B 站热榜"
-          ],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
       "id": "81ecb7742efe",
       "title": "NariQ 把 Qwen3.8-27B 压到 10GB 近 BF16 水平",
       "summary": "团队发布 NariQ，对 Qwen3.8-27B 做 3-bit 及更低比特量化，称在智能体任务、数学、多语言推理与图像理解上接近 BF16 质量，文件约 10GB，并自称首个此类方案。",
@@ -3724,6 +3988,94 @@
             "ai"
           ],
           "importance": 63,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
+      "id": "80bf46b609cf",
+      "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
+      "summary": "全程使用Claude Fable 5.2开发~ 三连+关注即可畅玩所有模式！ 游玩链接：https://www.bilibili.com/toy/potatoepic",
+      "firstSeenAt": "2026-12-11T09:00:00.000Z",
+      "lastSeenAt": "2026-12-11T09:00:00.000Z",
+      "sourceCount": 1,
+      "sources": [
+        "B 站热榜"
+      ],
+      "heat": 150,
+      "evidence": [
+        {
+          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
+          "url": "https://www.bilibili.com/video/BV1AcC4zzEhA",
+          "sourceName": "B 站热榜",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
+          "url": "https://www.bilibili.com/video/BV1AcC4zzEhA",
+          "sourceName": "B 站热榜",
+          "date": "2026-12-13"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-11T09:00:00.000Z",
+        "lastSeenAt": "2026-12-11T09:00:00.000Z",
+        "sourceCount": 1,
+        "updateCount": 2
+      },
+      "impact": [
+        "使用流程",
+        "商业化与合规"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "真实用户反馈",
+        "定价、权限与合规说明"
+      ],
+      "items": [
+        {
+          "date": "2026-12-12",
+          "id": "80bf46b609cf",
+          "key": "2026-12-12:80bf46b609cf",
+          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
+          "summary": "全程使用Claude Fable 5.2开发~ 三连+关注即可畅玩所有模式！ 游玩链接：https://www.bilibili.com/toy/potatoepic",
+          "source": "bilibili",
+          "sourceName": "B 站热榜",
+          "url": "https://www.bilibili.com/video/BV1AcC4zzEhA",
+          "publishedAt": "2026-12-11T09:00:00.000Z",
+          "category": "产品应用",
+          "tags": [
+            "ai",
+            "claude"
+          ],
+          "importance": 79,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-13",
+          "id": "80bf46b609cf",
+          "key": "2026-12-13:80bf46b609cf",
+          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
+          "summary": "全程使用Claude Fable 5.2开发~ 三连+关注即可畅玩所有模式！ 游玩链接：https://www.bilibili.com/toy/potatoepic",
+          "source": "bilibili",
+          "sourceName": "B 站热榜",
+          "url": "https://www.bilibili.com/video/BV1AcC4zzEhA",
+          "publishedAt": "2026-12-11T09:00:00.000Z",
+          "category": "产品应用",
+          "tags": [
+            "ai",
+            "claude"
+          ],
+          "importance": 68,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -4362,6 +4714,94 @@
       ]
     },
     {
+      "id": "c1f065810919",
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "summary": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
+      "firstSeenAt": "2026-12-11T12:28:05Z",
+      "lastSeenAt": "2026-12-11T12:28:05Z",
+      "sourceCount": 1,
+      "sources": [
+        "Hacker News"
+      ],
+      "heat": 137,
+      "evidence": [
+        {
+          "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+          "sourceName": "Hacker News",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+          "sourceName": "Hacker News",
+          "date": "2026-12-13"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-11T12:28:05Z",
+        "lastSeenAt": "2026-12-11T12:28:05Z",
+        "sourceCount": 1,
+        "updateCount": 2
+      },
+      "impact": [
+        "使用流程",
+        "商业化与合规"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "真实用户反馈",
+        "定价、权限与合规说明"
+      ],
+      "items": [
+        {
+          "date": "2026-12-12",
+          "id": "c1f065810919",
+          "key": "2026-12-12:c1f065810919",
+          "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+          "summary": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
+          "source": "hackernews",
+          "sourceName": "Hacker News",
+          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+          "publishedAt": "2026-12-11T12:28:05Z",
+          "category": "产品应用",
+          "tags": [
+            "ai",
+            "llm"
+          ],
+          "importance": 68,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-13",
+          "id": "c1f065810919",
+          "key": "2026-12-13:c1f065810919",
+          "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+          "summary": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
+          "source": "hackernews",
+          "sourceName": "Hacker News",
+          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+          "publishedAt": "2026-12-11T12:28:05Z",
+          "category": "产品应用",
+          "tags": [
+            "ai",
+            "llm"
+          ],
+          "importance": 66,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
       "id": "5a5425d0a25e",
       "title": "microsoft/FreeHand · An agent harness that leaves the decisions to the model: o…",
       "summary": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost a…",
@@ -4947,128 +5387,6 @@
           ],
           "importance": 90,
           "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
-      "id": "6e1411e7568d",
-      "title": "《无限大》游戏内容介绍",
-      "summary": "《无限大》游戏内容介绍 你将在故事模式中展开前所未有的冒险，探索丰富的游戏玩法。新启、凌云两座城市将等待你的到来。 《无限大》将于2027年1月15日全球全平台同步上线。 ———————————— 更多关于《无限大》的资讯请关注＞＞https://www.biligame.com/detail/?id=110895",
-      "firstSeenAt": "2026-12-08T01:09:51.000Z",
-      "lastSeenAt": "2026-12-08T01:09:51.000Z",
-      "sourceCount": 1,
-      "sources": [
-        "B 站热榜"
-      ],
-      "heat": 88,
-      "evidence": [
-        {
-          "title": "《无限大》游戏内容介绍",
-          "url": "https://www.bilibili.com/video/BV1QWkXzdEAe",
-          "sourceName": "B 站热榜",
-          "date": "2026-12-08"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-08T01:09:51.000Z",
-        "lastSeenAt": "2026-12-08T01:09:51.000Z",
-        "sourceCount": 1,
-        "updateCount": 1
-      },
-      "impact": [
-        "能力与基准变化",
-        "开放方式与生态"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "官方基准与模型卡",
-        "价格、上下文与开放时间"
-      ],
-      "items": [
-        {
-          "date": "2026-12-08",
-          "id": "6e1411e7568d",
-          "key": "2026-12-08:6e1411e7568d",
-          "title": "《无限大》游戏内容介绍",
-          "summary": "《无限大》游戏内容介绍 你将在故事模式中展开前所未有的冒险，探索丰富的游戏玩法。新启、凌云两座城市将等待你的到来。 《无限大》将于2027年1月15日全球全平台同步上线。 ———————————— 更多关于《无限大》的资讯请关注＞＞https://www.biligame.com/detail/?id=110895",
-          "source": "bilibili",
-          "sourceName": "B 站热榜",
-          "url": "https://www.bilibili.com/video/BV1QWkXzdEAe",
-          "publishedAt": "2026-12-08T01:09:51.000Z",
-          "category": "模型发布",
-          "tags": [
-            "ai"
-          ],
-          "importance": 88,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
-      "id": "2046f5e50faf",
-      "title": "Superpowers 智能体技能框架开源",
-      "summary": "GitHub 项目 obra/superpowers 发布智能体技能框架与软件开发方法，强调可实际落地。项目以 Shell 为主，12 月 2 日单日新增 1022 star。",
-      "firstSeenAt": "2026-12-02T09:28:36.721Z",
-      "lastSeenAt": "2026-12-02T09:28:36.721Z",
-      "sourceCount": 1,
-      "sources": [
-        "GitHub 热榜"
-      ],
-      "heat": 88,
-      "evidence": [
-        {
-          "title": "Superpowers 智能体技能框架开源",
-          "url": "https://github.com/obra/superpowers",
-          "sourceName": "GitHub 热榜",
-          "date": "2026-12-02"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-02T09:28:36.721Z",
-        "lastSeenAt": "2026-12-02T09:28:36.721Z",
-        "sourceCount": 1,
-        "updateCount": 1
-      },
-      "impact": [
-        "开发与协作流程",
-        "权限、可靠性与成本"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "真实任务成功率",
-        "权限边界与人工接管机制"
-      ],
-      "items": [
-        {
-          "date": "2026-12-02",
-          "id": "2046f5e50faf",
-          "key": "2026-12-02:2046f5e50faf",
-          "title": "Superpowers 智能体技能框架开源",
-          "summary": "GitHub 项目 obra/superpowers 发布智能体技能框架与软件开发方法，强调可实际落地。项目以 Shell 为主，12 月 2 日单日新增 1022 star。",
-          "source": "github",
-          "sourceName": "GitHub 热榜",
-          "url": "https://github.com/obra/superpowers",
-          "publishedAt": "2026-12-02T09:28:36.721Z",
-          "category": "智能体",
-          "tags": [
-            "智能体",
-            "技能框架",
-            "开源"
-          ],
-          "importance": 88,
-          "editorNote": "看点是与开发流程结合，需验证稳定性。",
           "alsoReportedBy": [],
           "unverified": false,
           "correction": null
