@@ -2,11 +2,13 @@ import fs from "node:fs";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
 import { z } from "zod";
-import { CATEGORIES, ROOT, readJSON } from "./lib/utils.mjs";
+import { CATEGORIES, ROOT, isValidDateKey, readJSON } from "./lib/utils.mjs";
 import { BENCHMARK_KEYS, DIMENSIONS, buildBoards, withBenchmarks } from "./lib/leaderboard.mjs";
 
 const SOURCE_KEYS = ["bilibili", "hackernews", "arxiv", "github", "weibo", "zhihu", "x", "rss"];
 const DATE_KEY = /^\d{4}-\d{2}-\d{2}$/;
+// 形状对但日期不存在（2026-02-30）也要拦：旧版只验形状，非法日报能过门禁。
+const dateKey = z.string().refine(isValidDateKey, "日期必须是真实存在的 YYYY-MM-DD");
 const BENCHMARK_NAMES = { coding: "FrontierCode-AA 2.0", reasoning: "HLE-Diamond", toolUse: "AutomationBench-AA" };
 const EVALUATION_HOSTS = ["artificialanalysis.ai"];
 
@@ -50,7 +52,7 @@ const ReportItemSchema = z.object({
 });
 
 const ReportSchema = z.object({
-  date: z.string().regex(DATE_KEY, "日期必须是 YYYY-MM-DD"),
+  date: dateKey,
   generatedAt: timestamp,
   generatedBy: z.enum(["llm", "fallback"]),
   model: z.string().min(1),
@@ -66,7 +68,7 @@ const ReportSchema = z.object({
 });
 
 const ReportMetaSchema = z.object({
-  date: z.string().regex(DATE_KEY, "日期必须是 YYYY-MM-DD"),
+  date: dateKey,
   headline: z.string().min(2),
   itemCount: z.number().int().min(0),
   generatedAt: timestamp,
@@ -74,14 +76,14 @@ const ReportMetaSchema = z.object({
 });
 
 const InsightItemSchema = ReportItemSchema.extend({
-  date: z.string().regex(DATE_KEY),
+  date: dateKey,
   key: z.string().min(1),
   correction: ReportItemSchema.shape.correction.nullable(),
 });
 
 const WeeklyInsightSchema = z.object({
-  weekStart: z.string().regex(DATE_KEY),
-  weekEnd: z.string().regex(DATE_KEY),
+  weekStart: dateKey,
+  weekEnd: dateKey,
   headline: z.string().min(2),
   overview: z.string().min(10),
   itemCount: z.number().int().min(0),
@@ -106,7 +108,7 @@ const EventInsightSchema = z.object({
   sourceCount: z.number().int().min(1),
   sources: z.array(z.string().min(1)),
   heat: z.number(),
-  evidence: z.array(z.object({ title: z.string().min(1), url: httpUrl, sourceName: z.string().min(1), date: z.string().regex(DATE_KEY) })),
+  evidence: z.array(z.object({ title: z.string().min(1), url: httpUrl, sourceName: z.string().min(1), date: dateKey })),
   context: z.object({ firstSeenAt: timestamp, lastSeenAt: timestamp, sourceCount: z.number().int().min(1), updateCount: z.number().int().min(1) }),
   impact: z.array(z.string().min(1)).min(1),
   judgment: z.object({ level: z.enum(["multi-source", "single-source", "unverified"]), text: z.string().min(1) }),

@@ -5,8 +5,11 @@ import {
   clamp,
   dedupeItems,
   guessCategory,
+  decodeEntities,
   hashId,
   isAIRelevant,
+  isValidDateKey,
+  matchedTerms,
   isFreebie,
   normalizeTitle,
   round,
@@ -124,4 +127,39 @@ test("todayShanghai 与 weekdayShanghai 使用 Asia/Shanghai", () => {
   const date = new Date("2026-11-23T16:30:00Z");
   assert.equal(todayShanghai(date), "2026-11-24");
   assert.equal(weekdayShanghai(date), 2);
+});
+
+test("isAIRelevant：英文术语按词界命中，不被子串误报", () => {
+  // 2026-12-13 实测：裸子串时这些全被判 AI 相关，游戏 PV 混入日报
+  for (const text of ["available now", "official trailer", "daily vlog", "email me again", "storage dragon", "said the captain"]) {
+    assert.equal(isAIRelevant(text), false, text);
+  }
+  for (const text of ["AI 动画", "GPT-5 发布", "GPT4 发布", "agents 框架", "Qwen3 开源", "RAG 系统", "ai-powered tool"]) {
+    assert.equal(isAIRelevant(text), true, text);
+  }
+  assert.deepEqual(matchedTerms("OpenAI 发布"), ["openai"]);
+  assert.deepEqual(matchedTerms(null), []);
+});
+
+test("isValidDateKey：形状对但不存在的日期不算", () => {
+  assert.equal(isValidDateKey("2026-12-13"), true);
+  assert.equal(isValidDateKey("2024-02-29"), true);
+  assert.equal(isValidDateKey("2026-02-30"), false);
+  assert.equal(isValidDateKey("2026-13-99"), false);
+  assert.equal(isValidDateKey("2026-2-3"), false);
+  assert.equal(isValidDateKey(""), false);
+  assert.equal(isValidDateKey(null), false);
+});
+
+test("decodeEntities：越界码点不抛错，正常实体照常解", () => {
+  assert.equal(decodeEntities("&#x110000;"), "&#x110000;");
+  assert.equal(decodeEntities("&#999999999;"), "&#999999999;");
+  assert.equal(decodeEntities("a &amp; b &#65;"), "a & b A");
+});
+
+test("truncate：不劈代理对，max<=0 返回空", () => {
+  const cut = truncate("😀😀😀😀", 3);
+  assert.equal([...cut].length, 3);
+  assert.ok(cut.endsWith("…"));
+  assert.equal(truncate("abcdef", 0), "");
 });

@@ -11,6 +11,7 @@ import {
   guessCategory,
   hashId,
   isAIRelevant,
+  isValidDateKey,
   mapLimit,
   matchedTerms,
   nowISO,
@@ -21,7 +22,7 @@ import {
   writeJSON,
 } from "./lib/utils.mjs";
 import { collectAll } from "./lib/sources.mjs";
-import { applyQuotas, applyReliabilityCaps, applySourceMinimums, collapseEvents, entitiesOf, selectFallbackItems } from "./lib/editorial.mjs";
+import { applyQuotas, applyReliabilityCaps, applySourceMinimums, collapseEvents, entitiesOf, selectCandidatePool, selectFallbackItems } from "./lib/editorial.mjs";
 import { mergeSourceHealth } from "./lib/source-health.mjs";
 import { buildInsights } from "./lib/intelligence.mjs";
 import { buildGithubTrends } from "./lib/github-trends.mjs";
@@ -33,7 +34,14 @@ const args = process.argv.slice(2);
 const flags = new Set(args);
 const dryRun = flags.has("--dry-run");
 const dateArg = args.find((arg) => arg.startsWith("--date="))?.split("=")[1];
-const date = dateArg && /^\d{4}-\d{2}-\d{2}$/.test(dateArg) ? dateArg : todayShanghai();
+// 显式 --date 写错必须当场失败：旧版只验形状，2026-02-30 能真写出
+// data/reports/2026-02-30.json 且 check:data 放行；静默回退今天又会
+// 覆盖当天日报。没给 --date 才用今天。
+if (dateArg !== undefined && !isValidDateKey(dateArg)) {
+  console.error(`[fatal] --date=${dateArg} 不是真实存在的日期（应为 YYYY-MM-DD）`);
+  process.exit(1);
+}
+const date = dateArg || todayShanghai();
 const startedAt = Date.now();
 
 const config = readJSON(filePath("data/config.json"), {
@@ -328,7 +336,7 @@ async function main() {
   const deduped = dedupeItems(rawItems.filter((item) => item.title && item.url));
   const relevant = deduped.filter((item) => item.source !== "bilibili" || isAIRelevant(item.title, item.excerpt));
   const ranked = rankCandidates(relevant);
-  const candidates = ranked.slice(0, 60);
+  const candidates = selectCandidatePool(ranked, 60);
   console.log(`[fetch] 原始 ${rawItems.length} 条 · 去重 ${deduped.length} 条 · 入池 ${candidates.length} 条 · 来源错误 ${errors.length} 个`);
 
   if (!candidates.length) {
