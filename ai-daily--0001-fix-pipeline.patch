@@ -1,0 +1,369 @@
+From 59f059f7b5b4b8bafdb72356fdf9f343c225b1ca Mon Sep 17 00:00:00 2001
+From: Muse local verification <noreply@muse.local>
+Date: Sun, 13 Dec 2026 05:53:26 +0000
+Subject: [PATCH] =?UTF-8?q?fix(pipeline):=20=E5=80=99=E9=80=89=E6=B1=A0?=
+ =?UTF-8?q?=E6=8C=89=E6=BA=90=E4=BF=9D=E5=BA=95=E3=80=81=E8=8B=B1=E6=96=87?=
+ =?UTF-8?q?=E6=9C=AF=E8=AF=AD=E8=AF=8D=E7=95=8C=E5=91=BD=E4=B8=AD=E3=80=81?=
+ =?UTF-8?q?=E9=9D=9E=E6=B3=95=E6=97=A5=E6=9C=9F=E6=8B=A6=E6=88=AA?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+真实能力实测（2026-12-13，fallback 真生成）发现：
+- rankScore 热度项碾压 heat=0 的 RSS/arXiv，top60 池整类来源进不来
+  （最佳排名 65-123），配额形同虚设；selectCandidatePool 每源保底 3 条
+- isAIRelevant 裸子串误报：available/trailer/daily/storage 全判 AI 相关；
+  英文术语改词界命中（agents/GPT4/Qwen3 仍命中）
+- --date=2026-02-30 能真写非法日报且 check:data 放行；pipeline 当场
+  失败，check-data 改真实日期校验
+- decodeEntities 越界码点抛 RangeError、truncate 劈代理对，一并硬化
+
+测试 94 -> 99 全过，npm run check exit 0。
+---
+ scripts/check-data.mjs    | 16 +++++++------
+ scripts/lib/editorial.mjs | 40 +++++++++++++++++++++++++++++++
+ scripts/lib/utils.mjs     | 50 +++++++++++++++++++++++++++++++++------
+ scripts/pipeline.mjs      | 14 ++++++++---
+ tests/editorial.test.mjs  | 26 +++++++++++++++++++-
+ tests/utils.test.mjs      | 38 +++++++++++++++++++++++++++++
+ 6 files changed, 166 insertions(+), 18 deletions(-)
+
+diff --git a/scripts/check-data.mjs b/scripts/check-data.mjs
+index b0c5823..fb6177e 100644
+--- a/scripts/check-data.mjs
++++ b/scripts/check-data.mjs
+@@ -2,11 +2,13 @@ import fs from "node:fs";
+ import path from "node:path";
+ import { pathToFileURL } from "node:url";
+ import { z } from "zod";
+-import { CATEGORIES, ROOT, readJSON } from "./lib/utils.mjs";
++import { CATEGORIES, ROOT, isValidDateKey, readJSON } from "./lib/utils.mjs";
+ import { BENCHMARK_KEYS, DIMENSIONS, buildBoards, withBenchmarks } from "./lib/leaderboard.mjs";
+ 
+ const SOURCE_KEYS = ["bilibili", "hackernews", "arxiv", "github", "weibo", "zhihu", "x", "rss"];
+ const DATE_KEY = /^\d{4}-\d{2}-\d{2}$/;
++// 形状对但日期不存在（2026-02-30）也要拦：旧版只验形状，非法日报能过门禁。
++const dateKey = z.string().refine(isValidDateKey, "日期必须是真实存在的 YYYY-MM-DD");
+ const BENCHMARK_NAMES = { coding: "FrontierCode-AA 2.0", reasoning: "HLE-Diamond", toolUse: "AutomationBench-AA" };
+ const EVALUATION_HOSTS = ["artificialanalysis.ai"];
+ 
+@@ -50,7 +52,7 @@ const ReportItemSchema = z.object({
+ });
+ 
+ const ReportSchema = z.object({
+-  date: z.string().regex(DATE_KEY, "日期必须是 YYYY-MM-DD"),
++  date: dateKey,
+   generatedAt: timestamp,
+   generatedBy: z.enum(["llm", "fallback"]),
+   model: z.string().min(1),
+@@ -66,7 +68,7 @@ const ReportSchema = z.object({
+ });
+ 
+ const ReportMetaSchema = z.object({
+-  date: z.string().regex(DATE_KEY, "日期必须是 YYYY-MM-DD"),
++  date: dateKey,
+   headline: z.string().min(2),
+   itemCount: z.number().int().min(0),
+   generatedAt: timestamp,
+@@ -74,14 +76,14 @@ const ReportMetaSchema = z.object({
+ });
+ 
+ const InsightItemSchema = ReportItemSchema.extend({
+-  date: z.string().regex(DATE_KEY),
++  date: dateKey,
+   key: z.string().min(1),
+   correction: ReportItemSchema.shape.correction.nullable(),
+ });
+ 
+ const WeeklyInsightSchema = z.object({
+-  weekStart: z.string().regex(DATE_KEY),
+-  weekEnd: z.string().regex(DATE_KEY),
++  weekStart: dateKey,
++  weekEnd: dateKey,
+   headline: z.string().min(2),
+   overview: z.string().min(10),
+   itemCount: z.number().int().min(0),
+@@ -106,7 +108,7 @@ const EventInsightSchema = z.object({
+   sourceCount: z.number().int().min(1),
+   sources: z.array(z.string().min(1)),
+   heat: z.number(),
+-  evidence: z.array(z.object({ title: z.string().min(1), url: httpUrl, sourceName: z.string().min(1), date: z.string().regex(DATE_KEY) })),
++  evidence: z.array(z.object({ title: z.string().min(1), url: httpUrl, sourceName: z.string().min(1), date: dateKey })),
+   context: z.object({ firstSeenAt: timestamp, lastSeenAt: timestamp, sourceCount: z.number().int().min(1), updateCount: z.number().int().min(1) }),
+   impact: z.array(z.string().min(1)).min(1),
+   judgment: z.object({ level: z.enum(["multi-source", "single-source", "unverified"]), text: z.string().min(1) }),
+diff --git a/scripts/lib/editorial.mjs b/scripts/lib/editorial.mjs
+index 0be3dd8..12f4b48 100644
+--- a/scripts/lib/editorial.mjs
++++ b/scripts/lib/editorial.mjs
+@@ -241,6 +241,46 @@ export function applyQuotas(items, max) {
+  * 明明抓取健康却一条不剩），日报退化成 GitHub 榜单。候选需带 category，
+  * 排序权重用 rankScore（热度+时效），没有则退回 importance。
+  */
++/**
++ * 候选池截断：先给每个来源保底名额，再按 rankScore 补满。
++ *
++ * rankScore 的热度项最高 26 分，而 RSS/arXiv 条目 heat 恒为 0——
++ * 2026-12-13 实测 162 条抓取里，量子位/OpenAI/DeepMind/TechCrunch/arXiv
++ * 的最佳条目排名 65–123 名，直切 top60 时整类来源永远进不了池，
++ * SOURCE_CAPS 里给它们留的配额形同虚设，LLM 与 fallback 两条路径
++ * 都只能从 GitHub/HN/B 站里选。保底按「每源第 k 名轮流进」，
++ * 来源再多也不会被先到的大源占满；补满阶段仍按总分。
++ */
++export function selectCandidatePool(ranked, size = 60, perSourceReserve = 3) {
++  if (ranked.length <= size) return [...ranked];
++  const bySource = new Map();
++  for (const item of ranked) {
++    const list = bySource.get(item.sourceName) || [];
++    list.push(item);
++    bySource.set(item.sourceName, list);
++  }
++  const picked = [];
++  const pickedIds = new Set();
++  for (let depth = 0; depth < perSourceReserve && picked.length < size; depth += 1) {
++    for (const list of bySource.values()) {
++      if (picked.length >= size) break;
++      const item = list[depth];
++      if (item && !pickedIds.has(item.id)) {
++        picked.push(item);
++        pickedIds.add(item.id);
++      }
++    }
++  }
++  for (const item of ranked) {
++    if (picked.length >= size) break;
++    if (!pickedIds.has(item.id)) {
++      picked.push(item);
++      pickedIds.add(item.id);
++    }
++  }
++  return picked.sort((a, b) => (b.rankScore ?? 0) - (a.rankScore ?? 0));
++}
++
+ export function selectFallbackItems(candidates, max) {
+   const target = Math.min(18, max);
+   const enriched = candidates.map((item) => ({
+diff --git a/scripts/lib/utils.mjs b/scripts/lib/utils.mjs
+index 5e4998c..83ca0b0 100644
+--- a/scripts/lib/utils.mjs
++++ b/scripts/lib/utils.mjs
+@@ -156,9 +156,15 @@ const ENTITIES = {
+ };
+ 
+ export function decodeEntities(input = "") {
+-  return input
+-    .replace(/&#x([0-9a-f]+);/gi, (_, hex) => String.fromCodePoint(parseInt(hex, 16)))
+-    .replace(/&#(\d+);/g, (_, num) => String.fromCodePoint(Number(num)))
++  // 源站正文是不可信输入：&#x110000; 这类越界码点会让 fromCodePoint 抛
++  // RangeError，把整源抓取打死。越界/代理区码点原样保留，不抛错。
++  const fromCode = (code, raw) =>
++    code >= 0 && code <= 0x10ffff && !(code >= 0xd800 && code <= 0xdfff)
++      ? String.fromCodePoint(code)
++      : raw;
++  return String(input)
++    .replace(/&#x([0-9a-f]+);/gi, (raw, hex) => fromCode(parseInt(hex, 16), raw))
++    .replace(/&#(\d+);/g, (raw, num) => fromCode(Number(num), raw))
+     .replace(/&([a-z]+);/gi, (match, name) => ENTITIES[name.toLowerCase()] ?? match);
+ }
+ 
+@@ -175,7 +181,10 @@ export function stripHtml(input = "") {
+ 
+ export function truncate(input = "", max = 200) {
+   const text = String(input).trim();
+-  return text.length > max ? text.slice(0, max - 1).trimEnd() + "…" : text;
++  if (max <= 0) return "";
++  if (text.length <= max) return text;
++  // 按码点切，避免把 emoji 的代理对劈成孤立代理写进 JSON。
++  return [...text].slice(0, max - 1).join("").trimEnd() + "…";
+ }
+ 
+ export function canonicalUrl(input = "") {
+@@ -252,14 +261,41 @@ export function isoFromUnix(seconds) {
+   return new Date(n * 1000).toISOString();
+ }
+ 
++/**
++ * 英文术语必须按词界命中，不能裸子串：裸 includes 时 "ai" 命中
++ * available / trailer / daily，"rag" 命中 storage / dragon，
++ * B 站/HN/微博的 AI 相关过滤和 relevance 打分全被污染（2026-12-13 实测：
++ * 19 条 B 站候选 0 条被过滤，游戏 PV 靠 excerpt 里的英文词混入日报）。
++ * 允许复数 s 与数字后缀（agents / GPT4 / Qwen3 仍算命中），
++ * 中文术语无词界概念，保持子串。
++ */
++const AI_TERM_MATCHERS = AI_TERMS.map((term) => {
++  if (!/^[\x00-\x7f]+$/.test(term)) return (haystack) => haystack.includes(term);
++  const escaped = term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
++  const pattern = new RegExp(`(?<![a-z])${escaped}(?:s|\\d+)?(?![a-z])`);
++  return (haystack) => pattern.test(haystack);
++});
++
+ export function isAIRelevant(...texts) {
+   const haystack = texts.filter(Boolean).join(" ").toLowerCase();
+-  return AI_TERMS.some((term) => haystack.includes(term));
++  return AI_TERM_MATCHERS.some((match) => match(haystack));
+ }
+ 
+ export function matchedTerms(text = "") {
+-  const haystack = text.toLowerCase();
+-  return AI_TERMS.filter((term) => haystack.includes(term));
++  const haystack = String(text ?? "").toLowerCase();
++  return AI_TERMS.filter((_, index) => AI_TERM_MATCHERS[index](haystack));
++}
++
++/** YYYY-MM-DD 且是真实存在的日期（2026-02-30 / 2026-13-99 不算）。 */
++export function isValidDateKey(value) {
++  if (typeof value !== "string") return false;
++  const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(value);
++  if (!match) return false;
++  const [year, month, day] = match.slice(1).map(Number);
++  const date = new Date(Date.UTC(year, month - 1, day));
++  return (
++    date.getUTCFullYear() === year && date.getUTCMonth() === month - 1 && date.getUTCDate() === day
++  );
+ }
+ 
+ export function guessCategory(text = "", source = "") {
+diff --git a/scripts/pipeline.mjs b/scripts/pipeline.mjs
+index 61087dc..54d289d 100644
+--- a/scripts/pipeline.mjs
++++ b/scripts/pipeline.mjs
+@@ -11,6 +11,7 @@ import {
+   guessCategory,
+   hashId,
+   isAIRelevant,
++  isValidDateKey,
+   mapLimit,
+   matchedTerms,
+   nowISO,
+@@ -21,7 +22,7 @@ import {
+   writeJSON,
+ } from "./lib/utils.mjs";
+ import { collectAll } from "./lib/sources.mjs";
+-import { applyQuotas, applyReliabilityCaps, applySourceMinimums, collapseEvents, entitiesOf, selectFallbackItems } from "./lib/editorial.mjs";
++import { applyQuotas, applyReliabilityCaps, applySourceMinimums, collapseEvents, entitiesOf, selectCandidatePool, selectFallbackItems } from "./lib/editorial.mjs";
+ import { mergeSourceHealth } from "./lib/source-health.mjs";
+ import { buildInsights } from "./lib/intelligence.mjs";
+ import { buildGithubTrends } from "./lib/github-trends.mjs";
+@@ -33,7 +34,14 @@ const args = process.argv.slice(2);
+ const flags = new Set(args);
+ const dryRun = flags.has("--dry-run");
+ const dateArg = args.find((arg) => arg.startsWith("--date="))?.split("=")[1];
+-const date = dateArg && /^\d{4}-\d{2}-\d{2}$/.test(dateArg) ? dateArg : todayShanghai();
++// 显式 --date 写错必须当场失败：旧版只验形状，2026-02-30 能真写出
++// data/reports/2026-02-30.json 且 check:data 放行；静默回退今天又会
++// 覆盖当天日报。没给 --date 才用今天。
++if (dateArg !== undefined && !isValidDateKey(dateArg)) {
++  console.error(`[fatal] --date=${dateArg} 不是真实存在的日期（应为 YYYY-MM-DD）`);
++  process.exit(1);
++}
++const date = dateArg || todayShanghai();
+ const startedAt = Date.now();
+ 
+ const config = readJSON(filePath("data/config.json"), {
+@@ -328,7 +336,7 @@ async function main() {
+   const deduped = dedupeItems(rawItems.filter((item) => item.title && item.url));
+   const relevant = deduped.filter((item) => item.source !== "bilibili" || isAIRelevant(item.title, item.excerpt));
+   const ranked = rankCandidates(relevant);
+-  const candidates = ranked.slice(0, 60);
++  const candidates = selectCandidatePool(ranked, 60);
+   console.log(`[fetch] 原始 ${rawItems.length} 条 · 去重 ${deduped.length} 条 · 入池 ${candidates.length} 条 · 来源错误 ${errors.length} 个`);
+ 
+   if (!candidates.length) {
+diff --git a/tests/editorial.test.mjs b/tests/editorial.test.mjs
+index db046e1..8fb02e6 100644
+--- a/tests/editorial.test.mjs
++++ b/tests/editorial.test.mjs
+@@ -1,6 +1,6 @@
+ import test from "node:test";
+ import assert from "node:assert/strict";
+-import { applyQuotas, applyReliabilityCaps, bigramSimilarity, collapseEvents, sameEvent, selectFallbackItems } from "../scripts/lib/editorial.mjs";
++import { applyQuotas, applyReliabilityCaps, bigramSimilarity, collapseEvents, sameEvent, selectCandidatePool, selectFallbackItems } from "../scripts/lib/editorial.mjs";
+ 
+ function item(overrides) {
+   return {
+@@ -195,3 +195,27 @@ test("selectFallbackItems：GitHub 热度碾压时仍守平台族上限，不退
+   assert.ok(picked.filter((entry) => entry.source === "bilibili").length >= 2, "B 站最小配额 2");
+   assert.ok(new Set(picked.map((entry) => entry.source)).size >= 4, "至少覆盖 4 个来源族");
+ });
++
++test("selectCandidatePool：heat=0 的来源靠保底进池，不被热度碾出 top60", () => {
++  // 2026-12-13 实测：GitHub/HN/B 站热度分碾压，arXiv/RSS 最佳条目
++  // 排名 65-123，直切 top60 时整类来源进不了池、配额形同虚设。
++  const ranked = [
++    ...Array.from({ length: 80 }, (_, i) =>
++      item({ id: `g${i}`, source: "github", sourceName: "GitHub 新项目", rankScore: 90 - i * 0.1 }),
++    ),
++    ...Array.from({ length: 10 }, (_, i) =>
++      item({ id: `a${i}`, source: "arxiv", sourceName: "arXiv", rankScore: 50 - i }),
++    ),
++    ...Array.from({ length: 6 }, (_, i) =>
++      item({ id: `q${i}`, source: "rss", sourceName: "量子位", rankScore: 48 - i }),
++    ),
++  ].sort((x, y) => y.rankScore - x.rankScore);
++
++  const pool = selectCandidatePool(ranked, 60);
++  assert.equal(pool.length, 60);
++  assert.equal(pool.filter((entry) => entry.sourceName === "arXiv").length, 3, "arXiv 保底 3 条");
++  assert.equal(pool.filter((entry) => entry.sourceName === "量子位").length, 3, "量子位保底 3 条");
++  const scores = pool.map((entry) => entry.rankScore);
++  assert.deepEqual(scores, [...scores].sort((x, y) => y - x), "池内仍按 rankScore 降序");
++  assert.equal(selectCandidatePool(ranked.slice(0, 5), 60).length, 5, "总量不足时全收");
++});
+diff --git a/tests/utils.test.mjs b/tests/utils.test.mjs
+index 975e986..a7e6fff 100644
+--- a/tests/utils.test.mjs
++++ b/tests/utils.test.mjs
+@@ -5,8 +5,11 @@ import {
+   clamp,
+   dedupeItems,
+   guessCategory,
++  decodeEntities,
+   hashId,
+   isAIRelevant,
++  isValidDateKey,
++  matchedTerms,
+   isFreebie,
+   normalizeTitle,
+   round,
+@@ -125,3 +128,38 @@ test("todayShanghai 与 weekdayShanghai 使用 Asia/Shanghai", () => {
+   assert.equal(todayShanghai(date), "2026-11-24");
+   assert.equal(weekdayShanghai(date), 2);
+ });
++
++test("isAIRelevant：英文术语按词界命中，不被子串误报", () => {
++  // 2026-12-13 实测：裸子串时这些全被判 AI 相关，游戏 PV 混入日报
++  for (const text of ["available now", "official trailer", "daily vlog", "email me again", "storage dragon", "said the captain"]) {
++    assert.equal(isAIRelevant(text), false, text);
++  }
++  for (const text of ["AI 动画", "GPT-5 发布", "GPT4 发布", "agents 框架", "Qwen3 开源", "RAG 系统", "ai-powered tool"]) {
++    assert.equal(isAIRelevant(text), true, text);
++  }
++  assert.deepEqual(matchedTerms("OpenAI 发布"), ["openai"]);
++  assert.deepEqual(matchedTerms(null), []);
++});
++
++test("isValidDateKey：形状对但不存在的日期不算", () => {
++  assert.equal(isValidDateKey("2026-12-13"), true);
++  assert.equal(isValidDateKey("2024-02-29"), true);
++  assert.equal(isValidDateKey("2026-02-30"), false);
++  assert.equal(isValidDateKey("2026-13-99"), false);
++  assert.equal(isValidDateKey("2026-2-3"), false);
++  assert.equal(isValidDateKey(""), false);
++  assert.equal(isValidDateKey(null), false);
++});
++
++test("decodeEntities：越界码点不抛错，正常实体照常解", () => {
++  assert.equal(decodeEntities("&#x110000;"), "&#x110000;");
++  assert.equal(decodeEntities("&#999999999;"), "&#999999999;");
++  assert.equal(decodeEntities("a &amp; b &#65;"), "a & b A");
++});
++
++test("truncate：不劈代理对，max<=0 返回空", () => {
++  const cut = truncate("😀😀😀😀", 3);
++  assert.equal([...cut].length, 3);
++  assert.ok(cut.endsWith("…"));
++  assert.equal(truncate("abcdef", 0), "");
++});
+-- 
+2.43.0
+
