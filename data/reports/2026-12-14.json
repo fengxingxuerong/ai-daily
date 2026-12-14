@@ -1,0 +1,368 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T10:23:58.850Z",
+  "generatedBy": "fallback",
+  "model": "auto-extract",
+  "headline": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+  "overview": "编辑模型本次不可用（未配置 LLM_API_KEY）。以下按热度与时效排序，保留原始标题与摘要，仅作速览；下一期会自动恢复为完整日报。",
+  "topStoryIds": [
+    "e8bb9b5c5c77",
+    "e327d0bf7b2b",
+    "c4764ac37ccd"
+  ],
+  "items": [
+    {
+      "id": "e8bb9b5c5c77",
+      "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+      "originalTitle": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+      "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/qybaihe/bla",
+      "publishedAt": "2026-12-14T05:49:37Z",
+      "tags": [
+        "ai",
+        "llm",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 92,
+      "heat": 8818,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "e327d0bf7b2b",
+      "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+      "originalTitle": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an ind…",
+      "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 24939",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "publishedAt": "2026-12-14T09:00:39Z",
+      "tags": [
+        "ai",
+        "agent",
+        "mcp"
+      ],
+      "category": "开源项目",
+      "importance": 90,
+      "heat": 24939,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "c4764ac37ccd",
+      "title": "mksglu/context-mode · Free, local plugin that keeps tool output out of your c…",
+      "originalTitle": "mksglu/context-mode · Free, local plugin that keeps tool output out of your c…",
+      "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Cla…",
+      "source": "github",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/mksglu/context-mode",
+      "publishedAt": "2026-12-14T10:23:58.053Z",
+      "tags": [
+        "claude",
+        "gemini",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 88,
+      "heat": 1059,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "a519f60a2170",
+      "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+      "originalTitle": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self…",
+      "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "publishedAt": "2026-12-14T06:48:35Z",
+      "tags": [
+        "ai",
+        "llm",
+        "qwen"
+      ],
+      "category": "开源项目",
+      "importance": 85,
+      "heat": 7798,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "6ad5524482d7",
+      "title": "如果把AI网断了，他还能赢职业棋手吗？",
+      "originalTitle": "如果把AI网断了，他还能赢职业棋手吗？",
+      "summary": "AI：借过一下。我以为减速带呢。 由ChatGPT6.3astra生成 我仅提供了几句提示词…",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1Y6CUzHEtS",
+      "publishedAt": "2026-12-14T00:24:20.000Z",
+      "tags": [
+        "ai",
+        "chatgpt"
+      ],
+      "category": "产品应用",
+      "importance": 83,
+      "heat": 178556,
+      "thumbnail": "https://i2.hdslb.com/bfs/archive/bc5bb68c494da7dcaf58aae65c6eeebb929fdf73.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "f72111f2a530",
+      "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+      "originalTitle": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+      "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 11368",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/wangzan101/Mika",
+      "publishedAt": "2026-12-14T10:19:31Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 81,
+      "heat": 11368,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "b086318dbacd",
+      "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+      "originalTitle": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+      "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10559",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/mdiri-ai/SoduWork",
+      "publishedAt": "2026-12-14T10:22:51Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 79,
+      "heat": 10559,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "790c42d8fc55",
+      "title": "b 站 热 度 年 度 总 结 ★【年度套娃2026】",
+      "originalTitle": "b 站 热 度 年 度 总 结 ★【年度套娃2026】",
+      "summary": "恭喜你发现b站隐藏功能~ 做年度套娃的第八年，今年的热闹程度一半是AI，一半是夺冠，所以视频的数量和时长都远超前几年，累死...烧了五位数的积分，AE崩溃了无数次，但是看着这一年无比伟大的时间线，屏幕前的我也由衷感到喜悦，熙熙攘攘的2026，我大概一辈子也不会忘记你了。 最后，希望这有限的14分钟能给你带来无限的快乐…",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1qPCFzQEBR",
+      "publishedAt": "2026-12-14T04:00:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 77,
+      "heat": 256464,
+      "thumbnail": "https://i0.hdslb.com/bfs/archive/5ea0f78458f61abfd7d590b2afda799dd13628f2.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "97c28dfefe84",
+      "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "originalTitle": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 52802",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "publishedAt": "2026-12-14T10:23:03Z",
+      "tags": [
+        "deepseek"
+      ],
+      "category": "开源项目",
+      "importance": 74,
+      "heat": 52802,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "39a6cfc0a703",
+      "title": "QingYunA/answer-me-with-html · Answer me with HTML — an agent skill that answer…",
+      "originalTitle": "QingYunA/answer-me-with-html · Answer me with HTML — an agent skill that answers hard ques…",
+      "summary": "Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。 · JavaScript · ★ 6959",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/QingYunA/answer-me-with-html",
+      "publishedAt": "2026-12-14T07:40:37Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 72,
+      "heat": 6959,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "ce37c2cfe3fb",
+      "title": "【自制ai动画】聊斋系列之《陆判》（下）",
+      "originalTitle": "【自制ai动画】聊斋系列之《陆判》（下）",
+      "summary": "本片取材自《聊斋志异》陆判 我的妈呀，陆判下终于来了，我终于做完了！ 陆判下的改动很大，基本上是把原著都改了，毕竟原著就只是个古代爽文嘛，既然是按照批判讽刺的意向去做的，就一定要改的，不过对朱尔旦来说还是爽文。 陆判下的内容大概就是， 朱尔旦携发妻赴护国寺上香，恰遇所换之头的亲人——吏部侍郎李大人夫妇；此头原属侍郎千…",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV18DCDzpEkE",
+      "publishedAt": "2026-12-14T04:27:33.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 70,
+      "heat": 105531,
+      "thumbnail": "https://i1.hdslb.com/bfs/archive/43a82c8eaf0d1aea05cf3a1d6b7042f22ad36cac.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "c783c98fa8ac",
+      "title": "GPT-6.3 Astra：全网最离谱的 7 个案例",
+      "originalTitle": "GPT-6.3 Astra：全网最离谱的 7 个案例",
+      "summary": "全网疯传的 GPT-6.3 Astra 案例盘点：纯代码生成 3D 游戏，场景全可破坏，物理细节离谱到不像 AI 写的。 这期汇总了社区创作者用 GPT6.3 Astra 做出的几个代表性案例——不靠任何外部素材、没用 Blender 建模，全程代码生成： · 3D 射击游戏：场景、汽车、路面、桥面、大坝全部可破坏…",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1atyAzoEPL",
+      "publishedAt": "2026-12-12T11:07:34.000Z",
+      "tags": [
+        "ai",
+        "gpt"
+      ],
+      "category": "模型发布",
+      "importance": 68,
+      "heat": 534191,
+      "thumbnail": "https://i1.hdslb.com/bfs/archive/977b2209b5401bffb73db570e5c78360034b5dcb.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "a00035fd9d61",
+      "title": "GPT6.3复原圆明园",
+      "originalTitle": "GPT6.3复原圆明园",
+      "summary": "GPT6.3复原圆明园",
+      "source": "weibo",
+      "sourceName": "微博热搜",
+      "url": "https://s.weibo.com/weibo?q=%23GPT6.3%E5%A4%8D%E5%8E%9F%E5%9C%86%E6%98%8E%E5%9B%AD%23",
+      "publishedAt": null,
+      "tags": [
+        "gpt"
+      ],
+      "category": "产品应用",
+      "importance": 66,
+      "heat": 309687,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "aa1b61e8b5e6",
+      "title": "Young viewers are losing interest in AI-made content",
+      "originalTitle": "Young viewers are losing interest in AI-made content",
+      "summary": "Young viewers are losing interest in AI-made content",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
+      "publishedAt": "2026-12-14T01:37:28Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 63,
+      "heat": 508,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "1e33f9b38793",
+      "title": "企业级 AI 知识库：混合检索 + GraphRAG + LLM Wiki + Agentic 架构落地实战",
+      "originalTitle": "企业级 AI 知识库：混合检索 + GraphRAG + LLM Wiki + Agentic 架构落地实战",
+      "summary": "学习资料：https://ai.codenice.cn/courses/anchorkb 完整拆解一套可直接用于求职面试与生产参考的企业级 AI 知识库 RAG 架构，并用 70 题 × 4 档独立消融实测验证每层真实收益与代价。 核心落地亮点： 1. 查得准、可溯源：双路混合检索（向量 + 全文 + RRF + 远…",
+      "source": "bilibili",
+      "sourceName": "B 站搜索",
+      "url": "https://www.bilibili.com/video/BV1YRCRzKEMP",
+      "publishedAt": "2026-12-14T10:22:39.000Z",
+      "tags": [
+        "ai",
+        "llm",
+        "rag"
+      ],
+      "category": "模型发布",
+      "importance": 61,
+      "heat": 1,
+      "thumbnail": "https://i0.hdslb.com/bfs/archive/8eb5f1dc9b070e47bf3f7dd911106f8a6ad4d1cd.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "9509cdd83ffc",
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "originalTitle": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "summary": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "publishedAt": "2026-12-13T18:47:49Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "智能体",
+      "importance": 59,
+      "heat": 98,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "22226d92d010",
+      "title": "GPT6.3 大睡理论",
+      "originalTitle": "GPT6.3 大睡理论",
+      "summary": "GPT6.3 大睡理论",
+      "source": "weibo",
+      "sourceName": "微博热搜",
+      "url": "https://s.weibo.com/weibo?q=%23GPT6.3+%E5%A4%A7%E7%9D%A1%E7%90%86%E8%AE%BA%23",
+      "publishedAt": null,
+      "tags": [
+        "gpt"
+      ],
+      "category": "产品应用",
+      "importance": 57,
+      "heat": 160212,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "ed455fa4563c",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "originalTitle": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "summary": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models",
+      "publishedAt": "2026-12-12T21:18:38Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "智能体",
+      "importance": 55,
+      "heat": 611,
+      "thumbnail": null,
+      "editorNote": ""
+    }
+  ],
+  "stats": {
+    "fetched": 170,
+    "selected": 18,
+    "sources": {
+      "GitHub 新项目": 7,
+      "GitHub 热榜": 1,
+      "B 站热榜": 4,
+      "微博热搜": 2,
+      "Hacker News": 3,
+      "B 站搜索": 1
+    }
+  }
+}

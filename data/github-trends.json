@@ -1,33 +1,37 @@
 {
-  "generatedAt": "2026-12-13T09:53:45.355Z",
+  "generatedAt": "2026-12-14T10:23:59.097Z",
   "repos": [
     {
-      "fullName": "cloudflare/security-audit-skill",
-      "url": "https://github.com/cloudflare/security-audit-skill",
-      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "fullName": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
-      "stars": 86536,
-      "starsToday": 1416,
+      "stars": 212763,
+      "starsToday": 1316,
       "sourceName": "GitHub 热榜",
-      "createdAt": "2026-06-18T14:08:44Z",
-      "pushedAt": "2026-12-09T20:51:48Z",
+      "createdAt": "2026-06-12T00:52:37Z",
+      "pushedAt": "2026-12-14T10:18:00Z",
       "active": true,
       "firstSeenAt": "2026-12-11T11:53:18.547Z",
-      "lastSeenAt": "2026-12-13T09:53:45.355Z",
-      "change24h": null,
+      "lastSeenAt": "2026-12-14T10:23:59.097Z",
+      "change24h": 1690,
       "change7d": null,
       "history": [
         {
           "at": "2026-12-11T11:53:18.547Z",
-          "stars": 84422
+          "stars": 208831
         },
         {
           "at": "2026-12-12T12:05:03.912Z",
-          "stars": 85825
+          "stars": 209937
         },
         {
           "at": "2026-12-13T09:53:45.355Z",
-          "stars": 86536
+          "stars": 211073
+        },
+        {
+          "at": "2026-12-14T10:23:59.097Z",
+          "stars": 212763
         }
       ]
     },
@@ -36,15 +40,15 @@
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": 38290,
-      "starsToday": 1274,
+      "stars": 39791,
+      "starsToday": 1059,
       "sourceName": "GitHub 热榜",
       "createdAt": "2026-02-23T05:56:28Z",
-      "pushedAt": "2026-12-13T03:33:21Z",
+      "pushedAt": "2026-12-14T10:16:04Z",
       "active": true,
       "firstSeenAt": "2026-12-10T10:59:29.369Z",
-      "lastSeenAt": "2026-12-13T09:53:45.355Z",
-      "change24h": null,
+      "lastSeenAt": "2026-12-14T10:23:59.097Z",
+      "change24h": 1501,
       "change7d": null,
       "history": [
         {
@@ -62,124 +66,44 @@
         {
           "at": "2026-12-13T09:53:45.355Z",
           "stars": 38290
+        },
+        {
+          "at": "2026-12-14T10:23:59.097Z",
+          "stars": 39791
         }
       ]
     },
     {
-      "fullName": "DietrichGebert/ponytail",
-      "url": "https://github.com/DietrichGebert/ponytail",
-      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "fullName": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "language": "JavaScript",
-      "stars": 211073,
-      "starsToday": 1109,
+      "stars": 87406,
+      "starsToday": 820,
       "sourceName": "GitHub 热榜",
-      "createdAt": "2026-06-12T00:52:37Z",
-      "pushedAt": "2026-12-13T04:58:39Z",
+      "createdAt": "2026-06-18T14:08:44Z",
+      "pushedAt": "2026-12-09T20:51:48Z",
       "active": true,
       "firstSeenAt": "2026-12-11T11:53:18.547Z",
-      "lastSeenAt": "2026-12-13T09:53:45.355Z",
-      "change24h": null,
+      "lastSeenAt": "2026-12-14T10:23:59.097Z",
+      "change24h": 870,
       "change7d": null,
       "history": [
         {
           "at": "2026-12-11T11:53:18.547Z",
-          "stars": 208831
+          "stars": 84422
         },
         {
           "at": "2026-12-12T12:05:03.912Z",
-          "stars": 209937
+          "stars": 85825
         },
         {
           "at": "2026-12-13T09:53:45.355Z",
-          "stars": 211073
-        }
-      ]
-    },
-    {
-      "fullName": "BaaRai/ARTEX",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "language": "Go",
-      "stars": 39664,
-      "starsToday": 1090,
-      "sourceName": "GitHub 热榜",
-      "createdAt": "2026-10-08T21:14:39Z",
-      "pushedAt": "2026-12-13T07:36:28Z",
-      "active": true,
-      "firstSeenAt": "2026-11-25T18:41:18.685Z",
-      "lastSeenAt": "2026-12-13T09:53:45.355Z",
-      "change24h": null,
-      "change7d": null,
-      "history": [
-        {
-          "at": "2026-11-25T18:41:18.685Z",
-          "stars": 20436
+          "stars": 86536
         },
         {
-          "at": "2026-12-07T02:28:48.571Z",
-          "stars": 33502
-        },
-        {
-          "at": "2026-12-07T03:56:44.538Z",
-          "stars": 33539
-        },
-        {
-          "at": "2026-12-08T07:59:07.411Z",
-          "stars": 34383
-        },
-        {
-          "at": "2026-12-09T07:25:40.165Z",
-          "stars": 35065
-        },
-        {
-          "at": "2026-12-10T10:59:29.369Z",
-          "stars": 36016
-        },
-        {
-          "at": "2026-12-11T11:53:18.547Z",
-          "stars": 37434
-        },
-        {
-          "at": "2026-12-12T12:05:03.912Z",
-          "stars": 38525
-        },
-        {
-          "at": "2026-12-13T09:53:45.355Z",
-          "stars": 39664
-        }
-      ]
-    },
-    {
-      "fullName": "langbot-app/LangBot",
-      "url": "https://github.com/langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "language": "Python",
-      "stars": 24222,
-      "starsToday": 927,
-      "sourceName": "GitHub 热榜",
-      "createdAt": "2022-12-07T08:48:02Z",
-      "pushedAt": "2026-12-13T09:34:31Z",
-      "active": true,
-      "firstSeenAt": "2026-12-10T10:59:29.369Z",
-      "lastSeenAt": "2026-12-13T09:53:45.355Z",
-      "change24h": null,
-      "change7d": null,
-      "history": [
-        {
-          "at": "2026-12-10T10:59:29.369Z",
-          "stars": 21058
-        },
-        {
-          "at": "2026-12-11T11:53:18.547Z",
-          "stars": 22601
-        },
-        {
-          "at": "2026-12-12T12:05:03.912Z",
-          "stars": 23514
-        },
-        {
-          "at": "2026-12-13T09:53:45.355Z",
-          "stars": 24222
+          "at": "2026-12-14T10:23:59.097Z",
+          "stars": 87406
         }
       ]
     },
@@ -188,15 +112,15 @@
       "url": "https://github.com/koala73/worldmonitor",
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
-      "stars": 93743,
-      "starsToday": 607,
+      "stars": 94594,
+      "starsToday": 604,
       "sourceName": "GitHub 热榜",
       "createdAt": "2026-01-08T17:26:06Z",
-      "pushedAt": "2026-12-13T08:46:30Z",
+      "pushedAt": "2026-12-14T10:11:19Z",
       "active": true,
       "firstSeenAt": "2026-12-10T10:59:29.369Z",
-      "lastSeenAt": "2026-12-13T09:53:45.355Z",
-      "change24h": null,
+      "lastSeenAt": "2026-12-14T10:23:59.097Z",
+      "change24h": 851,
       "change7d": null,
       "history": [
         {
@@ -214,6 +138,10 @@
         {
           "at": "2026-12-13T09:53:45.355Z",
           "stars": 93743
+        },
+        {
+          "at": "2026-12-14T10:23:59.097Z",
+          "stars": 94594
         }
       ]
     },
@@ -222,15 +150,15 @@
       "url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "language": "Python",
-      "stars": 271321,
-      "starsToday": 342,
+      "stars": 271951,
+      "starsToday": 576,
       "sourceName": "GitHub 热榜",
       "createdAt": "2025-07-22T22:22:28Z",
-      "pushedAt": "2026-12-13T09:51:29Z",
+      "pushedAt": "2026-12-14T10:16:54Z",
       "active": true,
       "firstSeenAt": "2026-12-12T12:05:03.912Z",
-      "lastSeenAt": "2026-12-13T09:53:45.355Z",
-      "change24h": null,
+      "lastSeenAt": "2026-12-14T10:23:59.097Z",
+      "change24h": 630,
       "change7d": null,
       "history": [
         {
@@ -240,62 +168,100 @@
         {
           "at": "2026-12-13T09:53:45.355Z",
           "stars": 271321
+        },
+        {
+          "at": "2026-12-14T10:23:59.097Z",
+          "stars": 271951
         }
       ]
     },
     {
-      "fullName": "weave-os/router",
-      "url": "https://github.com/weave-os/router",
-      "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
-      "language": "Go",
-      "stars": 6406,
-      "starsToday": 293,
+      "fullName": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "stars": 53740,
+      "starsToday": 83,
       "sourceName": "GitHub 热榜",
-      "createdAt": "2026-04-27T17:56:27Z",
-      "pushedAt": "2026-12-13T07:29:47Z",
+      "createdAt": "2025-09-27T01:51:47Z",
+      "pushedAt": "2026-12-02T09:11:25Z",
       "active": true,
-      "firstSeenAt": "2026-12-11T11:53:18.547Z",
-      "lastSeenAt": "2026-12-13T09:53:45.355Z",
+      "firstSeenAt": "2026-12-14T10:23:59.097Z",
+      "lastSeenAt": "2026-12-14T10:23:59.097Z",
       "change24h": null,
       "change7d": null,
       "history": [
+        {
+          "at": "2026-12-14T10:23:59.097Z",
+          "stars": 53740
+        }
+      ]
+    },
+    {
+      "fullName": "MervinPraison/PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "language": "Python",
+      "stars": 10454,
+      "starsToday": 31,
+      "sourceName": "GitHub 热榜",
+      "createdAt": "2024-03-19T16:45:25Z",
+      "pushedAt": "2026-12-14T10:19:13Z",
+      "active": true,
+      "firstSeenAt": "2026-12-14T10:23:59.097Z",
+      "lastSeenAt": "2026-12-14T10:23:59.097Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-12-14T10:23:59.097Z",
+          "stars": 10454
+        }
+      ]
+    },
+    {
+      "fullName": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "language": "Rust",
+      "stars": 24939,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-12-02T18:09:07Z",
+      "pushedAt": "2026-12-14T09:00:39Z",
+      "active": true,
+      "firstSeenAt": "2026-12-08T07:59:07.411Z",
+      "lastSeenAt": "2026-12-14T10:23:59.097Z",
+      "change24h": 3456,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-12-08T07:59:07.411Z",
+          "stars": 13183
+        },
+        {
+          "at": "2026-12-09T07:25:40.165Z",
+          "stars": 14363
+        },
+        {
+          "at": "2026-12-10T10:59:29.369Z",
+          "stars": 16577
+        },
         {
           "at": "2026-12-11T11:53:18.547Z",
-          "stars": 5848
+          "stars": 17980
         },
         {
           "at": "2026-12-12T12:05:03.912Z",
-          "stars": 6138
+          "stars": 18832
         },
         {
           "at": "2026-12-13T09:53:45.355Z",
-          "stars": 6406
-        }
-      ]
-    },
-    {
-      "fullName": "CopilotKit/OpenBot",
-      "url": "https://github.com/CopilotKit/OpenBot",
-      "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-      "language": "TypeScript",
-      "stars": 15647,
-      "starsToday": 229,
-      "sourceName": "GitHub 热榜",
-      "createdAt": "2026-08-17T00:44:59Z",
-      "pushedAt": "2026-12-13T09:35:18Z",
-      "active": true,
-      "firstSeenAt": "2026-12-12T12:05:03.912Z",
-      "lastSeenAt": "2026-12-13T09:53:45.355Z",
-      "change24h": null,
-      "change7d": null,
-      "history": [
-        {
-          "at": "2026-12-12T12:05:03.912Z",
-          "stars": 15317
+          "stars": 21483
         },
         {
-          "at": "2026-12-13T09:53:45.355Z",
-          "stars": 15647
+          "at": "2026-12-14T10:23:59.097Z",
+          "stars": 24939
         }
       ]
     },
@@ -304,16 +270,16 @@
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
       "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
       "language": "Dart",
-      "stars": 50471,
+      "stars": 52802,
       "starsToday": null,
       "sourceName": "GitHub 新项目",
       "createdAt": "2026-10-25T08:09:52Z",
-      "pushedAt": "2026-12-13T09:50:47Z",
+      "pushedAt": "2026-12-14T10:23:03Z",
       "active": true,
       "firstSeenAt": "2026-11-25T18:41:18.685Z",
-      "lastSeenAt": "2026-12-13T09:53:45.355Z",
-      "change24h": null,
-      "change7d": null,
+      "lastSeenAt": "2026-12-14T10:23:59.097Z",
+      "change24h": 2331,
+      "change7d": 13082,
       "history": [
         {
           "at": "2026-11-25T18:41:18.685Z",
@@ -350,102 +316,186 @@
         {
           "at": "2026-12-13T09:53:45.355Z",
           "stars": 50471
+        },
+        {
+          "at": "2026-12-14T10:23:59.097Z",
+          "stars": 52802
         }
       ]
     },
     {
-      "fullName": "wrong-nebula/sculta",
-      "url": "https://github.com/wrong-nebula/sculta",
-      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-      "language": "Rust",
-      "stars": 21483,
+      "fullName": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "language": "Go",
+      "stars": 40882,
       "starsToday": null,
       "sourceName": "GitHub 新项目",
-      "createdAt": "2026-12-02T18:09:07Z",
-      "pushedAt": "2026-12-13T08:51:39Z",
-      "active": true,
-      "firstSeenAt": "2026-12-08T07:59:07.411Z",
-      "lastSeenAt": "2026-12-13T09:53:45.355Z",
-      "change24h": null,
-      "change7d": null,
-      "history": [
-        {
-          "at": "2026-12-08T07:59:07.411Z",
-          "stars": 13183
-        },
-        {
-          "at": "2026-12-09T07:25:40.165Z",
-          "stars": 14363
-        },
-        {
-          "at": "2026-12-10T10:59:29.369Z",
-          "stars": 16577
-        },
-        {
-          "at": "2026-12-11T11:53:18.547Z",
-          "stars": 17980
-        },
-        {
-          "at": "2026-12-12T12:05:03.912Z",
-          "stars": 18832
-        },
-        {
-          "at": "2026-12-13T09:53:45.355Z",
-          "stars": 21483
-        }
-      ]
-    },
-    {
-      "fullName": "tangency-labs/solidcraft",
-      "url": "https://github.com/tangency-labs/solidcraft",
-      "description": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
-      "language": "Rust",
-      "stars": 21282,
-      "starsToday": null,
-      "sourceName": "GitHub 新项目",
-      "createdAt": "2026-10-07T18:57:48Z",
-      "pushedAt": "2026-12-13T09:51:45Z",
+      "createdAt": "2026-10-08T21:14:39Z",
+      "pushedAt": "2026-12-14T01:19:45Z",
       "active": true,
       "firstSeenAt": "2026-11-25T18:41:18.685Z",
-      "lastSeenAt": "2026-12-13T09:53:45.355Z",
-      "change24h": null,
-      "change7d": null,
+      "lastSeenAt": "2026-12-14T10:23:59.097Z",
+      "change24h": 1218,
+      "change7d": 7343,
       "history": [
         {
           "at": "2026-11-25T18:41:18.685Z",
-          "stars": 18218
+          "stars": 20436
         },
         {
           "at": "2026-12-07T02:28:48.571Z",
-          "stars": 20196
+          "stars": 33502
         },
         {
           "at": "2026-12-07T03:56:44.538Z",
-          "stars": 20207
+          "stars": 33539
         },
         {
           "at": "2026-12-08T07:59:07.411Z",
-          "stars": 20432
+          "stars": 34383
         },
         {
           "at": "2026-12-09T07:25:40.165Z",
-          "stars": 20637
+          "stars": 35065
         },
         {
           "at": "2026-12-10T10:59:29.369Z",
-          "stars": 20823
+          "stars": 36016
         },
         {
           "at": "2026-12-11T11:53:18.547Z",
-          "stars": 20973
+          "stars": 37434
         },
         {
           "at": "2026-12-12T12:05:03.912Z",
-          "stars": 21112
+          "stars": 38525
         },
         {
           "at": "2026-12-13T09:53:45.355Z",
-          "stars": 21282
+          "stars": 39664
+        },
+        {
+          "at": "2026-12-14T10:23:59.097Z",
+          "stars": 40882
+        }
+      ]
+    },
+    {
+      "fullName": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+      "language": "Assembly",
+      "stars": 7798,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-11-25T07:28:51Z",
+      "pushedAt": "2026-12-14T06:48:35Z",
+      "active": true,
+      "firstSeenAt": "2026-12-09T07:25:40.165Z",
+      "lastSeenAt": "2026-12-14T10:23:59.097Z",
+      "change24h": 565,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-12-09T07:25:40.165Z",
+          "stars": 6776
+        },
+        {
+          "at": "2026-12-10T10:59:29.369Z",
+          "stars": 6932
+        },
+        {
+          "at": "2026-12-11T11:53:18.547Z",
+          "stars": 7030
+        },
+        {
+          "at": "2026-12-12T12:05:03.912Z",
+          "stars": 7090
+        },
+        {
+          "at": "2026-12-13T09:53:45.355Z",
+          "stars": 7233
+        },
+        {
+          "at": "2026-12-14T10:23:59.097Z",
+          "stars": 7798
+        }
+      ]
+    },
+    {
+      "fullName": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "language": "JavaScript",
+      "stars": 7209,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-12-06T05:12:35Z",
+      "pushedAt": "2026-12-14T10:12:41Z",
+      "active": true,
+      "firstSeenAt": "2026-12-12T12:05:03.912Z",
+      "lastSeenAt": "2026-12-14T10:23:59.097Z",
+      "change24h": 483,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-12-12T12:05:03.912Z",
+          "stars": 6362
+        },
+        {
+          "at": "2026-12-13T09:53:45.355Z",
+          "stars": 6726
+        },
+        {
+          "at": "2026-12-14T10:23:59.097Z",
+          "stars": 7209
+        }
+      ]
+    },
+    {
+      "fullName": "microsoft/FreeHand",
+      "url": "https://github.com/microsoft/FreeHand",
+      "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+      "language": "Python",
+      "stars": 11572,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-11-17T09:07:41Z",
+      "pushedAt": "2026-12-14T03:32:47Z",
+      "active": true,
+      "firstSeenAt": "2026-12-08T07:59:07.411Z",
+      "lastSeenAt": "2026-12-14T10:23:59.097Z",
+      "change24h": 461,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-12-08T07:59:07.411Z",
+          "stars": 6709
+        },
+        {
+          "at": "2026-12-09T07:25:40.165Z",
+          "stars": 8675
+        },
+        {
+          "at": "2026-12-10T10:59:29.369Z",
+          "stars": 9529
+        },
+        {
+          "at": "2026-12-11T11:53:18.547Z",
+          "stars": 10182
+        },
+        {
+          "at": "2026-12-12T12:05:03.912Z",
+          "stars": 10718
+        },
+        {
+          "at": "2026-12-13T09:53:45.355Z",
+          "stars": 11111
+        },
+        {
+          "at": "2026-12-14T10:23:59.097Z",
+          "stars": 11572
         }
       ]
     },
@@ -454,16 +504,16 @@
       "url": "https://github.com/erkamyaman/rust-anything",
       "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
       "language": "Rust",
-      "stars": 16409,
+      "stars": 16629,
       "starsToday": null,
       "sourceName": "GitHub 新项目",
       "createdAt": "2026-11-16T12:10:36Z",
-      "pushedAt": "2026-12-13T09:43:10Z",
+      "pushedAt": "2026-12-13T20:08:20Z",
       "active": true,
       "firstSeenAt": "2026-11-25T18:41:18.685Z",
-      "lastSeenAt": "2026-12-13T09:53:45.355Z",
-      "change24h": null,
-      "change7d": null,
+      "lastSeenAt": "2026-12-14T10:23:59.097Z",
+      "change24h": 220,
+      "change7d": 1896,
       "history": [
         {
           "at": "2026-11-25T18:41:18.685Z",
@@ -500,6 +550,214 @@
         {
           "at": "2026-12-13T09:53:45.355Z",
           "stars": 16409
+        },
+        {
+          "at": "2026-12-14T10:23:59.097Z",
+          "stars": 16629
+        }
+      ]
+    },
+    {
+      "fullName": "tangency-labs/solidcraft",
+      "url": "https://github.com/tangency-labs/solidcraft",
+      "description": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
+      "language": "Rust",
+      "stars": 21466,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-10-07T18:57:48Z",
+      "pushedAt": "2026-12-14T10:21:36Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-12-14T10:23:59.097Z",
+      "change24h": 184,
+      "change7d": 1259,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 18218
+        },
+        {
+          "at": "2026-12-07T02:28:48.571Z",
+          "stars": 20196
+        },
+        {
+          "at": "2026-12-07T03:56:44.538Z",
+          "stars": 20207
+        },
+        {
+          "at": "2026-12-08T07:59:07.411Z",
+          "stars": 20432
+        },
+        {
+          "at": "2026-12-09T07:25:40.165Z",
+          "stars": 20637
+        },
+        {
+          "at": "2026-12-10T10:59:29.369Z",
+          "stars": 20823
+        },
+        {
+          "at": "2026-12-11T11:53:18.547Z",
+          "stars": 20973
+        },
+        {
+          "at": "2026-12-12T12:05:03.912Z",
+          "stars": 21112
+        },
+        {
+          "at": "2026-12-13T09:53:45.355Z",
+          "stars": 21282
+        },
+        {
+          "at": "2026-12-14T10:23:59.097Z",
+          "stars": 21466
+        }
+      ]
+    },
+    {
+      "fullName": "EL4CTEO/fast-anything",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "description": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
+      "language": "Rust",
+      "stars": 7523,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-11-21T14:40:27Z",
+      "pushedAt": "2026-12-13T01:03:27Z",
+      "active": true,
+      "firstSeenAt": "2026-12-07T02:28:48.571Z",
+      "lastSeenAt": "2026-12-14T10:23:59.097Z",
+      "change24h": 126,
+      "change7d": 685,
+      "history": [
+        {
+          "at": "2026-12-07T02:28:48.571Z",
+          "stars": 6826
+        },
+        {
+          "at": "2026-12-07T03:56:44.538Z",
+          "stars": 6838
+        },
+        {
+          "at": "2026-12-08T07:59:07.411Z",
+          "stars": 6990
+        },
+        {
+          "at": "2026-12-09T07:25:40.165Z",
+          "stars": 7088
+        },
+        {
+          "at": "2026-12-10T10:59:29.369Z",
+          "stars": 7190
+        },
+        {
+          "at": "2026-12-11T11:53:18.547Z",
+          "stars": 7248
+        },
+        {
+          "at": "2026-12-12T12:05:03.912Z",
+          "stars": 7317
+        },
+        {
+          "at": "2026-12-13T09:53:45.355Z",
+          "stars": 7397
+        },
+        {
+          "at": "2026-12-14T10:23:59.097Z",
+          "stars": 7523
+        }
+      ]
+    },
+    {
+      "fullName": "microsoft/TokenEconomizer",
+      "url": "https://github.com/microsoft/TokenEconomizer",
+      "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
+      "language": "Python",
+      "stars": 9102,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-10-13T04:16:50Z",
+      "pushedAt": "2026-12-01T06:30:32Z",
+      "active": true,
+      "firstSeenAt": "2026-12-07T02:28:48.571Z",
+      "lastSeenAt": "2026-12-14T10:23:59.097Z",
+      "change24h": 98,
+      "change7d": 668,
+      "history": [
+        {
+          "at": "2026-12-07T02:28:48.571Z",
+          "stars": 8433
+        },
+        {
+          "at": "2026-12-07T03:56:44.538Z",
+          "stars": 8434
+        },
+        {
+          "at": "2026-12-08T07:59:07.411Z",
+          "stars": 8461
+        },
+        {
+          "at": "2026-12-09T07:25:40.165Z",
+          "stars": 8493
+        },
+        {
+          "at": "2026-12-10T10:59:29.369Z",
+          "stars": 8517
+        },
+        {
+          "at": "2026-12-11T11:53:18.547Z",
+          "stars": 8795
+        },
+        {
+          "at": "2026-12-12T12:05:03.912Z",
+          "stars": 8900
+        },
+        {
+          "at": "2026-12-13T09:53:45.355Z",
+          "stars": 9004
+        },
+        {
+          "at": "2026-12-14T10:23:59.097Z",
+          "stars": 9102
+        }
+      ]
+    },
+    {
+      "fullName": "Leonxlnx/earshot",
+      "url": "https://github.com/Leonxlnx/earshot",
+      "description": "Sound effects for coding agents: ask in plain words and earshot renders the sound in code. CPU-only, no audio model, open source.",
+      "language": "Python",
+      "stars": 7108,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-10-15T06:52:46Z",
+      "pushedAt": "2026-11-22T00:30:14Z",
+      "active": true,
+      "firstSeenAt": "2026-12-10T10:59:29.369Z",
+      "lastSeenAt": "2026-12-14T10:23:59.097Z",
+      "change24h": 90,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-12-10T10:59:29.369Z",
+          "stars": 6834
+        },
+        {
+          "at": "2026-12-11T11:53:18.547Z",
+          "stars": 6899
+        },
+        {
+          "at": "2026-12-12T12:05:03.912Z",
+          "stars": 6962
+        },
+        {
+          "at": "2026-12-13T09:53:45.355Z",
+          "stars": 7018
+        },
+        {
+          "at": "2026-12-14T10:23:59.097Z",
+          "stars": 7108
         }
       ]
     },
@@ -508,16 +766,16 @@
       "url": "https://github.com/mnfst/awesome-free-llm-apis",
       "description": "List of Permanent Free LLM API  (API Keys)",
       "language": "JavaScript",
-      "stars": 15180,
+      "stars": 15246,
       "starsToday": null,
       "sourceName": "GitHub 新项目",
       "createdAt": "2026-03-21T18:14:07Z",
-      "pushedAt": "2026-12-12T12:23:13Z",
+      "pushedAt": "2026-12-14T08:16:42Z",
       "active": true,
       "firstSeenAt": "2026-11-25T18:41:18.685Z",
-      "lastSeenAt": "2026-12-13T09:53:45.355Z",
-      "change24h": null,
-      "change7d": null,
+      "lastSeenAt": "2026-12-14T10:23:59.097Z",
+      "change24h": 66,
+      "change7d": 436,
       "history": [
         {
           "at": "2026-11-25T18:41:18.685Z",
@@ -558,1048 +816,10 @@
         {
           "at": "2026-12-13T09:53:45.355Z",
           "stars": 15180
-        }
-      ]
-    },
-    {
-      "fullName": "wangzan101/Mika",
-      "url": "https://github.com/wangzan101/Mika",
-      "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
-      "language": "Kotlin",
-      "stars": 11336,
-      "starsToday": null,
-      "sourceName": "GitHub 新项目",
-      "createdAt": "2026-10-29T14:34:07Z",
-      "pushedAt": "2026-12-13T08:20:44Z",
-      "active": true,
-      "firstSeenAt": "2026-11-25T18:41:18.685Z",
-      "lastSeenAt": "2026-12-13T09:53:45.355Z",
-      "change24h": null,
-      "change7d": null,
-      "history": [
-        {
-          "at": "2026-11-25T18:41:18.685Z",
-          "stars": 9981
-        },
-        {
-          "at": "2026-12-07T02:28:48.571Z",
-          "stars": 10900
-        },
-        {
-          "at": "2026-12-07T03:56:44.538Z",
-          "stars": 10909
-        },
-        {
-          "at": "2026-12-08T07:59:07.411Z",
-          "stars": 10996
-        },
-        {
-          "at": "2026-12-09T07:25:40.165Z",
-          "stars": 11065
-        },
-        {
-          "at": "2026-12-10T10:59:29.369Z",
-          "stars": 11200
-        },
-        {
-          "at": "2026-12-11T11:53:18.547Z",
-          "stars": 11253
-        },
-        {
-          "at": "2026-12-12T12:05:03.912Z",
-          "stars": 11303
-        },
-        {
-          "at": "2026-12-13T09:53:45.355Z",
-          "stars": 11336
-        }
-      ]
-    },
-    {
-      "fullName": "microsoft/FreeHand",
-      "url": "https://github.com/microsoft/FreeHand",
-      "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
-      "language": "Python",
-      "stars": 11111,
-      "starsToday": null,
-      "sourceName": "GitHub 新项目",
-      "createdAt": "2026-11-17T09:07:41Z",
-      "pushedAt": "2026-12-13T02:04:09Z",
-      "active": true,
-      "firstSeenAt": "2026-12-08T07:59:07.411Z",
-      "lastSeenAt": "2026-12-13T09:53:45.355Z",
-      "change24h": null,
-      "change7d": null,
-      "history": [
-        {
-          "at": "2026-12-08T07:59:07.411Z",
-          "stars": 6709
-        },
-        {
-          "at": "2026-12-09T07:25:40.165Z",
-          "stars": 8675
-        },
-        {
-          "at": "2026-12-10T10:59:29.369Z",
-          "stars": 9529
-        },
-        {
-          "at": "2026-12-11T11:53:18.547Z",
-          "stars": 10182
-        },
-        {
-          "at": "2026-12-12T12:05:03.912Z",
-          "stars": 10718
-        },
-        {
-          "at": "2026-12-13T09:53:45.355Z",
-          "stars": 11111
-        }
-      ]
-    },
-    {
-      "fullName": "mdiri-ai/SoduWork",
-      "url": "https://github.com/mdiri-ai/SoduWork",
-      "description": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
-      "language": "JavaScript",
-      "stars": 10520,
-      "starsToday": null,
-      "sourceName": "GitHub 新项目",
-      "createdAt": "2026-10-29T02:43:14Z",
-      "pushedAt": "2026-12-13T06:42:51Z",
-      "active": true,
-      "firstSeenAt": "2026-11-25T18:41:18.685Z",
-      "lastSeenAt": "2026-12-13T09:53:45.355Z",
-      "change24h": null,
-      "change7d": null,
-      "history": [
-        {
-          "at": "2026-11-25T18:41:18.685Z",
-          "stars": 8070
-        },
-        {
-          "at": "2026-12-07T02:28:48.571Z",
-          "stars": 10209
-        },
-        {
-          "at": "2026-12-07T03:56:44.538Z",
-          "stars": 10212
-        },
-        {
-          "at": "2026-12-08T07:59:07.411Z",
-          "stars": 10304
-        },
-        {
-          "at": "2026-12-09T07:25:40.165Z",
-          "stars": 10325
-        },
-        {
-          "at": "2026-12-10T10:59:29.369Z",
-          "stars": 10403
-        },
-        {
-          "at": "2026-12-11T11:53:18.547Z",
-          "stars": 10480
-        },
-        {
-          "at": "2026-12-12T12:05:03.912Z",
-          "stars": 10496
-        },
-        {
-          "at": "2026-12-13T09:53:45.355Z",
-          "stars": 10520
-        }
-      ]
-    },
-    {
-      "fullName": "rehan-remade/universal-modder",
-      "url": "https://github.com/rehan-remade/universal-modder",
-      "description": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/audio, in-game testing, showcase videos.",
-      "language": "Python",
-      "stars": 10165,
-      "starsToday": null,
-      "sourceName": "GitHub 新项目",
-      "createdAt": "2026-09-30T05:00:35Z",
-      "pushedAt": "2026-12-13T06:31:02Z",
-      "active": true,
-      "firstSeenAt": "2026-11-25T18:41:18.685Z",
-      "lastSeenAt": "2026-12-13T09:53:45.355Z",
-      "change24h": null,
-      "change7d": null,
-      "history": [
-        {
-          "at": "2026-11-25T18:41:18.685Z",
-          "stars": 9877
-        },
-        {
-          "at": "2026-12-07T02:28:48.571Z",
-          "stars": 10083
-        },
-        {
-          "at": "2026-12-07T03:56:44.538Z",
-          "stars": 10084
-        },
-        {
-          "at": "2026-12-08T07:59:07.411Z",
-          "stars": 10097
-        },
-        {
-          "at": "2026-12-09T07:25:40.165Z",
-          "stars": 10113
-        },
-        {
-          "at": "2026-12-10T10:59:29.369Z",
-          "stars": 10137
-        },
-        {
-          "at": "2026-12-11T11:53:18.547Z",
-          "stars": 10143
-        },
-        {
-          "at": "2026-12-12T12:05:03.912Z",
-          "stars": 10150
-        },
-        {
-          "at": "2026-12-13T09:53:45.355Z",
-          "stars": 10165
-        }
-      ]
-    },
-    {
-      "fullName": "microsoft/TokenEconomizer",
-      "url": "https://github.com/microsoft/TokenEconomizer",
-      "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
-      "language": "Python",
-      "stars": 9004,
-      "starsToday": null,
-      "sourceName": "GitHub 新项目",
-      "createdAt": "2026-10-13T04:16:50Z",
-      "pushedAt": "2026-12-01T06:30:32Z",
-      "active": true,
-      "firstSeenAt": "2026-12-07T02:28:48.571Z",
-      "lastSeenAt": "2026-12-13T09:53:45.355Z",
-      "change24h": null,
-      "change7d": null,
-      "history": [
-        {
-          "at": "2026-12-07T02:28:48.571Z",
-          "stars": 8433
-        },
-        {
-          "at": "2026-12-07T03:56:44.538Z",
-          "stars": 8434
-        },
-        {
-          "at": "2026-12-08T07:59:07.411Z",
-          "stars": 8461
-        },
-        {
-          "at": "2026-12-09T07:25:40.165Z",
-          "stars": 8493
-        },
-        {
-          "at": "2026-12-10T10:59:29.369Z",
-          "stars": 8517
-        },
-        {
-          "at": "2026-12-11T11:53:18.547Z",
-          "stars": 8795
-        },
-        {
-          "at": "2026-12-12T12:05:03.912Z",
-          "stars": 8900
-        },
-        {
-          "at": "2026-12-13T09:53:45.355Z",
-          "stars": 9004
-        }
-      ]
-    },
-    {
-      "fullName": "vercel-labs/ui",
-      "url": "https://github.com/vercel-labs/ui",
-      "description": "A library of behaviors for agents to build and drive the next generation of user interfaces.",
-      "language": "TypeScript",
-      "stars": 8989,
-      "starsToday": null,
-      "sourceName": "GitHub 新项目",
-      "createdAt": "2026-10-26T17:39:27Z",
-      "pushedAt": "2026-12-12T16:00:57Z",
-      "active": true,
-      "firstSeenAt": "2026-11-25T18:41:18.685Z",
-      "lastSeenAt": "2026-12-13T09:53:45.355Z",
-      "change24h": null,
-      "change7d": null,
-      "history": [
-        {
-          "at": "2026-11-25T18:41:18.685Z",
-          "stars": 7475
-        },
-        {
-          "at": "2026-12-07T02:28:48.571Z",
-          "stars": 8694
-        },
-        {
-          "at": "2026-12-07T03:56:44.538Z",
-          "stars": 8696
-        },
-        {
-          "at": "2026-12-08T07:59:07.411Z",
-          "stars": 8765
-        },
-        {
-          "at": "2026-12-09T07:25:40.165Z",
-          "stars": 8811
-        },
-        {
-          "at": "2026-12-10T10:59:29.369Z",
-          "stars": 8868
-        },
-        {
-          "at": "2026-12-11T11:53:18.547Z",
-          "stars": 8918
-        },
-        {
-          "at": "2026-12-12T12:05:03.912Z",
-          "stars": 8966
-        },
-        {
-          "at": "2026-12-13T09:53:45.355Z",
-          "stars": 8989
-        }
-      ]
-    },
-    {
-      "fullName": "EL4CTEO/fast-anything",
-      "url": "https://github.com/EL4CTEO/fast-anything",
-      "description": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
-      "language": "Rust",
-      "stars": 7397,
-      "starsToday": null,
-      "sourceName": "GitHub 新项目",
-      "createdAt": "2026-11-21T14:40:27Z",
-      "pushedAt": "2026-12-13T01:03:27Z",
-      "active": true,
-      "firstSeenAt": "2026-12-07T02:28:48.571Z",
-      "lastSeenAt": "2026-12-13T09:53:45.355Z",
-      "change24h": null,
-      "change7d": null,
-      "history": [
-        {
-          "at": "2026-12-07T02:28:48.571Z",
-          "stars": 6826
-        },
-        {
-          "at": "2026-12-07T03:56:44.538Z",
-          "stars": 6838
-        },
-        {
-          "at": "2026-12-08T07:59:07.411Z",
-          "stars": 6990
-        },
-        {
-          "at": "2026-12-09T07:25:40.165Z",
-          "stars": 7088
-        },
-        {
-          "at": "2026-12-10T10:59:29.369Z",
-          "stars": 7190
-        },
-        {
-          "at": "2026-12-11T11:53:18.547Z",
-          "stars": 7248
-        },
-        {
-          "at": "2026-12-12T12:05:03.912Z",
-          "stars": 7317
-        },
-        {
-          "at": "2026-12-13T09:53:45.355Z",
-          "stars": 7397
-        }
-      ]
-    },
-    {
-      "fullName": "KKKKhazix/agent-autoloop",
-      "url": "https://github.com/KKKKhazix/agent-autoloop",
-      "description": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
-      "language": "TypeScript",
-      "stars": 7374,
-      "starsToday": null,
-      "sourceName": "GitHub 新项目",
-      "createdAt": "2026-11-03T08:02:11Z",
-      "pushedAt": "2026-12-13T09:48:46Z",
-      "active": true,
-      "firstSeenAt": "2026-11-25T18:41:18.685Z",
-      "lastSeenAt": "2026-12-13T09:53:45.355Z",
-      "change24h": null,
-      "change7d": null,
-      "history": [
-        {
-          "at": "2026-11-25T18:41:18.685Z",
-          "stars": 6544
-        },
-        {
-          "at": "2026-12-07T02:28:48.571Z",
-          "stars": 7181
-        },
-        {
-          "at": "2026-12-07T03:56:44.538Z",
-          "stars": 7185
-        },
-        {
-          "at": "2026-12-08T07:59:07.411Z",
-          "stars": 7247
-        },
-        {
-          "at": "2026-12-09T07:25:40.165Z",
-          "stars": 7280
-        },
-        {
-          "at": "2026-12-10T10:59:29.369Z",
-          "stars": 7323
-        },
-        {
-          "at": "2026-12-11T11:53:18.547Z",
-          "stars": 7340
-        },
-        {
-          "at": "2026-12-12T12:05:03.912Z",
-          "stars": 7359
-        },
-        {
-          "at": "2026-12-13T09:53:45.355Z",
-          "stars": 7374
-        }
-      ]
-    },
-    {
-      "fullName": "alesha-pro/llm.asm",
-      "url": "https://github.com/alesha-pro/llm.asm",
-      "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
-      "language": "Assembly",
-      "stars": 7233,
-      "starsToday": null,
-      "sourceName": "GitHub 新项目",
-      "createdAt": "2026-11-25T07:28:51Z",
-      "pushedAt": "2026-12-13T06:28:08Z",
-      "active": true,
-      "firstSeenAt": "2026-12-09T07:25:40.165Z",
-      "lastSeenAt": "2026-12-13T09:53:45.355Z",
-      "change24h": null,
-      "change7d": null,
-      "history": [
-        {
-          "at": "2026-12-09T07:25:40.165Z",
-          "stars": 6776
-        },
-        {
-          "at": "2026-12-10T10:59:29.369Z",
-          "stars": 6932
-        },
-        {
-          "at": "2026-12-11T11:53:18.547Z",
-          "stars": 7030
-        },
-        {
-          "at": "2026-12-12T12:05:03.912Z",
-          "stars": 7090
-        },
-        {
-          "at": "2026-12-13T09:53:45.355Z",
-          "stars": 7233
-        }
-      ]
-    },
-    {
-      "fullName": "Leonxlnx/earshot",
-      "url": "https://github.com/Leonxlnx/earshot",
-      "description": "Sound effects for coding agents: ask in plain words and earshot renders the sound in code. CPU-only, no audio model, open source.",
-      "language": "Python",
-      "stars": 7018,
-      "starsToday": null,
-      "sourceName": "GitHub 新项目",
-      "createdAt": "2026-10-15T06:52:46Z",
-      "pushedAt": "2026-11-22T00:30:14Z",
-      "active": true,
-      "firstSeenAt": "2026-12-10T10:59:29.369Z",
-      "lastSeenAt": "2026-12-13T09:53:45.355Z",
-      "change24h": null,
-      "change7d": null,
-      "history": [
-        {
-          "at": "2026-12-10T10:59:29.369Z",
-          "stars": 6834
-        },
-        {
-          "at": "2026-12-11T11:53:18.547Z",
-          "stars": 6899
-        },
-        {
-          "at": "2026-12-12T12:05:03.912Z",
-          "stars": 6962
-        },
-        {
-          "at": "2026-12-13T09:53:45.355Z",
-          "stars": 7018
-        }
-      ]
-    },
-    {
-      "fullName": "QingYunA/answer-me-with-html",
-      "url": "https://github.com/QingYunA/answer-me-with-html",
-      "description": "Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。",
-      "language": "JavaScript",
-      "stars": 6949,
-      "starsToday": null,
-      "sourceName": "GitHub 新项目",
-      "createdAt": "2026-10-02T09:57:40Z",
-      "pushedAt": "2026-12-09T19:54:28Z",
-      "active": true,
-      "firstSeenAt": "2026-12-08T07:59:07.411Z",
-      "lastSeenAt": "2026-12-13T09:53:45.355Z",
-      "change24h": null,
-      "change7d": null,
-      "history": [
-        {
-          "at": "2026-12-08T07:59:07.411Z",
-          "stars": 6880
-        },
-        {
-          "at": "2026-12-09T07:25:40.165Z",
-          "stars": 6890
-        },
-        {
-          "at": "2026-12-10T10:59:29.369Z",
-          "stars": 6911
-        },
-        {
-          "at": "2026-12-11T11:53:18.547Z",
-          "stars": 6924
-        },
-        {
-          "at": "2026-12-12T12:05:03.912Z",
-          "stars": 6938
-        },
-        {
-          "at": "2026-12-13T09:53:45.355Z",
-          "stars": 6949
-        }
-      ]
-    },
-    {
-      "fullName": "nexu-io/opengame",
-      "url": "https://github.com/nexu-io/opengame",
-      "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
-      "language": "TypeScript",
-      "stars": 6796,
-      "starsToday": null,
-      "sourceName": "GitHub 新项目",
-      "createdAt": "2026-11-25T10:35:45Z",
-      "pushedAt": "2026-12-13T09:45:56Z",
-      "active": true,
-      "firstSeenAt": "2026-12-11T11:53:18.547Z",
-      "lastSeenAt": "2026-12-13T09:53:45.355Z",
-      "change24h": null,
-      "change7d": null,
-      "history": [
-        {
-          "at": "2026-12-11T11:53:18.547Z",
-          "stars": 6679
-        },
-        {
-          "at": "2026-12-12T12:05:03.912Z",
-          "stars": 6750
-        },
-        {
-          "at": "2026-12-13T09:53:45.355Z",
-          "stars": 6796
-        }
-      ]
-    },
-    {
-      "fullName": "HKUDS/Game-Anything",
-      "url": "https://github.com/HKUDS/Game-Anything",
-      "description": "Game-Anything: Play Games. Learn Anything",
-      "language": "JavaScript",
-      "stars": 6726,
-      "starsToday": null,
-      "sourceName": "GitHub 新项目",
-      "createdAt": "2026-12-06T05:12:35Z",
-      "pushedAt": "2026-12-13T09:29:44Z",
-      "active": true,
-      "firstSeenAt": "2026-12-12T12:05:03.912Z",
-      "lastSeenAt": "2026-12-13T09:53:45.355Z",
-      "change24h": null,
-      "change7d": null,
-      "history": [
-        {
-          "at": "2026-12-12T12:05:03.912Z",
-          "stars": 6362
-        },
-        {
-          "at": "2026-12-13T09:53:45.355Z",
-          "stars": 6726
-        }
-      ]
-    },
-    {
-      "fullName": "vava-nessa/free-coding-models",
-      "url": "https://github.com/vava-nessa/free-coding-models",
-      "description": "Find, benchmark and install in CLI 170+ FREE coding LLM models across 15+ providers in real time",
-      "language": "HTML",
-      "stars": 2998,
-      "starsToday": null,
-      "sourceName": "GitHub 新项目",
-      "createdAt": "2026-02-20T23:12:50Z",
-      "pushedAt": "2026-12-07T18:06:23Z",
-      "active": true,
-      "firstSeenAt": "2026-11-25T18:41:18.685Z",
-      "lastSeenAt": "2026-12-13T09:53:45.355Z",
-      "change24h": null,
-      "change7d": null,
-      "history": [
-        {
-          "at": "2026-11-25T18:41:18.685Z",
-          "stars": 2949
-        },
-        {
-          "at": "2026-12-02T09:38:26.771Z",
-          "stars": 2962
-        },
-        {
-          "at": "2026-12-07T02:28:48.571Z",
-          "stars": 2973
-        },
-        {
-          "at": "2026-12-07T03:56:44.538Z",
-          "stars": 2973
-        },
-        {
-          "at": "2026-12-08T07:59:07.411Z",
-          "stars": 2976
-        },
-        {
-          "at": "2026-12-09T07:25:40.165Z",
-          "stars": 2980
-        },
-        {
-          "at": "2026-12-10T10:59:29.369Z",
-          "stars": 2985
-        },
-        {
-          "at": "2026-12-11T11:53:18.547Z",
-          "stars": 2989
-        },
-        {
-          "at": "2026-12-12T12:05:03.912Z",
-          "stars": 2992
-        },
-        {
-          "at": "2026-12-13T09:53:45.355Z",
-          "stars": 2998
-        }
-      ]
-    },
-    {
-      "fullName": "fengyiqicoder/awesome-fable-5.2",
-      "url": "https://github.com/fengyiqicoder/awesome-fable-5.2",
-      "description": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 309 live works (every link checked) + 179 video demos, each with a GIF preview and creator credit. Updated daily.",
-      "language": null,
-      "stars": 2520,
-      "starsToday": null,
-      "sourceName": "GitHub 新项目",
-      "createdAt": "2026-11-10T13:56:30Z",
-      "pushedAt": "2026-12-12T01:42:37Z",
-      "active": true,
-      "firstSeenAt": "2026-12-02T09:38:26.771Z",
-      "lastSeenAt": "2026-12-13T09:53:45.355Z",
-      "change24h": null,
-      "change7d": null,
-      "history": [
-        {
-          "at": "2026-12-02T09:38:26.771Z",
-          "stars": 1780
-        },
-        {
-          "at": "2026-12-07T02:28:48.571Z",
-          "stars": 2061
-        },
-        {
-          "at": "2026-12-07T03:56:44.538Z",
-          "stars": 2072
-        },
-        {
-          "at": "2026-12-08T07:59:07.411Z",
-          "stars": 2191
-        },
-        {
-          "at": "2026-12-09T07:25:40.165Z",
-          "stars": 2319
-        },
-        {
-          "at": "2026-12-10T10:59:29.369Z",
-          "stars": 2431
-        },
-        {
-          "at": "2026-12-11T11:53:18.547Z",
-          "stars": 2485
-        },
-        {
-          "at": "2026-12-12T12:05:03.912Z",
-          "stars": 2501
-        },
-        {
-          "at": "2026-12-13T09:53:45.355Z",
-          "stars": 2520
-        }
-      ]
-    },
-    {
-      "fullName": "jwadow/kiro-gateway",
-      "url": "https://github.com/jwadow/kiro-gateway",
-      "description": "👻 Proxy API gateway for Kiro IDE & CLI (Amazon Q Developer / AWS CodeWhisperer). Use free Claude models with any client.",
-      "language": "Python",
-      "stars": 2370,
-      "starsToday": null,
-      "sourceName": "GitHub 新项目",
-      "createdAt": "2025-12-13T00:36:49Z",
-      "pushedAt": "2026-05-18T19:35:19Z",
-      "active": true,
-      "firstSeenAt": "2026-11-25T18:41:18.685Z",
-      "lastSeenAt": "2026-12-13T09:53:45.355Z",
-      "change24h": null,
-      "change7d": null,
-      "history": [
-        {
-          "at": "2026-11-25T18:41:18.685Z",
-          "stars": 2361
-        },
-        {
-          "at": "2026-12-02T09:38:26.771Z",
-          "stars": 2365
-        },
-        {
-          "at": "2026-12-07T02:28:48.571Z",
-          "stars": 2368
-        },
-        {
-          "at": "2026-12-07T03:56:44.538Z",
-          "stars": 2368
-        },
-        {
-          "at": "2026-12-08T07:59:07.411Z",
-          "stars": 2368
-        },
-        {
-          "at": "2026-12-09T07:25:40.165Z",
-          "stars": 2368
-        },
-        {
-          "at": "2026-12-10T10:59:29.369Z",
-          "stars": 2371
-        },
-        {
-          "at": "2026-12-11T11:53:18.547Z",
-          "stars": 2368
-        },
-        {
-          "at": "2026-12-12T12:05:03.912Z",
-          "stars": 2368
-        },
-        {
-          "at": "2026-12-13T09:53:45.355Z",
-          "stars": 2370
-        }
-      ]
-    },
-    {
-      "fullName": "Amm1rr/WebAI-to-API",
-      "url": "https://github.com/Amm1rr/WebAI-to-API",
-      "description": "Webchat to API",
-      "language": "Python",
-      "stars": 1416,
-      "starsToday": null,
-      "sourceName": "GitHub 新项目",
-      "createdAt": "2023-07-22T21:06:30Z",
-      "pushedAt": "2026-11-01T12:55:29Z",
-      "active": true,
-      "firstSeenAt": "2026-11-25T18:41:18.685Z",
-      "lastSeenAt": "2026-12-13T09:53:45.355Z",
-      "change24h": null,
-      "change7d": null,
-      "history": [
-        {
-          "at": "2026-11-25T18:41:18.685Z",
-          "stars": 1413
-        },
-        {
-          "at": "2026-12-02T09:38:26.771Z",
-          "stars": 1413
-        },
-        {
-          "at": "2026-12-07T02:28:48.571Z",
-          "stars": 1413
-        },
-        {
-          "at": "2026-12-07T03:56:44.538Z",
-          "stars": 1413
-        },
-        {
-          "at": "2026-12-08T07:59:07.411Z",
-          "stars": 1414
-        },
-        {
-          "at": "2026-12-09T07:25:40.165Z",
-          "stars": 1413
-        },
-        {
-          "at": "2026-12-10T10:59:29.369Z",
-          "stars": 1414
-        },
-        {
-          "at": "2026-12-11T11:53:18.547Z",
-          "stars": 1416
-        },
-        {
-          "at": "2026-12-12T12:05:03.912Z",
-          "stars": 1416
-        },
-        {
-          "at": "2026-12-13T09:53:45.355Z",
-          "stars": 1416
-        }
-      ]
-    },
-    {
-      "fullName": "blendi-remade/dioramas",
-      "url": "https://github.com/blendi-remade/dioramas",
-      "description": "A free, open-source framework for cinematic, interactive 3D websites with AI-generated assets (Nano Banana 2 + Meshy 7.1 on fal). 20 example sites.",
-      "language": "JavaScript",
-      "stars": 1002,
-      "starsToday": null,
-      "sourceName": "GitHub 新项目",
-      "createdAt": "2026-09-30T00:07:56Z",
-      "pushedAt": "2026-09-30T00:10:22Z",
-      "active": true,
-      "firstSeenAt": "2026-11-25T18:41:18.685Z",
-      "lastSeenAt": "2026-12-13T09:53:45.355Z",
-      "change24h": null,
-      "change7d": null,
-      "history": [
-        {
-          "at": "2026-11-25T18:41:18.685Z",
-          "stars": 963
-        },
-        {
-          "at": "2026-12-02T09:38:26.771Z",
-          "stars": 979
-        },
-        {
-          "at": "2026-12-07T02:28:48.571Z",
-          "stars": 989
-        },
-        {
-          "at": "2026-12-07T03:56:44.538Z",
-          "stars": 989
-        },
-        {
-          "at": "2026-12-08T07:59:07.411Z",
-          "stars": 993
-        },
-        {
-          "at": "2026-12-09T07:25:40.165Z",
-          "stars": 993
-        },
-        {
-          "at": "2026-12-10T10:59:29.369Z",
-          "stars": 995
-        },
-        {
-          "at": "2026-12-11T11:53:18.547Z",
-          "stars": 996
-        },
-        {
-          "at": "2026-12-12T12:05:03.912Z",
-          "stars": 1000
-        },
-        {
-          "at": "2026-12-13T09:53:45.355Z",
-          "stars": 1002
-        }
-      ]
-    },
-    {
-      "fullName": "dalisoft/awesome-hosting",
-      "url": "https://github.com/dalisoft/awesome-hosting",
-      "description": "List of awesome hosting sorted by minimal plan price",
-      "language": null,
-      "stars": 981,
-      "starsToday": null,
-      "sourceName": "GitHub 新项目",
-      "createdAt": "2019-05-31T12:27:02Z",
-      "pushedAt": "2026-12-10T13:37:06Z",
-      "active": true,
-      "firstSeenAt": "2026-11-25T18:41:18.685Z",
-      "lastSeenAt": "2026-12-13T09:53:45.355Z",
-      "change24h": null,
-      "change7d": null,
-      "history": [
-        {
-          "at": "2026-11-25T18:41:18.685Z",
-          "stars": 973
-        },
-        {
-          "at": "2026-12-02T09:38:26.771Z",
-          "stars": 974
-        },
-        {
-          "at": "2026-12-07T02:28:48.571Z",
-          "stars": 980
-        },
-        {
-          "at": "2026-12-07T03:56:44.538Z",
-          "stars": 980
-        },
-        {
-          "at": "2026-12-08T07:59:07.411Z",
-          "stars": 980
-        },
-        {
-          "at": "2026-12-09T07:25:40.165Z",
-          "stars": 980
-        },
-        {
-          "at": "2026-12-10T10:59:29.369Z",
-          "stars": 981
-        },
-        {
-          "at": "2026-12-11T11:53:18.547Z",
-          "stars": 981
-        },
-        {
-          "at": "2026-12-12T12:05:03.912Z",
-          "stars": 981
-        },
-        {
-          "at": "2026-12-13T09:53:45.355Z",
-          "stars": 981
-        }
-      ]
-    },
-    {
-      "fullName": "RockChinQ/free-one-api",
-      "url": "https://github.com/RockChinQ/free-one-api",
-      "description": "LLM 逆向工程接口管理 | 通过标准 OpenAI API 访问 ChatGPT / gpt4free / Bard / Claude / HuggingChat / 通义千问 等 AI 的破解版 || ChatGPT reverse engineering API management | Access all reverse engineered LLM libs by standard OpenAI API format  || 免费 ChatGPT Free GPT LLM API | 逆向工程 转 OpenAI API | converts all llm libs to OpenAI API",
-      "language": "Rust",
-      "stars": 968,
-      "starsToday": null,
-      "sourceName": "GitHub 新项目",
-      "createdAt": "2023-09-14T03:16:35Z",
-      "pushedAt": "2026-11-21T02:29:20Z",
-      "active": true,
-      "firstSeenAt": "2026-11-25T18:41:18.685Z",
-      "lastSeenAt": "2026-12-13T09:53:45.355Z",
-      "change24h": null,
-      "change7d": null,
-      "history": [
-        {
-          "at": "2026-11-25T18:41:18.685Z",
-          "stars": 958
-        },
-        {
-          "at": "2026-12-02T09:38:26.771Z",
-          "stars": 959
-        },
-        {
-          "at": "2026-12-07T02:28:48.571Z",
-          "stars": 962
-        },
-        {
-          "at": "2026-12-07T03:56:44.538Z",
-          "stars": 962
-        },
-        {
-          "at": "2026-12-08T07:59:07.411Z",
-          "stars": 962
-        },
-        {
-          "at": "2026-12-09T07:25:40.165Z",
-          "stars": 963
-        },
-        {
-          "at": "2026-12-10T10:59:29.369Z",
-          "stars": 964
-        },
-        {
-          "at": "2026-12-11T11:53:18.547Z",
-          "stars": 966
-        },
-        {
-          "at": "2026-12-12T12:05:03.912Z",
-          "stars": 966
-        },
-        {
-          "at": "2026-12-13T09:53:45.355Z",
-          "stars": 968
-        }
-      ]
-    },
-    {
-      "fullName": "flexpilot-ai/vscode-extension",
-      "url": "https://github.com/flexpilot-ai/vscode-extension",
-      "description": "Flexpilot - Open-Source, Native and a True GitHub Copilot Alternative for VS Code",
-      "language": "TypeScript",
-      "stars": 811,
-      "starsToday": null,
-      "sourceName": "GitHub 新项目",
-      "createdAt": "2024-11-01T09:45:08Z",
-      "pushedAt": "2025-02-01T17:09:17Z",
-      "active": true,
-      "firstSeenAt": "2026-11-25T18:41:18.685Z",
-      "lastSeenAt": "2026-12-13T09:53:45.355Z",
-      "change24h": null,
-      "change7d": null,
-      "history": [
-        {
-          "at": "2026-11-25T18:41:18.685Z",
-          "stars": 810
-        },
-        {
-          "at": "2026-12-02T09:38:26.771Z",
-          "stars": 810
-        },
-        {
-          "at": "2026-12-07T02:28:48.571Z",
-          "stars": 810
-        },
-        {
-          "at": "2026-12-07T03:56:44.538Z",
-          "stars": 810
-        },
-        {
-          "at": "2026-12-08T07:59:07.411Z",
-          "stars": 810
-        },
-        {
-          "at": "2026-12-09T07:25:40.165Z",
-          "stars": 811
-        },
-        {
-          "at": "2026-12-10T10:59:29.369Z",
-          "stars": 811
-        },
-        {
-          "at": "2026-12-11T11:53:18.547Z",
-          "stars": 811
-        },
-        {
-          "at": "2026-12-12T12:05:03.912Z",
-          "stars": 811
         },
         {
-          "at": "2026-12-13T09:53:45.355Z",
-          "stars": 811
+          "at": "2026-12-14T10:23:59.097Z",
+          "stars": 15246
         }
       ]
     },
@@ -1608,16 +828,16 @@
       "url": "https://github.com/patch-gg/anymove",
       "description": "Motion capture for any creature from one AI video: two cameras in one frame, a DINOv2 joint reader, the rig fitted in both views, a GLB out.",
       "language": "Python",
-      "stars": 726,
+      "stars": 779,
       "starsToday": null,
       "sourceName": "GitHub 新项目",
       "createdAt": "2026-10-27T08:00:42Z",
       "pushedAt": "2026-11-13T08:43:41Z",
       "active": true,
       "firstSeenAt": "2026-11-25T18:41:18.685Z",
-      "lastSeenAt": "2026-12-13T09:53:45.355Z",
-      "change24h": null,
-      "change7d": null,
+      "lastSeenAt": "2026-12-14T10:23:59.097Z",
+      "change24h": 53,
+      "change7d": 66,
       "history": [
         {
           "at": "2026-11-25T18:41:18.685Z",
@@ -1658,48 +878,300 @@
         {
           "at": "2026-12-13T09:53:45.355Z",
           "stars": 726
+        },
+        {
+          "at": "2026-12-14T10:23:59.097Z",
+          "stars": 779
         }
       ]
     },
     {
-      "fullName": "onuncapca1973/patchmind-free-api-for-blender",
-      "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
-      "description": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
-      "language": null,
-      "stars": 716,
+      "fullName": "mdiri-ai/SoduWork",
+      "url": "https://github.com/mdiri-ai/SoduWork",
+      "description": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
+      "language": "JavaScript",
+      "stars": 10559,
       "starsToday": null,
       "sourceName": "GitHub 新项目",
-      "createdAt": "2026-12-07T11:16:52Z",
-      "pushedAt": "2026-12-11T22:32:34Z",
+      "createdAt": "2026-10-29T02:43:14Z",
+      "pushedAt": "2026-12-14T10:22:51Z",
       "active": true,
-      "firstSeenAt": "2026-12-08T07:59:07.411Z",
-      "lastSeenAt": "2026-12-13T09:53:45.355Z",
-      "change24h": null,
-      "change7d": null,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-12-14T10:23:59.097Z",
+      "change24h": 39,
+      "change7d": 347,
       "history": [
         {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 8070
+        },
+        {
+          "at": "2026-12-07T02:28:48.571Z",
+          "stars": 10209
+        },
+        {
+          "at": "2026-12-07T03:56:44.538Z",
+          "stars": 10212
+        },
+        {
           "at": "2026-12-08T07:59:07.411Z",
-          "stars": 444
+          "stars": 10304
         },
         {
           "at": "2026-12-09T07:25:40.165Z",
-          "stars": 694
+          "stars": 10325
         },
         {
           "at": "2026-12-10T10:59:29.369Z",
-          "stars": 714
+          "stars": 10403
         },
         {
           "at": "2026-12-11T11:53:18.547Z",
-          "stars": 715
+          "stars": 10480
         },
         {
           "at": "2026-12-12T12:05:03.912Z",
-          "stars": 716
+          "stars": 10496
         },
         {
           "at": "2026-12-13T09:53:45.355Z",
-          "stars": 716
+          "stars": 10520
+        },
+        {
+          "at": "2026-12-14T10:23:59.097Z",
+          "stars": 10559
+        }
+      ]
+    },
+    {
+      "fullName": "fengyiqicoder/awesome-fable-5.2",
+      "url": "https://github.com/fengyiqicoder/awesome-fable-5.2",
+      "description": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 309 live works (every link checked) + 179 video demos, each with a GIF preview and creator credit. Updated daily.",
+      "language": null,
+      "stars": 2556,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-11-10T13:56:30Z",
+      "pushedAt": "2026-12-12T01:42:37Z",
+      "active": true,
+      "firstSeenAt": "2026-12-02T09:38:26.771Z",
+      "lastSeenAt": "2026-12-14T10:23:59.097Z",
+      "change24h": 36,
+      "change7d": 484,
+      "history": [
+        {
+          "at": "2026-12-02T09:38:26.771Z",
+          "stars": 1780
+        },
+        {
+          "at": "2026-12-07T02:28:48.571Z",
+          "stars": 2061
+        },
+        {
+          "at": "2026-12-07T03:56:44.538Z",
+          "stars": 2072
+        },
+        {
+          "at": "2026-12-08T07:59:07.411Z",
+          "stars": 2191
+        },
+        {
+          "at": "2026-12-09T07:25:40.165Z",
+          "stars": 2319
+        },
+        {
+          "at": "2026-12-10T10:59:29.369Z",
+          "stars": 2431
+        },
+        {
+          "at": "2026-12-11T11:53:18.547Z",
+          "stars": 2485
+        },
+        {
+          "at": "2026-12-12T12:05:03.912Z",
+          "stars": 2501
+        },
+        {
+          "at": "2026-12-13T09:53:45.355Z",
+          "stars": 2520
+        },
+        {
+          "at": "2026-12-14T10:23:59.097Z",
+          "stars": 2556
+        }
+      ]
+    },
+    {
+      "fullName": "wangzan101/Mika",
+      "url": "https://github.com/wangzan101/Mika",
+      "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
+      "language": "Kotlin",
+      "stars": 11368,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-10-29T14:34:07Z",
+      "pushedAt": "2026-12-14T10:19:31Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-12-14T10:23:59.097Z",
+      "change24h": 32,
+      "change7d": 459,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 9981
+        },
+        {
+          "at": "2026-12-07T02:28:48.571Z",
+          "stars": 10900
+        },
+        {
+          "at": "2026-12-07T03:56:44.538Z",
+          "stars": 10909
+        },
+        {
+          "at": "2026-12-08T07:59:07.411Z",
+          "stars": 10996
+        },
+        {
+          "at": "2026-12-09T07:25:40.165Z",
+          "stars": 11065
+        },
+        {
+          "at": "2026-12-10T10:59:29.369Z",
+          "stars": 11200
+        },
+        {
+          "at": "2026-12-11T11:53:18.547Z",
+          "stars": 11253
+        },
+        {
+          "at": "2026-12-12T12:05:03.912Z",
+          "stars": 11303
+        },
+        {
+          "at": "2026-12-13T09:53:45.355Z",
+          "stars": 11336
+        },
+        {
+          "at": "2026-12-14T10:23:59.097Z",
+          "stars": 11368
+        }
+      ]
+    },
+    {
+      "fullName": "KKKKhazix/agent-autoloop",
+      "url": "https://github.com/KKKKhazix/agent-autoloop",
+      "description": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
+      "language": "TypeScript",
+      "stars": 7405,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-11-03T08:02:11Z",
+      "pushedAt": "2026-12-14T01:24:16Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-12-14T10:23:59.097Z",
+      "change24h": 31,
+      "change7d": 220,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 6544
+        },
+        {
+          "at": "2026-12-07T02:28:48.571Z",
+          "stars": 7181
+        },
+        {
+          "at": "2026-12-07T03:56:44.538Z",
+          "stars": 7185
+        },
+        {
+          "at": "2026-12-08T07:59:07.411Z",
+          "stars": 7247
+        },
+        {
+          "at": "2026-12-09T07:25:40.165Z",
+          "stars": 7280
+        },
+        {
+          "at": "2026-12-10T10:59:29.369Z",
+          "stars": 7323
+        },
+        {
+          "at": "2026-12-11T11:53:18.547Z",
+          "stars": 7340
+        },
+        {
+          "at": "2026-12-12T12:05:03.912Z",
+          "stars": 7359
+        },
+        {
+          "at": "2026-12-13T09:53:45.355Z",
+          "stars": 7374
+        },
+        {
+          "at": "2026-12-14T10:23:59.097Z",
+          "stars": 7405
+        }
+      ]
+    },
+    {
+      "fullName": "vercel-labs/ui",
+      "url": "https://github.com/vercel-labs/ui",
+      "description": "A library of behaviors for agents to build and drive the next generation of user interfaces.",
+      "language": "TypeScript",
+      "stars": 9015,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-10-26T17:39:27Z",
+      "pushedAt": "2026-12-12T16:00:57Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-12-14T10:23:59.097Z",
+      "change24h": 26,
+      "change7d": 319,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 7475
+        },
+        {
+          "at": "2026-12-07T02:28:48.571Z",
+          "stars": 8694
+        },
+        {
+          "at": "2026-12-07T03:56:44.538Z",
+          "stars": 8696
+        },
+        {
+          "at": "2026-12-08T07:59:07.411Z",
+          "stars": 8765
+        },
+        {
+          "at": "2026-12-09T07:25:40.165Z",
+          "stars": 8811
+        },
+        {
+          "at": "2026-12-10T10:59:29.369Z",
+          "stars": 8868
+        },
+        {
+          "at": "2026-12-11T11:53:18.547Z",
+          "stars": 8918
+        },
+        {
+          "at": "2026-12-12T12:05:03.912Z",
+          "stars": 8966
+        },
+        {
+          "at": "2026-12-13T09:53:45.355Z",
+          "stars": 8989
+        },
+        {
+          "at": "2026-12-14T10:23:59.097Z",
+          "stars": 9015
         }
       ]
     },
@@ -1708,16 +1180,16 @@
       "url": "https://github.com/wzc520pyfm/open-intelligent-ui",
       "description": "Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.",
       "language": "TypeScript",
-      "stars": 649,
+      "stars": 666,
       "starsToday": null,
       "sourceName": "GitHub 新项目",
       "createdAt": "2026-11-22T06:22:10Z",
       "pushedAt": "2026-11-30T09:36:06Z",
       "active": true,
       "firstSeenAt": "2026-12-07T02:28:48.571Z",
-      "lastSeenAt": "2026-12-13T09:53:45.355Z",
-      "change24h": null,
-      "change7d": null,
+      "lastSeenAt": "2026-12-14T10:23:59.097Z",
+      "change24h": 17,
+      "change7d": 250,
       "history": [
         {
           "at": "2026-12-07T02:28:48.571Z",
@@ -1750,6 +1222,56 @@
         {
           "at": "2026-12-13T09:53:45.355Z",
           "stars": 649
+        },
+        {
+          "at": "2026-12-14T10:23:59.097Z",
+          "stars": 666
+        }
+      ]
+    },
+    {
+      "fullName": "QingYunA/answer-me-with-html",
+      "url": "https://github.com/QingYunA/answer-me-with-html",
+      "description": "Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。",
+      "language": "JavaScript",
+      "stars": 6959,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-10-02T09:57:40Z",
+      "pushedAt": "2026-12-14T07:40:37Z",
+      "active": true,
+      "firstSeenAt": "2026-12-08T07:59:07.411Z",
+      "lastSeenAt": "2026-12-14T10:23:59.097Z",
+      "change24h": 10,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-12-08T07:59:07.411Z",
+          "stars": 6880
+        },
+        {
+          "at": "2026-12-09T07:25:40.165Z",
+          "stars": 6890
+        },
+        {
+          "at": "2026-12-10T10:59:29.369Z",
+          "stars": 6911
+        },
+        {
+          "at": "2026-12-11T11:53:18.547Z",
+          "stars": 6924
+        },
+        {
+          "at": "2026-12-12T12:05:03.912Z",
+          "stars": 6938
+        },
+        {
+          "at": "2026-12-13T09:53:45.355Z",
+          "stars": 6949
+        },
+        {
+          "at": "2026-12-14T10:23:59.097Z",
+          "stars": 6959
         }
       ]
     },
@@ -1758,16 +1280,16 @@
       "url": "https://github.com/IgorAherne/Spellcast3d",
       "description": "Generate high-quality 3D assets. Fast \"image->3d->retopo->texture\" pipeline. For game devs with 8GB+ vram",
       "language": "Python",
-      "stars": 479,
+      "stars": 484,
       "starsToday": null,
       "sourceName": "GitHub 新项目",
       "createdAt": "2026-11-25T00:49:15Z",
-      "pushedAt": "2026-12-11T19:17:03Z",
+      "pushedAt": "2026-12-13T17:50:19Z",
       "active": true,
       "firstSeenAt": "2026-12-07T02:28:48.571Z",
-      "lastSeenAt": "2026-12-13T09:53:45.355Z",
-      "change24h": null,
-      "change7d": null,
+      "lastSeenAt": "2026-12-14T10:23:59.097Z",
+      "change24h": 5,
+      "change7d": 59,
       "history": [
         {
           "at": "2026-12-07T02:28:48.571Z",
@@ -1800,6 +1322,134 @@
         {
           "at": "2026-12-13T09:53:45.355Z",
           "stars": 479
+        },
+        {
+          "at": "2026-12-14T10:23:59.097Z",
+          "stars": 484
+        }
+      ]
+    },
+    {
+      "fullName": "vava-nessa/free-coding-models",
+      "url": "https://github.com/vava-nessa/free-coding-models",
+      "description": "Find, benchmark and install in CLI 170+ FREE coding LLM models across 15+ providers in real time",
+      "language": "HTML",
+      "stars": 3000,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-02-20T23:12:50Z",
+      "pushedAt": "2026-12-14T04:32:12Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-12-14T10:23:59.097Z",
+      "change24h": 2,
+      "change7d": 27,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 2949
+        },
+        {
+          "at": "2026-12-02T09:38:26.771Z",
+          "stars": 2962
+        },
+        {
+          "at": "2026-12-07T02:28:48.571Z",
+          "stars": 2973
+        },
+        {
+          "at": "2026-12-07T03:56:44.538Z",
+          "stars": 2973
+        },
+        {
+          "at": "2026-12-08T07:59:07.411Z",
+          "stars": 2976
+        },
+        {
+          "at": "2026-12-09T07:25:40.165Z",
+          "stars": 2980
+        },
+        {
+          "at": "2026-12-10T10:59:29.369Z",
+          "stars": 2985
+        },
+        {
+          "at": "2026-12-11T11:53:18.547Z",
+          "stars": 2989
+        },
+        {
+          "at": "2026-12-12T12:05:03.912Z",
+          "stars": 2992
+        },
+        {
+          "at": "2026-12-13T09:53:45.355Z",
+          "stars": 2998
+        },
+        {
+          "at": "2026-12-14T10:23:59.097Z",
+          "stars": 3000
+        }
+      ]
+    },
+    {
+      "fullName": "Amm1rr/WebAI-to-API",
+      "url": "https://github.com/Amm1rr/WebAI-to-API",
+      "description": "Webchat to API",
+      "language": "Python",
+      "stars": 1418,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2023-07-22T21:06:30Z",
+      "pushedAt": "2026-11-01T12:55:29Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-12-14T10:23:59.097Z",
+      "change24h": 2,
+      "change7d": 5,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 1413
+        },
+        {
+          "at": "2026-12-02T09:38:26.771Z",
+          "stars": 1413
+        },
+        {
+          "at": "2026-12-07T02:28:48.571Z",
+          "stars": 1413
+        },
+        {
+          "at": "2026-12-07T03:56:44.538Z",
+          "stars": 1413
+        },
+        {
+          "at": "2026-12-08T07:59:07.411Z",
+          "stars": 1414
+        },
+        {
+          "at": "2026-12-09T07:25:40.165Z",
+          "stars": 1413
+        },
+        {
+          "at": "2026-12-10T10:59:29.369Z",
+          "stars": 1414
+        },
+        {
+          "at": "2026-12-11T11:53:18.547Z",
+          "stars": 1416
+        },
+        {
+          "at": "2026-12-12T12:05:03.912Z",
+          "stars": 1416
+        },
+        {
+          "at": "2026-12-13T09:53:45.355Z",
+          "stars": 1416
+        },
+        {
+          "at": "2026-12-14T10:23:59.097Z",
+          "stars": 1418
         }
       ]
     },
@@ -1808,16 +1458,16 @@
       "url": "https://github.com/beckettharriman/openfill",
       "description": "Generative Fill, Remove object, Generative Expand and Text to Image for PhotoCraft and GIMP 3. Free, local, on your own GPU through ComfyUI.",
       "language": "Python",
-      "stars": 387,
+      "stars": 389,
       "starsToday": null,
       "sourceName": "GitHub 新项目",
       "createdAt": "2026-10-14T20:51:20Z",
       "pushedAt": "2026-11-26T20:05:02Z",
       "active": true,
       "firstSeenAt": "2026-12-02T09:38:26.771Z",
-      "lastSeenAt": "2026-12-13T09:53:45.355Z",
-      "change24h": null,
-      "change7d": null,
+      "lastSeenAt": "2026-12-14T10:23:59.097Z",
+      "change24h": 2,
+      "change7d": 11,
       "history": [
         {
           "at": "2026-12-02T09:38:26.771Z",
@@ -1854,6 +1504,370 @@
         {
           "at": "2026-12-13T09:53:45.355Z",
           "stars": 387
+        },
+        {
+          "at": "2026-12-14T10:23:59.097Z",
+          "stars": 389
+        }
+      ]
+    },
+    {
+      "fullName": "dalisoft/awesome-hosting",
+      "url": "https://github.com/dalisoft/awesome-hosting",
+      "description": "List of awesome hosting sorted by minimal plan price",
+      "language": null,
+      "stars": 982,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2019-05-31T12:27:02Z",
+      "pushedAt": "2026-12-14T02:55:00Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-12-14T10:23:59.097Z",
+      "change24h": 1,
+      "change7d": 2,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 973
+        },
+        {
+          "at": "2026-12-02T09:38:26.771Z",
+          "stars": 974
+        },
+        {
+          "at": "2026-12-07T02:28:48.571Z",
+          "stars": 980
+        },
+        {
+          "at": "2026-12-07T03:56:44.538Z",
+          "stars": 980
+        },
+        {
+          "at": "2026-12-08T07:59:07.411Z",
+          "stars": 980
+        },
+        {
+          "at": "2026-12-09T07:25:40.165Z",
+          "stars": 980
+        },
+        {
+          "at": "2026-12-10T10:59:29.369Z",
+          "stars": 981
+        },
+        {
+          "at": "2026-12-11T11:53:18.547Z",
+          "stars": 981
+        },
+        {
+          "at": "2026-12-12T12:05:03.912Z",
+          "stars": 981
+        },
+        {
+          "at": "2026-12-13T09:53:45.355Z",
+          "stars": 981
+        },
+        {
+          "at": "2026-12-14T10:23:59.097Z",
+          "stars": 982
+        }
+      ]
+    },
+    {
+      "fullName": "RockChinQ/free-one-api",
+      "url": "https://github.com/RockChinQ/free-one-api",
+      "description": "LLM 逆向工程接口管理 | 通过标准 OpenAI API 访问 ChatGPT / gpt4free / Bard / Claude / HuggingChat / 通义千问 等 AI 的破解版 || ChatGPT reverse engineering API management | Access all reverse engineered LLM libs by standard OpenAI API format  || 免费 ChatGPT Free GPT LLM API | 逆向工程 转 OpenAI API | converts all llm libs to OpenAI API",
+      "language": "Rust",
+      "stars": 969,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2023-09-14T03:16:35Z",
+      "pushedAt": "2026-11-21T02:29:20Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-12-14T10:23:59.097Z",
+      "change24h": 1,
+      "change7d": 7,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 958
+        },
+        {
+          "at": "2026-12-02T09:38:26.771Z",
+          "stars": 959
+        },
+        {
+          "at": "2026-12-07T02:28:48.571Z",
+          "stars": 962
+        },
+        {
+          "at": "2026-12-07T03:56:44.538Z",
+          "stars": 962
+        },
+        {
+          "at": "2026-12-08T07:59:07.411Z",
+          "stars": 962
+        },
+        {
+          "at": "2026-12-09T07:25:40.165Z",
+          "stars": 963
+        },
+        {
+          "at": "2026-12-10T10:59:29.369Z",
+          "stars": 964
+        },
+        {
+          "at": "2026-12-11T11:53:18.547Z",
+          "stars": 966
+        },
+        {
+          "at": "2026-12-12T12:05:03.912Z",
+          "stars": 966
+        },
+        {
+          "at": "2026-12-13T09:53:45.355Z",
+          "stars": 968
+        },
+        {
+          "at": "2026-12-14T10:23:59.097Z",
+          "stars": 969
+        }
+      ]
+    },
+    {
+      "fullName": "onuncapca1973/patchmind-free-api-for-blender",
+      "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
+      "description": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
+      "language": null,
+      "stars": 717,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-12-07T11:16:52Z",
+      "pushedAt": "2026-12-11T22:32:34Z",
+      "active": true,
+      "firstSeenAt": "2026-12-08T07:59:07.411Z",
+      "lastSeenAt": "2026-12-14T10:23:59.097Z",
+      "change24h": 1,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-12-08T07:59:07.411Z",
+          "stars": 444
+        },
+        {
+          "at": "2026-12-09T07:25:40.165Z",
+          "stars": 694
+        },
+        {
+          "at": "2026-12-10T10:59:29.369Z",
+          "stars": 714
+        },
+        {
+          "at": "2026-12-11T11:53:18.547Z",
+          "stars": 715
+        },
+        {
+          "at": "2026-12-12T12:05:03.912Z",
+          "stars": 716
+        },
+        {
+          "at": "2026-12-13T09:53:45.355Z",
+          "stars": 716
+        },
+        {
+          "at": "2026-12-14T10:23:59.097Z",
+          "stars": 717
+        }
+      ]
+    },
+    {
+      "fullName": "jwadow/kiro-gateway",
+      "url": "https://github.com/jwadow/kiro-gateway",
+      "description": "👻 Proxy API gateway for Kiro IDE & CLI (Amazon Q Developer / AWS CodeWhisperer). Use free Claude models with any client.",
+      "language": "Python",
+      "stars": 2370,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2025-12-13T00:36:49Z",
+      "pushedAt": "2026-05-18T19:35:19Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-12-14T10:23:59.097Z",
+      "change24h": 0,
+      "change7d": 2,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 2361
+        },
+        {
+          "at": "2026-12-02T09:38:26.771Z",
+          "stars": 2365
+        },
+        {
+          "at": "2026-12-07T02:28:48.571Z",
+          "stars": 2368
+        },
+        {
+          "at": "2026-12-07T03:56:44.538Z",
+          "stars": 2368
+        },
+        {
+          "at": "2026-12-08T07:59:07.411Z",
+          "stars": 2368
+        },
+        {
+          "at": "2026-12-09T07:25:40.165Z",
+          "stars": 2368
+        },
+        {
+          "at": "2026-12-10T10:59:29.369Z",
+          "stars": 2371
+        },
+        {
+          "at": "2026-12-11T11:53:18.547Z",
+          "stars": 2368
+        },
+        {
+          "at": "2026-12-12T12:05:03.912Z",
+          "stars": 2368
+        },
+        {
+          "at": "2026-12-13T09:53:45.355Z",
+          "stars": 2370
+        },
+        {
+          "at": "2026-12-14T10:23:59.097Z",
+          "stars": 2370
+        }
+      ]
+    },
+    {
+      "fullName": "flexpilot-ai/vscode-extension",
+      "url": "https://github.com/flexpilot-ai/vscode-extension",
+      "description": "Flexpilot - Open-Source, Native and a True GitHub Copilot Alternative for VS Code",
+      "language": "TypeScript",
+      "stars": 811,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2024-11-01T09:45:08Z",
+      "pushedAt": "2025-02-01T17:09:17Z",
+      "active": true,
+      "firstSeenAt": "2026-11-25T18:41:18.685Z",
+      "lastSeenAt": "2026-12-14T10:23:59.097Z",
+      "change24h": 0,
+      "change7d": 1,
+      "history": [
+        {
+          "at": "2026-11-25T18:41:18.685Z",
+          "stars": 810
+        },
+        {
+          "at": "2026-12-02T09:38:26.771Z",
+          "stars": 810
+        },
+        {
+          "at": "2026-12-07T02:28:48.571Z",
+          "stars": 810
+        },
+        {
+          "at": "2026-12-07T03:56:44.538Z",
+          "stars": 810
+        },
+        {
+          "at": "2026-12-08T07:59:07.411Z",
+          "stars": 810
+        },
+        {
+          "at": "2026-12-09T07:25:40.165Z",
+          "stars": 811
+        },
+        {
+          "at": "2026-12-10T10:59:29.369Z",
+          "stars": 811
+        },
+        {
+          "at": "2026-12-11T11:53:18.547Z",
+          "stars": 811
+        },
+        {
+          "at": "2026-12-12T12:05:03.912Z",
+          "stars": 811
+        },
+        {
+          "at": "2026-12-13T09:53:45.355Z",
+          "stars": 811
+        },
+        {
+          "at": "2026-12-14T10:23:59.097Z",
+          "stars": 811
+        }
+      ]
+    },
+    {
+      "fullName": "qybaihe/bla",
+      "url": "https://github.com/qybaihe/bla",
+      "description": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
+      "language": "TypeScript",
+      "stars": 8818,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-10-25T05:25:45Z",
+      "pushedAt": "2026-12-14T05:49:37Z",
+      "active": true,
+      "firstSeenAt": "2026-12-14T10:23:59.097Z",
+      "lastSeenAt": "2026-12-14T10:23:59.097Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-12-14T10:23:59.097Z",
+          "stars": 8818
+        }
+      ]
+    },
+    {
+      "fullName": "phil-haderer/pxc",
+      "url": "https://github.com/phil-haderer/pxc",
+      "description": "Generative AI for PhotoCraft: text to image, expand, fill, remove, edit and upscale with local AI models through ComfyUI. Results arrive as new layers. Windows, Linux and now also on macOS (beta)",
+      "language": "Python",
+      "stars": 296,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-11-17T11:03:38Z",
+      "pushedAt": "2026-12-12T11:53:31Z",
+      "active": true,
+      "firstSeenAt": "2026-12-14T10:23:59.097Z",
+      "lastSeenAt": "2026-12-14T10:23:59.097Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-12-14T10:23:59.097Z",
+          "stars": 296
+        }
+      ]
+    },
+    {
+      "fullName": "synvia-corp/Open-Higgsfield",
+      "url": "https://github.com/synvia-corp/Open-Higgsfield",
+      "description": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.",
+      "language": "JavaScript",
+      "stars": 294,
+      "starsToday": null,
+      "sourceName": "GitHub 新项目",
+      "createdAt": "2026-12-04T00:36:38Z",
+      "pushedAt": "2026-12-13T08:53:47Z",
+      "active": true,
+      "firstSeenAt": "2026-12-14T10:23:59.097Z",
+      "lastSeenAt": "2026-12-14T10:23:59.097Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-12-14T10:23:59.097Z",
+          "stars": 294
         }
       ]
     },
@@ -2074,6 +2088,40 @@
         {
           "at": "2026-12-02T09:38:26.771Z",
           "stars": 330905
+        }
+      ]
+    },
+    {
+      "fullName": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "stars": 24222,
+      "starsToday": 927,
+      "sourceName": "GitHub 热榜",
+      "createdAt": "2022-12-07T08:48:02Z",
+      "pushedAt": "2026-12-13T09:34:31Z",
+      "active": false,
+      "firstSeenAt": "2026-12-10T10:59:29.369Z",
+      "lastSeenAt": "2026-12-13T09:53:45.355Z",
+      "change24h": null,
+      "change7d": null,
+      "history": [
+        {
+          "at": "2026-12-10T10:59:29.369Z",
+          "stars": 21058
+        },
+        {
+          "at": "2026-12-11T11:53:18.547Z",
+          "stars": 22601
+        },
+        {
+          "at": "2026-12-12T12:05:03.912Z",
+          "stars": 23514
+        },
+        {
+          "at": "2026-12-13T09:53:45.355Z",
+          "stars": 24222
         }
       ]
     },
