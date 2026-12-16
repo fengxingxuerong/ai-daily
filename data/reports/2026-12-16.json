@@ -1,36 +1,16 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-15T16:22:19.032Z",
+  "generatedAt": "2026-12-16T10:02:13.348Z",
   "generatedBy": "fallback",
   "model": "auto-extract",
-  "headline": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+  "headline": "mksglu/context-mode · Free, local plugin that keeps tool output out of your c…",
   "overview": "编辑模型本次不可用（未配置 LLM_API_KEY）。以下按热度与时效排序，保留原始标题与摘要，仅作速览；下一期会自动恢复为完整日报。",
   "topStoryIds": [
-    "e8bb9b5c5c77",
     "c4764ac37ccd",
-    "a519f60a2170"
+    "a519f60a2170",
+    "b3e2e463e3f2"
   ],
   "items": [
-    {
-      "id": "e8bb9b5c5c77",
-      "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
-      "originalTitle": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
-      "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
-      "source": "github",
-      "sourceName": "GitHub 新项目",
-      "url": "https://github.com/qybaihe/bla",
-      "publishedAt": "2026-12-15T15:09:01Z",
-      "tags": [
-        "ai",
-        "llm",
-        "agent"
-      ],
-      "category": "开源项目",
-      "importance": 92,
-      "heat": 8882,
-      "thumbnail": null,
-      "editorNote": ""
-    },
     {
       "id": "c4764ac37ccd",
       "title": "mksglu/context-mode · Free, local plugin that keeps tool output out of your c…",
@@ -39,15 +19,15 @@
       "source": "github",
       "sourceName": "GitHub 热榜",
       "url": "https://github.com/mksglu/context-mode",
-      "publishedAt": "2026-12-15T16:22:18.520Z",
+      "publishedAt": "2026-12-16T10:02:09.776Z",
       "tags": [
         "claude",
         "gemini",
         "agent"
       ],
       "category": "开源项目",
-      "importance": 90,
-      "heat": 970,
+      "importance": 92,
+      "heat": 968,
       "thumbnail": null,
       "editorNote": ""
     },
@@ -59,23 +39,98 @@
       "source": "github",
       "sourceName": "GitHub 新项目",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "publishedAt": "2026-12-15T07:14:56Z",
+      "publishedAt": "2026-12-16T07:18:42Z",
       "tags": [
         "ai",
         "llm",
         "qwen"
       ],
       "category": "开源项目",
-      "importance": 88,
-      "heat": 8472,
+      "importance": 90,
+      "heat": 8638,
       "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "b3e2e463e3f2",
+      "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+      "originalTitle": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Talk, it…",
+      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 12122",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "publishedAt": "2026-12-16T09:47:55Z",
+      "tags": [
+        "agent",
+        "openai"
+      ],
+      "category": "开源项目",
+      "importance": 88,
+      "heat": 12122,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "b086318dbacd",
+      "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+      "originalTitle": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+      "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10467",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/mdiri-ai/SoduWork",
+      "publishedAt": "2026-12-16T07:54:49Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 85,
+      "heat": 10467,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "f72111f2a530",
+      "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+      "originalTitle": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+      "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 11481",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/wangzan101/Mika",
+      "publishedAt": "2026-12-15T23:58:27Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 83,
+      "heat": 11481,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "8e303e90e1e5",
+      "title": "你不是外国AI吗？",
+      "originalTitle": "你不是外国AI吗？",
+      "summary": "视频内容仅供娱乐，不代表对任何AI产品的商业评价或技术评测。角色形象参考来自b站up： @ZipZipPipe @这个刀子真甜 @邦多利素世 @上善无形 @沉默寡言佰佰佰",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV11EUKzNEyX",
+      "publishedAt": "2026-12-15T12:56:35.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "研究论文",
+      "importance": 81,
+      "heat": 596710,
+      "thumbnail": "https://i0.hdslb.com/bfs/archive/ce7c9b7f22fff3655d7b68c15b37fc63e1afdb16.jpg",
       "editorNote": ""
     },
     {
       "id": "e327d0bf7b2b",
       "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
       "originalTitle": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an ind…",
-      "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 27803",
+      "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 29129",
       "source": "github",
       "sourceName": "GitHub 新项目",
       "url": "https://github.com/wrong-nebula/sculta",
@@ -86,101 +141,28 @@
         "mcp"
       ],
       "category": "开源项目",
-      "importance": 85,
-      "heat": 27803,
-      "thumbnail": null,
-      "editorNote": ""
-    },
-    {
-      "id": "b086318dbacd",
-      "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
-      "originalTitle": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
-      "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10437",
-      "source": "github",
-      "sourceName": "GitHub 新项目",
-      "url": "https://github.com/mdiri-ai/SoduWork",
-      "publishedAt": "2026-12-15T15:36:36Z",
-      "tags": [
-        "ai",
-        "agent"
-      ],
-      "category": "开源项目",
-      "importance": 83,
-      "heat": 10437,
-      "thumbnail": null,
-      "editorNote": ""
-    },
-    {
-      "id": "f72111f2a530",
-      "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
-      "originalTitle": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
-      "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 11433",
-      "source": "github",
-      "sourceName": "GitHub 新项目",
-      "url": "https://github.com/wangzan101/Mika",
-      "publishedAt": "2026-12-15T14:35:18Z",
-      "tags": [
-        "ai",
-        "agent"
-      ],
-      "category": "开源项目",
-      "importance": 81,
-      "heat": 11433,
-      "thumbnail": null,
-      "editorNote": ""
-    },
-    {
-      "id": "97c28dfefe84",
-      "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-      "originalTitle": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-      "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 56292",
-      "source": "github",
-      "sourceName": "GitHub 新项目",
-      "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "publishedAt": "2026-12-15T13:59:09Z",
-      "tags": [
-        "deepseek"
-      ],
-      "category": "开源项目",
       "importance": 79,
-      "heat": 56292,
+      "heat": 29129,
       "thumbnail": null,
       "editorNote": ""
     },
     {
-      "id": "315b1944e606",
-      "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
-      "originalTitle": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
-      "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. ·…",
+      "id": "8898dc1fb352",
+      "title": "heygen-com/hyperframes · Open-source AI video editor: edit your own footage, or…",
+      "originalTitle": "heygen-com/hyperframes · Open-source AI video editor: edit your own footage, or…",
+      "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By H…",
       "source": "github",
-      "sourceName": "GitHub 新项目",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "publishedAt": "2026-12-15T16:18:35Z",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "publishedAt": "2026-12-16T10:02:09.776Z",
       "tags": [
-        "ai"
+        "ai",
+        "claude"
       ],
       "category": "开源项目",
       "importance": 77,
-      "heat": 42495,
+      "heat": 3193,
       "thumbnail": null,
-      "editorNote": ""
-    },
-    {
-      "id": "003fdd22ba55",
-      "title": "新 宿 决 战 E01",
-      "originalTitle": "新 宿 决 战 E01",
-      "summary": "AI制作",
-      "source": "bilibili",
-      "sourceName": "B 站热榜",
-      "url": "https://www.bilibili.com/video/BV1zPUczuEFq",
-      "publishedAt": "2026-12-14T14:42:58.000Z",
-      "tags": [
-        "ai"
-      ],
-      "category": "产品应用",
-      "importance": 74,
-      "heat": 909665,
-      "thumbnail": "https://i1.hdslb.com/bfs/archive/0d0dfe2b43e72373d51d1b6828ad23295a437af8.jpg",
       "editorNote": ""
     },
     {
@@ -196,9 +178,45 @@
         "ai"
       ],
       "category": "产品应用",
-      "importance": 72,
-      "heat": 119432,
+      "importance": 74,
+      "heat": 619302,
       "thumbnail": "https://i2.hdslb.com/bfs/archive/44350fc7535a8d635328bead9038b6b102c6ed6c.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "315b1944e606",
+      "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
+      "originalTitle": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
+      "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. ·…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "publishedAt": "2026-12-16T03:24:04Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "开源项目",
+      "importance": 72,
+      "heat": 43374,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "cb364a6f72ab",
+      "title": "鸿蒙这一路走来，连质疑它的方式都更新了",
+      "originalTitle": "鸿蒙这一路走来，连质疑它的方式都更新了",
+      "summary": "本期视频提及的事件以及信息来源如下： 《千行百业与鸿蒙生态同行，共话生态未来》，新华网，2026-12-15 《鸿蒙“过亿”，科技自信赢得市场底气》，新华网，2026-11-25 《AI追赶中美，欧洲还有多少机会？》，环球网，2026-12-04",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1m8UAzFEMx",
+      "publishedAt": "2026-12-15T03:40:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "模型发布",
+      "importance": 70,
+      "heat": 871476,
+      "thumbnail": "https://i0.hdslb.com/bfs/archive/ac4cf26f947d05e7988dc6257e946e204b166337.jpg",
       "editorNote": ""
     },
     {
@@ -214,65 +232,27 @@
         "ai"
       ],
       "category": "模型发布",
-      "importance": 70,
-      "heat": 123466,
+      "importance": 68,
+      "heat": 203701,
       "thumbnail": "https://i0.hdslb.com/bfs/archive/72848163955abc017e9a5fa0bb128d001b8a095d.jpg",
       "editorNote": ""
     },
     {
-      "id": "a37096cc0f65",
-      "title": "【勾指起誓】当我把同一套提示词分别交给gpt和claude做动画，谁更胜一筹？",
-      "originalTitle": "【勾指起誓】当我把同一套提示词分别交给gpt和claude做动画，谁更胜一筹？",
-      "summary": "6.3astra初出茅庐，如果遇到老牌强者opus5.5谁更胜一筹？",
-      "source": "bilibili",
-      "sourceName": "B 站热榜",
-      "url": "https://www.bilibili.com/video/BV1kVCyzWEAd",
-      "publishedAt": "2026-12-13T09:11:05.000Z",
-      "tags": [
-        "gpt",
-        "claude"
-      ],
-      "category": "产品应用",
-      "importance": 68,
-      "heat": 868917,
-      "thumbnail": "https://i2.hdslb.com/bfs/archive/38e7a34312c9ae7cac8384977b141a84914c3ef8.jpg",
-      "editorNote": ""
-    },
-    {
-      "id": "2d99a3143649",
-      "title": "Brazil's Nubank will provide an MCP server for AI agents",
-      "originalTitle": "Brazil's Nubank will provide an MCP server for AI agents",
-      "summary": "Brazil's Nubank will provide an MCP server for AI agents",
+      "id": "e04ac360ed23",
+      "title": "Gemini Decision 2",
+      "originalTitle": "Gemini Decision 2",
+      "summary": "https://artificialanalysis.ai/evaluations/artificial-analysi...",
       "source": "hackernews",
       "sourceName": "Hacker News",
-      "url": "https://nu-mcp.nubank.com.br/?lang=en",
-      "publishedAt": "2026-12-15T01:24:02Z",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
+      "publishedAt": "2026-12-15T22:07:20Z",
       "tags": [
         "ai",
-        "agent",
-        "mcp"
-      ],
-      "category": "智能体",
-      "importance": 66,
-      "heat": 108,
-      "thumbnail": null,
-      "editorNote": ""
-    },
-    {
-      "id": "d1c27358e651",
-      "title": "AI或让癌症3年内迎来突破",
-      "originalTitle": "AI或让癌症3年内迎来突破",
-      "summary": "AI或让癌症3年内迎来突破",
-      "source": "weibo",
-      "sourceName": "微博热搜",
-      "url": "https://s.weibo.com/weibo?q=%23AI%E6%88%96%E8%AE%A9%E7%99%8C%E7%97%873%E5%B9%B4%E5%86%85%E8%BF%8E%E6%9D%A5%E7%AA%81%E7%A0%B4%23",
-      "publishedAt": null,
-      "tags": [
-        "ai"
+        "gemini"
       ],
       "category": "产品应用",
-      "importance": 63,
-      "heat": 873985,
+      "importance": 66,
+      "heat": 423,
       "thumbnail": null,
       "editorNote": ""
     },
@@ -290,81 +270,94 @@
         "agent"
       ],
       "category": "智能体",
-      "importance": 61,
-      "heat": 47,
+      "importance": 63,
+      "heat": 612,
       "thumbnail": null,
       "editorNote": ""
     },
     {
-      "id": "a23d8ac84e77",
-      "title": "Show HN: Grad – open-source post-training stack for developers",
-      "originalTitle": "Show HN: Grad – open-source post-training stack for developers",
-      "summary": "for the last six months we've been training small open-weight models on anonymized llm traces from production environments, and they've been beating astra and…",
+      "id": "2d99a3143649",
+      "title": "Brazil's Nubank will provide an MCP server for AI agents",
+      "originalTitle": "Brazil's Nubank will provide an MCP server for AI agents",
+      "summary": "Brazil's Nubank will provide an MCP server for AI agents",
       "source": "hackernews",
       "sourceName": "Hacker News",
-      "url": "https://github.com/gradiated/grad",
-      "publishedAt": "2026-12-14T17:25:06Z",
-      "tags": [
-        "ai",
-        "llm"
-      ],
-      "category": "产品应用",
-      "importance": 59,
-      "heat": 214,
-      "thumbnail": null,
-      "editorNote": ""
-    },
-    {
-      "id": "5cd025be86c4",
-      "title": "Trained continual learning model on laptop and approached GPT-2 Large on enwik-9",
-      "originalTitle": "Trained continual learning model on laptop and approached GPT-2 Large on enwik-9",
-      "summary": "For the past couple of months I have been working on my mini-AGI ( https://github.com/volotat/mini-AGI ) project that allows me to train quite a substantial LL…",
-      "source": "hackernews",
-      "sourceName": "Hacker News",
-      "url": "https://news.ycombinator.com/item?id=50906813",
-      "publishedAt": "2026-12-15T16:21:31Z",
-      "tags": [
-        "agi",
-        "llm",
-        "gpt"
-      ],
-      "category": "硬件算力",
-      "importance": 57,
-      "heat": 1,
-      "thumbnail": null,
-      "editorNote": ""
-    },
-    {
-      "id": "6276ecf02783",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "originalTitle": "AI use is accelerating. So is the gap between companies.",
-      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprise…",
-      "source": "rss",
-      "sourceName": "OpenAI",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "publishedAt": "2026-12-15T06:00:00.000Z",
+      "url": "https://nu-mcp.nubank.com.br/?lang=en",
+      "publishedAt": "2026-12-15T01:24:02Z",
       "tags": [
         "ai",
         "agent",
-        "agentic"
+        "mcp"
       ],
       "category": "智能体",
+      "importance": 61,
+      "heat": 128,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "69aa693c4a92",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "originalTitle": "AI attack tools are making margin calls on tech debt",
+      "summary": "AI attack tools are making margin calls on tech debt",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
+      "publishedAt": "2026-12-16T03:26:39Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 59,
+      "heat": 220,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "2a27334f1cea",
+      "title": "AI was cheap until we couldn't work without it",
+      "originalTitle": "AI was cheap until we couldn't work without it",
+      "summary": "AI was cheap until we couldn't work without it",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it",
+      "publishedAt": "2026-12-15T21:57:34Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 57,
+      "heat": 246,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "7ee7c86e8640",
+      "title": "Ask HN: Is Hacker News getting slower?",
+      "originalTitle": "Ask HN: Is Hacker News getting slower?",
+      "summary": "Hacker News' speedy navigation is one of my favorite things about the site. In fact, for years HN has been my unofficial internet connectivity test. But for th…",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50910683",
+      "publishedAt": "2026-12-15T21:02:43Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
       "importance": 55,
-      "heat": 0,
+      "heat": 257,
       "thumbnail": null,
       "editorNote": ""
     }
   ],
   "stats": {
-    "fetched": 168,
+    "fetched": 169,
     "selected": 18,
     "sources": {
-      "GitHub 新项目": 7,
-      "GitHub 热榜": 1,
+      "GitHub 热榜": 2,
+      "GitHub 新项目": 6,
       "B 站热榜": 4,
-      "Hacker News": 4,
-      "微博热搜": 1,
-      "OpenAI": 1
+      "Hacker News": 6
     }
   }
 }
