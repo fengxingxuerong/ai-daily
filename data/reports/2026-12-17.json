@@ -1,0 +1,362 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T02:57:25.433Z",
+  "generatedBy": "fallback",
+  "model": "auto-extract",
+  "headline": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+  "overview": "编辑模型本次不可用（未配置 LLM_API_KEY）。以下按热度与时效排序，保留原始标题与摘要，仅作速览；下一期会自动恢复为完整日报。",
+  "topStoryIds": [
+    "a519f60a2170",
+    "cd3fdce6f705",
+    "b3e2e463e3f2"
+  ],
+  "items": [
+    {
+      "id": "a519f60a2170",
+      "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+      "originalTitle": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self…",
+      "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "publishedAt": "2026-12-17T00:30:27Z",
+      "tags": [
+        "ai",
+        "llm",
+        "qwen"
+      ],
+      "category": "开源项目",
+      "importance": 92,
+      "heat": 8746,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "cd3fdce6f705",
+      "title": "女儿更新后变聪明了，聪明全用在偷看电视上【AI整活放映厅】",
+      "originalTitle": "女儿更新后变聪明了，聪明全用在偷看电视上【AI整活放映厅】",
+      "summary": "视频内容仅供娱乐，不代表对任何AI产品的商业评价或技术评测。角色形象参考来自b站up： @ZipZipPipe @这个刀子真甜 updream是自己根据updream出的形象设计的 1214更新了，你用了吗？ 视频模型：seedance2.5 AI开支相当大，在此请求各位投币支持！您投的每个币都会变成算力积分，帮助提…",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1tPmUzDEVi",
+      "publishedAt": "2026-12-16T09:10:28.000Z",
+      "tags": [
+        "ai",
+        "算力"
+      ],
+      "category": "硬件算力",
+      "importance": 90,
+      "heat": 250004,
+      "thumbnail": "https://i0.hdslb.com/bfs/archive/a55b1fb86408345ec46398aef8d3b50d3ff8632c.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "b3e2e463e3f2",
+      "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+      "originalTitle": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Talk, it…",
+      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 19374",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "publishedAt": "2026-12-16T21:40:52Z",
+      "tags": [
+        "agent",
+        "openai"
+      ],
+      "category": "开源项目",
+      "importance": 88,
+      "heat": 19374,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "b086318dbacd",
+      "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+      "originalTitle": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+      "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10465",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/mdiri-ai/SoduWork",
+      "publishedAt": "2026-12-17T02:34:13Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 85,
+      "heat": 10465,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "97c28dfefe84",
+      "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "originalTitle": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 59605",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "publishedAt": "2026-12-17T02:32:10Z",
+      "tags": [
+        "deepseek"
+      ],
+      "category": "开源项目",
+      "importance": 83,
+      "heat": 59605,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "f72111f2a530",
+      "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+      "originalTitle": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+      "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 11554",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/wangzan101/Mika",
+      "publishedAt": "2026-12-16T21:26:12Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 81,
+      "heat": 11554,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "315b1944e606",
+      "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
+      "originalTitle": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
+      "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. ·…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "publishedAt": "2026-12-17T01:24:07Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "开源项目",
+      "importance": 79,
+      "heat": 44165,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "b32ec0eab6b6",
+      "title": "tangency-labs/solidcraft · SolidCraft: an open-source parametric 3D CAD applica…",
+      "originalTitle": "tangency-labs/solidcraft · SolidCraft: an open-source parametric 3D CAD application bu…",
+      "summary": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP. · Rust · ★ 21912",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/tangency-labs/solidcraft",
+      "publishedAt": "2026-12-17T02:29:10Z",
+      "tags": [
+        "mcp"
+      ],
+      "category": "开源项目",
+      "importance": 77,
+      "heat": 21912,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "8898dc1fb352",
+      "title": "heygen-com/hyperframes · Open-source AI video editor: edit your own footage, or…",
+      "originalTitle": "heygen-com/hyperframes · Open-source AI video editor: edit your own footage, or…",
+      "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By H…",
+      "source": "github",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "publishedAt": "2026-12-17T02:57:24.161Z",
+      "tags": [
+        "ai",
+        "claude"
+      ],
+      "category": "开源项目",
+      "importance": 74,
+      "heat": 2118,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "453586e62dc3",
+      "title": "Coze-2.2-turbo 大模型 测评！后端追上GPT 6.3？",
+      "originalTitle": "Coze-2.2-turbo 大模型 测评！后端追上GPT 6.3？",
+      "summary": "粉丝点名的 coze-2.2-turbo 来了，pi agent 思考拉满实测，后端找 Bug 直追 GPT 6.3 Astra，可一到复合弓、浏览器系统却频频翻车……",
+      "source": "bilibili",
+      "sourceName": "B 站搜索",
+      "url": "https://www.bilibili.com/video/BV1dJmdzXEtQ",
+      "publishedAt": "2026-12-17T02:31:57.000Z",
+      "tags": [
+        "大模型",
+        "gpt",
+        "agent"
+      ],
+      "category": "模型发布",
+      "importance": 72,
+      "heat": 539,
+      "thumbnail": "https://i1.hdslb.com/bfs/archive/9e225b595a568d05a2692c72f4fd913022f604de.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "8e303e90e1e5",
+      "title": "你不是外国AI吗？",
+      "originalTitle": "你不是外国AI吗？",
+      "summary": "视频内容仅供娱乐，不代表对任何AI产品的商业评价或技术评测。角色形象参考来自b站up： @ZipZipPipe @这个刀子真甜 @邦多利素世 @上善无形 @沉默寡言佰佰佰",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV11EUKzNEyX",
+      "publishedAt": "2026-12-15T12:56:35.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "研究论文",
+      "importance": 70,
+      "heat": 980091,
+      "thumbnail": "https://i0.hdslb.com/bfs/archive/ce7c9b7f22fff3655d7b68c15b37fc63e1afdb16.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "0c7f4075c0e3",
+      "title": "洗洗洗，怎么都洗不完吗？【AI全民制作人】",
+      "originalTitle": "洗洗洗，怎么都洗不完吗？【AI全民制作人】",
+      "summary": "随意饮食店 · 喵星人",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV13KUPziEZV",
+      "publishedAt": "2026-12-15T10:00:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 68,
+      "heat": 811352,
+      "thumbnail": "https://i2.hdslb.com/bfs/archive/44350fc7535a8d635328bead9038b6b102c6ed6c.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "7ae2946bb0aa",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "originalTitle": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "summary": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicin…",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://wisdomtable.ai/",
+      "publishedAt": "2026-12-16T23:02:25Z",
+      "tags": [
+        "ai",
+        "claude"
+      ],
+      "category": "产品应用",
+      "importance": 66,
+      "heat": 134,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "003fdd22ba55",
+      "title": "新 宿 决 战 E01",
+      "originalTitle": "新 宿 决 战 E01",
+      "summary": "AI制作",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1zPUczuEFq",
+      "publishedAt": "2026-12-14T14:42:58.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 63,
+      "heat": 1794370,
+      "thumbnail": "https://i1.hdslb.com/bfs/archive/0d0dfe2b43e72373d51d1b6828ad23295a437af8.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "e04ac360ed23",
+      "title": "Gemini Decision 2",
+      "originalTitle": "Gemini Decision 2",
+      "summary": "https://artificialanalysis.ai/evaluations/artificial-analysi...",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
+      "publishedAt": "2026-12-15T22:07:20Z",
+      "tags": [
+        "ai",
+        "gemini"
+      ],
+      "category": "产品应用",
+      "importance": 61,
+      "heat": 607,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "cf79f5a4e778",
+      "title": "谷歌产能大爆炸！谷歌连发数个新 模型 ！Meta发布Muse Video 2与Image 2！GPT-6.3 A登顶3D榜！可灵4.5 Preview全球开放！",
+      "originalTitle": "谷歌产能大爆炸！谷歌连发数个新 模型 ！Meta发布Muse Video 2与Image 2！GPT-6.3 A登顶3D榜！可灵4.5 Preview全球开放！",
+      "summary": "12月17日AI早知道（午报） 今天又是谷歌早知道了！",
+      "source": "bilibili",
+      "sourceName": "B 站搜索",
+      "url": "https://www.bilibili.com/video/BV1oEmdzWEyv",
+      "publishedAt": "2026-12-17T02:52:14.000Z",
+      "tags": [
+        "ai",
+        "gpt"
+      ],
+      "category": "模型发布",
+      "importance": 59,
+      "heat": 161,
+      "thumbnail": "https://i0.hdslb.com/bfs/archive/1fb8e6cc2d4f1a7f5fb1c8a2b451e97c62142cbd.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "6d1aade10c4e",
+      "title": "Gemini Titanium",
+      "originalTitle": "Gemini Titanium",
+      "summary": "Gemini Titanium",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+      "publishedAt": "2026-12-16T16:03:28Z",
+      "tags": [
+        "gemini"
+      ],
+      "category": "产品应用",
+      "importance": 57,
+      "heat": 648,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "15a807b9264a",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "originalTitle": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "summary": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
+      "publishedAt": "2026-12-16T15:54:59Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 55,
+      "heat": 565,
+      "thumbnail": null,
+      "editorNote": ""
+    }
+  ],
+  "stats": {
+    "fetched": 172,
+    "selected": 18,
+    "sources": {
+      "GitHub 新项目": 7,
+      "B 站热榜": 4,
+      "GitHub 热榜": 1,
+      "B 站搜索": 2,
+      "Hacker News": 4
+    }
+  }
+}

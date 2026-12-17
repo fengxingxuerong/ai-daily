@@ -1,18 +1,19 @@
 {
-  "generatedAt": "2026-12-16T10:02:13.360Z",
+  "generatedAt": "2026-12-17T02:57:25.436Z",
   "weekly": [
     {
       "weekStart": "2026-12-14",
       "weekEnd": "2026-12-20",
       "headline": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
-      "overview": "本周收录 31 条去重资讯，主要集中在产品应用；以下按影响度选出最值得回看的条目。",
-      "itemCount": 31,
+      "overview": "本周收录 39 条去重资讯，主要集中在产品应用；以下按影响度选出最值得回看的条目。",
+      "itemCount": 39,
       "categories": {
-        "产品应用": 11,
-        "开源项目": 11,
-        "模型发布": 4,
+        "产品应用": 15,
+        "开源项目": 12,
+        "模型发布": 6,
         "智能体": 4,
-        "研究论文": 1
+        "研究论文": 1,
+        "硬件算力": 1
       },
       "topItems": [
         {
@@ -60,20 +61,41 @@
           "correction": null
         },
         {
-          "date": "2026-12-16",
+          "date": "2026-12-17",
           "id": "a519f60a2170",
-          "key": "2026-12-16:a519f60a2170",
+          "key": "2026-12-17:a519f60a2170",
           "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
           "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
           "source": "github",
           "sourceName": "GitHub 新项目",
           "url": "https://github.com/alesha-pro/llm.asm",
-          "publishedAt": "2026-12-16T07:18:42Z",
+          "publishedAt": "2026-12-17T00:30:27Z",
           "category": "开源项目",
           "tags": [
             "ai",
             "llm",
             "qwen"
+          ],
+          "importance": 92,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-17",
+          "id": "cd3fdce6f705",
+          "key": "2026-12-17:cd3fdce6f705",
+          "title": "女儿更新后变聪明了，聪明全用在偷看电视上【AI整活放映厅】",
+          "summary": "视频内容仅供娱乐，不代表对任何AI产品的商业评价或技术评测。角色形象参考来自b站up： @ZipZipPipe @这个刀子真甜 updream是自己根据updream出的形象设计的 1214更新了，你用了吗？ 视频模型：seedance2.5 AI开支相当大，在此请求各位投币支持！您投的每个币都会变成算力积分，帮助提…",
+          "source": "bilibili",
+          "sourceName": "B 站热榜",
+          "url": "https://www.bilibili.com/video/BV1tPmUzDEVi",
+          "publishedAt": "2026-12-16T09:10:28.000Z",
+          "category": "硬件算力",
+          "tags": [
+            "ai",
+            "算力"
           ],
           "importance": 90,
           "editorNote": "",
@@ -82,15 +104,15 @@
           "correction": null
         },
         {
-          "date": "2026-12-16",
+          "date": "2026-12-17",
           "id": "b3e2e463e3f2",
-          "key": "2026-12-16:b3e2e463e3f2",
+          "key": "2026-12-17:b3e2e463e3f2",
           "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
-          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 12122",
+          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 19374",
           "source": "github",
           "sourceName": "GitHub 新项目",
           "url": "https://github.com/walidboulanouar/freefall",
-          "publishedAt": "2026-12-16T09:47:55Z",
+          "publishedAt": "2026-12-16T21:40:52Z",
           "category": "开源项目",
           "tags": [
             "agent",
@@ -103,15 +125,15 @@
           "correction": null
         },
         {
-          "date": "2026-12-16",
+          "date": "2026-12-17",
           "id": "b086318dbacd",
-          "key": "2026-12-16:b086318dbacd",
+          "key": "2026-12-17:b086318dbacd",
           "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
-          "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10467",
+          "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10465",
           "source": "github",
           "sourceName": "GitHub 新项目",
           "url": "https://github.com/mdiri-ai/SoduWork",
-          "publishedAt": "2026-12-16T07:54:49Z",
+          "publishedAt": "2026-12-17T02:34:13Z",
           "category": "开源项目",
           "tags": [
             "ai",
@@ -145,41 +167,20 @@
           "correction": null
         },
         {
-          "date": "2026-12-16",
-          "id": "f72111f2a530",
-          "key": "2026-12-16:f72111f2a530",
-          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
-          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 11481",
+          "date": "2026-12-17",
+          "id": "97c28dfefe84",
+          "key": "2026-12-17:97c28dfefe84",
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 59605",
           "source": "github",
           "sourceName": "GitHub 新项目",
-          "url": "https://github.com/wangzan101/Mika",
-          "publishedAt": "2026-12-15T23:58:27Z",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "publishedAt": "2026-12-17T02:32:10Z",
           "category": "开源项目",
           "tags": [
-            "ai",
-            "agent"
+            "deepseek"
           ],
           "importance": 83,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-16",
-          "id": "8e303e90e1e5",
-          "key": "2026-12-16:8e303e90e1e5",
-          "title": "你不是外国AI吗？",
-          "summary": "视频内容仅供娱乐，不代表对任何AI产品的商业评价或技术评测。角色形象参考来自b站up： @ZipZipPipe @这个刀子真甜 @邦多利素世 @上善无形 @沉默寡言佰佰佰",
-          "source": "bilibili",
-          "sourceName": "B 站热榜",
-          "url": "https://www.bilibili.com/video/BV11EUKzNEyX",
-          "publishedAt": "2026-12-15T12:56:35.000Z",
-          "category": "研究论文",
-          "tags": [
-            "ai"
-          ],
-          "importance": 81,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -779,72 +780,79 @@
     {
       "topic": "ai",
       "count": 86,
-      "previousCount": 41,
-      "change": 45,
-      "score": 217
+      "previousCount": 54,
+      "change": 32,
+      "score": 204
     },
     {
       "topic": "agent",
-      "count": 36,
-      "previousCount": 19,
-      "change": 17,
-      "score": 89
+      "count": 34,
+      "previousCount": 25,
+      "change": 9,
+      "score": 77
     },
     {
       "topic": "claude",
-      "count": 19,
-      "previousCount": 10,
-      "change": 9,
-      "score": 47
-    },
-    {
-      "topic": "mcp",
-      "count": 13,
-      "previousCount": 9,
-      "change": 4,
-      "score": 30
+      "count": 17,
+      "previousCount": 14,
+      "change": 3,
+      "score": 37
     },
     {
       "topic": "llm",
       "count": 11,
-      "previousCount": 5,
-      "change": 6,
-      "score": 28
+      "previousCount": 6,
+      "change": 5,
+      "score": 27
+    },
+    {
+      "topic": "gpt",
+      "count": 8,
+      "previousCount": 1,
+      "change": 7,
+      "score": 23
+    },
+    {
+      "topic": "mcp",
+      "count": 11,
+      "previousCount": 12,
+      "change": -1,
+      "score": 22
     },
     {
       "topic": "gemini",
       "count": 8,
-      "previousCount": 2,
-      "change": 6,
-      "score": 22
+      "previousCount": 4,
+      "change": 4,
+      "score": 20
     },
     {
-      "topic": "gpt",
-      "count": 7,
-      "previousCount": 0,
-      "change": 7,
-      "score": 21
-    },
-    {
-      "topic": "chatgpt",
-      "count": 5,
-      "previousCount": 0,
+      "topic": "qwen",
+      "count": 6,
+      "previousCount": 1,
       "change": 5,
-      "score": 15
+      "score": 17
     },
     {
       "topic": "deepseek",
       "count": 7,
-      "previousCount": 7,
-      "change": 0,
+      "previousCount": 8,
+      "change": -1,
       "score": 14
     },
     {
-      "topic": "qwen",
-      "count": 5,
+      "topic": "chatgpt",
+      "count": 4,
       "previousCount": 1,
-      "change": 4,
-      "score": 14
+      "change": 3,
+      "score": 11
+    },
+    {
+      "topic": "openai",
+      "count": 2,
+      "previousCount": 0,
+      "change": 2,
+      "score": 6
     },
     {
       "topic": "rag",
@@ -852,6 +860,20 @@
       "previousCount": 0,
       "change": 2,
       "score": 6
+    },
+    {
+      "topic": "大模型",
+      "count": 1,
+      "previousCount": 0,
+      "change": 1,
+      "score": 3
+    },
+    {
+      "topic": "算力",
+      "count": 1,
+      "previousCount": 0,
+      "change": 1,
+      "score": 3
     },
     {
       "topic": "英伟达",
@@ -866,30 +888,313 @@
       "previousCount": 0,
       "change": 1,
       "score": 3
-    },
-    {
-      "topic": "openai",
-      "count": 1,
-      "previousCount": 0,
-      "change": 1,
-      "score": 3
-    },
-    {
-      "topic": "agentic",
-      "count": 1,
-      "previousCount": 1,
-      "change": 0,
-      "score": 2
-    },
-    {
-      "topic": "nvidia",
-      "count": 1,
-      "previousCount": 2,
-      "change": -1,
-      "score": 2
     }
   ],
   "events": [
+    {
+      "id": "b086318dbacd",
+      "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+      "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10212",
+      "firstSeenAt": "2026-12-07T03:33:43Z",
+      "lastSeenAt": "2026-12-17T02:34:13Z",
+      "sourceCount": 1,
+      "sources": [
+        "GitHub 新项目"
+      ],
+      "heat": 841,
+      "evidence": [
+        {
+          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+          "url": "https://github.com/mdiri-ai/SoduWork",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+          "url": "https://github.com/mdiri-ai/SoduWork",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+          "url": "https://github.com/mdiri-ai/SoduWork",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+          "url": "https://github.com/mdiri-ai/SoduWork",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+          "url": "https://github.com/mdiri-ai/SoduWork",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+          "url": "https://github.com/mdiri-ai/SoduWork",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+          "url": "https://github.com/mdiri-ai/SoduWork",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+          "url": "https://github.com/mdiri-ai/SoduWork",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+          "url": "https://github.com/mdiri-ai/SoduWork",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+          "url": "https://github.com/mdiri-ai/SoduWork",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-17"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-07T03:33:43Z",
+        "lastSeenAt": "2026-12-17T02:34:13Z",
+        "sourceCount": 1,
+        "updateCount": 10
+      },
+      "impact": [
+        "采用成本与迁移",
+        "维护活跃度与社区"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "Release 与提交活跃度",
+        "真实采用案例"
+      ],
+      "items": [
+        {
+          "date": "2026-12-07",
+          "id": "b086318dbacd",
+          "key": "2026-12-07:b086318dbacd",
+          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+          "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10212",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/mdiri-ai/SoduWork",
+          "publishedAt": "2026-12-07T03:33:43Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "importance": 85,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-08",
+          "id": "b086318dbacd",
+          "key": "2026-12-08:b086318dbacd",
+          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+          "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10304",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/mdiri-ai/SoduWork",
+          "publishedAt": "2026-12-08T07:46:34Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "importance": 81,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-09",
+          "id": "b086318dbacd",
+          "key": "2026-12-09:b086318dbacd",
+          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+          "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10325",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/mdiri-ai/SoduWork",
+          "publishedAt": "2026-12-09T07:12:08Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "importance": 79,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-10",
+          "id": "b086318dbacd",
+          "key": "2026-12-10:b086318dbacd",
+          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+          "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10403",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/mdiri-ai/SoduWork",
+          "publishedAt": "2026-12-10T10:03:17Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "importance": 81,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-11",
+          "id": "b086318dbacd",
+          "key": "2026-12-11:b086318dbacd",
+          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+          "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10480",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/mdiri-ai/SoduWork",
+          "publishedAt": "2026-12-11T11:50:45Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "importance": 79,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-12",
+          "id": "b086318dbacd",
+          "key": "2026-12-12:b086318dbacd",
+          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+          "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10496",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/mdiri-ai/SoduWork",
+          "publishedAt": "2026-12-12T11:21:24Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "importance": 81,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-13",
+          "id": "b086318dbacd",
+          "key": "2026-12-13:b086318dbacd",
+          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+          "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10520",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/mdiri-ai/SoduWork",
+          "publishedAt": "2026-12-13T06:42:51Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "importance": 79,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-14",
+          "id": "b086318dbacd",
+          "key": "2026-12-14:b086318dbacd",
+          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+          "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10559",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/mdiri-ai/SoduWork",
+          "publishedAt": "2026-12-14T10:22:51Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "importance": 79,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-16",
+          "id": "b086318dbacd",
+          "key": "2026-12-16:b086318dbacd",
+          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+          "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10467",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/mdiri-ai/SoduWork",
+          "publishedAt": "2026-12-16T07:54:49Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "importance": 85,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-17",
+          "id": "b086318dbacd",
+          "key": "2026-12-17:b086318dbacd",
+          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+          "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10465",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/mdiri-ai/SoduWork",
+          "publishedAt": "2026-12-17T02:34:13Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "importance": 85,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
     {
       "id": "d98472028de2",
       "title": "wrong-nebula/forma · A 1.2 MB pure-Rust rewrite of headless Blender built for A…",
@@ -1177,293 +1482,16 @@
       ]
     },
     {
-      "id": "b086318dbacd",
-      "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
-      "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10212",
-      "firstSeenAt": "2026-12-07T03:33:43Z",
-      "lastSeenAt": "2026-12-16T07:54:49Z",
-      "sourceCount": 1,
-      "sources": [
-        "GitHub 新项目"
-      ],
-      "heat": 753,
-      "evidence": [
-        {
-          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
-          "url": "https://github.com/mdiri-ai/SoduWork",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-07"
-        },
-        {
-          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
-          "url": "https://github.com/mdiri-ai/SoduWork",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
-          "url": "https://github.com/mdiri-ai/SoduWork",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-09"
-        },
-        {
-          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
-          "url": "https://github.com/mdiri-ai/SoduWork",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-10"
-        },
-        {
-          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
-          "url": "https://github.com/mdiri-ai/SoduWork",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-11"
-        },
-        {
-          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
-          "url": "https://github.com/mdiri-ai/SoduWork",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-12"
-        },
-        {
-          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
-          "url": "https://github.com/mdiri-ai/SoduWork",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-13"
-        },
-        {
-          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
-          "url": "https://github.com/mdiri-ai/SoduWork",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-14"
-        },
-        {
-          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
-          "url": "https://github.com/mdiri-ai/SoduWork",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-16"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-07T03:33:43Z",
-        "lastSeenAt": "2026-12-16T07:54:49Z",
-        "sourceCount": 1,
-        "updateCount": 9
-      },
-      "impact": [
-        "采用成本与迁移",
-        "维护活跃度与社区"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "Release 与提交活跃度",
-        "真实采用案例"
-      ],
-      "items": [
-        {
-          "date": "2026-12-07",
-          "id": "b086318dbacd",
-          "key": "2026-12-07:b086318dbacd",
-          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
-          "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10212",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/mdiri-ai/SoduWork",
-          "publishedAt": "2026-12-07T03:33:43Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "agent"
-          ],
-          "importance": 85,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-08",
-          "id": "b086318dbacd",
-          "key": "2026-12-08:b086318dbacd",
-          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
-          "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10304",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/mdiri-ai/SoduWork",
-          "publishedAt": "2026-12-08T07:46:34Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "agent"
-          ],
-          "importance": 81,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-09",
-          "id": "b086318dbacd",
-          "key": "2026-12-09:b086318dbacd",
-          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
-          "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10325",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/mdiri-ai/SoduWork",
-          "publishedAt": "2026-12-09T07:12:08Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "agent"
-          ],
-          "importance": 79,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-10",
-          "id": "b086318dbacd",
-          "key": "2026-12-10:b086318dbacd",
-          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
-          "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10403",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/mdiri-ai/SoduWork",
-          "publishedAt": "2026-12-10T10:03:17Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "agent"
-          ],
-          "importance": 81,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-11",
-          "id": "b086318dbacd",
-          "key": "2026-12-11:b086318dbacd",
-          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
-          "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10480",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/mdiri-ai/SoduWork",
-          "publishedAt": "2026-12-11T11:50:45Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "agent"
-          ],
-          "importance": 79,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-12",
-          "id": "b086318dbacd",
-          "key": "2026-12-12:b086318dbacd",
-          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
-          "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10496",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/mdiri-ai/SoduWork",
-          "publishedAt": "2026-12-12T11:21:24Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "agent"
-          ],
-          "importance": 81,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-13",
-          "id": "b086318dbacd",
-          "key": "2026-12-13:b086318dbacd",
-          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
-          "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10520",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/mdiri-ai/SoduWork",
-          "publishedAt": "2026-12-13T06:42:51Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "agent"
-          ],
-          "importance": 79,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-14",
-          "id": "b086318dbacd",
-          "key": "2026-12-14:b086318dbacd",
-          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
-          "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10559",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/mdiri-ai/SoduWork",
-          "publishedAt": "2026-12-14T10:22:51Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "agent"
-          ],
-          "importance": 79,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-16",
-          "id": "b086318dbacd",
-          "key": "2026-12-16:b086318dbacd",
-          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
-          "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10467",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/mdiri-ai/SoduWork",
-          "publishedAt": "2026-12-16T07:54:49Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "agent"
-          ],
-          "importance": 85,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
       "id": "f72111f2a530",
       "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
       "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 10909",
       "firstSeenAt": "2026-12-06T17:53:06Z",
-      "lastSeenAt": "2026-12-15T23:58:27Z",
+      "lastSeenAt": "2026-12-16T21:26:12Z",
       "sourceCount": 1,
       "sources": [
         "GitHub 新项目"
       ],
-      "heat": 662,
+      "heat": 746,
       "evidence": [
         {
           "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
@@ -1512,13 +1540,19 @@
           "url": "https://github.com/wangzan101/Mika",
           "sourceName": "GitHub 新项目",
           "date": "2026-12-16"
+        },
+        {
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "url": "https://github.com/wangzan101/Mika",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-17"
         }
       ],
       "context": {
         "firstSeenAt": "2026-12-06T17:53:06Z",
-        "lastSeenAt": "2026-12-15T23:58:27Z",
+        "lastSeenAt": "2026-12-16T21:26:12Z",
         "sourceCount": 1,
-        "updateCount": 8
+        "updateCount": 9
       },
       "impact": [
         "采用成本与迁移",
@@ -1696,6 +1730,499 @@
             "agent"
           ],
           "importance": 83,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-17",
+          "id": "f72111f2a530",
+          "key": "2026-12-17:f72111f2a530",
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 11554",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/wangzan101/Mika",
+          "publishedAt": "2026-12-16T21:26:12Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "importance": 81,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
+      "id": "97c28dfefe84",
+      "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 39720",
+      "firstSeenAt": "2026-12-07T03:55:56Z",
+      "lastSeenAt": "2026-12-17T02:32:10Z",
+      "sourceCount": 1,
+      "sources": [
+        "GitHub 新项目"
+      ],
+      "heat": 622,
+      "evidence": [
+        {
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-17"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-07T03:55:56Z",
+        "lastSeenAt": "2026-12-17T02:32:10Z",
+        "sourceCount": 1,
+        "updateCount": 8
+      },
+      "impact": [
+        "采用成本与迁移",
+        "维护活跃度与社区"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "Release 与提交活跃度",
+        "真实采用案例"
+      ],
+      "items": [
+        {
+          "date": "2026-12-07",
+          "id": "97c28dfefe84",
+          "key": "2026-12-07:97c28dfefe84",
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 39720",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "publishedAt": "2026-12-07T03:55:56Z",
+          "category": "开源项目",
+          "tags": [
+            "deepseek"
+          ],
+          "importance": 81,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-08",
+          "id": "97c28dfefe84",
+          "key": "2026-12-08:97c28dfefe84",
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 40501",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "publishedAt": "2026-12-08T07:57:25Z",
+          "category": "开源项目",
+          "tags": [
+            "deepseek"
+          ],
+          "importance": 72,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-09",
+          "id": "97c28dfefe84",
+          "key": "2026-12-09:97c28dfefe84",
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 41164",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "publishedAt": "2026-12-09T07:18:53Z",
+          "category": "开源项目",
+          "tags": [
+            "deepseek"
+          ],
+          "importance": 70,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-10",
+          "id": "97c28dfefe84",
+          "key": "2026-12-10:97c28dfefe84",
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 43005",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "publishedAt": "2026-12-10T10:57:53Z",
+          "category": "开源项目",
+          "tags": [
+            "deepseek"
+          ],
+          "importance": 74,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-11",
+          "id": "97c28dfefe84",
+          "key": "2026-12-11:97c28dfefe84",
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 45702",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "publishedAt": "2026-12-11T11:47:59Z",
+          "category": "开源项目",
+          "tags": [
+            "deepseek"
+          ],
+          "importance": 70,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-12",
+          "id": "97c28dfefe84",
+          "key": "2026-12-12:97c28dfefe84",
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 48358",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "publishedAt": "2026-12-12T12:02:49Z",
+          "category": "开源项目",
+          "tags": [
+            "deepseek"
+          ],
+          "importance": 77,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-14",
+          "id": "97c28dfefe84",
+          "key": "2026-12-14:97c28dfefe84",
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 52802",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "publishedAt": "2026-12-14T10:23:03Z",
+          "category": "开源项目",
+          "tags": [
+            "deepseek"
+          ],
+          "importance": 74,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-17",
+          "id": "97c28dfefe84",
+          "key": "2026-12-17:97c28dfefe84",
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 59605",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "publishedAt": "2026-12-17T02:32:10Z",
+          "category": "开源项目",
+          "tags": [
+            "deepseek"
+          ],
+          "importance": 83,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
+      "id": "a519f60a2170",
+      "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+      "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+      "firstSeenAt": "2026-12-08T19:26:15Z",
+      "lastSeenAt": "2026-12-17T00:30:27Z",
+      "sourceCount": 1,
+      "sources": [
+        "GitHub 新项目"
+      ],
+      "heat": 609,
+      "evidence": [
+        {
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-17"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-08T19:26:15Z",
+        "lastSeenAt": "2026-12-17T00:30:27Z",
+        "sourceCount": 1,
+        "updateCount": 7
+      },
+      "impact": [
+        "采用成本与迁移",
+        "维护活跃度与社区"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "Release 与提交活跃度",
+        "真实采用案例"
+      ],
+      "items": [
+        {
+          "date": "2026-12-09",
+          "id": "a519f60a2170",
+          "key": "2026-12-09:a519f60a2170",
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "publishedAt": "2026-12-08T19:26:15Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "qwen"
+          ],
+          "importance": 81,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-11",
+          "id": "a519f60a2170",
+          "key": "2026-12-11:a519f60a2170",
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "publishedAt": "2026-12-10T17:46:27Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "qwen"
+          ],
+          "importance": 77,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-12",
+          "id": "a519f60a2170",
+          "key": "2026-12-12:a519f60a2170",
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "publishedAt": "2026-12-12T06:34:40Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "qwen"
+          ],
+          "importance": 83,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-13",
+          "id": "a519f60a2170",
+          "key": "2026-12-13:a519f60a2170",
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "publishedAt": "2026-12-13T06:28:08Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "qwen"
+          ],
+          "importance": 83,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-14",
+          "id": "a519f60a2170",
+          "key": "2026-12-14:a519f60a2170",
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "publishedAt": "2026-12-14T06:48:35Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "qwen"
+          ],
+          "importance": 85,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-16",
+          "id": "a519f60a2170",
+          "key": "2026-12-16:a519f60a2170",
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "publishedAt": "2026-12-16T07:18:42Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "qwen"
+          ],
+          "importance": 90,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-17",
+          "id": "a519f60a2170",
+          "key": "2026-12-17:a519f60a2170",
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "publishedAt": "2026-12-17T00:30:27Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "qwen"
+          ],
+          "importance": 92,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -1927,222 +2454,6 @@
       ]
     },
     {
-      "id": "97c28dfefe84",
-      "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-      "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 39720",
-      "firstSeenAt": "2026-12-07T03:55:56Z",
-      "lastSeenAt": "2026-12-14T10:23:03Z",
-      "sourceCount": 1,
-      "sources": [
-        "GitHub 新项目"
-      ],
-      "heat": 536,
-      "evidence": [
-        {
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-07"
-        },
-        {
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-09"
-        },
-        {
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-10"
-        },
-        {
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-11"
-        },
-        {
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-12"
-        },
-        {
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-14"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-07T03:55:56Z",
-        "lastSeenAt": "2026-12-14T10:23:03Z",
-        "sourceCount": 1,
-        "updateCount": 7
-      },
-      "impact": [
-        "采用成本与迁移",
-        "维护活跃度与社区"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "Release 与提交活跃度",
-        "真实采用案例"
-      ],
-      "items": [
-        {
-          "date": "2026-12-07",
-          "id": "97c28dfefe84",
-          "key": "2026-12-07:97c28dfefe84",
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 39720",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "publishedAt": "2026-12-07T03:55:56Z",
-          "category": "开源项目",
-          "tags": [
-            "deepseek"
-          ],
-          "importance": 81,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-08",
-          "id": "97c28dfefe84",
-          "key": "2026-12-08:97c28dfefe84",
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 40501",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "publishedAt": "2026-12-08T07:57:25Z",
-          "category": "开源项目",
-          "tags": [
-            "deepseek"
-          ],
-          "importance": 72,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-09",
-          "id": "97c28dfefe84",
-          "key": "2026-12-09:97c28dfefe84",
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 41164",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "publishedAt": "2026-12-09T07:18:53Z",
-          "category": "开源项目",
-          "tags": [
-            "deepseek"
-          ],
-          "importance": 70,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-10",
-          "id": "97c28dfefe84",
-          "key": "2026-12-10:97c28dfefe84",
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 43005",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "publishedAt": "2026-12-10T10:57:53Z",
-          "category": "开源项目",
-          "tags": [
-            "deepseek"
-          ],
-          "importance": 74,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-11",
-          "id": "97c28dfefe84",
-          "key": "2026-12-11:97c28dfefe84",
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 45702",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "publishedAt": "2026-12-11T11:47:59Z",
-          "category": "开源项目",
-          "tags": [
-            "deepseek"
-          ],
-          "importance": 70,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-12",
-          "id": "97c28dfefe84",
-          "key": "2026-12-12:97c28dfefe84",
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 48358",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "publishedAt": "2026-12-12T12:02:49Z",
-          "category": "开源项目",
-          "tags": [
-            "deepseek"
-          ],
-          "importance": 77,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-14",
-          "id": "97c28dfefe84",
-          "key": "2026-12-14:97c28dfefe84",
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 52802",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "publishedAt": "2026-12-14T10:23:03Z",
-          "category": "开源项目",
-          "tags": [
-            "deepseek"
-          ],
-          "importance": 74,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
       "id": "c4764ac37ccd",
       "title": "mksglu/context-mode · Free, local plugin that keeps tool output out of your c…",
       "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Cla…",
@@ -2345,218 +2656,16 @@
       ]
     },
     {
-      "id": "a519f60a2170",
-      "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-      "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
-      "firstSeenAt": "2026-12-08T19:26:15Z",
-      "lastSeenAt": "2026-12-16T07:18:42Z",
-      "sourceCount": 1,
-      "sources": [
-        "GitHub 新项目"
-      ],
-      "heat": 514,
-      "evidence": [
-        {
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-09"
-        },
-        {
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-11"
-        },
-        {
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-12"
-        },
-        {
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-13"
-        },
-        {
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-14"
-        },
-        {
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-16"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-08T19:26:15Z",
-        "lastSeenAt": "2026-12-16T07:18:42Z",
-        "sourceCount": 1,
-        "updateCount": 6
-      },
-      "impact": [
-        "采用成本与迁移",
-        "维护活跃度与社区"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "Release 与提交活跃度",
-        "真实采用案例"
-      ],
-      "items": [
-        {
-          "date": "2026-12-09",
-          "id": "a519f60a2170",
-          "key": "2026-12-09:a519f60a2170",
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "publishedAt": "2026-12-08T19:26:15Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "qwen"
-          ],
-          "importance": 81,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-11",
-          "id": "a519f60a2170",
-          "key": "2026-12-11:a519f60a2170",
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "publishedAt": "2026-12-10T17:46:27Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "qwen"
-          ],
-          "importance": 77,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-12",
-          "id": "a519f60a2170",
-          "key": "2026-12-12:a519f60a2170",
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "publishedAt": "2026-12-12T06:34:40Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "qwen"
-          ],
-          "importance": 83,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-13",
-          "id": "a519f60a2170",
-          "key": "2026-12-13:a519f60a2170",
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "publishedAt": "2026-12-13T06:28:08Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "qwen"
-          ],
-          "importance": 83,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-14",
-          "id": "a519f60a2170",
-          "key": "2026-12-14:a519f60a2170",
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "publishedAt": "2026-12-14T06:48:35Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "qwen"
-          ],
-          "importance": 85,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-16",
-          "id": "a519f60a2170",
-          "key": "2026-12-16:a519f60a2170",
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "publishedAt": "2026-12-16T07:18:42Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "qwen"
-          ],
-          "importance": 90,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
       "id": "b32ec0eab6b6",
       "title": "tangency-labs/solidcraft · SolidCraft: an open-source parametric 3D CAD applica…",
       "summary": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP. · Rust · ★ 20207",
       "firstSeenAt": "2026-12-07T03:56:35Z",
-      "lastSeenAt": "2026-12-11T11:51:01Z",
+      "lastSeenAt": "2026-12-17T02:29:10Z",
       "sourceCount": 1,
       "sources": [
         "GitHub 新项目"
       ],
-      "heat": 340,
+      "heat": 420,
       "evidence": [
         {
           "title": "tangency-labs/solidcraft · SolidCraft: an open-source parametric 3D CAD applica…",
@@ -2587,13 +2696,19 @@
           "url": "https://github.com/tangency-labs/solidcraft",
           "sourceName": "GitHub 新项目",
           "date": "2026-12-11"
+        },
+        {
+          "title": "tangency-labs/solidcraft · SolidCraft: an open-source parametric 3D CAD applica…",
+          "url": "https://github.com/tangency-labs/solidcraft",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-17"
         }
       ],
       "context": {
         "firstSeenAt": "2026-12-07T03:56:35Z",
-        "lastSeenAt": "2026-12-11T11:51:01Z",
+        "lastSeenAt": "2026-12-17T02:29:10Z",
         "sourceCount": 1,
-        "updateCount": 5
+        "updateCount": 6
       },
       "impact": [
         "采用成本与迁移",
@@ -2703,6 +2818,164 @@
             "mcp"
           ],
           "importance": 66,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-17",
+          "id": "b32ec0eab6b6",
+          "key": "2026-12-17:b32ec0eab6b6",
+          "title": "tangency-labs/solidcraft · SolidCraft: an open-source parametric 3D CAD applica…",
+          "summary": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP. · Rust · ★ 21912",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/tangency-labs/solidcraft",
+          "publishedAt": "2026-12-17T02:29:10Z",
+          "category": "开源项目",
+          "tags": [
+            "mcp"
+          ],
+          "importance": 77,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
+      "id": "315b1944e606",
+      "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
+      "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. ·…",
+      "firstSeenAt": "2026-12-07T01:19:50Z",
+      "lastSeenAt": "2026-12-17T01:24:07Z",
+      "sourceCount": 1,
+      "sources": [
+        "GitHub 新项目"
+      ],
+      "heat": 305,
+      "evidence": [
+        {
+          "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-17"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-07T01:19:50Z",
+        "lastSeenAt": "2026-12-17T01:24:07Z",
+        "sourceCount": 1,
+        "updateCount": 4
+      },
+      "impact": [
+        "采用成本与迁移",
+        "维护活跃度与社区"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "Release 与提交活跃度",
+        "真实采用案例"
+      ],
+      "items": [
+        {
+          "date": "2026-12-07",
+          "id": "315b1944e606",
+          "key": "2026-12-07:315b1944e606",
+          "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
+          "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. ·…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "publishedAt": "2026-12-07T01:19:50Z",
+          "category": "开源项目",
+          "tags": [
+            "ai"
+          ],
+          "importance": 77,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-08",
+          "id": "315b1944e606",
+          "key": "2026-12-08:315b1944e606",
+          "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
+          "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. ·…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "publishedAt": "2026-12-08T02:33:57Z",
+          "category": "开源项目",
+          "tags": [
+            "ai"
+          ],
+          "importance": 68,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-16",
+          "id": "315b1944e606",
+          "key": "2026-12-16:315b1944e606",
+          "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
+          "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. ·…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "publishedAt": "2026-12-16T03:24:04Z",
+          "category": "开源项目",
+          "tags": [
+            "ai"
+          ],
+          "importance": 72,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-17",
+          "id": "315b1944e606",
+          "key": "2026-12-17:315b1944e606",
+          "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
+          "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. ·…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "publishedAt": "2026-12-17T01:24:07Z",
+          "category": "开源项目",
+          "tags": [
+            "ai"
+          ],
+          "importance": 79,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -3781,118 +4054,6 @@
       ]
     },
     {
-      "id": "315b1944e606",
-      "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
-      "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. ·…",
-      "firstSeenAt": "2026-12-07T01:19:50Z",
-      "lastSeenAt": "2026-12-16T03:24:04Z",
-      "sourceCount": 1,
-      "sources": [
-        "GitHub 新项目"
-      ],
-      "heat": 223,
-      "evidence": [
-        {
-          "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
-          "url": "https://github.com/BaaRai/ARTEX",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-07"
-        },
-        {
-          "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
-          "url": "https://github.com/BaaRai/ARTEX",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
-          "url": "https://github.com/BaaRai/ARTEX",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-16"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-07T01:19:50Z",
-        "lastSeenAt": "2026-12-16T03:24:04Z",
-        "sourceCount": 1,
-        "updateCount": 3
-      },
-      "impact": [
-        "采用成本与迁移",
-        "维护活跃度与社区"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "Release 与提交活跃度",
-        "真实采用案例"
-      ],
-      "items": [
-        {
-          "date": "2026-12-07",
-          "id": "315b1944e606",
-          "key": "2026-12-07:315b1944e606",
-          "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
-          "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. ·…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/BaaRai/ARTEX",
-          "publishedAt": "2026-12-07T01:19:50Z",
-          "category": "开源项目",
-          "tags": [
-            "ai"
-          ],
-          "importance": 77,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-08",
-          "id": "315b1944e606",
-          "key": "2026-12-08:315b1944e606",
-          "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
-          "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. ·…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/BaaRai/ARTEX",
-          "publishedAt": "2026-12-08T02:33:57Z",
-          "category": "开源项目",
-          "tags": [
-            "ai"
-          ],
-          "importance": 68,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-16",
-          "id": "315b1944e606",
-          "key": "2026-12-16:315b1944e606",
-          "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
-          "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. ·…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/BaaRai/ARTEX",
-          "publishedAt": "2026-12-16T03:24:04Z",
-          "category": "开源项目",
-          "tags": [
-            "ai"
-          ],
-          "importance": 72,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
       "id": "8129f68e2603",
       "title": "erkamyaman/rust-anything · Rewrite your app in Rust, piece by piece, checked ag…",
       "summary": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Ko…",
@@ -4116,6 +4277,94 @@
           ],
           "importance": 55,
           "editorNote": "后台代理的人机交接点值得关注。",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
+      "id": "b3e2e463e3f2",
+      "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 12122",
+      "firstSeenAt": "2026-12-16T09:47:55Z",
+      "lastSeenAt": "2026-12-16T21:40:52Z",
+      "sourceCount": 1,
+      "sources": [
+        "GitHub 新项目"
+      ],
+      "heat": 179,
+      "evidence": [
+        {
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-17"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-16T09:47:55Z",
+        "lastSeenAt": "2026-12-16T21:40:52Z",
+        "sourceCount": 1,
+        "updateCount": 2
+      },
+      "impact": [
+        "采用成本与迁移",
+        "维护活跃度与社区"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "Release 与提交活跃度",
+        "真实采用案例"
+      ],
+      "items": [
+        {
+          "date": "2026-12-16",
+          "id": "b3e2e463e3f2",
+          "key": "2026-12-16:b3e2e463e3f2",
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 12122",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "publishedAt": "2026-12-16T09:47:55Z",
+          "category": "开源项目",
+          "tags": [
+            "agent",
+            "openai"
+          ],
+          "importance": 88,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-17",
+          "id": "b3e2e463e3f2",
+          "key": "2026-12-17:b3e2e463e3f2",
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 19374",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "publishedAt": "2026-12-16T21:40:52Z",
+          "category": "开源项目",
+          "tags": [
+            "agent",
+            "openai"
+          ],
+          "importance": 88,
+          "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
           "correction": null
@@ -4406,6 +4655,180 @@
           "url": "https://www.bilibili.com/video/BV1VeCWzJEgS",
           "publishedAt": "2026-12-11T02:39:06.000Z",
           "category": "产品应用",
+          "tags": [
+            "ai"
+          ],
+          "importance": 70,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
+      "id": "8898dc1fb352",
+      "title": "heygen-com/hyperframes · Open-source AI video editor: edit your own footage, or…",
+      "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By H…",
+      "firstSeenAt": "2026-12-16T10:02:09.776Z",
+      "lastSeenAt": "2026-12-17T02:57:24.161Z",
+      "sourceCount": 1,
+      "sources": [
+        "GitHub 热榜"
+      ],
+      "heat": 154,
+      "evidence": [
+        {
+          "title": "heygen-com/hyperframes · Open-source AI video editor: edit your own footage, or…",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "sourceName": "GitHub 热榜",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "heygen-com/hyperframes · Open-source AI video editor: edit your own footage, or…",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "sourceName": "GitHub 热榜",
+          "date": "2026-12-17"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-16T10:02:09.776Z",
+        "lastSeenAt": "2026-12-17T02:57:24.161Z",
+        "sourceCount": 1,
+        "updateCount": 2
+      },
+      "impact": [
+        "采用成本与迁移",
+        "维护活跃度与社区"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "Release 与提交活跃度",
+        "真实采用案例"
+      ],
+      "items": [
+        {
+          "date": "2026-12-16",
+          "id": "8898dc1fb352",
+          "key": "2026-12-16:8898dc1fb352",
+          "title": "heygen-com/hyperframes · Open-source AI video editor: edit your own footage, or…",
+          "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By H…",
+          "source": "github",
+          "sourceName": "GitHub 热榜",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "publishedAt": "2026-12-16T10:02:09.776Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "claude"
+          ],
+          "importance": 77,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-17",
+          "id": "8898dc1fb352",
+          "key": "2026-12-17:8898dc1fb352",
+          "title": "heygen-com/hyperframes · Open-source AI video editor: edit your own footage, or…",
+          "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By H…",
+          "source": "github",
+          "sourceName": "GitHub 热榜",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "publishedAt": "2026-12-17T02:57:24.161Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "claude"
+          ],
+          "importance": 74,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
+      "id": "8e303e90e1e5",
+      "title": "你不是外国AI吗？",
+      "summary": "视频内容仅供娱乐，不代表对任何AI产品的商业评价或技术评测。角色形象参考来自b站up： @ZipZipPipe @这个刀子真甜 @邦多利素世 @上善无形 @沉默寡言佰佰佰",
+      "firstSeenAt": "2026-12-15T12:56:35.000Z",
+      "lastSeenAt": "2026-12-15T12:56:35.000Z",
+      "sourceCount": 1,
+      "sources": [
+        "B 站热榜"
+      ],
+      "heat": 154,
+      "evidence": [
+        {
+          "title": "你不是外国AI吗？",
+          "url": "https://www.bilibili.com/video/BV11EUKzNEyX",
+          "sourceName": "B 站热榜",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "你不是外国AI吗？",
+          "url": "https://www.bilibili.com/video/BV11EUKzNEyX",
+          "sourceName": "B 站热榜",
+          "date": "2026-12-17"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-15T12:56:35.000Z",
+        "lastSeenAt": "2026-12-15T12:56:35.000Z",
+        "sourceCount": 1,
+        "updateCount": 2
+      },
+      "impact": [
+        "方法复现",
+        "独立验证"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "代码与数据公开",
+        "独立复现结果"
+      ],
+      "items": [
+        {
+          "date": "2026-12-16",
+          "id": "8e303e90e1e5",
+          "key": "2026-12-16:8e303e90e1e5",
+          "title": "你不是外国AI吗？",
+          "summary": "视频内容仅供娱乐，不代表对任何AI产品的商业评价或技术评测。角色形象参考来自b站up： @ZipZipPipe @这个刀子真甜 @邦多利素世 @上善无形 @沉默寡言佰佰佰",
+          "source": "bilibili",
+          "sourceName": "B 站热榜",
+          "url": "https://www.bilibili.com/video/BV11EUKzNEyX",
+          "publishedAt": "2026-12-15T12:56:35.000Z",
+          "category": "研究论文",
+          "tags": [
+            "ai"
+          ],
+          "importance": 81,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-17",
+          "id": "8e303e90e1e5",
+          "key": "2026-12-17:8e303e90e1e5",
+          "title": "你不是外国AI吗？",
+          "summary": "视频内容仅供娱乐，不代表对任何AI产品的商业评价或技术评测。角色形象参考来自b站up： @ZipZipPipe @这个刀子真甜 @邦多利素世 @上善无形 @沉默寡言佰佰佰",
+          "source": "bilibili",
+          "sourceName": "B 站热榜",
+          "url": "https://www.bilibili.com/video/BV11EUKzNEyX",
+          "publishedAt": "2026-12-15T12:56:35.000Z",
+          "category": "研究论文",
           "tags": [
             "ai"
           ],
@@ -5048,6 +5471,92 @@
       ]
     },
     {
+      "id": "0c7f4075c0e3",
+      "title": "洗洗洗，怎么都洗不完吗？【AI全民制作人】",
+      "summary": "随意饮食店 · 喵星人",
+      "firstSeenAt": "2026-12-15T10:00:00.000Z",
+      "lastSeenAt": "2026-12-15T10:00:00.000Z",
+      "sourceCount": 1,
+      "sources": [
+        "B 站热榜"
+      ],
+      "heat": 145,
+      "evidence": [
+        {
+          "title": "洗洗洗，怎么都洗不完吗？【AI全民制作人】",
+          "url": "https://www.bilibili.com/video/BV13KUPziEZV",
+          "sourceName": "B 站热榜",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "洗洗洗，怎么都洗不完吗？【AI全民制作人】",
+          "url": "https://www.bilibili.com/video/BV13KUPziEZV",
+          "sourceName": "B 站热榜",
+          "date": "2026-12-17"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-15T10:00:00.000Z",
+        "lastSeenAt": "2026-12-15T10:00:00.000Z",
+        "sourceCount": 1,
+        "updateCount": 2
+      },
+      "impact": [
+        "使用流程",
+        "商业化与合规"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "真实用户反馈",
+        "定价、权限与合规说明"
+      ],
+      "items": [
+        {
+          "date": "2026-12-16",
+          "id": "0c7f4075c0e3",
+          "key": "2026-12-16:0c7f4075c0e3",
+          "title": "洗洗洗，怎么都洗不完吗？【AI全民制作人】",
+          "summary": "随意饮食店 · 喵星人",
+          "source": "bilibili",
+          "sourceName": "B 站热榜",
+          "url": "https://www.bilibili.com/video/BV13KUPziEZV",
+          "publishedAt": "2026-12-15T10:00:00.000Z",
+          "category": "产品应用",
+          "tags": [
+            "ai"
+          ],
+          "importance": 74,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-17",
+          "id": "0c7f4075c0e3",
+          "key": "2026-12-17:0c7f4075c0e3",
+          "title": "洗洗洗，怎么都洗不完吗？【AI全民制作人】",
+          "summary": "随意饮食店 · 喵星人",
+          "source": "bilibili",
+          "sourceName": "B 站热榜",
+          "url": "https://www.bilibili.com/video/BV13KUPziEZV",
+          "publishedAt": "2026-12-15T10:00:00.000Z",
+          "category": "产品应用",
+          "tags": [
+            "ai"
+          ],
+          "importance": 68,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
       "id": "39a6cfc0a703",
       "title": "QingYunA/answer-me-with-html · Answer me with HTML — an agent skill that answer…",
       "summary": "Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。 · JavaScript · ★ 6890",
@@ -5571,360 +6080,6 @@
           ],
           "importance": 66,
           "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
-      "id": "05ce2220cc64",
-      "title": "mnfst/awesome-free-llm-apis · List of Permanent Free LLM API (API Keys)",
-      "summary": "List of Permanent Free LLM API (API Keys) · JavaScript · ★ 14810",
-      "firstSeenAt": "2026-12-06T19:47:42Z",
-      "lastSeenAt": "2026-12-11T08:43:06Z",
-      "sourceCount": 1,
-      "sources": [
-        "GitHub 新项目"
-      ],
-      "heat": 128,
-      "evidence": [
-        {
-          "title": "mnfst/awesome-free-llm-apis · List of Permanent Free LLM API (API Keys)",
-          "url": "https://github.com/mnfst/awesome-free-llm-apis",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-07"
-        },
-        {
-          "title": "mnfst/awesome-free-llm-apis · List of Permanent Free LLM API (API Keys)",
-          "url": "https://github.com/mnfst/awesome-free-llm-apis",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-11"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-06T19:47:42Z",
-        "lastSeenAt": "2026-12-11T08:43:06Z",
-        "sourceCount": 1,
-        "updateCount": 2
-      },
-      "impact": [
-        "使用额度",
-        "服务稳定性"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "额度与限流规则",
-        "服务持续时长"
-      ],
-      "items": [
-        {
-          "date": "2026-12-07",
-          "id": "05ce2220cc64",
-          "key": "2026-12-07:05ce2220cc64",
-          "title": "mnfst/awesome-free-llm-apis · List of Permanent Free LLM API (API Keys)",
-          "summary": "List of Permanent Free LLM API (API Keys) · JavaScript · ★ 14810",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/mnfst/awesome-free-llm-apis",
-          "publishedAt": "2026-12-06T19:47:42Z",
-          "category": "免费资源",
-          "tags": [
-            "llm"
-          ],
-          "importance": 66,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-11",
-          "id": "05ce2220cc64",
-          "key": "2026-12-11:05ce2220cc64",
-          "title": "mnfst/awesome-free-llm-apis · List of Permanent Free LLM API (API Keys)",
-          "summary": "List of Permanent Free LLM API (API Keys) · JavaScript · ★ 15054",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/mnfst/awesome-free-llm-apis",
-          "publishedAt": "2026-12-11T08:43:06Z",
-          "category": "免费资源",
-          "tags": [
-            "llm"
-          ],
-          "importance": 59,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
-      "id": "c76ae3362f17",
-      "title": "Ask HN: I'm burned out",
-      "summary": "I don't think I'm alone, or at least I don't want to think that I am, when I say that I'm equally excited about all the things that AI, agentic coding, and fro…",
-      "firstSeenAt": "2026-12-08T14:25:02Z",
-      "lastSeenAt": "2026-12-08T14:25:02Z",
-      "sourceCount": 1,
-      "sources": [
-        "Hacker News"
-      ],
-      "heat": 121,
-      "evidence": [
-        {
-          "title": "Ask HN: I'm burned out",
-          "url": "https://news.ycombinator.com/item?id=50808749",
-          "sourceName": "Hacker News",
-          "date": "2026-12-09"
-        },
-        {
-          "title": "Ask HN: I'm burned out",
-          "url": "https://news.ycombinator.com/item?id=50808749",
-          "sourceName": "Hacker News",
-          "date": "2026-12-12"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-08T14:25:02Z",
-        "lastSeenAt": "2026-12-08T14:25:02Z",
-        "sourceCount": 1,
-        "updateCount": 2
-      },
-      "impact": [
-        "开发与协作流程",
-        "权限、可靠性与成本"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "真实任务成功率",
-        "权限边界与人工接管机制"
-      ],
-      "items": [
-        {
-          "date": "2026-12-09",
-          "id": "c76ae3362f17",
-          "key": "2026-12-09:c76ae3362f17",
-          "title": "Ask HN: I'm burned out",
-          "summary": "I don't think I'm alone, or at least I don't want to think that I am, when I say that I'm equally excited about all the things that AI, agentic coding, and fro…",
-          "source": "hackernews",
-          "sourceName": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50808749",
-          "publishedAt": "2026-12-08T14:25:02Z",
-          "category": "智能体",
-          "tags": [
-            "ai",
-            "agent",
-            "agentic"
-          ],
-          "importance": 63,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-12",
-          "id": "c76ae3362f17",
-          "key": "2026-12-12:c76ae3362f17",
-          "title": "Ask HN: I'm burned out",
-          "summary": "I don't think I'm alone, or at least I don't want to think that I am, when I say that I'm equally excited about all the things that AI, agentic coding, and fro…",
-          "source": "hackernews",
-          "sourceName": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50808749",
-          "publishedAt": "2026-12-08T14:25:02Z",
-          "category": "智能体",
-          "tags": [
-            "ai",
-            "agent",
-            "agentic"
-          ],
-          "importance": 55,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
-      "id": "680e7772fc60",
-      "title": "fengyiqicoder/awesome-fable-5.2 · Games, 3D worlds and web pages built with Cla…",
-      "summary": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 301 live works (every link checked) + 173 video demos, each with a GIF…",
-      "firstSeenAt": "2026-12-08T06:30:50Z",
-      "lastSeenAt": "2026-12-09T05:46:32Z",
-      "sourceCount": 1,
-      "sources": [
-        "GitHub 新项目"
-      ],
-      "heat": 119,
-      "evidence": [
-        {
-          "title": "fengyiqicoder/awesome-fable-5.2 · Games, 3D worlds and web pages built with Cla…",
-          "url": "https://github.com/fengyiqicoder/awesome-fable-5.2",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "fengyiqicoder/awesome-fable-5.2 · Games, 3D worlds and web pages built with Cla…",
-          "url": "https://github.com/fengyiqicoder/awesome-fable-5.2",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-09"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-08T06:30:50Z",
-        "lastSeenAt": "2026-12-09T05:46:32Z",
-        "sourceCount": 1,
-        "updateCount": 2
-      },
-      "impact": [
-        "采用成本与迁移",
-        "维护活跃度与社区"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "Release 与提交活跃度",
-        "真实采用案例"
-      ],
-      "items": [
-        {
-          "date": "2026-12-08",
-          "id": "680e7772fc60",
-          "key": "2026-12-08:680e7772fc60",
-          "title": "fengyiqicoder/awesome-fable-5.2 · Games, 3D worlds and web pages built with Cla…",
-          "summary": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 301 live works (every link checked) + 173 video demos, each with a GIF…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/fengyiqicoder/awesome-fable-5.2",
-          "publishedAt": "2026-12-08T06:30:50Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "claude"
-          ],
-          "importance": 61,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-09",
-          "id": "680e7772fc60",
-          "key": "2026-12-09:680e7772fc60",
-          "title": "fengyiqicoder/awesome-fable-5.2 · Games, 3D worlds and web pages built with Cla…",
-          "summary": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 304 live works (every link checked) + 175 video demos, each with a GIF…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/fengyiqicoder/awesome-fable-5.2",
-          "publishedAt": "2026-12-09T05:46:32Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "claude"
-          ],
-          "importance": 55,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
-      "id": "e213ef04a870",
-      "title": "Tidal 宣布禁止 AI 生成音乐上架",
-      "summary": "流媒体平台 Tidal 宣布禁止 AI 生成音乐，该消息在 Hacker News 引发讨论，热度 278。此举可能影响 AI 音乐创作者的发行渠道与平台内容策略。",
-      "firstSeenAt": "2026-11-24T16:12:38Z",
-      "lastSeenAt": "2026-11-24T16:12:38Z",
-      "sourceCount": 1,
-      "sources": [
-        "Hacker News"
-      ],
-      "heat": 115,
-      "evidence": [
-        {
-          "title": "Tidal 宣布禁止 AI 生成音乐上架",
-          "url": "https://variety.com/2026/music/news/tidal-bans-ai-generated-music-1236956924",
-          "sourceName": "Hacker News",
-          "date": "2026-11-25"
-        },
-        {
-          "title": "Tidal 宣布禁止 AI 生成音乐上架",
-          "url": "https://variety.com/2026/music/news/tidal-bans-ai-generated-music-1236956924",
-          "sourceName": "Hacker News",
-          "date": "2026-11-26"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-11-24T16:12:38Z",
-        "lastSeenAt": "2026-11-24T16:12:38Z",
-        "sourceCount": 1,
-        "updateCount": 2
-      },
-      "impact": [
-        "市场与供应链",
-        "竞争格局"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "官方或当事人回应",
-        "后续财务与业务数据"
-      ],
-      "items": [
-        {
-          "date": "2026-11-25",
-          "id": "e213ef04a870",
-          "key": "2026-11-25:e213ef04a870",
-          "title": "Tidal 宣布禁止 AI 生成音乐上架",
-          "summary": "流媒体平台 Tidal 宣布禁止 AI 生成音乐，该消息在 Hacker News 引发讨论，热度 278。此举可能影响 AI 音乐创作者的发行渠道与平台内容策略。",
-          "source": "hackernews",
-          "sourceName": "Hacker News",
-          "url": "https://variety.com/2026/music/news/tidal-bans-ai-generated-music-1236956924",
-          "publishedAt": "2026-11-24T16:12:38Z",
-          "category": "行业动态",
-          "tags": [
-            "AI音乐",
-            "Tidal",
-            "版权"
-          ],
-          "importance": 58,
-          "editorNote": "平台级禁令，关注对 AI 音乐生态的连锁影响。",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-11-26",
-          "id": "e213ef04a870",
-          "key": "2026-11-26:e213ef04a870",
-          "title": "Tidal 宣布禁止 AI 生成音乐上架",
-          "summary": "音乐流媒体 Tidal 宣布禁止 AI 生成音乐，成为又一家对生成式音频明确设限的平台，具体执行细则与识别方式尚未在讨论中展开。",
-          "source": "hackernews",
-          "sourceName": "Hacker News",
-          "url": "https://variety.com/2026/music/news/tidal-bans-ai-generated-music-1236956924",
-          "publishedAt": "2026-11-24T16:12:38Z",
-          "category": "行业动态",
-          "tags": [
-            "版权",
-            "音乐",
-            "平台政策"
-          ],
-          "importance": 54,
-          "editorNote": "平台划线容易，识别执行才是难点",
           "alsoReportedBy": [],
           "unverified": false,
           "correction": null
