@@ -1,0 +1,363 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T01:53:38.692Z",
+  "generatedBy": "fallback",
+  "model": "auto-extract",
+  "headline": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+  "overview": "编辑模型本次不可用（未配置 LLM_API_KEY）。以下按热度与时效排序，保留原始标题与摘要，仅作速览；下一期会自动恢复为完整日报。",
+  "topStoryIds": [
+    "a519f60a2170",
+    "b3e2e463e3f2",
+    "97c28dfefe84"
+  ],
+  "items": [
+    {
+      "id": "a519f60a2170",
+      "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+      "originalTitle": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self…",
+      "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "publishedAt": "2026-12-17T18:41:58Z",
+      "tags": [
+        "ai",
+        "llm",
+        "qwen"
+      ],
+      "category": "开源项目",
+      "importance": 92,
+      "heat": 8862,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "b3e2e463e3f2",
+      "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+      "originalTitle": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Talk, it…",
+      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 26148",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "publishedAt": "2026-12-17T22:38:08Z",
+      "tags": [
+        "agent",
+        "openai"
+      ],
+      "category": "开源项目",
+      "importance": 90,
+      "heat": 26148,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "97c28dfefe84",
+      "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "originalTitle": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 61660",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "publishedAt": "2026-12-18T01:24:11Z",
+      "tags": [
+        "deepseek"
+      ],
+      "category": "开源项目",
+      "importance": 88,
+      "heat": 61660,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "3400785e0033",
+      "title": "EL4CTEO/fast-anything · Fix the 5% that's slow. Give it the command that feels…",
+      "originalTitle": "EL4CTEO/fast-anything · Fix the 5% that's slow. Give it the command that feels slow…",
+      "summary": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "publishedAt": "2026-12-18T01:22:47Z",
+      "tags": [
+        "agent",
+        "mcp"
+      ],
+      "category": "开源项目",
+      "importance": 85,
+      "heat": 7787,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "f72111f2a530",
+      "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+      "originalTitle": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+      "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 11635",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/wangzan101/Mika",
+      "publishedAt": "2026-12-17T17:59:50Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 83,
+      "heat": 11635,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "cd3fdce6f705",
+      "title": "女儿更新后变聪明了，聪明全用在偷看电视上【AI整活放映厅】",
+      "originalTitle": "女儿更新后变聪明了，聪明全用在偷看电视上【AI整活放映厅】",
+      "summary": "视频内容仅供娱乐，不代表对任何AI产品的商业评价或技术评测。角色形象参考来自b站up： @ZipZipPipe @这个刀子真甜 updream是自己根据updream出的形象设计的 1214更新了，你用了吗？ 视频模型：seedance2.5 AI开支相当大，在此请求各位投币支持！您投的每个币都会变成算力积分，帮助提…",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1tPmUzDEVi",
+      "publishedAt": "2026-12-16T09:10:28.000Z",
+      "tags": [
+        "ai",
+        "算力"
+      ],
+      "category": "硬件算力",
+      "importance": 81,
+      "heat": 1018311,
+      "thumbnail": "https://i0.hdslb.com/bfs/archive/a55b1fb86408345ec46398aef8d3b50d3ff8632c.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "b086318dbacd",
+      "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+      "originalTitle": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+      "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10480",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/mdiri-ai/SoduWork",
+      "publishedAt": "2026-12-17T16:11:30Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 79,
+      "heat": 10480,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "315b1944e606",
+      "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
+      "originalTitle": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
+      "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. ·…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "publishedAt": "2026-12-17T22:08:39Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "开源项目",
+      "importance": 77,
+      "heat": 45174,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "039e229845bd",
+      "title": "异世界当铺2【AI整活放映厅】",
+      "originalTitle": "异世界当铺2【AI整活放映厅】",
+      "summary": "虽然有完整的大纲，但具体的情节编排，台词设计都是要边做边想的，还有人物图，场景图，道具图和特效件，都是要化时间和精力设计的，然后一集的成本上千，目前只能靠投币回血，1枚硬币=30积分，生成1秒4k视频就要785积分。 然后up选bgm，要想一些梗，把梗融入作品，剪辑视频，压缩情节画面，删掉多余的镜头和情节，这些都是要…",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1UBmdz6E3K",
+      "publishedAt": "2026-12-17T10:50:42.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "模型发布",
+      "importance": 74,
+      "heat": 164907,
+      "thumbnail": "https://i2.hdslb.com/bfs/archive/adc3721b90f175946c8529fb01f75be321e47fee.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "dd219ead6163",
+      "title": "shanraisshan/claude-code-best-practice · from vibe coding to agentic engineerin…",
+      "originalTitle": "shanraisshan/claude-code-best-practice · from vibe coding to agentic engineering - practice make…",
+      "summary": "from vibe coding to agentic engineering - practice makes claude perfect · HTML · 今日 +1265 star",
+      "source": "github",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "publishedAt": "2026-12-18T01:53:37.148Z",
+      "tags": [
+        "claude",
+        "agentic"
+      ],
+      "category": "开源项目",
+      "importance": 72,
+      "heat": 1265,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "293ff1cc5b30",
+      "title": "异世界当铺【AI整活放映厅】",
+      "originalTitle": "异世界当铺【AI整活放映厅】",
+      "summary": "本期视频全程使用seedance2.5 4k制作，所有角色图和场景图提示词，可以加主页催更群获取。 「本期视频由updream制作」 updream传送门：https://www.updream.cn up的updream的邀请码：mE3PVJcePM，填写充值双方均可获得额外积分 图片为本期视频提示词，看不清可以下…",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1kemmz3EpA",
+      "publishedAt": "2026-12-16T11:43:56.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 70,
+      "heat": 586504,
+      "thumbnail": "https://i1.hdslb.com/bfs/archive/cb6d12eb8505a261c8f7e687cae9cf81deb00a42.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "7c42eca9201c",
+      "title": "美国四州起诉OpenAI等AI企业",
+      "originalTitle": "美国四州起诉OpenAI等AI企业",
+      "summary": "美国四州起诉OpenAI等AI企业",
+      "source": "weibo",
+      "sourceName": "微博热搜",
+      "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E5%9B%9B%E5%B7%9E%E8%B5%B7%E8%AF%89OpenAI%E7%AD%89AI%E4%BC%81%E4%B8%9A%23",
+      "publishedAt": null,
+      "tags": [
+        "ai",
+        "openai"
+      ],
+      "category": "产品应用",
+      "importance": 68,
+      "heat": 392440,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "d06452c27105",
+      "title": "AI能搜魂了 提取大脑画面和声音",
+      "originalTitle": "AI能搜魂了 提取大脑画面和声音",
+      "summary": "科学家已经能从小鼠的大脑里提取画面了！ 2023年，科学家让小鼠反复观看同一部电影，同时记录神经元的活动，让AI学习不同画面对应的神经信号。不过，这时候的AI只能判断小鼠看到了电影中的哪一帧。 而到了2026年，AI已经能够根据小鼠的神经活动，重新计算画面中的像素，重建出从未学习过的视频。 相比小鼠，人类甚至不需要开…",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1h6U3zsEsy",
+      "publishedAt": "2026-12-16T00:57:16.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 66,
+      "heat": 1415212,
+      "thumbnail": "https://i2.hdslb.com/bfs/archive/c719a23c48fe6ae76a0e1c581f90c4caf22a82d0.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "7ae2946bb0aa",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "originalTitle": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "summary": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicin…",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://wisdomtable.ai/",
+      "publishedAt": "2026-12-16T23:02:25Z",
+      "tags": [
+        "ai",
+        "claude"
+      ],
+      "category": "产品应用",
+      "importance": 63,
+      "heat": 476,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "5305cc29dec7",
+      "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+      "originalTitle": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+      "summary": "My prompt \"Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of t…",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50933107",
+      "publishedAt": "2026-12-17T09:18:12Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "硬件算力",
+      "importance": 61,
+      "heat": 712,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "bd74f9c7864b",
+      "title": "DeepSeek投资一家新成立公司的原因",
+      "originalTitle": "DeepSeek投资一家新成立公司的原因",
+      "summary": "DeepSeek投资一家新成立公司的原因",
+      "source": "weibo",
+      "sourceName": "微博热搜",
+      "url": "https://s.weibo.com/weibo?q=%23DeepSeek%E6%8A%95%E8%B5%84%E4%B8%80%E5%AE%B6%E6%96%B0%E6%88%90%E7%AB%8B%E5%85%AC%E5%8F%B8%E7%9A%84%E5%8E%9F%E5%9B%A0%23",
+      "publishedAt": null,
+      "tags": [
+        "deepseek"
+      ],
+      "category": "行业动态",
+      "importance": 59,
+      "heat": 137874,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "49b06c81e2f1",
+      "title": "陈鹤天：从生成式 AI 到交互式 AI _实时多模态 大模型 的产业机遇与应用实践_vidu 1217",
+      "originalTitle": "陈鹤天：从生成式 AI 到交互式 AI _实时多模态 大模型 的产业机遇与应用实践_vidu 1217",
+      "summary": "xiegangqingn_com · 日常",
+      "source": "bilibili",
+      "sourceName": "B 站搜索",
+      "url": "https://www.bilibili.com/video/BV1eKUhzJECV",
+      "publishedAt": "2026-12-18T01:50:26.000Z",
+      "tags": [
+        "ai",
+        "大模型",
+        "多模态"
+      ],
+      "category": "模型发布",
+      "importance": 57,
+      "heat": 0,
+      "thumbnail": "https://i1.hdslb.com/bfs/archive/778ecb64bca3027a2f2a8796ec49c7ee9f8a927e.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "1501d4588131",
+      "title": "AI companies said the quiet part out loud",
+      "originalTitle": "AI companies said the quiet part out loud",
+      "summary": "AI companies said the quiet part out loud",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+      "publishedAt": "2026-12-17T21:33:07Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 55,
+      "heat": 125,
+      "thumbnail": null,
+      "editorNote": ""
+    }
+  ],
+  "stats": {
+    "fetched": 171,
+    "selected": 18,
+    "sources": {
+      "GitHub 新项目": 7,
+      "B 站热榜": 4,
+      "GitHub 热榜": 1,
+      "微博热搜": 2,
+      "Hacker News": 3,
+      "B 站搜索": 1
+    }
+  }
+}

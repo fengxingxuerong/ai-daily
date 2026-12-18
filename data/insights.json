@@ -1,19 +1,20 @@
 {
-  "generatedAt": "2026-12-17T02:57:25.436Z",
+  "generatedAt": "2026-12-18T01:53:38.696Z",
   "weekly": [
     {
       "weekStart": "2026-12-14",
       "weekEnd": "2026-12-20",
       "headline": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
-      "overview": "本周收录 39 条去重资讯，主要集中在产品应用；以下按影响度选出最值得回看的条目。",
-      "itemCount": 39,
+      "overview": "本周收录 49 条去重资讯，主要集中在产品应用；以下按影响度选出最值得回看的条目。",
+      "itemCount": 49,
       "categories": {
-        "产品应用": 15,
-        "开源项目": 12,
-        "模型发布": 6,
+        "产品应用": 19,
+        "开源项目": 14,
+        "模型发布": 8,
         "智能体": 4,
-        "研究论文": 1,
-        "硬件算力": 1
+        "硬件算力": 2,
+        "行业动态": 1,
+        "研究论文": 1
       },
       "topItems": [
         {
@@ -61,15 +62,15 @@
           "correction": null
         },
         {
-          "date": "2026-12-17",
+          "date": "2026-12-18",
           "id": "a519f60a2170",
-          "key": "2026-12-17:a519f60a2170",
+          "key": "2026-12-18:a519f60a2170",
           "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
           "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
           "source": "github",
           "sourceName": "GitHub 新项目",
           "url": "https://github.com/alesha-pro/llm.asm",
-          "publishedAt": "2026-12-17T00:30:27Z",
+          "publishedAt": "2026-12-17T18:41:58Z",
           "category": "开源项目",
           "tags": [
             "ai",
@@ -83,19 +84,19 @@
           "correction": null
         },
         {
-          "date": "2026-12-17",
-          "id": "cd3fdce6f705",
-          "key": "2026-12-17:cd3fdce6f705",
-          "title": "女儿更新后变聪明了，聪明全用在偷看电视上【AI整活放映厅】",
-          "summary": "视频内容仅供娱乐，不代表对任何AI产品的商业评价或技术评测。角色形象参考来自b站up： @ZipZipPipe @这个刀子真甜 updream是自己根据updream出的形象设计的 1214更新了，你用了吗？ 视频模型：seedance2.5 AI开支相当大，在此请求各位投币支持！您投的每个币都会变成算力积分，帮助提…",
-          "source": "bilibili",
-          "sourceName": "B 站热榜",
-          "url": "https://www.bilibili.com/video/BV1tPmUzDEVi",
-          "publishedAt": "2026-12-16T09:10:28.000Z",
-          "category": "硬件算力",
+          "date": "2026-12-18",
+          "id": "b3e2e463e3f2",
+          "key": "2026-12-18:b3e2e463e3f2",
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 26148",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "publishedAt": "2026-12-17T22:38:08Z",
+          "category": "开源项目",
           "tags": [
-            "ai",
-            "算力"
+            "agent",
+            "openai"
           ],
           "importance": 90,
           "editorNote": "",
@@ -104,19 +105,18 @@
           "correction": null
         },
         {
-          "date": "2026-12-17",
-          "id": "b3e2e463e3f2",
-          "key": "2026-12-17:b3e2e463e3f2",
-          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
-          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 19374",
+          "date": "2026-12-18",
+          "id": "97c28dfefe84",
+          "key": "2026-12-18:97c28dfefe84",
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 61660",
           "source": "github",
           "sourceName": "GitHub 新项目",
-          "url": "https://github.com/walidboulanouar/freefall",
-          "publishedAt": "2026-12-16T21:40:52Z",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "publishedAt": "2026-12-18T01:24:11Z",
           "category": "开源项目",
           "tags": [
-            "agent",
-            "openai"
+            "deepseek"
           ],
           "importance": 88,
           "editorNote": "",
@@ -125,19 +125,19 @@
           "correction": null
         },
         {
-          "date": "2026-12-17",
-          "id": "b086318dbacd",
-          "key": "2026-12-17:b086318dbacd",
-          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
-          "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10465",
+          "date": "2026-12-18",
+          "id": "3400785e0033",
+          "key": "2026-12-18:3400785e0033",
+          "title": "EL4CTEO/fast-anything · Fix the 5% that's slow. Give it the command that feels…",
+          "summary": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and…",
           "source": "github",
           "sourceName": "GitHub 新项目",
-          "url": "https://github.com/mdiri-ai/SoduWork",
-          "publishedAt": "2026-12-17T02:34:13Z",
+          "url": "https://github.com/EL4CTEO/fast-anything",
+          "publishedAt": "2026-12-18T01:22:47Z",
           "category": "开源项目",
           "tags": [
-            "ai",
-            "agent"
+            "agent",
+            "mcp"
           ],
           "importance": 85,
           "editorNote": "",
@@ -167,18 +167,19 @@
           "correction": null
         },
         {
-          "date": "2026-12-17",
-          "id": "97c28dfefe84",
-          "key": "2026-12-17:97c28dfefe84",
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 59605",
+          "date": "2026-12-18",
+          "id": "f72111f2a530",
+          "key": "2026-12-18:f72111f2a530",
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 11635",
           "source": "github",
           "sourceName": "GitHub 新项目",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "publishedAt": "2026-12-17T02:32:10Z",
+          "url": "https://github.com/wangzan101/Mika",
+          "publishedAt": "2026-12-17T17:59:50Z",
           "category": "开源项目",
           "tags": [
-            "deepseek"
+            "ai",
+            "agent"
           ],
           "importance": 83,
           "editorNote": "",
@@ -780,96 +781,103 @@
     {
       "topic": "ai",
       "count": 86,
-      "previousCount": 54,
-      "change": 32,
-      "score": 204
+      "previousCount": 67,
+      "change": 19,
+      "score": 191
     },
     {
       "topic": "agent",
-      "count": 34,
-      "previousCount": 25,
-      "change": 9,
-      "score": 77
+      "count": 32,
+      "previousCount": 31,
+      "change": 1,
+      "score": 65
     },
     {
       "topic": "claude",
-      "count": 17,
-      "previousCount": 14,
-      "change": 3,
-      "score": 37
+      "count": 15,
+      "previousCount": 18,
+      "change": -3,
+      "score": 30
     },
     {
       "topic": "llm",
-      "count": 11,
-      "previousCount": 6,
-      "change": 5,
-      "score": 27
-    },
-    {
-      "topic": "gpt",
-      "count": 8,
-      "previousCount": 1,
-      "change": 7,
-      "score": 23
-    },
-    {
-      "topic": "mcp",
-      "count": 11,
-      "previousCount": 12,
-      "change": -1,
+      "count": 10,
+      "previousCount": 8,
+      "change": 2,
       "score": 22
     },
     {
+      "topic": "gpt",
+      "count": 7,
+      "previousCount": 2,
+      "change": 5,
+      "score": 19
+    },
+    {
+      "topic": "mcp",
+      "count": 9,
+      "previousCount": 15,
+      "change": -6,
+      "score": 18
+    },
+    {
       "topic": "gemini",
-      "count": 8,
-      "previousCount": 4,
-      "change": 4,
-      "score": 20
+      "count": 7,
+      "previousCount": 5,
+      "change": 2,
+      "score": 16
     },
     {
       "topic": "qwen",
       "count": 6,
-      "previousCount": 1,
-      "change": 5,
-      "score": 17
+      "previousCount": 2,
+      "change": 4,
+      "score": 16
     },
     {
       "topic": "deepseek",
       "count": 7,
-      "previousCount": 8,
-      "change": -1,
+      "previousCount": 10,
+      "change": -3,
       "score": 14
     },
     {
-      "topic": "chatgpt",
-      "count": 4,
-      "previousCount": 1,
-      "change": 3,
-      "score": 11
-    },
-    {
       "topic": "openai",
-      "count": 2,
+      "count": 4,
       "previousCount": 0,
-      "change": 2,
-      "score": 6
+      "change": 4,
+      "score": 12
     },
     {
-      "topic": "rag",
-      "count": 2,
-      "previousCount": 0,
-      "change": 2,
-      "score": 6
+      "topic": "chatgpt",
+      "count": 3,
+      "previousCount": 2,
+      "change": 1,
+      "score": 7
     },
     {
       "topic": "大模型",
-      "count": 1,
+      "count": 2,
       "previousCount": 0,
-      "change": 1,
-      "score": 3
+      "change": 2,
+      "score": 6
     },
     {
       "topic": "算力",
+      "count": 2,
+      "previousCount": 0,
+      "change": 2,
+      "score": 6
+    },
+    {
+      "topic": "agentic",
+      "count": 2,
+      "previousCount": 1,
+      "change": 1,
+      "score": 5
+    },
+    {
+      "topic": "多模态",
       "count": 1,
       "previousCount": 0,
       "change": 1,
@@ -877,13 +885,6 @@
     },
     {
       "topic": "英伟达",
-      "count": 1,
-      "previousCount": 0,
-      "change": 1,
-      "score": 3
-    },
-    {
-      "topic": "hugging face",
       "count": 1,
       "previousCount": 0,
       "change": 1,
@@ -896,12 +897,12 @@
       "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
       "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10212",
       "firstSeenAt": "2026-12-07T03:33:43Z",
-      "lastSeenAt": "2026-12-17T02:34:13Z",
+      "lastSeenAt": "2026-12-17T16:11:30Z",
       "sourceCount": 1,
       "sources": [
         "GitHub 新项目"
       ],
-      "heat": 841,
+      "heat": 923,
       "evidence": [
         {
           "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
@@ -962,13 +963,19 @@
           "url": "https://github.com/mdiri-ai/SoduWork",
           "sourceName": "GitHub 新项目",
           "date": "2026-12-17"
+        },
+        {
+          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+          "url": "https://github.com/mdiri-ai/SoduWork",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-18"
         }
       ],
       "context": {
         "firstSeenAt": "2026-12-07T03:33:43Z",
-        "lastSeenAt": "2026-12-17T02:34:13Z",
+        "lastSeenAt": "2026-12-17T16:11:30Z",
         "sourceCount": 1,
-        "updateCount": 10
+        "updateCount": 11
       },
       "impact": [
         "采用成本与迁移",
@@ -1188,6 +1195,331 @@
             "agent"
           ],
           "importance": 85,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-18",
+          "id": "b086318dbacd",
+          "key": "2026-12-18:b086318dbacd",
+          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+          "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10480",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/mdiri-ai/SoduWork",
+          "publishedAt": "2026-12-17T16:11:30Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "importance": 79,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
+      "id": "f72111f2a530",
+      "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+      "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 10909",
+      "firstSeenAt": "2026-12-06T17:53:06Z",
+      "lastSeenAt": "2026-12-17T17:59:50Z",
+      "sourceCount": 1,
+      "sources": [
+        "GitHub 新项目"
+      ],
+      "heat": 832,
+      "evidence": [
+        {
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "url": "https://github.com/wangzan101/Mika",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "url": "https://github.com/wangzan101/Mika",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "url": "https://github.com/wangzan101/Mika",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "url": "https://github.com/wangzan101/Mika",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "url": "https://github.com/wangzan101/Mika",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "url": "https://github.com/wangzan101/Mika",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "url": "https://github.com/wangzan101/Mika",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "url": "https://github.com/wangzan101/Mika",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "url": "https://github.com/wangzan101/Mika",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "url": "https://github.com/wangzan101/Mika",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-18"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-06T17:53:06Z",
+        "lastSeenAt": "2026-12-17T17:59:50Z",
+        "sourceCount": 1,
+        "updateCount": 10
+      },
+      "impact": [
+        "采用成本与迁移",
+        "维护活跃度与社区"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "Release 与提交活跃度",
+        "真实采用案例"
+      ],
+      "items": [
+        {
+          "date": "2026-12-07",
+          "id": "f72111f2a530",
+          "key": "2026-12-07:f72111f2a530",
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 10909",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/wangzan101/Mika",
+          "publishedAt": "2026-12-06T17:53:06Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "importance": 79,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-08",
+          "id": "f72111f2a530",
+          "key": "2026-12-08:f72111f2a530",
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 10996",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/wangzan101/Mika",
+          "publishedAt": "2026-12-08T07:55:06Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "importance": 83,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-09",
+          "id": "f72111f2a530",
+          "key": "2026-12-09:f72111f2a530",
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 11065",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/wangzan101/Mika",
+          "publishedAt": "2026-12-09T06:25:10Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "importance": 77,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-10",
+          "id": "f72111f2a530",
+          "key": "2026-12-10:f72111f2a530",
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 11200",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/wangzan101/Mika",
+          "publishedAt": "2026-12-10T10:25:50Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "importance": 83,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-11",
+          "id": "f72111f2a530",
+          "key": "2026-12-11:f72111f2a530",
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 11253",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/wangzan101/Mika",
+          "publishedAt": "2026-12-11T10:01:16Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "importance": 74,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-13",
+          "id": "f72111f2a530",
+          "key": "2026-12-13:f72111f2a530",
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 11336",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/wangzan101/Mika",
+          "publishedAt": "2026-12-13T08:20:44Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "importance": 81,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-14",
+          "id": "f72111f2a530",
+          "key": "2026-12-14:f72111f2a530",
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 11368",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/wangzan101/Mika",
+          "publishedAt": "2026-12-14T10:19:31Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "importance": 81,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-16",
+          "id": "f72111f2a530",
+          "key": "2026-12-16:f72111f2a530",
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 11481",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/wangzan101/Mika",
+          "publishedAt": "2026-12-15T23:58:27Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "importance": 83,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-17",
+          "id": "f72111f2a530",
+          "key": "2026-12-17:f72111f2a530",
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 11554",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/wangzan101/Mika",
+          "publishedAt": "2026-12-16T21:26:12Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "importance": 81,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-18",
+          "id": "f72111f2a530",
+          "key": "2026-12-18:f72111f2a530",
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 11635",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/wangzan101/Mika",
+          "publishedAt": "2026-12-17T17:59:50Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "importance": 83,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -1482,293 +1814,16 @@
       ]
     },
     {
-      "id": "f72111f2a530",
-      "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
-      "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 10909",
-      "firstSeenAt": "2026-12-06T17:53:06Z",
-      "lastSeenAt": "2026-12-16T21:26:12Z",
-      "sourceCount": 1,
-      "sources": [
-        "GitHub 新项目"
-      ],
-      "heat": 746,
-      "evidence": [
-        {
-          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
-          "url": "https://github.com/wangzan101/Mika",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-07"
-        },
-        {
-          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
-          "url": "https://github.com/wangzan101/Mika",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
-          "url": "https://github.com/wangzan101/Mika",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-09"
-        },
-        {
-          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
-          "url": "https://github.com/wangzan101/Mika",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-10"
-        },
-        {
-          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
-          "url": "https://github.com/wangzan101/Mika",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-11"
-        },
-        {
-          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
-          "url": "https://github.com/wangzan101/Mika",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-13"
-        },
-        {
-          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
-          "url": "https://github.com/wangzan101/Mika",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-14"
-        },
-        {
-          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
-          "url": "https://github.com/wangzan101/Mika",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
-          "url": "https://github.com/wangzan101/Mika",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-17"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-06T17:53:06Z",
-        "lastSeenAt": "2026-12-16T21:26:12Z",
-        "sourceCount": 1,
-        "updateCount": 9
-      },
-      "impact": [
-        "采用成本与迁移",
-        "维护活跃度与社区"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "Release 与提交活跃度",
-        "真实采用案例"
-      ],
-      "items": [
-        {
-          "date": "2026-12-07",
-          "id": "f72111f2a530",
-          "key": "2026-12-07:f72111f2a530",
-          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
-          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 10909",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/wangzan101/Mika",
-          "publishedAt": "2026-12-06T17:53:06Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "agent"
-          ],
-          "importance": 79,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-08",
-          "id": "f72111f2a530",
-          "key": "2026-12-08:f72111f2a530",
-          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
-          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 10996",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/wangzan101/Mika",
-          "publishedAt": "2026-12-08T07:55:06Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "agent"
-          ],
-          "importance": 83,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-09",
-          "id": "f72111f2a530",
-          "key": "2026-12-09:f72111f2a530",
-          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
-          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 11065",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/wangzan101/Mika",
-          "publishedAt": "2026-12-09T06:25:10Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "agent"
-          ],
-          "importance": 77,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-10",
-          "id": "f72111f2a530",
-          "key": "2026-12-10:f72111f2a530",
-          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
-          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 11200",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/wangzan101/Mika",
-          "publishedAt": "2026-12-10T10:25:50Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "agent"
-          ],
-          "importance": 83,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-11",
-          "id": "f72111f2a530",
-          "key": "2026-12-11:f72111f2a530",
-          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
-          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 11253",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/wangzan101/Mika",
-          "publishedAt": "2026-12-11T10:01:16Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "agent"
-          ],
-          "importance": 74,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-13",
-          "id": "f72111f2a530",
-          "key": "2026-12-13:f72111f2a530",
-          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
-          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 11336",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/wangzan101/Mika",
-          "publishedAt": "2026-12-13T08:20:44Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "agent"
-          ],
-          "importance": 81,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-14",
-          "id": "f72111f2a530",
-          "key": "2026-12-14:f72111f2a530",
-          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
-          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 11368",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/wangzan101/Mika",
-          "publishedAt": "2026-12-14T10:19:31Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "agent"
-          ],
-          "importance": 81,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-16",
-          "id": "f72111f2a530",
-          "key": "2026-12-16:f72111f2a530",
-          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
-          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 11481",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/wangzan101/Mika",
-          "publishedAt": "2026-12-15T23:58:27Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "agent"
-          ],
-          "importance": 83,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-17",
-          "id": "f72111f2a530",
-          "key": "2026-12-17:f72111f2a530",
-          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
-          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 11554",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/wangzan101/Mika",
-          "publishedAt": "2026-12-16T21:26:12Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "agent"
-          ],
-          "importance": 81,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
       "id": "97c28dfefe84",
       "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
       "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 39720",
       "firstSeenAt": "2026-12-07T03:55:56Z",
-      "lastSeenAt": "2026-12-17T02:32:10Z",
+      "lastSeenAt": "2026-12-18T01:24:11Z",
       "sourceCount": 1,
       "sources": [
         "GitHub 新项目"
       ],
-      "heat": 622,
+      "heat": 713,
       "evidence": [
         {
           "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
@@ -1817,13 +1872,19 @@
           "url": "https://github.com/ccch1mneyyy/dsh-Go",
           "sourceName": "GitHub 新项目",
           "date": "2026-12-17"
+        },
+        {
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-18"
         }
       ],
       "context": {
         "firstSeenAt": "2026-12-07T03:55:56Z",
-        "lastSeenAt": "2026-12-17T02:32:10Z",
+        "lastSeenAt": "2026-12-18T01:24:11Z",
         "sourceCount": 1,
-        "updateCount": 8
+        "updateCount": 9
       },
       "impact": [
         "采用成本与迁移",
@@ -1997,6 +2058,26 @@
           "alsoReportedBy": [],
           "unverified": false,
           "correction": null
+        },
+        {
+          "date": "2026-12-18",
+          "id": "97c28dfefe84",
+          "key": "2026-12-18:97c28dfefe84",
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 61660",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "publishedAt": "2026-12-18T01:24:11Z",
+          "category": "开源项目",
+          "tags": [
+            "deepseek"
+          ],
+          "importance": 88,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
         }
       ]
     },
@@ -2005,12 +2086,12 @@
       "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
       "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
       "firstSeenAt": "2026-12-08T19:26:15Z",
-      "lastSeenAt": "2026-12-17T00:30:27Z",
+      "lastSeenAt": "2026-12-17T18:41:58Z",
       "sourceCount": 1,
       "sources": [
         "GitHub 新项目"
       ],
-      "heat": 609,
+      "heat": 704,
       "evidence": [
         {
           "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
@@ -2053,13 +2134,19 @@
           "url": "https://github.com/alesha-pro/llm.asm",
           "sourceName": "GitHub 新项目",
           "date": "2026-12-17"
+        },
+        {
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-18"
         }
       ],
       "context": {
         "firstSeenAt": "2026-12-08T19:26:15Z",
-        "lastSeenAt": "2026-12-17T00:30:27Z",
+        "lastSeenAt": "2026-12-17T18:41:58Z",
         "sourceCount": 1,
-        "updateCount": 7
+        "updateCount": 8
       },
       "impact": [
         "采用成本与迁移",
@@ -2216,6 +2303,28 @@
           "sourceName": "GitHub 新项目",
           "url": "https://github.com/alesha-pro/llm.asm",
           "publishedAt": "2026-12-17T00:30:27Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "qwen"
+          ],
+          "importance": 92,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-18",
+          "id": "a519f60a2170",
+          "key": "2026-12-18:a519f60a2170",
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "publishedAt": "2026-12-17T18:41:58Z",
           "category": "开源项目",
           "tags": [
             "ai",
@@ -2850,12 +2959,12 @@
       "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
       "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. ·…",
       "firstSeenAt": "2026-12-07T01:19:50Z",
-      "lastSeenAt": "2026-12-17T01:24:07Z",
+      "lastSeenAt": "2026-12-17T22:08:39Z",
       "sourceCount": 1,
       "sources": [
         "GitHub 新项目"
       ],
-      "heat": 305,
+      "heat": 385,
       "evidence": [
         {
           "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
@@ -2880,13 +2989,19 @@
           "url": "https://github.com/BaaRai/ARTEX",
           "sourceName": "GitHub 新项目",
           "date": "2026-12-17"
+        },
+        {
+          "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-18"
         }
       ],
       "context": {
         "firstSeenAt": "2026-12-07T01:19:50Z",
-        "lastSeenAt": "2026-12-17T01:24:07Z",
+        "lastSeenAt": "2026-12-17T22:08:39Z",
         "sourceCount": 1,
-        "updateCount": 4
+        "updateCount": 5
       },
       "impact": [
         "采用成本与迁移",
@@ -2976,6 +3091,26 @@
             "ai"
           ],
           "importance": 79,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-18",
+          "id": "315b1944e606",
+          "key": "2026-12-18:315b1944e606",
+          "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
+          "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. ·…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "publishedAt": "2026-12-17T22:08:39Z",
+          "category": "开源项目",
+          "tags": [
+            "ai"
+          ],
+          "importance": 77,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -3210,6 +3345,121 @@
             "ai",
             "claude",
             "deepseek"
+          ],
+          "importance": 90,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
+      "id": "b3e2e463e3f2",
+      "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 12122",
+      "firstSeenAt": "2026-12-16T09:47:55Z",
+      "lastSeenAt": "2026-12-17T22:38:08Z",
+      "sourceCount": 1,
+      "sources": [
+        "GitHub 新项目"
+      ],
+      "heat": 272,
+      "evidence": [
+        {
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-18"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-16T09:47:55Z",
+        "lastSeenAt": "2026-12-17T22:38:08Z",
+        "sourceCount": 1,
+        "updateCount": 3
+      },
+      "impact": [
+        "采用成本与迁移",
+        "维护活跃度与社区"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "Release 与提交活跃度",
+        "真实采用案例"
+      ],
+      "items": [
+        {
+          "date": "2026-12-16",
+          "id": "b3e2e463e3f2",
+          "key": "2026-12-16:b3e2e463e3f2",
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 12122",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "publishedAt": "2026-12-16T09:47:55Z",
+          "category": "开源项目",
+          "tags": [
+            "agent",
+            "openai"
+          ],
+          "importance": 88,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-17",
+          "id": "b3e2e463e3f2",
+          "key": "2026-12-17:b3e2e463e3f2",
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 19374",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "publishedAt": "2026-12-16T21:40:52Z",
+          "category": "开源项目",
+          "tags": [
+            "agent",
+            "openai"
+          ],
+          "importance": 88,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-18",
+          "id": "b3e2e463e3f2",
+          "key": "2026-12-18:b3e2e463e3f2",
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 26148",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "publishedAt": "2026-12-17T22:38:08Z",
+          "category": "开源项目",
+          "tags": [
+            "agent",
+            "openai"
           ],
           "importance": 90,
           "editorNote": "",
@@ -4284,86 +4534,86 @@
       ]
     },
     {
-      "id": "b3e2e463e3f2",
-      "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
-      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 12122",
-      "firstSeenAt": "2026-12-16T09:47:55Z",
-      "lastSeenAt": "2026-12-16T21:40:52Z",
+      "id": "cd3fdce6f705",
+      "title": "女儿更新后变聪明了，聪明全用在偷看电视上【AI整活放映厅】",
+      "summary": "视频内容仅供娱乐，不代表对任何AI产品的商业评价或技术评测。角色形象参考来自b站up： @ZipZipPipe @这个刀子真甜 updream是自己根据updream出的形象设计的 1214更新了，你用了吗？ 视频模型：seedance2.5 AI开支相当大，在此请求各位投币支持！您投的每个币都会变成算力积分，帮助提…",
+      "firstSeenAt": "2026-12-16T09:10:28.000Z",
+      "lastSeenAt": "2026-12-16T09:10:28.000Z",
       "sourceCount": 1,
       "sources": [
-        "GitHub 新项目"
+        "B 站热榜"
       ],
-      "heat": 179,
+      "heat": 174,
       "evidence": [
         {
-          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
-          "url": "https://github.com/walidboulanouar/freefall",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-16"
+          "title": "女儿更新后变聪明了，聪明全用在偷看电视上【AI整活放映厅】",
+          "url": "https://www.bilibili.com/video/BV1tPmUzDEVi",
+          "sourceName": "B 站热榜",
+          "date": "2026-12-17"
         },
         {
-          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
-          "url": "https://github.com/walidboulanouar/freefall",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-17"
+          "title": "女儿更新后变聪明了，聪明全用在偷看电视上【AI整活放映厅】",
+          "url": "https://www.bilibili.com/video/BV1tPmUzDEVi",
+          "sourceName": "B 站热榜",
+          "date": "2026-12-18"
         }
       ],
       "context": {
-        "firstSeenAt": "2026-12-16T09:47:55Z",
-        "lastSeenAt": "2026-12-16T21:40:52Z",
+        "firstSeenAt": "2026-12-16T09:10:28.000Z",
+        "lastSeenAt": "2026-12-16T09:10:28.000Z",
         "sourceCount": 1,
         "updateCount": 2
       },
       "impact": [
-        "采用成本与迁移",
-        "维护活跃度与社区"
+        "供给与成本",
+        "性能与能效"
       ],
       "judgment": {
         "level": "single-source",
         "text": "单一来源观察，暂不作为已证实行业结论。"
       },
       "nextSignal": [
-        "Release 与提交活跃度",
-        "真实采用案例"
+        "实测吞吐与能效",
+        "供货与交付周期"
       ],
       "items": [
         {
-          "date": "2026-12-16",
-          "id": "b3e2e463e3f2",
-          "key": "2026-12-16:b3e2e463e3f2",
-          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
-          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 12122",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/walidboulanouar/freefall",
-          "publishedAt": "2026-12-16T09:47:55Z",
-          "category": "开源项目",
+          "date": "2026-12-17",
+          "id": "cd3fdce6f705",
+          "key": "2026-12-17:cd3fdce6f705",
+          "title": "女儿更新后变聪明了，聪明全用在偷看电视上【AI整活放映厅】",
+          "summary": "视频内容仅供娱乐，不代表对任何AI产品的商业评价或技术评测。角色形象参考来自b站up： @ZipZipPipe @这个刀子真甜 updream是自己根据updream出的形象设计的 1214更新了，你用了吗？ 视频模型：seedance2.5 AI开支相当大，在此请求各位投币支持！您投的每个币都会变成算力积分，帮助提…",
+          "source": "bilibili",
+          "sourceName": "B 站热榜",
+          "url": "https://www.bilibili.com/video/BV1tPmUzDEVi",
+          "publishedAt": "2026-12-16T09:10:28.000Z",
+          "category": "硬件算力",
           "tags": [
-            "agent",
-            "openai"
+            "ai",
+            "算力"
           ],
-          "importance": 88,
+          "importance": 90,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
           "correction": null
         },
         {
-          "date": "2026-12-17",
-          "id": "b3e2e463e3f2",
-          "key": "2026-12-17:b3e2e463e3f2",
-          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
-          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 19374",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/walidboulanouar/freefall",
-          "publishedAt": "2026-12-16T21:40:52Z",
-          "category": "开源项目",
+          "date": "2026-12-18",
+          "id": "cd3fdce6f705",
+          "key": "2026-12-18:cd3fdce6f705",
+          "title": "女儿更新后变聪明了，聪明全用在偷看电视上【AI整活放映厅】",
+          "summary": "视频内容仅供娱乐，不代表对任何AI产品的商业评价或技术评测。角色形象参考来自b站up： @ZipZipPipe @这个刀子真甜 updream是自己根据updream出的形象设计的 1214更新了，你用了吗？ 视频模型：seedance2.5 AI开支相当大，在此请求各位投币支持！您投的每个币都会变成算力积分，帮助提…",
+          "source": "bilibili",
+          "sourceName": "B 站热榜",
+          "url": "https://www.bilibili.com/video/BV1tPmUzDEVi",
+          "publishedAt": "2026-12-16T09:10:28.000Z",
+          "category": "硬件算力",
           "tags": [
-            "agent",
-            "openai"
+            "ai",
+            "算力"
           ],
-          "importance": 88,
+          "importance": 81,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -5381,6 +5631,94 @@
       ]
     },
     {
+      "id": "039e229845bd",
+      "title": "异世界当铺2【AI整活放映厅】",
+      "summary": "虽然有完整的大纲，但具体的情节编排，台词设计都是要边做边想的，还有人物图，场景图，道具图和特效件，都是要化时间和精力设计的，然后一集的成本上千，目前只能靠投币回血，1枚硬币=30积分，生成1秒4k视频就要785积分。 然后up选bgm，要想一些梗，把梗融入作品，剪辑视频，压缩情节画面，删掉多余的镜头和情节，这些都是要…",
+      "firstSeenAt": "2026-12-17T10:50:42.000Z",
+      "lastSeenAt": "2026-12-16T11:43:56.000Z",
+      "sourceCount": 1,
+      "sources": [
+        "B 站热榜"
+      ],
+      "heat": 147,
+      "evidence": [
+        {
+          "title": "异世界当铺2【AI整活放映厅】",
+          "url": "https://www.bilibili.com/video/BV1UBmdz6E3K",
+          "sourceName": "B 站热榜",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "异世界当铺【AI整活放映厅】",
+          "url": "https://www.bilibili.com/video/BV1kemmz3EpA",
+          "sourceName": "B 站热榜",
+          "date": "2026-12-18"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-17T10:50:42.000Z",
+        "lastSeenAt": "2026-12-16T11:43:56.000Z",
+        "sourceCount": 1,
+        "updateCount": 2
+      },
+      "impact": [
+        "能力与基准变化",
+        "开放方式与生态",
+        "使用流程"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "官方基准与模型卡",
+        "价格、上下文与开放时间",
+        "真实用户反馈"
+      ],
+      "items": [
+        {
+          "date": "2026-12-18",
+          "id": "039e229845bd",
+          "key": "2026-12-18:039e229845bd",
+          "title": "异世界当铺2【AI整活放映厅】",
+          "summary": "虽然有完整的大纲，但具体的情节编排，台词设计都是要边做边想的，还有人物图，场景图，道具图和特效件，都是要化时间和精力设计的，然后一集的成本上千，目前只能靠投币回血，1枚硬币=30积分，生成1秒4k视频就要785积分。 然后up选bgm，要想一些梗，把梗融入作品，剪辑视频，压缩情节画面，删掉多余的镜头和情节，这些都是要…",
+          "source": "bilibili",
+          "sourceName": "B 站热榜",
+          "url": "https://www.bilibili.com/video/BV1UBmdz6E3K",
+          "publishedAt": "2026-12-17T10:50:42.000Z",
+          "category": "模型发布",
+          "tags": [
+            "ai"
+          ],
+          "importance": 74,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-18",
+          "id": "293ff1cc5b30",
+          "key": "2026-12-18:293ff1cc5b30",
+          "title": "异世界当铺【AI整活放映厅】",
+          "summary": "本期视频全程使用seedance2.5 4k制作，所有角色图和场景图提示词，可以加主页催更群获取。 「本期视频由updream制作」 updream传送门：https://www.updream.cn up的updream的邀请码：mE3PVJcePM，填写充值双方均可获得额外积分 图片为本期视频提示词，看不清可以下…",
+          "source": "bilibili",
+          "sourceName": "B 站热榜",
+          "url": "https://www.bilibili.com/video/BV1kemmz3EpA",
+          "publishedAt": "2026-12-16T11:43:56.000Z",
+          "category": "产品应用",
+          "tags": [
+            "ai"
+          ],
+          "importance": 70,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
       "id": "983a3c8a0a32",
       "title": "开源项目收录 170+ 免费编码模型，支持 CLI 安装",
       "summary": "GitHub 项目 vava-nessa/free-coding-models 汇总 15 家以上提供方的 170 多个免费编码 LLM，支持实时查找、基准测试与命令行安装，已获约 2900 星。",
@@ -5903,180 +6241,6 @@
           "tags": [
             "ai",
             "llm"
-          ],
-          "importance": 66,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
-      "id": "eddf5469be0b",
-      "title": "【自制ai动画】聊斋系列之《陆判》（上）",
-      "summary": "本片取材自《聊斋志异》陆判，这次写个男鬼，不写女鬼了，嘿嘿。 原著写的是：书生朱尔旦胆大背回十王殿的陆判神像，与阴间陆判官结为酒友；陆判先为他剖腹换“慧心”，使其文思大进、科举连捷，后又为其妻换美人头，却牵出吴侍御之女命案，最终真相大白、两家结为翁婿；朱尔旦死后在阴间为官仍回家教子的爽文故事，没错，这个故事就是古代版…",
-      "firstSeenAt": "2026-12-08T04:00:00.000Z",
-      "lastSeenAt": "2026-12-14T04:27:33.000Z",
-      "sourceCount": 1,
-      "sources": [
-        "B 站热榜"
-      ],
-      "heat": 132,
-      "evidence": [
-        {
-          "title": "【自制ai动画】聊斋系列之《陆判》（上）",
-          "url": "https://www.bilibili.com/video/BV15ikQzZET6",
-          "sourceName": "B 站热榜",
-          "date": "2026-12-09"
-        },
-        {
-          "title": "【自制ai动画】聊斋系列之《陆判》（下）",
-          "url": "https://www.bilibili.com/video/BV18DCDzpEkE",
-          "sourceName": "B 站热榜",
-          "date": "2026-12-14"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-08T04:00:00.000Z",
-        "lastSeenAt": "2026-12-14T04:27:33.000Z",
-        "sourceCount": 1,
-        "updateCount": 2
-      },
-      "impact": [
-        "使用流程",
-        "商业化与合规"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "真实用户反馈",
-        "定价、权限与合规说明"
-      ],
-      "items": [
-        {
-          "date": "2026-12-09",
-          "id": "eddf5469be0b",
-          "key": "2026-12-09:eddf5469be0b",
-          "title": "【自制ai动画】聊斋系列之《陆判》（上）",
-          "summary": "本片取材自《聊斋志异》陆判，这次写个男鬼，不写女鬼了，嘿嘿。 原著写的是：书生朱尔旦胆大背回十王殿的陆判神像，与阴间陆判官结为酒友；陆判先为他剖腹换“慧心”，使其文思大进、科举连捷，后又为其妻换美人头，却牵出吴侍御之女命案，最终真相大白、两家结为翁婿；朱尔旦死后在阴间为官仍回家教子的爽文故事，没错，这个故事就是古代版…",
-          "source": "bilibili",
-          "sourceName": "B 站热榜",
-          "url": "https://www.bilibili.com/video/BV15ikQzZET6",
-          "publishedAt": "2026-12-08T04:00:00.000Z",
-          "category": "产品应用",
-          "tags": [
-            "ai"
-          ],
-          "importance": 59,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-14",
-          "id": "ce37c2cfe3fb",
-          "key": "2026-12-14:ce37c2cfe3fb",
-          "title": "【自制ai动画】聊斋系列之《陆判》（下）",
-          "summary": "本片取材自《聊斋志异》陆判 我的妈呀，陆判下终于来了，我终于做完了！ 陆判下的改动很大，基本上是把原著都改了，毕竟原著就只是个古代爽文嘛，既然是按照批判讽刺的意向去做的，就一定要改的，不过对朱尔旦来说还是爽文。 陆判下的内容大概就是， 朱尔旦携发妻赴护国寺上香，恰遇所换之头的亲人——吏部侍郎李大人夫妇；此头原属侍郎千…",
-          "source": "bilibili",
-          "sourceName": "B 站热榜",
-          "url": "https://www.bilibili.com/video/BV18DCDzpEkE",
-          "publishedAt": "2026-12-14T04:27:33.000Z",
-          "category": "产品应用",
-          "tags": [
-            "ai"
-          ],
-          "importance": 70,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
-      "id": "5a5425d0a25e",
-      "title": "microsoft/FreeHand · An agent harness that leaves the decisions to the model: o…",
-      "summary": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost a…",
-      "firstSeenAt": "2026-12-07T20:13:06Z",
-      "lastSeenAt": "2026-12-08T23:59:19Z",
-      "sourceCount": 1,
-      "sources": [
-        "GitHub 新项目"
-      ],
-      "heat": 132,
-      "evidence": [
-        {
-          "title": "microsoft/FreeHand · An agent harness that leaves the decisions to the model: o…",
-          "url": "https://github.com/microsoft/FreeHand",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "microsoft/FreeHand · An agent harness that leaves the decisions to the model: o…",
-          "url": "https://github.com/microsoft/FreeHand",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-09"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-07T20:13:06Z",
-        "lastSeenAt": "2026-12-08T23:59:19Z",
-        "sourceCount": 1,
-        "updateCount": 2
-      },
-      "impact": [
-        "采用成本与迁移",
-        "维护活跃度与社区"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "Release 与提交活跃度",
-        "真实采用案例"
-      ],
-      "items": [
-        {
-          "date": "2026-12-08",
-          "id": "5a5425d0a25e",
-          "key": "2026-12-08:5a5425d0a25e",
-          "title": "microsoft/FreeHand · An agent harness that leaves the decisions to the model: o…",
-          "summary": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost a…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/microsoft/FreeHand",
-          "publishedAt": "2026-12-07T20:13:06Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "agent"
-          ],
-          "importance": 63,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-09",
-          "id": "5a5425d0a25e",
-          "key": "2026-12-09:5a5425d0a25e",
-          "title": "microsoft/FreeHand · An agent harness that leaves the decisions to the model: o…",
-          "summary": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost a…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/microsoft/FreeHand",
-          "publishedAt": "2026-12-08T23:59:19Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "agent"
           ],
           "importance": 66,
           "editorNote": "",
