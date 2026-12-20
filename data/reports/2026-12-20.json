@@ -1,0 +1,370 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T01:37:45.458Z",
+  "generatedBy": "fallback",
+  "model": "auto-extract",
+  "headline": "0x4m4/hexstrike-ai · HexStrike AI MCP Agents is an advanced MCP server that…",
+  "overview": "编辑模型本次不可用（未配置 LLM_API_KEY）。以下按热度与时效排序，保留原始标题与摘要，仅作速览；下一期会自动恢复为完整日报。",
+  "topStoryIds": [
+    "519ff9d3faff",
+    "a519f60a2170",
+    "909786c7698d"
+  ],
+  "items": [
+    {
+      "id": "519ff9d3faff",
+      "title": "0x4m4/hexstrike-ai · HexStrike AI MCP Agents is an advanced MCP server that…",
+      "originalTitle": "0x4m4/hexstrike-ai · HexStrike AI MCP Agents is an advanced MCP server that…",
+      "summary": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pent…",
+      "source": "github",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "publishedAt": "2026-12-20T01:37:44.321Z",
+      "tags": [
+        "ai",
+        "llm",
+        "gpt"
+      ],
+      "category": "开源项目",
+      "importance": 92,
+      "heat": 299,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "a519f60a2170",
+      "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+      "originalTitle": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self…",
+      "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "publishedAt": "2026-12-19T19:35:55Z",
+      "tags": [
+        "ai",
+        "llm",
+        "qwen"
+      ],
+      "category": "开源项目",
+      "importance": 90,
+      "heat": 9031,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "909786c7698d",
+      "title": "sickn33/agentic-awesome-skills · 3,823+ reusable AI agent skills for Claude Cod…",
+      "originalTitle": "sickn33/agentic-awesome-skills · 3,823+ reusable AI agent skills for Claude Code, Codex,…",
+      "summary": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. C…",
+      "source": "github",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "publishedAt": "2026-12-20T01:37:44.321Z",
+      "tags": [
+        "ai",
+        "claude",
+        "gemini"
+      ],
+      "category": "开源项目",
+      "importance": 88,
+      "heat": 91,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "d93598216e41",
+      "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
+      "originalTitle": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
+      "summary": "全程使用Claude Fable 5.2+GPT6.3 Astra开发~ 三连+关注即可畅玩所有模式！ 游玩链接：https://www.bilibili.com/toy/potatoepic",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1TUUezEE2P",
+      "publishedAt": "2026-12-18T10:01:39.000Z",
+      "tags": [
+        "ai",
+        "gpt",
+        "claude"
+      ],
+      "category": "产品应用",
+      "importance": 85,
+      "heat": 318845,
+      "thumbnail": "https://i1.hdslb.com/bfs/archive/ce1dc218a03a0db4ddea0d6d2acf5e3cd4250b20.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "97c28dfefe84",
+      "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "originalTitle": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 65598",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "publishedAt": "2026-12-19T21:39:11Z",
+      "tags": [
+        "deepseek"
+      ],
+      "category": "开源项目",
+      "importance": 83,
+      "heat": 65598,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "315b1944e606",
+      "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
+      "originalTitle": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
+      "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. ·…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "publishedAt": "2026-12-20T00:54:14Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "开源项目",
+      "importance": 81,
+      "heat": 46885,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "5eeb339a1db2",
+      "title": "约德尔满级大佬演唱《弗雷尔卓德民谣》【AI 音乐】",
+      "originalTitle": "约德尔满级大佬演唱《弗雷尔卓德民谣》【AI 音乐】",
+      "summary": "-",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1YkULzzEPD",
+      "publishedAt": "2026-12-19T09:09:58.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 79,
+      "heat": 259362,
+      "thumbnail": "https://i0.hdslb.com/bfs/archive/bcffdc9db796ac47f8b64c9eebc9391b2339eeea.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "b32ec0eab6b6",
+      "title": "tangency-labs/solidcraft · SolidCraft: an open-source parametric 3D CAD applica…",
+      "originalTitle": "tangency-labs/solidcraft · SolidCraft: an open-source parametric 3D CAD application bu…",
+      "summary": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP. · Rust · ★ 22262",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/tangency-labs/solidcraft",
+      "publishedAt": "2026-12-20T01:37:34Z",
+      "tags": [
+        "mcp"
+      ],
+      "category": "开源项目",
+      "importance": 77,
+      "heat": 22262,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "00abc57c848a",
+      "title": "扎啤者联盟5（速通剧情mj宇宙版）【AI整活放映厅】",
+      "originalTitle": "扎啤者联盟5（速通剧情mj宇宙版）【AI整活放映厅】",
+      "summary": "-",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1ovUBzkEGa",
+      "publishedAt": "2026-12-19T03:51:25.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 74,
+      "heat": 339638,
+      "thumbnail": "https://i0.hdslb.com/bfs/archive/958a54804960d5dd5168a8e621f97319393f6113.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "b086318dbacd",
+      "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+      "originalTitle": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+      "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10441",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/mdiri-ai/SoduWork",
+      "publishedAt": "2026-12-19T10:58:53Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 72,
+      "heat": 10441,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "818e0d794f51",
+      "title": "GPT6.3 Astra回答“人应该怎样度过一生？”竟然如此感性和通透！",
+      "originalTitle": "GPT6.3 Astra回答“人应该怎样度过一生？”竟然如此感性和通透！",
+      "summary": "关于身体：当虚拟世界完美无瑕，我会贪恋现实的粗糙质感—海风、拥抱、微醺，以及那些适度疲惫却无比真实的瞬间。 关于欲望：在算法织就的舒适茧房里，我要保留发呆的权利，在没有推荐与观众时，依然听得见自己内心的声音。 关于关系：AI能给出完美的回应，但唯有真实的人，会带着他独立的世界和有限的时间，选择与我共度余生。 关于创作…",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1VxU8zmEXE",
+      "publishedAt": "2026-12-18T05:06:28.000Z",
+      "tags": [
+        "ai",
+        "gpt"
+      ],
+      "category": "产品应用",
+      "importance": 70,
+      "heat": 375326,
+      "thumbnail": "https://i0.hdslb.com/bfs/archive/d7828a35d7ab2012cace872fe03071872ad11308.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "f72111f2a530",
+      "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+      "originalTitle": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+      "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 11777",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/wangzan101/Mika",
+      "publishedAt": "2026-12-19T08:31:54Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 68,
+      "heat": 11777,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "dbac23fc743d",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "originalTitle": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "summary": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on…",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "publishedAt": "2026-12-19T18:29:30Z",
+      "tags": [
+        "claude",
+        "openai"
+      ],
+      "category": "产品应用",
+      "importance": 66,
+      "heat": 1060,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "ece0a237d323",
+      "title": "把4个顶流 AI 娘抓去玩俄罗斯轮盘赌！吹牛输了扣左轮，倒下还复活找我算账？",
+      "originalTitle": "把4个顶流 AI 娘抓去玩俄罗斯轮盘赌！吹牛输了扣左轮，倒下还复活找我算账？",
+      "summary": "凌晨三点测大模型测到破防，一个个装乖宝宝打太极。 干脆拉闸断网做成立体纸板，抓 GPT-6.3 Astra、Gemini 4 Carbon、Claude Fable 5.2、GLM-5.4 上桌玩《骗子酒馆》俄罗斯轮盘赌—— 桌上没有真实人类，吹牛输了直接扣六发左轮，反正是 AI 娘，真子弹打崩进程待会再重启，活到最…",
+      "source": "bilibili",
+      "sourceName": "B 站搜索",
+      "url": "https://www.bilibili.com/video/BV1ytUJzvE3i",
+      "publishedAt": "2026-12-20T01:34:48.000Z",
+      "tags": [
+        "ai",
+        "大模型",
+        "gpt"
+      ],
+      "category": "模型发布",
+      "importance": 63,
+      "heat": 1,
+      "thumbnail": "https://i0.hdslb.com/bfs/archive/87da6de68dc2f554fbff1a6d4f87a42dfa52a5fa.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "23904829fbf7",
+      "title": "Cancel Claude and Keep AI Research Open",
+      "originalTitle": "Cancel Claude and Keep AI Research Open",
+      "summary": "Cancel Claude and Keep AI Research Open",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://dumpclaude.com/",
+      "publishedAt": "2026-12-19T21:29:21Z",
+      "tags": [
+        "ai",
+        "claude"
+      ],
+      "category": "产品应用",
+      "importance": 61,
+      "heat": 222,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "af7dffea43c9",
+      "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+      "originalTitle": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+      "summary": "Hi HN, I'm Eshan, founder & CEO of Impulse AI. We've built an ML agent that does the entire ML lifecycle autonomously. It preps the data, trains multiple model…",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://www.impulselabs.ai/",
+      "publishedAt": "2026-12-17T15:08:05Z",
+      "tags": [
+        "ai",
+        "claude",
+        "agent"
+      ],
+      "category": "模型发布",
+      "importance": 59,
+      "heat": 32,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "d9267ef9260b",
+      "title": "【土著 AI 酱】变成萌物吧！国产 大模型 ！",
+      "originalTitle": "【土著 AI 酱】变成萌物吧！国产 大模型 ！",
+      "summary": "继续做动画玩…",
+      "source": "bilibili",
+      "sourceName": "B 站搜索",
+      "url": "https://www.bilibili.com/video/BV18QU7z3EZJ",
+      "publishedAt": "2026-12-20T01:30:00.000Z",
+      "tags": [
+        "ai",
+        "大模型"
+      ],
+      "category": "模型发布",
+      "importance": 57,
+      "heat": 54,
+      "thumbnail": "https://i1.hdslb.com/bfs/archive/3735d1d0059608ccb9ab1dbd53cd3e5ccd74796f.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "75fe44528582",
+      "title": "福瑞摇_八人接力_大肥鱼🐟克劳德🍊龙娘🐉",
+      "originalTitle": "福瑞摇_八人接力_大肥鱼🐟克劳德🍊龙娘🐉",
+      "summary": "总制作：GPT 6.3 Astra Persist持久模式 人物模型3D建模：豆包seedream 5.5生成动漫角色三视图+GPT 6.3 Astra Persist持久模式自主3D建模 动作模组制作：GPT 6.3 Astra Persist持久模式 音乐：interruptor(Slower） 场景背景：福瑞摇…",
+      "source": "bilibili",
+      "sourceName": "B 站搜索",
+      "url": "https://www.bilibili.com/video/BV1PtUJziEq9",
+      "publishedAt": "2026-12-20T01:34:11.000Z",
+      "tags": [
+        "ai",
+        "gpt",
+        "豆包"
+      ],
+      "category": "模型发布",
+      "importance": 55,
+      "heat": 3,
+      "thumbnail": "https://i0.hdslb.com/bfs/archive/d3b2d6480ea502498b02777ee8bb223949144409.jpg",
+      "editorNote": ""
+    }
+  ],
+  "stats": {
+    "fetched": 173,
+    "selected": 18,
+    "sources": {
+      "GitHub 热榜": 2,
+      "GitHub 新项目": 6,
+      "B 站热榜": 4,
+      "Hacker News": 3,
+      "B 站搜索": 3
+    }
+  }
+}
