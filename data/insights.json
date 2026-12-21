@@ -1,6 +1,191 @@
 {
-  "generatedAt": "2026-12-20T01:37:45.461Z",
+  "generatedAt": "2026-12-21T01:46:07.735Z",
   "weekly": [
+    {
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-27",
+      "headline": "sickn33/agentic-awesome-skills · 3,823+ reusable AI agent skills for Claude Cod…",
+      "overview": "本周收录 18 条去重资讯，主要集中在开源项目；以下按影响度选出最值得回看的条目。",
+      "itemCount": 18,
+      "categories": {
+        "开源项目": 9,
+        "产品应用": 6,
+        "硬件算力": 2,
+        "模型发布": 1
+      },
+      "topItems": [
+        {
+          "date": "2026-12-21",
+          "id": "909786c7698d",
+          "key": "2026-12-21:909786c7698d",
+          "title": "sickn33/agentic-awesome-skills · 3,823+ reusable AI agent skills for Claude Cod…",
+          "summary": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. C…",
+          "source": "github",
+          "sourceName": "GitHub 热榜",
+          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "publishedAt": "2026-12-21T01:46:06.566Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "claude",
+            "gemini"
+          ],
+          "importance": 92,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-21",
+          "id": "e8bb9b5c5c77",
+          "key": "2026-12-21:e8bb9b5c5c77",
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/qybaihe/bla",
+          "publishedAt": "2026-12-20T14:14:26Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "agent"
+          ],
+          "importance": 90,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-21",
+          "id": "a519f60a2170",
+          "key": "2026-12-21:a519f60a2170",
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "publishedAt": "2026-12-20T21:36:11Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "qwen"
+          ],
+          "importance": 88,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-21",
+          "id": "3400785e0033",
+          "key": "2026-12-21:3400785e0033",
+          "title": "EL4CTEO/fast-anything · Find what's slow, test a fix in a private copy and prov…",
+          "summary": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents. · Rus…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/EL4CTEO/fast-anything",
+          "publishedAt": "2026-12-21T00:30:13Z",
+          "category": "开源项目",
+          "tags": [
+            "agent",
+            "mcp"
+          ],
+          "importance": 85,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-21",
+          "id": "97c28dfefe84",
+          "key": "2026-12-21:97c28dfefe84",
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 67338",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "publishedAt": "2026-12-20T23:03:46Z",
+          "category": "开源项目",
+          "tags": [
+            "deepseek"
+          ],
+          "importance": 83,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-21",
+          "id": "315b1944e606",
+          "key": "2026-12-21:315b1944e606",
+          "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
+          "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. ·…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "publishedAt": "2026-12-21T01:19:10Z",
+          "category": "开源项目",
+          "tags": [
+            "ai"
+          ],
+          "importance": 81,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-21",
+          "id": "f72111f2a530",
+          "key": "2026-12-21:f72111f2a530",
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 11869",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/wangzan101/Mika",
+          "publishedAt": "2026-12-20T18:25:16Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "importance": 79,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-21",
+          "id": "d93598216e41",
+          "key": "2026-12-21:d93598216e41",
+          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
+          "summary": "全程使用Claude Fable 5.2+GPT6.3 Astra开发~ 三连+关注即可畅玩所有模式！ 游玩链接：https://www.bilibili.com/toy/potatoepic",
+          "source": "bilibili",
+          "sourceName": "B 站热榜",
+          "url": "https://www.bilibili.com/video/BV1TUUezEE2P",
+          "publishedAt": "2026-12-18T10:01:39.000Z",
+          "category": "产品应用",
+          "tags": [
+            "ai",
+            "gpt",
+            "claude"
+          ],
+          "importance": 77,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
     {
       "weekStart": "2026-12-14",
       "weekEnd": "2026-12-20",
@@ -784,51 +969,51 @@
   "trends": [
     {
       "topic": "ai",
-      "count": 83,
-      "previousCount": 97,
-      "change": -14,
-      "score": 166
+      "count": 81,
+      "previousCount": 100,
+      "change": -19,
+      "score": 162
     },
     {
       "topic": "agent",
-      "count": 31,
-      "previousCount": 40,
-      "change": -9,
-      "score": 62
+      "count": 27,
+      "previousCount": 42,
+      "change": -15,
+      "score": 54
     },
     {
       "topic": "claude",
-      "count": 16,
-      "previousCount": 26,
-      "change": -10,
-      "score": 32
+      "count": 19,
+      "previousCount": 25,
+      "change": -6,
+      "score": 38
     },
     {
       "topic": "gpt",
-      "count": 11,
-      "previousCount": 4,
-      "change": 7,
-      "score": 29
-    },
-    {
-      "topic": "llm",
       "count": 10,
-      "previousCount": 12,
-      "change": -2,
-      "score": 20
+      "previousCount": 7,
+      "change": 3,
+      "score": 23
     },
     {
       "topic": "大模型",
-      "count": 6,
+      "count": 7,
       "previousCount": 0,
-      "change": 6,
-      "score": 18
+      "change": 7,
+      "score": 21
     },
     {
       "topic": "openai",
-      "count": 6,
+      "count": 7,
       "previousCount": 0,
-      "change": 6,
+      "change": 7,
+      "score": 21
+    },
+    {
+      "topic": "llm",
+      "count": 9,
+      "previousCount": 13,
+      "change": -4,
       "score": 18
     },
     {
@@ -841,22 +1026,22 @@
     {
       "topic": "mcp",
       "count": 7,
-      "previousCount": 19,
-      "change": -12,
+      "previousCount": 17,
+      "change": -10,
       "score": 14
     },
     {
       "topic": "qwen",
       "count": 6,
-      "previousCount": 4,
-      "change": 2,
-      "score": 14
+      "previousCount": 5,
+      "change": 1,
+      "score": 13
     },
     {
       "topic": "deepseek",
       "count": 6,
-      "previousCount": 13,
-      "change": -7,
+      "previousCount": 11,
+      "change": -5,
       "score": 12
     },
     {
@@ -865,6 +1050,20 @@
       "previousCount": 0,
       "change": 2,
       "score": 6
+    },
+    {
+      "topic": "anthropic",
+      "count": 2,
+      "previousCount": 0,
+      "change": 2,
+      "score": 6
+    },
+    {
+      "topic": "英伟达",
+      "count": 2,
+      "previousCount": 1,
+      "change": 1,
+      "score": 5
     },
     {
       "topic": "agentic",
@@ -879,20 +1078,6 @@
       "previousCount": 0,
       "change": 1,
       "score": 3
-    },
-    {
-      "topic": "多模态",
-      "count": 1,
-      "previousCount": 0,
-      "change": 1,
-      "score": 3
-    },
-    {
-      "topic": "chatgpt",
-      "count": 1,
-      "previousCount": 4,
-      "change": -3,
-      "score": 2
     }
   ],
   "events": [
@@ -901,12 +1086,12 @@
       "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
       "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10212",
       "firstSeenAt": "2026-12-07T03:33:43Z",
-      "lastSeenAt": "2026-12-19T10:58:53Z",
+      "lastSeenAt": "2026-12-20T12:47:41Z",
       "sourceCount": 1,
       "sources": [
         "GitHub 新项目"
       ],
-      "heat": 1075,
+      "heat": 1152,
       "evidence": [
         {
           "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
@@ -985,13 +1170,19 @@
           "url": "https://github.com/mdiri-ai/SoduWork",
           "sourceName": "GitHub 新项目",
           "date": "2026-12-20"
+        },
+        {
+          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+          "url": "https://github.com/mdiri-ai/SoduWork",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-21"
         }
       ],
       "context": {
         "firstSeenAt": "2026-12-07T03:33:43Z",
-        "lastSeenAt": "2026-12-19T10:58:53Z",
+        "lastSeenAt": "2026-12-20T12:47:41Z",
         "sourceCount": 1,
-        "updateCount": 13
+        "updateCount": 14
       },
       "impact": [
         "采用成本与迁移",
@@ -1278,6 +1469,27 @@
           "alsoReportedBy": [],
           "unverified": false,
           "correction": null
+        },
+        {
+          "date": "2026-12-21",
+          "id": "b086318dbacd",
+          "key": "2026-12-21:b086318dbacd",
+          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+          "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10436",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/mdiri-ai/SoduWork",
+          "publishedAt": "2026-12-20T12:47:41Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "importance": 74,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
         }
       ]
     },
@@ -1286,12 +1498,12 @@
       "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
       "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 10909",
       "firstSeenAt": "2026-12-06T17:53:06Z",
-      "lastSeenAt": "2026-12-19T08:31:54Z",
+      "lastSeenAt": "2026-12-20T18:25:16Z",
       "sourceCount": 1,
       "sources": [
         "GitHub 新项目"
       ],
-      "heat": 985,
+      "heat": 1067,
       "evidence": [
         {
           "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
@@ -1364,13 +1576,19 @@
           "url": "https://github.com/wangzan101/Mika",
           "sourceName": "GitHub 新项目",
           "date": "2026-12-20"
+        },
+        {
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "url": "https://github.com/wangzan101/Mika",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-21"
         }
       ],
       "context": {
         "firstSeenAt": "2026-12-06T17:53:06Z",
-        "lastSeenAt": "2026-12-19T08:31:54Z",
+        "lastSeenAt": "2026-12-20T18:25:16Z",
         "sourceCount": 1,
-        "updateCount": 12
+        "updateCount": 13
       },
       "impact": [
         "采用成本与迁移",
@@ -1636,6 +1854,27 @@
           "alsoReportedBy": [],
           "unverified": false,
           "correction": null
+        },
+        {
+          "date": "2026-12-21",
+          "id": "f72111f2a530",
+          "key": "2026-12-21:f72111f2a530",
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 11869",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/wangzan101/Mika",
+          "publishedAt": "2026-12-20T18:25:16Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "importance": 79,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
         }
       ]
     },
@@ -1644,12 +1883,12 @@
       "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
       "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 39720",
       "firstSeenAt": "2026-12-07T03:55:56Z",
-      "lastSeenAt": "2026-12-19T21:39:11Z",
+      "lastSeenAt": "2026-12-20T23:03:46Z",
       "sourceCount": 1,
       "sources": [
         "GitHub 新项目"
       ],
-      "heat": 892,
+      "heat": 978,
       "evidence": [
         {
           "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
@@ -1716,13 +1955,19 @@
           "url": "https://github.com/ccch1mneyyy/dsh-Go",
           "sourceName": "GitHub 新项目",
           "date": "2026-12-20"
+        },
+        {
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-21"
         }
       ],
       "context": {
         "firstSeenAt": "2026-12-07T03:55:56Z",
-        "lastSeenAt": "2026-12-19T21:39:11Z",
+        "lastSeenAt": "2026-12-20T23:03:46Z",
         "sourceCount": 1,
-        "updateCount": 11
+        "updateCount": 12
       },
       "impact": [
         "采用成本与迁移",
@@ -1956,6 +2201,26 @@
           "alsoReportedBy": [],
           "unverified": false,
           "correction": null
+        },
+        {
+          "date": "2026-12-21",
+          "id": "97c28dfefe84",
+          "key": "2026-12-21:97c28dfefe84",
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 67338",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "publishedAt": "2026-12-20T23:03:46Z",
+          "category": "开源项目",
+          "tags": [
+            "deepseek"
+          ],
+          "importance": 83,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
         }
       ]
     },
@@ -1964,12 +2229,12 @@
       "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
       "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
       "firstSeenAt": "2026-12-08T19:26:15Z",
-      "lastSeenAt": "2026-12-19T19:35:55Z",
+      "lastSeenAt": "2026-12-20T21:36:11Z",
       "sourceCount": 1,
       "sources": [
         "GitHub 新项目"
       ],
-      "heat": 872,
+      "heat": 963,
       "evidence": [
         {
           "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
@@ -2030,13 +2295,19 @@
           "url": "https://github.com/alesha-pro/llm.asm",
           "sourceName": "GitHub 新项目",
           "date": "2026-12-20"
+        },
+        {
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-21"
         }
       ],
       "context": {
         "firstSeenAt": "2026-12-08T19:26:15Z",
-        "lastSeenAt": "2026-12-19T19:35:55Z",
+        "lastSeenAt": "2026-12-20T21:36:11Z",
         "sourceCount": 1,
-        "updateCount": 10
+        "updateCount": 11
       },
       "impact": [
         "采用成本与迁移",
@@ -2266,6 +2537,28 @@
             "qwen"
           ],
           "importance": 90,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-21",
+          "id": "a519f60a2170",
+          "key": "2026-12-21:a519f60a2170",
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "publishedAt": "2026-12-20T21:36:11Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "qwen"
+          ],
+          "importance": 88,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -2564,12 +2857,12 @@
       "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
       "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. ·…",
       "firstSeenAt": "2026-12-07T01:19:50Z",
-      "lastSeenAt": "2026-12-20T00:54:14Z",
+      "lastSeenAt": "2026-12-21T01:19:10Z",
       "sourceCount": 1,
       "sources": [
         "GitHub 新项目"
       ],
-      "heat": 555,
+      "heat": 639,
       "evidence": [
         {
           "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
@@ -2612,13 +2905,19 @@
           "url": "https://github.com/BaaRai/ARTEX",
           "sourceName": "GitHub 新项目",
           "date": "2026-12-20"
+        },
+        {
+          "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-21"
         }
       ],
       "context": {
         "firstSeenAt": "2026-12-07T01:19:50Z",
-        "lastSeenAt": "2026-12-20T00:54:14Z",
+        "lastSeenAt": "2026-12-21T01:19:10Z",
         "sourceCount": 1,
-        "updateCount": 7
+        "updateCount": 8
       },
       "impact": [
         "采用成本与迁移",
@@ -2763,6 +3062,26 @@
           "sourceName": "GitHub 新项目",
           "url": "https://github.com/BaaRai/ARTEX",
           "publishedAt": "2026-12-20T00:54:14Z",
+          "category": "开源项目",
+          "tags": [
+            "ai"
+          ],
+          "importance": 81,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-21",
+          "id": "315b1944e606",
+          "key": "2026-12-21:315b1944e606",
+          "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
+          "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. ·…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "publishedAt": "2026-12-21T01:19:10Z",
           "category": "开源项目",
           "tags": [
             "ai"
@@ -3417,6 +3736,178 @@
       ]
     },
     {
+      "id": "80bf46b609cf",
+      "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
+      "summary": "全程使用Claude Fable 5.2开发~ 三连+关注即可畅玩所有模式！ 游玩链接：https://www.bilibili.com/toy/potatoepic",
+      "firstSeenAt": "2026-12-11T09:00:00.000Z",
+      "lastSeenAt": "2026-12-18T10:01:39.000Z",
+      "sourceCount": 1,
+      "sources": [
+        "B 站热榜"
+      ],
+      "heat": 413,
+      "evidence": [
+        {
+          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
+          "url": "https://www.bilibili.com/video/BV1AcC4zzEhA",
+          "sourceName": "B 站热榜",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
+          "url": "https://www.bilibili.com/video/BV1AcC4zzEhA",
+          "sourceName": "B 站热榜",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
+          "url": "https://www.bilibili.com/video/BV1TUUezEE2P",
+          "sourceName": "B 站热榜",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
+          "url": "https://www.bilibili.com/video/BV1TUUezEE2P",
+          "sourceName": "B 站热榜",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
+          "url": "https://www.bilibili.com/video/BV1TUUezEE2P",
+          "sourceName": "B 站热榜",
+          "date": "2026-12-21"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-11T09:00:00.000Z",
+        "lastSeenAt": "2026-12-18T10:01:39.000Z",
+        "sourceCount": 1,
+        "updateCount": 5
+      },
+      "impact": [
+        "使用流程",
+        "商业化与合规"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "真实用户反馈",
+        "定价、权限与合规说明"
+      ],
+      "items": [
+        {
+          "date": "2026-12-12",
+          "id": "80bf46b609cf",
+          "key": "2026-12-12:80bf46b609cf",
+          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
+          "summary": "全程使用Claude Fable 5.2开发~ 三连+关注即可畅玩所有模式！ 游玩链接：https://www.bilibili.com/toy/potatoepic",
+          "source": "bilibili",
+          "sourceName": "B 站热榜",
+          "url": "https://www.bilibili.com/video/BV1AcC4zzEhA",
+          "publishedAt": "2026-12-11T09:00:00.000Z",
+          "category": "产品应用",
+          "tags": [
+            "ai",
+            "claude"
+          ],
+          "importance": 79,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-13",
+          "id": "80bf46b609cf",
+          "key": "2026-12-13:80bf46b609cf",
+          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
+          "summary": "全程使用Claude Fable 5.2开发~ 三连+关注即可畅玩所有模式！ 游玩链接：https://www.bilibili.com/toy/potatoepic",
+          "source": "bilibili",
+          "sourceName": "B 站热榜",
+          "url": "https://www.bilibili.com/video/BV1AcC4zzEhA",
+          "publishedAt": "2026-12-11T09:00:00.000Z",
+          "category": "产品应用",
+          "tags": [
+            "ai",
+            "claude"
+          ],
+          "importance": 68,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-19",
+          "id": "d93598216e41",
+          "key": "2026-12-19:d93598216e41",
+          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
+          "summary": "全程使用Claude Fable 5.2+GPT6.3 Astra开发~ 三连+关注即可畅玩所有模式！ 游玩链接：https://www.bilibili.com/toy/potatoepic",
+          "source": "bilibili",
+          "sourceName": "B 站热榜",
+          "url": "https://www.bilibili.com/video/BV1TUUezEE2P",
+          "publishedAt": "2026-12-18T10:01:39.000Z",
+          "category": "产品应用",
+          "tags": [
+            "ai",
+            "gpt",
+            "claude"
+          ],
+          "importance": 92,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-20",
+          "id": "d93598216e41",
+          "key": "2026-12-20:d93598216e41",
+          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
+          "summary": "全程使用Claude Fable 5.2+GPT6.3 Astra开发~ 三连+关注即可畅玩所有模式！ 游玩链接：https://www.bilibili.com/toy/potatoepic",
+          "source": "bilibili",
+          "sourceName": "B 站热榜",
+          "url": "https://www.bilibili.com/video/BV1TUUezEE2P",
+          "publishedAt": "2026-12-18T10:01:39.000Z",
+          "category": "产品应用",
+          "tags": [
+            "ai",
+            "gpt",
+            "claude"
+          ],
+          "importance": 85,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-21",
+          "id": "d93598216e41",
+          "key": "2026-12-21:d93598216e41",
+          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
+          "summary": "全程使用Claude Fable 5.2+GPT6.3 Astra开发~ 三连+关注即可畅玩所有模式！ 游玩链接：https://www.bilibili.com/toy/potatoepic",
+          "source": "bilibili",
+          "sourceName": "B 站热榜",
+          "url": "https://www.bilibili.com/video/BV1TUUezEE2P",
+          "publishedAt": "2026-12-18T10:01:39.000Z",
+          "category": "产品应用",
+          "tags": [
+            "ai",
+            "gpt",
+            "claude"
+          ],
+          "importance": 77,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
       "id": "b3e2e463e3f2",
       "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
       "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 12122",
@@ -3551,150 +4042,6 @@
             "openai"
           ],
           "importance": 81,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
-      "id": "80bf46b609cf",
-      "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
-      "summary": "全程使用Claude Fable 5.2开发~ 三连+关注即可畅玩所有模式！ 游玩链接：https://www.bilibili.com/toy/potatoepic",
-      "firstSeenAt": "2026-12-11T09:00:00.000Z",
-      "lastSeenAt": "2026-12-18T10:01:39.000Z",
-      "sourceCount": 1,
-      "sources": [
-        "B 站热榜"
-      ],
-      "heat": 333,
-      "evidence": [
-        {
-          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
-          "url": "https://www.bilibili.com/video/BV1AcC4zzEhA",
-          "sourceName": "B 站热榜",
-          "date": "2026-12-12"
-        },
-        {
-          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
-          "url": "https://www.bilibili.com/video/BV1AcC4zzEhA",
-          "sourceName": "B 站热榜",
-          "date": "2026-12-13"
-        },
-        {
-          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
-          "url": "https://www.bilibili.com/video/BV1TUUezEE2P",
-          "sourceName": "B 站热榜",
-          "date": "2026-12-19"
-        },
-        {
-          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
-          "url": "https://www.bilibili.com/video/BV1TUUezEE2P",
-          "sourceName": "B 站热榜",
-          "date": "2026-12-20"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-11T09:00:00.000Z",
-        "lastSeenAt": "2026-12-18T10:01:39.000Z",
-        "sourceCount": 1,
-        "updateCount": 4
-      },
-      "impact": [
-        "使用流程",
-        "商业化与合规"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "真实用户反馈",
-        "定价、权限与合规说明"
-      ],
-      "items": [
-        {
-          "date": "2026-12-12",
-          "id": "80bf46b609cf",
-          "key": "2026-12-12:80bf46b609cf",
-          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
-          "summary": "全程使用Claude Fable 5.2开发~ 三连+关注即可畅玩所有模式！ 游玩链接：https://www.bilibili.com/toy/potatoepic",
-          "source": "bilibili",
-          "sourceName": "B 站热榜",
-          "url": "https://www.bilibili.com/video/BV1AcC4zzEhA",
-          "publishedAt": "2026-12-11T09:00:00.000Z",
-          "category": "产品应用",
-          "tags": [
-            "ai",
-            "claude"
-          ],
-          "importance": 79,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-13",
-          "id": "80bf46b609cf",
-          "key": "2026-12-13:80bf46b609cf",
-          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
-          "summary": "全程使用Claude Fable 5.2开发~ 三连+关注即可畅玩所有模式！ 游玩链接：https://www.bilibili.com/toy/potatoepic",
-          "source": "bilibili",
-          "sourceName": "B 站热榜",
-          "url": "https://www.bilibili.com/video/BV1AcC4zzEhA",
-          "publishedAt": "2026-12-11T09:00:00.000Z",
-          "category": "产品应用",
-          "tags": [
-            "ai",
-            "claude"
-          ],
-          "importance": 68,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-19",
-          "id": "d93598216e41",
-          "key": "2026-12-19:d93598216e41",
-          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
-          "summary": "全程使用Claude Fable 5.2+GPT6.3 Astra开发~ 三连+关注即可畅玩所有模式！ 游玩链接：https://www.bilibili.com/toy/potatoepic",
-          "source": "bilibili",
-          "sourceName": "B 站热榜",
-          "url": "https://www.bilibili.com/video/BV1TUUezEE2P",
-          "publishedAt": "2026-12-18T10:01:39.000Z",
-          "category": "产品应用",
-          "tags": [
-            "ai",
-            "gpt",
-            "claude"
-          ],
-          "importance": 92,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-20",
-          "id": "d93598216e41",
-          "key": "2026-12-20:d93598216e41",
-          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
-          "summary": "全程使用Claude Fable 5.2+GPT6.3 Astra开发~ 三连+关注即可畅玩所有模式！ 游玩链接：https://www.bilibili.com/toy/potatoepic",
-          "source": "bilibili",
-          "sourceName": "B 站热榜",
-          "url": "https://www.bilibili.com/video/BV1TUUezEE2P",
-          "publishedAt": "2026-12-18T10:01:39.000Z",
-          "category": "产品应用",
-          "tags": [
-            "ai",
-            "gpt",
-            "claude"
-          ],
-          "importance": 85,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -4049,6 +4396,244 @@
             "deepseek"
           ],
           "importance": 85,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
+      "id": "3400785e0033",
+      "title": "EL4CTEO/fast-anything · Fix the 5% that's slow. Give it the command that feels…",
+      "summary": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and…",
+      "firstSeenAt": "2026-12-18T01:22:47Z",
+      "lastSeenAt": "2026-12-21T00:30:13Z",
+      "sourceCount": 1,
+      "sources": [
+        "GitHub 新项目"
+      ],
+      "heat": 264,
+      "evidence": [
+        {
+          "title": "EL4CTEO/fast-anything · Fix the 5% that's slow. Give it the command that feels…",
+          "url": "https://github.com/EL4CTEO/fast-anything",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "EL4CTEO/fast-anything · Find what's slow, test a fix in a private copy and prov…",
+          "url": "https://github.com/EL4CTEO/fast-anything",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "EL4CTEO/fast-anything · Find what's slow, test a fix in a private copy and prov…",
+          "url": "https://github.com/EL4CTEO/fast-anything",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-21"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-18T01:22:47Z",
+        "lastSeenAt": "2026-12-21T00:30:13Z",
+        "sourceCount": 1,
+        "updateCount": 3
+      },
+      "impact": [
+        "采用成本与迁移",
+        "维护活跃度与社区"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "Release 与提交活跃度",
+        "真实采用案例"
+      ],
+      "items": [
+        {
+          "date": "2026-12-18",
+          "id": "3400785e0033",
+          "key": "2026-12-18:3400785e0033",
+          "title": "EL4CTEO/fast-anything · Fix the 5% that's slow. Give it the command that feels…",
+          "summary": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/EL4CTEO/fast-anything",
+          "publishedAt": "2026-12-18T01:22:47Z",
+          "category": "开源项目",
+          "tags": [
+            "agent",
+            "mcp"
+          ],
+          "importance": 85,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-19",
+          "id": "3400785e0033",
+          "key": "2026-12-19:3400785e0033",
+          "title": "EL4CTEO/fast-anything · Find what's slow, test a fix in a private copy and prov…",
+          "summary": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents. · Rus…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/EL4CTEO/fast-anything",
+          "publishedAt": "2026-12-19T00:08:31Z",
+          "category": "开源项目",
+          "tags": [
+            "agent",
+            "mcp"
+          ],
+          "importance": 88,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-21",
+          "id": "3400785e0033",
+          "key": "2026-12-21:3400785e0033",
+          "title": "EL4CTEO/fast-anything · Find what's slow, test a fix in a private copy and prov…",
+          "summary": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents. · Rus…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/EL4CTEO/fast-anything",
+          "publishedAt": "2026-12-21T00:30:13Z",
+          "category": "开源项目",
+          "tags": [
+            "agent",
+            "mcp"
+          ],
+          "importance": 85,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
+      "id": "9082ea4d357e",
+      "title": "开源 Agent 技能 geo-sleuth 可反查照片拍摄地",
+      "summary": "项目以 OpenStreetMap 几何、海拔天际线、卫星影像与街景为线索推断照片拍摄地，并展示推理过程；兼容 Claude Code、Codex、Cursor、Gemini CLI 等编码 Agent。",
+      "firstSeenAt": "2026-11-19T17:48:38Z",
+      "lastSeenAt": "2026-12-21T01:46:06.566Z",
+      "sourceCount": 2,
+      "sources": [
+        "GitHub 新项目",
+        "GitHub 热榜"
+      ],
+      "heat": 260,
+      "evidence": [
+        {
+          "title": "开源 Agent 技能 geo-sleuth 可反查照片拍摄地",
+          "url": "https://github.com/Oldcircle/geo-sleuth",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "sickn33/agentic-awesome-skills · 3,823+ reusable AI agent skills for Claude Cod…",
+          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "sourceName": "GitHub 热榜",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "sickn33/agentic-awesome-skills · 3,823+ reusable AI agent skills for Claude Cod…",
+          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "sourceName": "GitHub 热榜",
+          "date": "2026-12-21"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-19T17:48:38Z",
+        "lastSeenAt": "2026-12-21T01:46:06.566Z",
+        "sourceCount": 2,
+        "updateCount": 3
+      },
+      "impact": [
+        "开发与协作流程",
+        "权限、可靠性与成本",
+        "采用成本与迁移"
+      ],
+      "judgment": {
+        "level": "multi-source",
+        "text": "多来源共同指向同一事件，细节仍以原始证据为准。"
+      },
+      "nextSignal": [
+        "真实任务成功率",
+        "权限边界与人工接管机制",
+        "Release 与提交活跃度"
+      ],
+      "items": [
+        {
+          "date": "2026-11-25",
+          "id": "9082ea4d357e",
+          "key": "2026-11-25:9082ea4d357e",
+          "title": "开源 Agent 技能 geo-sleuth 可反查照片拍摄地",
+          "summary": "项目以 OpenStreetMap 几何、海拔天际线、卫星影像与街景为线索推断照片拍摄地，并展示推理过程；兼容 Claude Code、Codex、Cursor、Gemini CLI 等编码 Agent。",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/Oldcircle/geo-sleuth",
+          "publishedAt": "2026-11-19T17:48:38Z",
+          "category": "智能体",
+          "tags": [
+            "Agent技能",
+            "地理定位",
+            "开源"
+          ],
+          "importance": 74,
+          "editorNote": "看点是把多源地理数据串成可验证推理链",
+          "alsoReportedBy": [
+            "GitHub 热榜"
+          ],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-20",
+          "id": "909786c7698d",
+          "key": "2026-12-20:909786c7698d",
+          "title": "sickn33/agentic-awesome-skills · 3,823+ reusable AI agent skills for Claude Cod…",
+          "summary": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. C…",
+          "source": "github",
+          "sourceName": "GitHub 热榜",
+          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "publishedAt": "2026-12-20T01:37:44.321Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "claude",
+            "gemini"
+          ],
+          "importance": 88,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-21",
+          "id": "909786c7698d",
+          "key": "2026-12-21:909786c7698d",
+          "title": "sickn33/agentic-awesome-skills · 3,823+ reusable AI agent skills for Claude Cod…",
+          "summary": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. C…",
+          "source": "github",
+          "sourceName": "GitHub 热榜",
+          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "publishedAt": "2026-12-21T01:46:06.566Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "claude",
+            "gemini"
+          ],
+          "importance": 92,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -5003,33 +5588,33 @@
       ]
     },
     {
-      "id": "3400785e0033",
-      "title": "EL4CTEO/fast-anything · Fix the 5% that's slow. Give it the command that feels…",
-      "summary": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and…",
-      "firstSeenAt": "2026-12-18T01:22:47Z",
-      "lastSeenAt": "2026-12-19T00:08:31Z",
+      "id": "e8bb9b5c5c77",
+      "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+      "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
+      "firstSeenAt": "2026-12-14T05:49:37Z",
+      "lastSeenAt": "2026-12-20T14:14:26Z",
       "sourceCount": 1,
       "sources": [
         "GitHub 新项目"
       ],
-      "heat": 176,
+      "heat": 185,
       "evidence": [
         {
-          "title": "EL4CTEO/fast-anything · Fix the 5% that's slow. Give it the command that feels…",
-          "url": "https://github.com/EL4CTEO/fast-anything",
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "url": "https://github.com/qybaihe/bla",
           "sourceName": "GitHub 新项目",
-          "date": "2026-12-18"
+          "date": "2026-12-14"
         },
         {
-          "title": "EL4CTEO/fast-anything · Find what's slow, test a fix in a private copy and prov…",
-          "url": "https://github.com/EL4CTEO/fast-anything",
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "url": "https://github.com/qybaihe/bla",
           "sourceName": "GitHub 新项目",
-          "date": "2026-12-19"
+          "date": "2026-12-21"
         }
       ],
       "context": {
-        "firstSeenAt": "2026-12-18T01:22:47Z",
-        "lastSeenAt": "2026-12-19T00:08:31Z",
+        "firstSeenAt": "2026-12-14T05:49:37Z",
+        "lastSeenAt": "2026-12-20T14:14:26Z",
         "sourceCount": 1,
         "updateCount": 2
       },
@@ -5047,42 +5632,44 @@
       ],
       "items": [
         {
-          "date": "2026-12-18",
-          "id": "3400785e0033",
-          "key": "2026-12-18:3400785e0033",
-          "title": "EL4CTEO/fast-anything · Fix the 5% that's slow. Give it the command that feels…",
-          "summary": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and…",
+          "date": "2026-12-14",
+          "id": "e8bb9b5c5c77",
+          "key": "2026-12-14:e8bb9b5c5c77",
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
           "source": "github",
           "sourceName": "GitHub 新项目",
-          "url": "https://github.com/EL4CTEO/fast-anything",
-          "publishedAt": "2026-12-18T01:22:47Z",
+          "url": "https://github.com/qybaihe/bla",
+          "publishedAt": "2026-12-14T05:49:37Z",
           "category": "开源项目",
           "tags": [
-            "agent",
-            "mcp"
+            "ai",
+            "llm",
+            "agent"
           ],
-          "importance": 85,
+          "importance": 92,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
           "correction": null
         },
         {
-          "date": "2026-12-19",
-          "id": "3400785e0033",
-          "key": "2026-12-19:3400785e0033",
-          "title": "EL4CTEO/fast-anything · Find what's slow, test a fix in a private copy and prov…",
-          "summary": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents. · Rus…",
+          "date": "2026-12-21",
+          "id": "e8bb9b5c5c77",
+          "key": "2026-12-21:e8bb9b5c5c77",
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
           "source": "github",
           "sourceName": "GitHub 新项目",
-          "url": "https://github.com/EL4CTEO/fast-anything",
-          "publishedAt": "2026-12-19T00:08:31Z",
+          "url": "https://github.com/qybaihe/bla",
+          "publishedAt": "2026-12-20T14:14:26Z",
           "category": "开源项目",
           "tags": [
-            "agent",
-            "mcp"
+            "ai",
+            "llm",
+            "agent"
           ],
-          "importance": 88,
+          "importance": 90,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -5171,101 +5758,6 @@
             "算力"
           ],
           "importance": 81,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
-      "id": "9082ea4d357e",
-      "title": "开源 Agent 技能 geo-sleuth 可反查照片拍摄地",
-      "summary": "项目以 OpenStreetMap 几何、海拔天际线、卫星影像与街景为线索推断照片拍摄地，并展示推理过程；兼容 Claude Code、Codex、Cursor、Gemini CLI 等编码 Agent。",
-      "firstSeenAt": "2026-11-19T17:48:38Z",
-      "lastSeenAt": "2026-12-20T01:37:44.321Z",
-      "sourceCount": 2,
-      "sources": [
-        "GitHub 新项目",
-        "GitHub 热榜"
-      ],
-      "heat": 165,
-      "evidence": [
-        {
-          "title": "开源 Agent 技能 geo-sleuth 可反查照片拍摄地",
-          "url": "https://github.com/Oldcircle/geo-sleuth",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-11-25"
-        },
-        {
-          "title": "sickn33/agentic-awesome-skills · 3,823+ reusable AI agent skills for Claude Cod…",
-          "url": "https://github.com/sickn33/agentic-awesome-skills",
-          "sourceName": "GitHub 热榜",
-          "date": "2026-12-20"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-11-19T17:48:38Z",
-        "lastSeenAt": "2026-12-20T01:37:44.321Z",
-        "sourceCount": 2,
-        "updateCount": 2
-      },
-      "impact": [
-        "开发与协作流程",
-        "权限、可靠性与成本",
-        "采用成本与迁移"
-      ],
-      "judgment": {
-        "level": "multi-source",
-        "text": "多来源共同指向同一事件，细节仍以原始证据为准。"
-      },
-      "nextSignal": [
-        "真实任务成功率",
-        "权限边界与人工接管机制",
-        "Release 与提交活跃度"
-      ],
-      "items": [
-        {
-          "date": "2026-11-25",
-          "id": "9082ea4d357e",
-          "key": "2026-11-25:9082ea4d357e",
-          "title": "开源 Agent 技能 geo-sleuth 可反查照片拍摄地",
-          "summary": "项目以 OpenStreetMap 几何、海拔天际线、卫星影像与街景为线索推断照片拍摄地，并展示推理过程；兼容 Claude Code、Codex、Cursor、Gemini CLI 等编码 Agent。",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/Oldcircle/geo-sleuth",
-          "publishedAt": "2026-11-19T17:48:38Z",
-          "category": "智能体",
-          "tags": [
-            "Agent技能",
-            "地理定位",
-            "开源"
-          ],
-          "importance": 74,
-          "editorNote": "看点是把多源地理数据串成可验证推理链",
-          "alsoReportedBy": [
-            "GitHub 热榜"
-          ],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-20",
-          "id": "909786c7698d",
-          "key": "2026-12-20:909786c7698d",
-          "title": "sickn33/agentic-awesome-skills · 3,823+ reusable AI agent skills for Claude Cod…",
-          "summary": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. C…",
-          "source": "github",
-          "sourceName": "GitHub 热榜",
-          "url": "https://github.com/sickn33/agentic-awesome-skills",
-          "publishedAt": "2026-12-20T01:37:44.321Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "claude",
-            "gemini"
-          ],
-          "importance": 88,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -6539,94 +7031,6 @@
             "agentic"
           ],
           "importance": 68,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
-      "id": "39a6cfc0a703",
-      "title": "QingYunA/answer-me-with-html · Answer me with HTML — an agent skill that answer…",
-      "summary": "Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。 · JavaScript · ★ 6890",
-      "firstSeenAt": "2026-12-09T04:12:43Z",
-      "lastSeenAt": "2026-12-14T07:40:37Z",
-      "sourceCount": 1,
-      "sources": [
-        "GitHub 新项目"
-      ],
-      "heat": 143,
-      "evidence": [
-        {
-          "title": "QingYunA/answer-me-with-html · Answer me with HTML — an agent skill that answer…",
-          "url": "https://github.com/QingYunA/answer-me-with-html",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-09"
-        },
-        {
-          "title": "QingYunA/answer-me-with-html · Answer me with HTML — an agent skill that answer…",
-          "url": "https://github.com/QingYunA/answer-me-with-html",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-14"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-09T04:12:43Z",
-        "lastSeenAt": "2026-12-14T07:40:37Z",
-        "sourceCount": 1,
-        "updateCount": 2
-      },
-      "impact": [
-        "采用成本与迁移",
-        "维护活跃度与社区"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "Release 与提交活跃度",
-        "真实采用案例"
-      ],
-      "items": [
-        {
-          "date": "2026-12-09",
-          "id": "39a6cfc0a703",
-          "key": "2026-12-09:39a6cfc0a703",
-          "title": "QingYunA/answer-me-with-html · Answer me with HTML — an agent skill that answer…",
-          "summary": "Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。 · JavaScript · ★ 6890",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/QingYunA/answer-me-with-html",
-          "publishedAt": "2026-12-09T04:12:43Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "agent"
-          ],
-          "importance": 68,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-14",
-          "id": "39a6cfc0a703",
-          "key": "2026-12-14:39a6cfc0a703",
-          "title": "QingYunA/answer-me-with-html · Answer me with HTML — an agent skill that answer…",
-          "summary": "Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。 · JavaScript · ★ 6959",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/QingYunA/answer-me-with-html",
-          "publishedAt": "2026-12-14T07:40:37Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "agent"
-          ],
-          "importance": 72,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,

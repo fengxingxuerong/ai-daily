@@ -1,0 +1,366 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T01:46:07.731Z",
+  "generatedBy": "fallback",
+  "model": "auto-extract",
+  "headline": "sickn33/agentic-awesome-skills · 3,823+ reusable AI agent skills for Claude Cod…",
+  "overview": "编辑模型本次不可用（未配置 LLM_API_KEY）。以下按热度与时效排序，保留原始标题与摘要，仅作速览；下一期会自动恢复为完整日报。",
+  "topStoryIds": [
+    "909786c7698d",
+    "e8bb9b5c5c77",
+    "a519f60a2170"
+  ],
+  "items": [
+    {
+      "id": "909786c7698d",
+      "title": "sickn33/agentic-awesome-skills · 3,823+ reusable AI agent skills for Claude Cod…",
+      "originalTitle": "sickn33/agentic-awesome-skills · 3,823+ reusable AI agent skills for Claude Code, Codex,…",
+      "summary": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. C…",
+      "source": "github",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "publishedAt": "2026-12-21T01:46:06.566Z",
+      "tags": [
+        "ai",
+        "claude",
+        "gemini"
+      ],
+      "category": "开源项目",
+      "importance": 92,
+      "heat": 613,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "e8bb9b5c5c77",
+      "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+      "originalTitle": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+      "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/qybaihe/bla",
+      "publishedAt": "2026-12-20T14:14:26Z",
+      "tags": [
+        "ai",
+        "llm",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 90,
+      "heat": 9040,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "a519f60a2170",
+      "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+      "originalTitle": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self…",
+      "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "publishedAt": "2026-12-20T21:36:11Z",
+      "tags": [
+        "ai",
+        "llm",
+        "qwen"
+      ],
+      "category": "开源项目",
+      "importance": 88,
+      "heat": 9225,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "3400785e0033",
+      "title": "EL4CTEO/fast-anything · Find what's slow, test a fix in a private copy and prov…",
+      "originalTitle": "EL4CTEO/fast-anything · Find what's slow, test a fix in a private copy and prove th…",
+      "summary": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents. · Rus…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "publishedAt": "2026-12-21T00:30:13Z",
+      "tags": [
+        "agent",
+        "mcp"
+      ],
+      "category": "开源项目",
+      "importance": 85,
+      "heat": 8073,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "97c28dfefe84",
+      "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "originalTitle": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 67338",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "publishedAt": "2026-12-20T23:03:46Z",
+      "tags": [
+        "deepseek"
+      ],
+      "category": "开源项目",
+      "importance": 83,
+      "heat": 67338,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "315b1944e606",
+      "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
+      "originalTitle": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
+      "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. ·…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "publishedAt": "2026-12-21T01:19:10Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "开源项目",
+      "importance": 81,
+      "heat": 47765,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "f72111f2a530",
+      "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+      "originalTitle": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+      "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 11869",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/wangzan101/Mika",
+      "publishedAt": "2026-12-20T18:25:16Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 79,
+      "heat": 11869,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "d93598216e41",
+      "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
+      "originalTitle": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
+      "summary": "全程使用Claude Fable 5.2+GPT6.3 Astra开发~ 三连+关注即可畅玩所有模式！ 游玩链接：https://www.bilibili.com/toy/potatoepic",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1TUUezEE2P",
+      "publishedAt": "2026-12-18T10:01:39.000Z",
+      "tags": [
+        "ai",
+        "gpt",
+        "claude"
+      ],
+      "category": "产品应用",
+      "importance": 77,
+      "heat": 449037,
+      "thumbnail": "https://i1.hdslb.com/bfs/archive/ce1dc218a03a0db4ddea0d6d2acf5e3cd4250b20.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "b086318dbacd",
+      "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+      "originalTitle": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+      "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10436",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/mdiri-ai/SoduWork",
+      "publishedAt": "2026-12-20T12:47:41Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 74,
+      "heat": 10436,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "ec68be583589",
+      "title": "你并不是孤军奋战，彼得 【AI全民制作人】",
+      "originalTitle": "你并不是孤军奋战，彼得 【AI全民制作人】",
+      "summary": "-",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1BpUnzZEcy",
+      "publishedAt": "2026-12-20T00:07:11.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 72,
+      "heat": 624368,
+      "thumbnail": "https://i2.hdslb.com/bfs/archive/92bf83618b3eec079cce1ee1afe4ce6368080a41.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "7feb18542595",
+      "title": "GPT6.3+可灵4.5所做出的神级电锯人打雪仗动画。我先眩晕瘫坐了。",
+      "originalTitle": "GPT6.3+可灵4.5所做出的神级电锯人打雪仗动画。我先眩晕瘫坐了。",
+      "summary": "本视频使用chat GPT 6.3 astra+可灵4.5以及本人后期剪辑制作。 使用配乐： 《the skin》-牛尾憲輔 《parallel lines》-牛尾憲輔 《stay in the darkness-牛尾憲輔 《Do you love me？》-鷺巣詩郎 《song of unbirthday》-牛尾憲…",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1TsUHzjE4g",
+      "publishedAt": "2026-12-20T05:19:44.000Z",
+      "tags": [
+        "gpt"
+      ],
+      "category": "产品应用",
+      "importance": 70,
+      "heat": 279461,
+      "thumbnail": "https://i0.hdslb.com/bfs/archive/78e1f0b6db280dbe101a8bbbab6803b26b5d9985.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "012ead0cc280",
+      "title": "天理看好了，打个响指你不炸了么？",
+      "originalTitle": "天理看好了，打个响指你不炸了么？",
+      "summary": "q版的女皇vs天理。可灵还是不大擅长做3d，相比2d抽卡稍微多了些，个人感觉打架还是要传递情感和创意有趣的地方，如果光光打其实没啥意思。 如果你也想试试用 updream 做 AI 视频，可以用我的邀请码呀，万分感谢！ https://www.updream.cn/ 邀请码：f3o7W64his",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV11bUHzkEn4",
+      "publishedAt": "2026-12-20T05:17:40.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 68,
+      "heat": 262720,
+      "thumbnail": "https://i2.hdslb.com/bfs/archive/8aa379dee712da29e86cdf372cd7b0c0fd5c610d.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "2784791b7c21",
+      "title": "英伟达回应Anthropic限制AI研究",
+      "originalTitle": "英伟达回应Anthropic限制AI研究",
+      "summary": "英伟达回应Anthropic限制AI研究",
+      "source": "weibo",
+      "sourceName": "微博热搜",
+      "url": "https://s.weibo.com/weibo?q=%23%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%9B%9E%E5%BA%94Anthropic%E9%99%90%E5%88%B6AI%E7%A0%94%E7%A9%B6%23",
+      "publishedAt": null,
+      "tags": [
+        "ai",
+        "英伟达",
+        "anthropic"
+      ],
+      "category": "硬件算力",
+      "importance": 66,
+      "heat": 132591,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "33ceb49d4e5e",
+      "title": "Anthropic限制大模型研发惹众怒",
+      "originalTitle": "Anthropic限制大模型研发惹众怒",
+      "summary": "Anthropic限制大模型研发惹众怒",
+      "source": "weibo",
+      "sourceName": "微博热搜",
+      "url": "https://s.weibo.com/weibo?q=%23Anthropic%E9%99%90%E5%88%B6%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%A0%94%E5%8F%91%E6%83%B9%E4%BC%97%E6%80%92%23",
+      "publishedAt": null,
+      "tags": [
+        "大模型",
+        "anthropic"
+      ],
+      "category": "模型发布",
+      "importance": 63,
+      "heat": 353488,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "dbac23fc743d",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "originalTitle": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "summary": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on…",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "publishedAt": "2026-12-19T18:29:30Z",
+      "tags": [
+        "claude",
+        "openai"
+      ],
+      "category": "产品应用",
+      "importance": 61,
+      "heat": 1830,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "c33cad83b96f",
+      "title": "英伟达两大重磅消息",
+      "originalTitle": "英伟达两大重磅消息",
+      "summary": "英伟达两大重磅消息",
+      "source": "weibo",
+      "sourceName": "微博热搜",
+      "url": "https://s.weibo.com/weibo?q=%23%E8%8B%B1%E4%BC%9F%E8%BE%BE%E4%B8%A4%E5%A4%A7%E9%87%8D%E7%A3%85%E6%B6%88%E6%81%AF%23",
+      "publishedAt": null,
+      "tags": [
+        "英伟达"
+      ],
+      "category": "硬件算力",
+      "importance": 59,
+      "heat": 362983,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "23904829fbf7",
+      "title": "Cancel Claude and Keep AI Research Open",
+      "originalTitle": "Cancel Claude and Keep AI Research Open",
+      "summary": "Cancel Claude and Keep AI Research Open",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://dumpclaude.com/",
+      "publishedAt": "2026-12-19T21:29:21Z",
+      "tags": [
+        "ai",
+        "claude"
+      ],
+      "category": "产品应用",
+      "importance": 57,
+      "heat": 277,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "8bb62a1bcd12",
+      "title": "Ask HN: Future of AI?",
+      "originalTitle": "Ask HN: Future of AI?",
+      "summary": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an…",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50977135",
+      "publishedAt": "2026-12-20T14:12:38Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "开源项目",
+      "importance": 55,
+      "heat": 160,
+      "thumbnail": null,
+      "editorNote": ""
+    }
+  ],
+  "stats": {
+    "fetched": 173,
+    "selected": 18,
+    "sources": {
+      "GitHub 热榜": 1,
+      "GitHub 新项目": 7,
+      "B 站热榜": 4,
+      "微博热搜": 3,
+      "Hacker News": 3
+    }
+  }
+}
