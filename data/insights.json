@@ -1,29 +1,30 @@
 {
-  "generatedAt": "2026-12-21T01:46:07.735Z",
+  "generatedAt": "2026-12-22T03:39:23.236Z",
   "weekly": [
     {
       "weekStart": "2026-12-21",
       "weekEnd": "2026-12-27",
-      "headline": "sickn33/agentic-awesome-skills · 3,823+ reusable AI agent skills for Claude Cod…",
-      "overview": "本周收录 18 条去重资讯，主要集中在开源项目；以下按影响度选出最值得回看的条目。",
-      "itemCount": 18,
+      "headline": "sickn33/agentic-awesome-skills · 3,899+ reusable AI agent skills for Claude Cod…",
+      "overview": "本周收录 27 条去重资讯，主要集中在产品应用；以下按影响度选出最值得回看的条目。",
+      "itemCount": 27,
       "categories": {
-        "开源项目": 9,
-        "产品应用": 6,
+        "产品应用": 10,
+        "开源项目": 10,
+        "模型发布": 4,
         "硬件算力": 2,
-        "模型发布": 1
+        "智能体": 1
       },
       "topItems": [
         {
-          "date": "2026-12-21",
+          "date": "2026-12-22",
           "id": "909786c7698d",
-          "key": "2026-12-21:909786c7698d",
-          "title": "sickn33/agentic-awesome-skills · 3,823+ reusable AI agent skills for Claude Cod…",
-          "summary": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. C…",
+          "key": "2026-12-22:909786c7698d",
+          "title": "sickn33/agentic-awesome-skills · 3,899+ reusable AI agent skills for Claude Cod…",
+          "summary": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. C…",
           "source": "github",
           "sourceName": "GitHub 热榜",
           "url": "https://github.com/sickn33/agentic-awesome-skills",
-          "publishedAt": "2026-12-21T01:46:06.566Z",
+          "publishedAt": "2026-12-22T03:39:21.495Z",
           "category": "开源项目",
           "tags": [
             "ai",
@@ -37,20 +38,20 @@
           "correction": null
         },
         {
-          "date": "2026-12-21",
-          "id": "e8bb9b5c5c77",
-          "key": "2026-12-21:e8bb9b5c5c77",
-          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
-          "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
+          "date": "2026-12-22",
+          "id": "e327d0bf7b2b",
+          "key": "2026-12-22:e327d0bf7b2b",
+          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+          "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 35370",
           "source": "github",
           "sourceName": "GitHub 新项目",
-          "url": "https://github.com/qybaihe/bla",
-          "publishedAt": "2026-12-20T14:14:26Z",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "publishedAt": "2026-12-22T03:08:32Z",
           "category": "开源项目",
           "tags": [
             "ai",
-            "llm",
-            "agent"
+            "agent",
+            "mcp"
           ],
           "importance": 90,
           "editorNote": "",
@@ -59,20 +60,20 @@
           "correction": null
         },
         {
-          "date": "2026-12-21",
-          "id": "a519f60a2170",
-          "key": "2026-12-21:a519f60a2170",
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+          "date": "2026-12-22",
+          "id": "e8bb9b5c5c77",
+          "key": "2026-12-22:e8bb9b5c5c77",
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
           "source": "github",
           "sourceName": "GitHub 新项目",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "publishedAt": "2026-12-20T21:36:11Z",
+          "url": "https://github.com/qybaihe/bla",
+          "publishedAt": "2026-12-21T12:45:32Z",
           "category": "开源项目",
           "tags": [
             "ai",
             "llm",
-            "qwen"
+            "agent"
           ],
           "importance": 88,
           "editorNote": "",
@@ -81,19 +82,20 @@
           "correction": null
         },
         {
-          "date": "2026-12-21",
-          "id": "3400785e0033",
-          "key": "2026-12-21:3400785e0033",
-          "title": "EL4CTEO/fast-anything · Find what's slow, test a fix in a private copy and prov…",
-          "summary": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents. · Rus…",
+          "date": "2026-12-22",
+          "id": "a519f60a2170",
+          "key": "2026-12-22:a519f60a2170",
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
           "source": "github",
           "sourceName": "GitHub 新项目",
-          "url": "https://github.com/EL4CTEO/fast-anything",
-          "publishedAt": "2026-12-21T00:30:13Z",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "publishedAt": "2026-12-22T03:34:05Z",
           "category": "开源项目",
           "tags": [
-            "agent",
-            "mcp"
+            "ai",
+            "llm",
+            "qwen"
           ],
           "importance": 85,
           "editorNote": "",
@@ -102,18 +104,19 @@
           "correction": null
         },
         {
-          "date": "2026-12-21",
-          "id": "97c28dfefe84",
-          "key": "2026-12-21:97c28dfefe84",
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 67338",
+          "date": "2026-12-22",
+          "id": "b086318dbacd",
+          "key": "2026-12-22:b086318dbacd",
+          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+          "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10433",
           "source": "github",
           "sourceName": "GitHub 新项目",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "publishedAt": "2026-12-20T23:03:46Z",
+          "url": "https://github.com/mdiri-ai/SoduWork",
+          "publishedAt": "2026-12-22T02:55:45Z",
           "category": "开源项目",
           "tags": [
-            "deepseek"
+            "ai",
+            "agent"
           ],
           "importance": 83,
           "editorNote": "",
@@ -142,43 +145,42 @@
           "correction": null
         },
         {
-          "date": "2026-12-21",
+          "date": "2026-12-22",
           "id": "f72111f2a530",
-          "key": "2026-12-21:f72111f2a530",
+          "key": "2026-12-22:f72111f2a530",
           "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
-          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 11869",
+          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 11963",
           "source": "github",
           "sourceName": "GitHub 新项目",
           "url": "https://github.com/wangzan101/Mika",
-          "publishedAt": "2026-12-20T18:25:16Z",
+          "publishedAt": "2026-12-22T01:21:28Z",
           "category": "开源项目",
           "tags": [
             "ai",
             "agent"
           ],
-          "importance": 79,
+          "importance": 81,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
           "correction": null
         },
         {
-          "date": "2026-12-21",
-          "id": "d93598216e41",
-          "key": "2026-12-21:d93598216e41",
-          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
-          "summary": "全程使用Claude Fable 5.2+GPT6.3 Astra开发~ 三连+关注即可畅玩所有模式！ 游玩链接：https://www.bilibili.com/toy/potatoepic",
-          "source": "bilibili",
-          "sourceName": "B 站热榜",
-          "url": "https://www.bilibili.com/video/BV1TUUezEE2P",
-          "publishedAt": "2026-12-18T10:01:39.000Z",
-          "category": "产品应用",
+          "date": "2026-12-22",
+          "id": "3400785e0033",
+          "key": "2026-12-22:3400785e0033",
+          "title": "EL4CTEO/fast-anything · Find what's slow, test a fix in a private copy and prov…",
+          "summary": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents. · Rus…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/EL4CTEO/fast-anything",
+          "publishedAt": "2026-12-21T22:39:26Z",
+          "category": "开源项目",
           "tags": [
-            "ai",
-            "gpt",
-            "claude"
+            "agent",
+            "mcp"
           ],
-          "importance": 77,
+          "importance": 79,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -969,31 +971,45 @@
   "trends": [
     {
       "topic": "ai",
-      "count": 81,
-      "previousCount": 100,
-      "change": -19,
-      "score": 162
+      "count": 95,
+      "previousCount": 85,
+      "change": 10,
+      "score": 200
     },
     {
       "topic": "agent",
-      "count": 27,
-      "previousCount": 42,
-      "change": -15,
-      "score": 54
+      "count": 33,
+      "previousCount": 37,
+      "change": -4,
+      "score": 66
     },
     {
       "topic": "claude",
-      "count": 19,
-      "previousCount": 25,
-      "change": -6,
-      "score": 38
+      "count": 23,
+      "previousCount": 22,
+      "change": 1,
+      "score": 47
+    },
+    {
+      "topic": "openai",
+      "count": 10,
+      "previousCount": 0,
+      "change": 10,
+      "score": 30
     },
     {
       "topic": "gpt",
-      "count": 10,
+      "count": 12,
       "previousCount": 7,
-      "change": 3,
-      "score": 23
+      "change": 5,
+      "score": 29
+    },
+    {
+      "topic": "llm",
+      "count": 11,
+      "previousCount": 12,
+      "change": -1,
+      "score": 22
     },
     {
       "topic": "大模型",
@@ -1003,56 +1019,42 @@
       "score": 21
     },
     {
-      "topic": "openai",
-      "count": 7,
-      "previousCount": 0,
-      "change": 7,
-      "score": 21
-    },
-    {
-      "topic": "llm",
-      "count": 9,
-      "previousCount": 13,
-      "change": -4,
-      "score": 18
-    },
-    {
       "topic": "gemini",
-      "count": 8,
+      "count": 9,
       "previousCount": 7,
-      "change": 1,
-      "score": 17
+      "change": 2,
+      "score": 20
     },
     {
       "topic": "mcp",
-      "count": 7,
-      "previousCount": 17,
-      "change": -10,
-      "score": 14
+      "count": 9,
+      "previousCount": 14,
+      "change": -5,
+      "score": 18
     },
     {
       "topic": "qwen",
-      "count": 6,
+      "count": 7,
       "previousCount": 5,
-      "change": 1,
-      "score": 13
+      "change": 2,
+      "score": 16
     },
     {
       "topic": "deepseek",
-      "count": 6,
-      "previousCount": 11,
-      "change": -5,
+      "count": 7,
+      "previousCount": 9,
+      "change": -2,
+      "score": 14
+    },
+    {
+      "topic": "anthropic",
+      "count": 4,
+      "previousCount": 0,
+      "change": 4,
       "score": 12
     },
     {
       "topic": "算力",
-      "count": 2,
-      "previousCount": 0,
-      "change": 2,
-      "score": 6
-    },
-    {
-      "topic": "anthropic",
       "count": 2,
       "previousCount": 0,
       "change": 2,
@@ -1086,12 +1088,12 @@
       "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
       "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10212",
       "firstSeenAt": "2026-12-07T03:33:43Z",
-      "lastSeenAt": "2026-12-20T12:47:41Z",
+      "lastSeenAt": "2026-12-22T02:55:45Z",
       "sourceCount": 1,
       "sources": [
         "GitHub 新项目"
       ],
-      "heat": 1152,
+      "heat": 1238,
       "evidence": [
         {
           "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
@@ -1176,13 +1178,19 @@
           "url": "https://github.com/mdiri-ai/SoduWork",
           "sourceName": "GitHub 新项目",
           "date": "2026-12-21"
+        },
+        {
+          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+          "url": "https://github.com/mdiri-ai/SoduWork",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-22"
         }
       ],
       "context": {
         "firstSeenAt": "2026-12-07T03:33:43Z",
-        "lastSeenAt": "2026-12-20T12:47:41Z",
+        "lastSeenAt": "2026-12-22T02:55:45Z",
         "sourceCount": 1,
-        "updateCount": 14
+        "updateCount": 15
       },
       "impact": [
         "采用成本与迁移",
@@ -1490,6 +1498,27 @@
           "alsoReportedBy": [],
           "unverified": false,
           "correction": null
+        },
+        {
+          "date": "2026-12-22",
+          "id": "b086318dbacd",
+          "key": "2026-12-22:b086318dbacd",
+          "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+          "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10433",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/mdiri-ai/SoduWork",
+          "publishedAt": "2026-12-22T02:55:45Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "importance": 83,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
         }
       ]
     },
@@ -1498,12 +1527,12 @@
       "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
       "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 10909",
       "firstSeenAt": "2026-12-06T17:53:06Z",
-      "lastSeenAt": "2026-12-20T18:25:16Z",
+      "lastSeenAt": "2026-12-22T01:21:28Z",
       "sourceCount": 1,
       "sources": [
         "GitHub 新项目"
       ],
-      "heat": 1067,
+      "heat": 1151,
       "evidence": [
         {
           "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
@@ -1582,13 +1611,19 @@
           "url": "https://github.com/wangzan101/Mika",
           "sourceName": "GitHub 新项目",
           "date": "2026-12-21"
+        },
+        {
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "url": "https://github.com/wangzan101/Mika",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-22"
         }
       ],
       "context": {
         "firstSeenAt": "2026-12-06T17:53:06Z",
-        "lastSeenAt": "2026-12-20T18:25:16Z",
+        "lastSeenAt": "2026-12-22T01:21:28Z",
         "sourceCount": 1,
-        "updateCount": 13
+        "updateCount": 14
       },
       "impact": [
         "采用成本与迁移",
@@ -1875,6 +1910,27 @@
           "alsoReportedBy": [],
           "unverified": false,
           "correction": null
+        },
+        {
+          "date": "2026-12-22",
+          "id": "f72111f2a530",
+          "key": "2026-12-22:f72111f2a530",
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 11963",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/wangzan101/Mika",
+          "publishedAt": "2026-12-22T01:21:28Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "importance": 81,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
         }
       ]
     },
@@ -1883,12 +1939,12 @@
       "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
       "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 39720",
       "firstSeenAt": "2026-12-07T03:55:56Z",
-      "lastSeenAt": "2026-12-20T23:03:46Z",
+      "lastSeenAt": "2026-12-21T20:59:44Z",
       "sourceCount": 1,
       "sources": [
         "GitHub 新项目"
       ],
-      "heat": 978,
+      "heat": 1058,
       "evidence": [
         {
           "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
@@ -1961,13 +2017,19 @@
           "url": "https://github.com/ccch1mneyyy/dsh-Go",
           "sourceName": "GitHub 新项目",
           "date": "2026-12-21"
+        },
+        {
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-22"
         }
       ],
       "context": {
         "firstSeenAt": "2026-12-07T03:55:56Z",
-        "lastSeenAt": "2026-12-20T23:03:46Z",
+        "lastSeenAt": "2026-12-21T20:59:44Z",
         "sourceCount": 1,
-        "updateCount": 12
+        "updateCount": 13
       },
       "impact": [
         "采用成本与迁移",
@@ -2221,6 +2283,26 @@
           "alsoReportedBy": [],
           "unverified": false,
           "correction": null
+        },
+        {
+          "date": "2026-12-22",
+          "id": "97c28dfefe84",
+          "key": "2026-12-22:97c28dfefe84",
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 69077",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "publishedAt": "2026-12-21T20:59:44Z",
+          "category": "开源项目",
+          "tags": [
+            "deepseek"
+          ],
+          "importance": 77,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
         }
       ]
     },
@@ -2229,12 +2311,12 @@
       "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
       "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
       "firstSeenAt": "2026-12-08T19:26:15Z",
-      "lastSeenAt": "2026-12-20T21:36:11Z",
+      "lastSeenAt": "2026-12-22T03:34:05Z",
       "sourceCount": 1,
       "sources": [
         "GitHub 新项目"
       ],
-      "heat": 963,
+      "heat": 1051,
       "evidence": [
         {
           "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
@@ -2301,13 +2383,19 @@
           "url": "https://github.com/alesha-pro/llm.asm",
           "sourceName": "GitHub 新项目",
           "date": "2026-12-21"
+        },
+        {
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-22"
         }
       ],
       "context": {
         "firstSeenAt": "2026-12-08T19:26:15Z",
-        "lastSeenAt": "2026-12-20T21:36:11Z",
+        "lastSeenAt": "2026-12-22T03:34:05Z",
         "sourceCount": 1,
-        "updateCount": 11
+        "updateCount": 12
       },
       "impact": [
         "采用成本与迁移",
@@ -2563,6 +2651,28 @@
           "alsoReportedBy": [],
           "unverified": false,
           "correction": null
+        },
+        {
+          "date": "2026-12-22",
+          "id": "a519f60a2170",
+          "key": "2026-12-22:a519f60a2170",
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "publishedAt": "2026-12-22T03:34:05Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "qwen"
+          ],
+          "importance": 85,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
         }
       ]
     },
@@ -2571,12 +2681,12 @@
       "title": "wrong-nebula/forma · A 1.2 MB pure-Rust rewrite of headless Blender built for A…",
       "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server · Rust · ★ 11471",
       "firstSeenAt": "2026-12-06T19:17:18Z",
-      "lastSeenAt": "2026-12-14T15:15:39Z",
+      "lastSeenAt": "2026-12-22T03:08:32Z",
       "sourceCount": 1,
       "sources": [
         "GitHub 新项目"
       ],
-      "heat": 816,
+      "heat": 909,
       "evidence": [
         {
           "title": "wrong-nebula/forma · A 1.2 MB pure-Rust rewrite of headless Blender built for A…",
@@ -2631,13 +2741,19 @@
           "url": "https://github.com/wrong-nebula/sculta",
           "sourceName": "GitHub 新项目",
           "date": "2026-12-16"
+        },
+        {
+          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-22"
         }
       ],
       "context": {
         "firstSeenAt": "2026-12-06T19:17:18Z",
-        "lastSeenAt": "2026-12-14T15:15:39Z",
+        "lastSeenAt": "2026-12-22T03:08:32Z",
         "sourceCount": 1,
-        "updateCount": 9
+        "updateCount": 10
       },
       "impact": [
         "采用成本与迁移",
@@ -2845,6 +2961,28 @@
             "mcp"
           ],
           "importance": 79,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-22",
+          "id": "e327d0bf7b2b",
+          "key": "2026-12-22:e327d0bf7b2b",
+          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+          "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 35370",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "publishedAt": "2026-12-22T03:08:32Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent",
+            "mcp"
+          ],
+          "importance": 90,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -4050,6 +4188,299 @@
       ]
     },
     {
+      "id": "9082ea4d357e",
+      "title": "开源 Agent 技能 geo-sleuth 可反查照片拍摄地",
+      "summary": "项目以 OpenStreetMap 几何、海拔天际线、卫星影像与街景为线索推断照片拍摄地，并展示推理过程；兼容 Claude Code、Codex、Cursor、Gemini CLI 等编码 Agent。",
+      "firstSeenAt": "2026-11-19T17:48:38Z",
+      "lastSeenAt": "2026-12-22T03:39:21.495Z",
+      "sourceCount": 2,
+      "sources": [
+        "GitHub 新项目",
+        "GitHub 热榜"
+      ],
+      "heat": 355,
+      "evidence": [
+        {
+          "title": "开源 Agent 技能 geo-sleuth 可反查照片拍摄地",
+          "url": "https://github.com/Oldcircle/geo-sleuth",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "sickn33/agentic-awesome-skills · 3,823+ reusable AI agent skills for Claude Cod…",
+          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "sourceName": "GitHub 热榜",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "sickn33/agentic-awesome-skills · 3,823+ reusable AI agent skills for Claude Cod…",
+          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "sourceName": "GitHub 热榜",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "sickn33/agentic-awesome-skills · 3,899+ reusable AI agent skills for Claude Cod…",
+          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "sourceName": "GitHub 热榜",
+          "date": "2026-12-22"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-19T17:48:38Z",
+        "lastSeenAt": "2026-12-22T03:39:21.495Z",
+        "sourceCount": 2,
+        "updateCount": 4
+      },
+      "impact": [
+        "开发与协作流程",
+        "权限、可靠性与成本",
+        "采用成本与迁移"
+      ],
+      "judgment": {
+        "level": "multi-source",
+        "text": "多来源共同指向同一事件，细节仍以原始证据为准。"
+      },
+      "nextSignal": [
+        "真实任务成功率",
+        "权限边界与人工接管机制",
+        "Release 与提交活跃度"
+      ],
+      "items": [
+        {
+          "date": "2026-11-25",
+          "id": "9082ea4d357e",
+          "key": "2026-11-25:9082ea4d357e",
+          "title": "开源 Agent 技能 geo-sleuth 可反查照片拍摄地",
+          "summary": "项目以 OpenStreetMap 几何、海拔天际线、卫星影像与街景为线索推断照片拍摄地，并展示推理过程；兼容 Claude Code、Codex、Cursor、Gemini CLI 等编码 Agent。",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/Oldcircle/geo-sleuth",
+          "publishedAt": "2026-11-19T17:48:38Z",
+          "category": "智能体",
+          "tags": [
+            "Agent技能",
+            "地理定位",
+            "开源"
+          ],
+          "importance": 74,
+          "editorNote": "看点是把多源地理数据串成可验证推理链",
+          "alsoReportedBy": [
+            "GitHub 热榜"
+          ],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-20",
+          "id": "909786c7698d",
+          "key": "2026-12-20:909786c7698d",
+          "title": "sickn33/agentic-awesome-skills · 3,823+ reusable AI agent skills for Claude Cod…",
+          "summary": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. C…",
+          "source": "github",
+          "sourceName": "GitHub 热榜",
+          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "publishedAt": "2026-12-20T01:37:44.321Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "claude",
+            "gemini"
+          ],
+          "importance": 88,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-21",
+          "id": "909786c7698d",
+          "key": "2026-12-21:909786c7698d",
+          "title": "sickn33/agentic-awesome-skills · 3,823+ reusable AI agent skills for Claude Cod…",
+          "summary": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. C…",
+          "source": "github",
+          "sourceName": "GitHub 热榜",
+          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "publishedAt": "2026-12-21T01:46:06.566Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "claude",
+            "gemini"
+          ],
+          "importance": 92,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-22",
+          "id": "909786c7698d",
+          "key": "2026-12-22:909786c7698d",
+          "title": "sickn33/agentic-awesome-skills · 3,899+ reusable AI agent skills for Claude Cod…",
+          "summary": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. C…",
+          "source": "github",
+          "sourceName": "GitHub 热榜",
+          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "publishedAt": "2026-12-22T03:39:21.495Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "claude",
+            "gemini"
+          ],
+          "importance": 92,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
+      "id": "3400785e0033",
+      "title": "EL4CTEO/fast-anything · Fix the 5% that's slow. Give it the command that feels…",
+      "summary": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and…",
+      "firstSeenAt": "2026-12-18T01:22:47Z",
+      "lastSeenAt": "2026-12-21T22:39:26Z",
+      "sourceCount": 1,
+      "sources": [
+        "GitHub 新项目"
+      ],
+      "heat": 346,
+      "evidence": [
+        {
+          "title": "EL4CTEO/fast-anything · Fix the 5% that's slow. Give it the command that feels…",
+          "url": "https://github.com/EL4CTEO/fast-anything",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "EL4CTEO/fast-anything · Find what's slow, test a fix in a private copy and prov…",
+          "url": "https://github.com/EL4CTEO/fast-anything",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "EL4CTEO/fast-anything · Find what's slow, test a fix in a private copy and prov…",
+          "url": "https://github.com/EL4CTEO/fast-anything",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "EL4CTEO/fast-anything · Find what's slow, test a fix in a private copy and prov…",
+          "url": "https://github.com/EL4CTEO/fast-anything",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-22"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-18T01:22:47Z",
+        "lastSeenAt": "2026-12-21T22:39:26Z",
+        "sourceCount": 1,
+        "updateCount": 4
+      },
+      "impact": [
+        "采用成本与迁移",
+        "维护活跃度与社区"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "Release 与提交活跃度",
+        "真实采用案例"
+      ],
+      "items": [
+        {
+          "date": "2026-12-18",
+          "id": "3400785e0033",
+          "key": "2026-12-18:3400785e0033",
+          "title": "EL4CTEO/fast-anything · Fix the 5% that's slow. Give it the command that feels…",
+          "summary": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/EL4CTEO/fast-anything",
+          "publishedAt": "2026-12-18T01:22:47Z",
+          "category": "开源项目",
+          "tags": [
+            "agent",
+            "mcp"
+          ],
+          "importance": 85,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-19",
+          "id": "3400785e0033",
+          "key": "2026-12-19:3400785e0033",
+          "title": "EL4CTEO/fast-anything · Find what's slow, test a fix in a private copy and prov…",
+          "summary": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents. · Rus…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/EL4CTEO/fast-anything",
+          "publishedAt": "2026-12-19T00:08:31Z",
+          "category": "开源项目",
+          "tags": [
+            "agent",
+            "mcp"
+          ],
+          "importance": 88,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-21",
+          "id": "3400785e0033",
+          "key": "2026-12-21:3400785e0033",
+          "title": "EL4CTEO/fast-anything · Find what's slow, test a fix in a private copy and prov…",
+          "summary": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents. · Rus…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/EL4CTEO/fast-anything",
+          "publishedAt": "2026-12-21T00:30:13Z",
+          "category": "开源项目",
+          "tags": [
+            "agent",
+            "mcp"
+          ],
+          "importance": 85,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-22",
+          "id": "3400785e0033",
+          "key": "2026-12-22:3400785e0033",
+          "title": "EL4CTEO/fast-anything · Find what's slow, test a fix in a private copy and prov…",
+          "summary": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents. · Rus…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/EL4CTEO/fast-anything",
+          "publishedAt": "2026-12-21T22:39:26Z",
+          "category": "开源项目",
+          "tags": [
+            "agent",
+            "mcp"
+          ],
+          "importance": 79,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
       "id": "27841687e7bc",
       "title": "langbot-app/LangBot · AI agents that work in your chats - 让 AI 在对话里干活 / Workf…",
       "summary": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉…",
@@ -4160,6 +4591,124 @@
             "chatgpt"
           ],
           "importance": 92,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
+      "id": "e8bb9b5c5c77",
+      "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+      "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
+      "firstSeenAt": "2026-12-14T05:49:37Z",
+      "lastSeenAt": "2026-12-21T12:45:32Z",
+      "sourceCount": 1,
+      "sources": [
+        "GitHub 新项目"
+      ],
+      "heat": 276,
+      "evidence": [
+        {
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "url": "https://github.com/qybaihe/bla",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "url": "https://github.com/qybaihe/bla",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "url": "https://github.com/qybaihe/bla",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-22"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-14T05:49:37Z",
+        "lastSeenAt": "2026-12-21T12:45:32Z",
+        "sourceCount": 1,
+        "updateCount": 3
+      },
+      "impact": [
+        "采用成本与迁移",
+        "维护活跃度与社区"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "Release 与提交活跃度",
+        "真实采用案例"
+      ],
+      "items": [
+        {
+          "date": "2026-12-14",
+          "id": "e8bb9b5c5c77",
+          "key": "2026-12-14:e8bb9b5c5c77",
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/qybaihe/bla",
+          "publishedAt": "2026-12-14T05:49:37Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "agent"
+          ],
+          "importance": 92,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-21",
+          "id": "e8bb9b5c5c77",
+          "key": "2026-12-21:e8bb9b5c5c77",
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/qybaihe/bla",
+          "publishedAt": "2026-12-20T14:14:26Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "agent"
+          ],
+          "importance": 90,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-22",
+          "id": "e8bb9b5c5c77",
+          "key": "2026-12-22:e8bb9b5c5c77",
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/qybaihe/bla",
+          "publishedAt": "2026-12-21T12:45:32Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "agent"
+          ],
+          "importance": 88,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -4396,244 +4945,6 @@
             "deepseek"
           ],
           "importance": 85,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
-      "id": "3400785e0033",
-      "title": "EL4CTEO/fast-anything · Fix the 5% that's slow. Give it the command that feels…",
-      "summary": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and…",
-      "firstSeenAt": "2026-12-18T01:22:47Z",
-      "lastSeenAt": "2026-12-21T00:30:13Z",
-      "sourceCount": 1,
-      "sources": [
-        "GitHub 新项目"
-      ],
-      "heat": 264,
-      "evidence": [
-        {
-          "title": "EL4CTEO/fast-anything · Fix the 5% that's slow. Give it the command that feels…",
-          "url": "https://github.com/EL4CTEO/fast-anything",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "EL4CTEO/fast-anything · Find what's slow, test a fix in a private copy and prov…",
-          "url": "https://github.com/EL4CTEO/fast-anything",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-19"
-        },
-        {
-          "title": "EL4CTEO/fast-anything · Find what's slow, test a fix in a private copy and prov…",
-          "url": "https://github.com/EL4CTEO/fast-anything",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-21"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-18T01:22:47Z",
-        "lastSeenAt": "2026-12-21T00:30:13Z",
-        "sourceCount": 1,
-        "updateCount": 3
-      },
-      "impact": [
-        "采用成本与迁移",
-        "维护活跃度与社区"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "Release 与提交活跃度",
-        "真实采用案例"
-      ],
-      "items": [
-        {
-          "date": "2026-12-18",
-          "id": "3400785e0033",
-          "key": "2026-12-18:3400785e0033",
-          "title": "EL4CTEO/fast-anything · Fix the 5% that's slow. Give it the command that feels…",
-          "summary": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/EL4CTEO/fast-anything",
-          "publishedAt": "2026-12-18T01:22:47Z",
-          "category": "开源项目",
-          "tags": [
-            "agent",
-            "mcp"
-          ],
-          "importance": 85,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-19",
-          "id": "3400785e0033",
-          "key": "2026-12-19:3400785e0033",
-          "title": "EL4CTEO/fast-anything · Find what's slow, test a fix in a private copy and prov…",
-          "summary": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents. · Rus…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/EL4CTEO/fast-anything",
-          "publishedAt": "2026-12-19T00:08:31Z",
-          "category": "开源项目",
-          "tags": [
-            "agent",
-            "mcp"
-          ],
-          "importance": 88,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-21",
-          "id": "3400785e0033",
-          "key": "2026-12-21:3400785e0033",
-          "title": "EL4CTEO/fast-anything · Find what's slow, test a fix in a private copy and prov…",
-          "summary": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents. · Rus…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/EL4CTEO/fast-anything",
-          "publishedAt": "2026-12-21T00:30:13Z",
-          "category": "开源项目",
-          "tags": [
-            "agent",
-            "mcp"
-          ],
-          "importance": 85,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
-      "id": "9082ea4d357e",
-      "title": "开源 Agent 技能 geo-sleuth 可反查照片拍摄地",
-      "summary": "项目以 OpenStreetMap 几何、海拔天际线、卫星影像与街景为线索推断照片拍摄地，并展示推理过程；兼容 Claude Code、Codex、Cursor、Gemini CLI 等编码 Agent。",
-      "firstSeenAt": "2026-11-19T17:48:38Z",
-      "lastSeenAt": "2026-12-21T01:46:06.566Z",
-      "sourceCount": 2,
-      "sources": [
-        "GitHub 新项目",
-        "GitHub 热榜"
-      ],
-      "heat": 260,
-      "evidence": [
-        {
-          "title": "开源 Agent 技能 geo-sleuth 可反查照片拍摄地",
-          "url": "https://github.com/Oldcircle/geo-sleuth",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-11-25"
-        },
-        {
-          "title": "sickn33/agentic-awesome-skills · 3,823+ reusable AI agent skills for Claude Cod…",
-          "url": "https://github.com/sickn33/agentic-awesome-skills",
-          "sourceName": "GitHub 热榜",
-          "date": "2026-12-20"
-        },
-        {
-          "title": "sickn33/agentic-awesome-skills · 3,823+ reusable AI agent skills for Claude Cod…",
-          "url": "https://github.com/sickn33/agentic-awesome-skills",
-          "sourceName": "GitHub 热榜",
-          "date": "2026-12-21"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-11-19T17:48:38Z",
-        "lastSeenAt": "2026-12-21T01:46:06.566Z",
-        "sourceCount": 2,
-        "updateCount": 3
-      },
-      "impact": [
-        "开发与协作流程",
-        "权限、可靠性与成本",
-        "采用成本与迁移"
-      ],
-      "judgment": {
-        "level": "multi-source",
-        "text": "多来源共同指向同一事件，细节仍以原始证据为准。"
-      },
-      "nextSignal": [
-        "真实任务成功率",
-        "权限边界与人工接管机制",
-        "Release 与提交活跃度"
-      ],
-      "items": [
-        {
-          "date": "2026-11-25",
-          "id": "9082ea4d357e",
-          "key": "2026-11-25:9082ea4d357e",
-          "title": "开源 Agent 技能 geo-sleuth 可反查照片拍摄地",
-          "summary": "项目以 OpenStreetMap 几何、海拔天际线、卫星影像与街景为线索推断照片拍摄地，并展示推理过程；兼容 Claude Code、Codex、Cursor、Gemini CLI 等编码 Agent。",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/Oldcircle/geo-sleuth",
-          "publishedAt": "2026-11-19T17:48:38Z",
-          "category": "智能体",
-          "tags": [
-            "Agent技能",
-            "地理定位",
-            "开源"
-          ],
-          "importance": 74,
-          "editorNote": "看点是把多源地理数据串成可验证推理链",
-          "alsoReportedBy": [
-            "GitHub 热榜"
-          ],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-20",
-          "id": "909786c7698d",
-          "key": "2026-12-20:909786c7698d",
-          "title": "sickn33/agentic-awesome-skills · 3,823+ reusable AI agent skills for Claude Cod…",
-          "summary": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. C…",
-          "source": "github",
-          "sourceName": "GitHub 热榜",
-          "url": "https://github.com/sickn33/agentic-awesome-skills",
-          "publishedAt": "2026-12-20T01:37:44.321Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "claude",
-            "gemini"
-          ],
-          "importance": 88,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-21",
-          "id": "909786c7698d",
-          "key": "2026-12-21:909786c7698d",
-          "title": "sickn33/agentic-awesome-skills · 3,823+ reusable AI agent skills for Claude Cod…",
-          "summary": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. C…",
-          "source": "github",
-          "sourceName": "GitHub 热榜",
-          "url": "https://github.com/sickn33/agentic-awesome-skills",
-          "publishedAt": "2026-12-21T01:46:06.566Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "claude",
-            "gemini"
-          ],
-          "importance": 92,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -5588,96 +5899,6 @@
       ]
     },
     {
-      "id": "e8bb9b5c5c77",
-      "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
-      "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
-      "firstSeenAt": "2026-12-14T05:49:37Z",
-      "lastSeenAt": "2026-12-20T14:14:26Z",
-      "sourceCount": 1,
-      "sources": [
-        "GitHub 新项目"
-      ],
-      "heat": 185,
-      "evidence": [
-        {
-          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
-          "url": "https://github.com/qybaihe/bla",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-14"
-        },
-        {
-          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
-          "url": "https://github.com/qybaihe/bla",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-21"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-14T05:49:37Z",
-        "lastSeenAt": "2026-12-20T14:14:26Z",
-        "sourceCount": 1,
-        "updateCount": 2
-      },
-      "impact": [
-        "采用成本与迁移",
-        "维护活跃度与社区"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "Release 与提交活跃度",
-        "真实采用案例"
-      ],
-      "items": [
-        {
-          "date": "2026-12-14",
-          "id": "e8bb9b5c5c77",
-          "key": "2026-12-14:e8bb9b5c5c77",
-          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
-          "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/qybaihe/bla",
-          "publishedAt": "2026-12-14T05:49:37Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "agent"
-          ],
-          "importance": 92,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-21",
-          "id": "e8bb9b5c5c77",
-          "key": "2026-12-21:e8bb9b5c5c77",
-          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
-          "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/qybaihe/bla",
-          "publishedAt": "2026-12-20T14:14:26Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "agent"
-          ],
-          "importance": 90,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
       "id": "cd3fdce6f705",
       "title": "女儿更新后变聪明了，聪明全用在偷看电视上【AI整活放映厅】",
       "summary": "视频内容仅供娱乐，不代表对任何AI产品的商业评价或技术评测。角色形象参考来自b站up： @ZipZipPipe @这个刀子真甜 updream是自己根据updream出的形象设计的 1214更新了，你用了吗？ 视频模型：seedance2.5 AI开支相当大，在此请求各位投币支持！您投的每个币都会变成算力积分，帮助提…",
@@ -5968,6 +6189,99 @@
           ],
           "importance": 50,
           "editorNote": "适合作为本地部署的第一份清单",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
+      "id": "49ef9cf5084c",
+      "title": "Claude Ship 上线：智能体可审阅、修复并批准 PR",
+      "summary": "Anthropic 发布 Claude Ship，Claude 可自动审阅、修复并批准 pull request，目标是消除 AI 生成代码大量堆积后形成的评审瓶颈。",
+      "firstSeenAt": "2026-11-23T20:00:00.000Z",
+      "lastSeenAt": "2026-12-21T01:30:52Z",
+      "sourceCount": 2,
+      "sources": [
+        "The Verge AI",
+        "Hacker News"
+      ],
+      "heat": 160,
+      "evidence": [
+        {
+          "title": "Claude Ship 上线：智能体可审阅、修复并批准 PR",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests",
+          "sourceName": "The Verge AI",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "Anthropic to block Claude from being used to pretrain new AI models",
+          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+          "sourceName": "Hacker News",
+          "date": "2026-12-22"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-23T20:00:00.000Z",
+        "lastSeenAt": "2026-12-21T01:30:52Z",
+        "sourceCount": 2,
+        "updateCount": 2
+      },
+      "impact": [
+        "开发与协作流程",
+        "权限、可靠性与成本",
+        "使用流程"
+      ],
+      "judgment": {
+        "level": "multi-source",
+        "text": "多来源共同指向同一事件，细节仍以原始证据为准。"
+      },
+      "nextSignal": [
+        "真实任务成功率",
+        "权限边界与人工接管机制",
+        "真实用户反馈"
+      ],
+      "items": [
+        {
+          "date": "2026-11-24",
+          "id": "49ef9cf5084c",
+          "key": "2026-11-24:49ef9cf5084c",
+          "title": "Claude Ship 上线：智能体可审阅、修复并批准 PR",
+          "summary": "Anthropic 发布 Claude Ship，Claude 可自动审阅、修复并批准 pull request，目标是消除 AI 生成代码大量堆积后形成的评审瓶颈。",
+          "source": "rss",
+          "sourceName": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests",
+          "publishedAt": "2026-11-23T20:00:00.000Z",
+          "category": "智能体",
+          "tags": [
+            "Anthropic",
+            "Claude Ship",
+            "编码智能体"
+          ],
+          "importance": 85,
+          "editorNote": "评审自动化落地，权限边界才是关键",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-22",
+          "id": "eeec5d9c8556",
+          "key": "2026-12-22:eeec5d9c8556",
+          "title": "Anthropic to block Claude from being used to pretrain new AI models",
+          "summary": "Anthropic to block Claude from being used to pretrain new AI models",
+          "source": "hackernews",
+          "sourceName": "Hacker News",
+          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+          "publishedAt": "2026-12-21T01:30:52Z",
+          "category": "产品应用",
+          "tags": [
+            "ai",
+            "claude",
+            "anthropic"
+          ],
+          "importance": 72,
+          "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
           "correction": null
@@ -6941,94 +7255,6 @@
           "category": "产品应用",
           "tags": [
             "ai"
-          ],
-          "importance": 68,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
-      "id": "dd219ead6163",
-      "title": "shanraisshan/claude-code-best-practice · from vibe coding to agentic engineerin…",
-      "summary": "from vibe coding to agentic engineering - practice makes claude perfect · HTML · 今日 +1265 star",
-      "firstSeenAt": "2026-12-18T01:53:37.148Z",
-      "lastSeenAt": "2026-12-19T01:50:05.129Z",
-      "sourceCount": 1,
-      "sources": [
-        "GitHub 热榜"
-      ],
-      "heat": 143,
-      "evidence": [
-        {
-          "title": "shanraisshan/claude-code-best-practice · from vibe coding to agentic engineerin…",
-          "url": "https://github.com/shanraisshan/claude-code-best-practice",
-          "sourceName": "GitHub 热榜",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "shanraisshan/claude-code-best-practice · from vibe coding to agentic engineerin…",
-          "url": "https://github.com/shanraisshan/claude-code-best-practice",
-          "sourceName": "GitHub 热榜",
-          "date": "2026-12-19"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-18T01:53:37.148Z",
-        "lastSeenAt": "2026-12-19T01:50:05.129Z",
-        "sourceCount": 1,
-        "updateCount": 2
-      },
-      "impact": [
-        "采用成本与迁移",
-        "维护活跃度与社区"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "Release 与提交活跃度",
-        "真实采用案例"
-      ],
-      "items": [
-        {
-          "date": "2026-12-18",
-          "id": "dd219ead6163",
-          "key": "2026-12-18:dd219ead6163",
-          "title": "shanraisshan/claude-code-best-practice · from vibe coding to agentic engineerin…",
-          "summary": "from vibe coding to agentic engineering - practice makes claude perfect · HTML · 今日 +1265 star",
-          "source": "github",
-          "sourceName": "GitHub 热榜",
-          "url": "https://github.com/shanraisshan/claude-code-best-practice",
-          "publishedAt": "2026-12-18T01:53:37.148Z",
-          "category": "开源项目",
-          "tags": [
-            "claude",
-            "agentic"
-          ],
-          "importance": 72,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-19",
-          "id": "dd219ead6163",
-          "key": "2026-12-19:dd219ead6163",
-          "title": "shanraisshan/claude-code-best-practice · from vibe coding to agentic engineerin…",
-          "summary": "from vibe coding to agentic engineering - practice makes claude perfect · HTML · 今日 +1184 star",
-          "source": "github",
-          "sourceName": "GitHub 热榜",
-          "url": "https://github.com/shanraisshan/claude-code-best-practice",
-          "publishedAt": "2026-12-19T01:50:05.129Z",
-          "category": "开源项目",
-          "tags": [
-            "claude",
-            "agentic"
           ],
           "importance": 68,
           "editorNote": "",
