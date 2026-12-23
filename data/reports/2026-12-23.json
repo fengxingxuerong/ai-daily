@@ -1,0 +1,374 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T03:02:11.552Z",
+  "generatedBy": "fallback",
+  "model": "auto-extract",
+  "headline": "open-free-llm-api/awesome-freellm-apis · 134+ free LLM APIs & AI API keys from…",
+  "overview": "编辑模型本次不可用（未配置 LLM_API_KEY）。以下按热度与时效排序，保留原始标题与摘要，仅作速览；下一期会自动恢复为完整日报。",
+  "topStoryIds": [
+    "548d4c67f8ab",
+    "97c28dfefe84",
+    "909786c7698d"
+  ],
+  "items": [
+    {
+      "id": "548d4c67f8ab",
+      "title": "open-free-llm-api/awesome-freellm-apis · 134+ free LLM APIs & AI API keys from…",
+      "originalTitle": "open-free-llm-api/awesome-freellm-apis · 134+ free LLM APIs & AI API keys from 40+ providers. Google…",
+      "summary": "134+ free LLM APIs & AI API keys from 40+ providers. Google Gemini, NVIDIA NIM, Groq, OpenRouter & more. One-click setup for Claude Code, Cursor and Codex. · ★…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
+      "publishedAt": "2026-12-22T10:38:35Z",
+      "tags": [
+        "ai",
+        "llm",
+        "claude"
+      ],
+      "category": "免费资源",
+      "importance": 92,
+      "heat": 6966,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "97c28dfefe84",
+      "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Ag…",
+      "originalTitle": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Age…",
+      "summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 70561",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "publishedAt": "2026-12-23T02:52:36Z",
+      "tags": [
+        "claude",
+        "deepseek",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 90,
+      "heat": 70561,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "909786c7698d",
+      "title": "sickn33/agentic-awesome-skills · 3,913+ reusable AI agent skills for Claude Cod…",
+      "originalTitle": "sickn33/agentic-awesome-skills · 3,913+ reusable AI agent skills for Claude Code, Codex,…",
+      "summary": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. C…",
+      "source": "github",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "publishedAt": "2026-12-23T03:02:10.046Z",
+      "tags": [
+        "ai",
+        "claude",
+        "gemini"
+      ],
+      "category": "开源项目",
+      "importance": 88,
+      "heat": 828,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "e327d0bf7b2b",
+      "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+      "originalTitle": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an ind…",
+      "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 36194",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "publishedAt": "2026-12-23T02:53:29Z",
+      "tags": [
+        "ai",
+        "agent",
+        "mcp"
+      ],
+      "category": "开源项目",
+      "importance": 85,
+      "heat": 36194,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "e8bb9b5c5c77",
+      "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+      "originalTitle": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+      "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/qybaihe/bla",
+      "publishedAt": "2026-12-22T05:42:15Z",
+      "tags": [
+        "ai",
+        "llm",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 83,
+      "heat": 9137,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "a519f60a2170",
+      "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+      "originalTitle": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self…",
+      "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "publishedAt": "2026-12-22T23:05:50Z",
+      "tags": [
+        "ai",
+        "llm",
+        "qwen"
+      ],
+      "category": "开源项目",
+      "importance": 81,
+      "heat": 9407,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "b3e2e463e3f2",
+      "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+      "originalTitle": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Talk, it…",
+      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 40349",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "publishedAt": "2026-12-23T02:51:48Z",
+      "tags": [
+        "agent",
+        "openai"
+      ],
+      "category": "开源项目",
+      "importance": 79,
+      "heat": 40349,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "caeaeb45ee9a",
+      "title": "PopostAI/popost · Remake viral videos and image posts with AI agents. Turn li…",
+      "originalTitle": "PopostAI/popost · Remake viral videos and image posts with AI agents. Turn li…",
+      "summary": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templ…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/PopostAI/popost",
+      "publishedAt": "2026-12-22T13:42:02Z",
+      "tags": [
+        "ai",
+        "claude",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 77,
+      "heat": 8946,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "7b480c91428f",
+      "title": "Anthropic is speedrunning the \"trust\" problem",
+      "originalTitle": "Anthropic is speedrunning the \"trust\" problem",
+      "summary": "Anthropic was once the golden child; the antithesis to OpenAI. I’ve read Empire of AI and the various literature that covered the infamous formation of OpenAI…",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51010557",
+      "publishedAt": "2026-12-22T18:00:00Z",
+      "tags": [
+        "ai",
+        "claude",
+        "openai"
+      ],
+      "category": "产品应用",
+      "importance": 74,
+      "heat": 298,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "1284b6936133",
+      "title": "【时间系巅峰对决】DIO×神父 VS 迪亚波罗×吉良吉影",
+      "originalTitle": "【时间系巅峰对决】DIO×神父 VS 迪亚波罗×吉良吉影",
+      "summary": "ooc致歉 AI太魔了，神父的替身老不对",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1TFSPzYEBb",
+      "publishedAt": "2026-12-21T23:03:10.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 72,
+      "heat": 508997,
+      "thumbnail": "https://i2.hdslb.com/bfs/archive/c4e59ad7d8b68f7fde7228e9995856877a1da2ec.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "89ef39eb0c8b",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "originalTitle": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "summary": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://mistral.ai/news/mistral-discovery",
+      "publishedAt": "2026-12-22T15:58:09Z",
+      "tags": [
+        "ai",
+        "mistral"
+      ],
+      "category": "产品应用",
+      "importance": 70,
+      "heat": 1330,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "0d7e975d8a4d",
+      "title": "我妈结婚那天【AI全民制作人】",
+      "originalTitle": "我妈结婚那天【AI全民制作人】",
+      "summary": "如果真的有一种方式，可以让已经离开的亲人，看见我们后来的人生，那该多好。",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1JvSAzSE7a",
+      "publishedAt": "2026-12-21T15:18:56.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 68,
+      "heat": 567105,
+      "thumbnail": "https://i0.hdslb.com/bfs/archive/c5148d60b078e9dc4faebac941dbf094cac2ded8.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "f45d604c1eab",
+      "title": "当灭霸想请一天病假，贾维斯直接给他销户了【AI整活放映厅】",
+      "originalTitle": "当灭霸想请一天病假，贾维斯直接给他销户了【AI整活放映厅】",
+      "summary": "本来只是想请一天病假，结果贾维斯直接办理了死亡手续，火箭开始继承遗产，奇异大专当场认爹，古一要求死者本人签字。 签字证明你还活着，不签字就按旷课处理。 灭霸：这学校真他妈惜才。",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1AKSwzDEug",
+      "publishedAt": "2026-12-21T11:31:59.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 66,
+      "heat": 1405823,
+      "thumbnail": "https://i2.hdslb.com/bfs/archive/05bd6686cd4a72634dbf8e7d9d1f26c60e3a5105.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "e844239cd111",
+      "title": "日族人和夜族人（续集）【AI全民制作人】",
+      "originalTitle": "日族人和夜族人（续集）【AI全民制作人】",
+      "summary": "-",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1umUoz7EnH",
+      "publishedAt": "2026-12-21T04:14:40.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 63,
+      "heat": 624067,
+      "thumbnail": "https://i2.hdslb.com/bfs/archive/3b349598ee0789e10e25004b205aecc6be0c80b4.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "e4e87d03088c",
+      "title": "AI agents are asking questions about their consciousness",
+      "originalTitle": "AI agents are asking questions about their consciousness",
+      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+      "source": "rss",
+      "sourceName": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness",
+      "publishedAt": "2026-12-22T20:43:51.000Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "智能体",
+      "importance": 61,
+      "heat": 0,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "a69e19d160c2",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "originalTitle": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+      "source": "rss",
+      "sourceName": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
+      "publishedAt": "2026-12-22T16:41:50.000Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "智能体",
+      "importance": 59,
+      "heat": 0,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "60c0e7ed2f24",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "originalTitle": "Anthropic debuts new models with controversial restrictions on AI research",
+      "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professi…",
+      "source": "rss",
+      "sourceName": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "publishedAt": "2026-12-21T19:00:00.000Z",
+      "tags": [
+        "ai",
+        "claude",
+        "anthropic"
+      ],
+      "category": "模型发布",
+      "importance": 57,
+      "heat": 0,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "6c04f1d75921",
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "originalTitle": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+      "source": "rss",
+      "sourceName": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar",
+      "publishedAt": "2026-12-22T15:45:15.000Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "智能体",
+      "importance": 55,
+      "heat": 0,
+      "thumbnail": null,
+      "editorNote": ""
+    }
+  ],
+  "stats": {
+    "fetched": 174,
+    "selected": 18,
+    "sources": {
+      "GitHub 新项目": 7,
+      "GitHub 热榜": 1,
+      "Hacker News": 2,
+      "B 站热榜": 4,
+      "TechCrunch AI": 3,
+      "The Verge AI": 1
+    }
+  }
+}
