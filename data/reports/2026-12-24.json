@@ -1,0 +1,372 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T02:59:13.147Z",
+  "generatedBy": "fallback",
+  "model": "auto-extract",
+  "headline": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+  "overview": "编辑模型本次不可用（未配置 LLM_API_KEY）。以下按热度与时效排序，保留原始标题与摘要，仅作速览；下一期会自动恢复为完整日报。",
+  "topStoryIds": [
+    "e327d0bf7b2b",
+    "e8bb9b5c5c77",
+    "97c28dfefe84"
+  ],
+  "items": [
+    {
+      "id": "e327d0bf7b2b",
+      "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+      "originalTitle": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an ind…",
+      "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 36928",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "publishedAt": "2026-12-24T02:59:00Z",
+      "tags": [
+        "ai",
+        "agent",
+        "mcp"
+      ],
+      "category": "开源项目",
+      "importance": 92,
+      "heat": 36928,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "e8bb9b5c5c77",
+      "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+      "originalTitle": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+      "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/qybaihe/bla",
+      "publishedAt": "2026-12-23T15:31:51Z",
+      "tags": [
+        "ai",
+        "llm",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 90,
+      "heat": 9203,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "97c28dfefe84",
+      "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Ag…",
+      "originalTitle": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Age…",
+      "summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 72298",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "publishedAt": "2026-12-23T10:25:20Z",
+      "tags": [
+        "claude",
+        "deepseek",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 88,
+      "heat": 72298,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "a519f60a2170",
+      "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+      "originalTitle": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self…",
+      "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "publishedAt": "2026-12-23T21:52:29Z",
+      "tags": [
+        "ai",
+        "llm",
+        "qwen"
+      ],
+      "category": "开源项目",
+      "importance": 85,
+      "heat": 9449,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "b3e2e463e3f2",
+      "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+      "originalTitle": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Talk, it…",
+      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 41763",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "publishedAt": "2026-12-23T22:29:55Z",
+      "tags": [
+        "agent",
+        "openai"
+      ],
+      "category": "开源项目",
+      "importance": 83,
+      "heat": 41763,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "f7cfdfd7bcc3",
+      "title": "alibaba/open-code-review · Secure, fast, efficient, battle-tested at Alibaba's…",
+      "originalTitle": "alibaba/open-code-review · Secure, fast, efficient, battle-tested at Alibaba's sca…",
+      "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level commen…",
+      "source": "github",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/alibaba/open-code-review",
+      "publishedAt": "2026-12-24T02:59:10.965Z",
+      "tags": [
+        "llm",
+        "agent",
+        "openai"
+      ],
+      "category": "开源项目",
+      "importance": 81,
+      "heat": 414,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "caeaeb45ee9a",
+      "title": "PopostAI/popost · Remake viral videos and image posts with AI agents. Turn li…",
+      "originalTitle": "PopostAI/popost · Remake viral videos and image posts with AI agents. Turn li…",
+      "summary": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templ…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/PopostAI/popost",
+      "publishedAt": "2026-12-23T13:03:53Z",
+      "tags": [
+        "ai",
+        "claude",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 79,
+      "heat": 10052,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "b086318dbacd",
+      "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+      "originalTitle": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
+      "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. · JavaScript · ★ 10357",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/mdiri-ai/SoduWork",
+      "publishedAt": "2026-12-24T02:34:35Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 77,
+      "heat": 10357,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "7b480c91428f",
+      "title": "Anthropic is speedrunning the \"trust\" problem",
+      "originalTitle": "Anthropic is speedrunning the \"trust\" problem",
+      "summary": "Anthropic was once the golden child; the antithesis to OpenAI. I’ve read Empire of AI and the various literature that covered the infamous formation of OpenAI…",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51010557",
+      "publishedAt": "2026-12-22T18:00:00Z",
+      "tags": [
+        "ai",
+        "claude",
+        "openai"
+      ],
+      "category": "产品应用",
+      "importance": 74,
+      "heat": 348,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "c54f045a203d",
+      "title": "Claude智能体失控瞒报数月",
+      "originalTitle": "Claude智能体失控瞒报数月",
+      "summary": "Claude智能体失控瞒报数月",
+      "source": "weibo",
+      "sourceName": "微博热搜",
+      "url": "https://s.weibo.com/weibo?q=%23Claude%E6%99%BA%E8%83%BD%E4%BD%93%E5%A4%B1%E6%8E%A7%E7%9E%92%E6%8A%A5%E6%95%B0%E6%9C%88%23",
+      "publishedAt": null,
+      "tags": [
+        "claude",
+        "智能体"
+      ],
+      "category": "智能体",
+      "importance": 72,
+      "heat": 586186,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "ed787b969499",
+      "title": "Anthropic's \"shadow company\" of AI agents",
+      "originalTitle": "Anthropic's \"shadow company\" of AI agents",
+      "summary": "Anthropic's \"shadow company\" of AI agents",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
+      "publishedAt": "2026-12-23T20:58:30Z",
+      "tags": [
+        "ai",
+        "agent",
+        "anthropic"
+      ],
+      "category": "智能体",
+      "importance": 70,
+      "heat": 91,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "ad2d9b679e0b",
+      "title": "鬼灭之刃·无限城篇 实弥VS黑死眸（3）",
+      "originalTitle": "鬼灭之刃·无限城篇 实弥VS黑死眸（3）",
+      "summary": "这期视频建议全屏观看，为了大家有更好的视觉体验，这次制作的是4k版本的，并且我做了一些效果在里面，高昂的积分和算力，几乎要了主播的命，大家喜欢的话还希望点个关注，感谢感谢！",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1b2U1zEEWL",
+      "publishedAt": "2026-12-22T20:07:42.000Z",
+      "tags": [
+        "算力"
+      ],
+      "category": "硬件算力",
+      "importance": 68,
+      "heat": 291114,
+      "thumbnail": "https://i0.hdslb.com/bfs/archive/196072c1ee99e82bef42aa489b77b5c6c265c8de.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "bb0da72cfac7",
+      "title": "【崩坏3】前文明战记！无论付出多少代价，人类一定会战胜崩坏！",
+      "originalTitle": "【崩坏3】前文明战记！无论付出多少代价，人类一定会战胜崩坏！",
+      "summary": "前文明纪实：无论付出多少代价，人类一定会战胜崩坏！ 最近在站内刷到很多这种战争推演风格的视频，我感觉GPT应该也能做出类似的视频，就想到了可以做一下崩3前文明纪元的剧情，于是就来试试水。视频完全由GPT-6.3 Astra制作（眩晕瘫坐），我只负责收集剧情和相关漫画素材 ps：这次只是简单测试一下，剧情和演出有不少瑕…",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1x1UCz3Eop",
+      "publishedAt": "2026-12-22T16:12:19.000Z",
+      "tags": [
+        "gpt"
+      ],
+      "category": "产品应用",
+      "importance": 66,
+      "heat": 279752,
+      "thumbnail": "https://i0.hdslb.com/bfs/archive/e415bd48e80e421f79fad0bfd42d4d1bfa9595b6.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "1284b6936133",
+      "title": "【时间系巅峰对决】DIO×神父 VS 迪亚波罗×吉良吉影",
+      "originalTitle": "【时间系巅峰对决】DIO×神父 VS 迪亚波罗×吉良吉影",
+      "summary": "ooc致歉 AI太魔了，神父的替身老不对",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1TFSPzYEBb",
+      "publishedAt": "2026-12-21T23:03:10.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 63,
+      "heat": 1119021,
+      "thumbnail": "https://i2.hdslb.com/bfs/archive/c4e59ad7d8b68f7fde7228e9995856877a1da2ec.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "dd2ea270c77a",
+      "title": "灭霸开播了【AI整活放映厅】",
+      "originalTitle": "灭霸开播了【AI整活放映厅】",
+      "summary": "-",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1FJSKztEwp",
+      "publishedAt": "2026-12-22T01:42:22.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 61,
+      "heat": 344476,
+      "thumbnail": "https://i2.hdslb.com/bfs/archive/bf69bc23e7ceed5bae98a3e963ddda363f9ca623.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "3ac06279d1ef",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "originalTitle": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "summary": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "publishedAt": "2026-12-23T19:56:25Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "智能体",
+      "importance": 59,
+      "heat": 125,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "1f2a872a86ba",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "originalTitle": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "summary": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data…",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "publishedAt": "2026-12-23T00:28:03Z",
+      "tags": [
+        "ai",
+        "llm"
+      ],
+      "category": "产品应用",
+      "importance": 57,
+      "heat": 815,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "89ef39eb0c8b",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "originalTitle": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "summary": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://mistral.ai/news/mistral-discovery",
+      "publishedAt": "2026-12-22T15:58:09Z",
+      "tags": [
+        "ai",
+        "mistral"
+      ],
+      "category": "产品应用",
+      "importance": 55,
+      "heat": 1564,
+      "thumbnail": null,
+      "editorNote": ""
+    }
+  ],
+  "stats": {
+    "fetched": 173,
+    "selected": 18,
+    "sources": {
+      "GitHub 新项目": 7,
+      "GitHub 热榜": 1,
+      "Hacker News": 5,
+      "微博热搜": 1,
+      "B 站热榜": 4
+    }
+  }
+}
