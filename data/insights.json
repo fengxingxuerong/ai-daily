@@ -1,43 +1,21 @@
 {
-  "generatedAt": "2026-12-24T02:59:13.172Z",
+  "generatedAt": "2026-12-25T02:52:06.884Z",
   "weekly": [
     {
       "weekStart": "2026-12-21",
       "weekEnd": "2026-12-27",
-      "headline": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
-      "overview": "本周收录 47 条去重资讯，主要集中在产品应用；以下按影响度选出最值得回看的条目。",
-      "itemCount": 47,
+      "headline": "open-free-llm-api/awesome-freellm-apis · 134+ free LLM APIs & AI API keys from…",
+      "overview": "本周收录 56 条去重资讯，主要集中在产品应用；以下按影响度选出最值得回看的条目。",
+      "itemCount": 56,
       "categories": {
-        "产品应用": 19,
-        "开源项目": 13,
-        "智能体": 7,
+        "产品应用": 22,
+        "开源项目": 16,
+        "智能体": 9,
         "模型发布": 4,
-        "硬件算力": 3,
+        "硬件算力": 4,
         "免费资源": 1
       },
       "topItems": [
-        {
-          "date": "2026-12-24",
-          "id": "e327d0bf7b2b",
-          "key": "2026-12-24:e327d0bf7b2b",
-          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
-          "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 36928",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/wrong-nebula/sculta",
-          "publishedAt": "2026-12-24T02:59:00Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "agent",
-            "mcp"
-          ],
-          "importance": 92,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
         {
           "date": "2026-12-23",
           "id": "548d4c67f8ab",
@@ -61,19 +39,41 @@
           "correction": null
         },
         {
-          "date": "2026-12-24",
-          "id": "e8bb9b5c5c77",
-          "key": "2026-12-24:e8bb9b5c5c77",
-          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
-          "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
+          "date": "2026-12-25",
+          "id": "9a2d977585a6",
+          "key": "2026-12-25:9a2d977585a6",
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
           "source": "github",
           "sourceName": "GitHub 新项目",
-          "url": "https://github.com/qybaihe/bla",
-          "publishedAt": "2026-12-23T15:31:51Z",
+          "url": "https://github.com/nexu-io/opengame",
+          "publishedAt": "2026-12-25T02:50:37Z",
           "category": "开源项目",
           "tags": [
             "ai",
-            "llm",
+            "claude",
+            "deepseek"
+          ],
+          "importance": 92,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-25",
+          "id": "97c28dfefe84",
+          "key": "2026-12-25:97c28dfefe84",
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Ag…",
+          "summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 75570",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "publishedAt": "2026-12-24T19:10:15Z",
+          "category": "开源项目",
+          "tags": [
+            "claude",
+            "deepseek",
             "agent"
           ],
           "importance": 90,
@@ -105,19 +105,19 @@
           "correction": null
         },
         {
-          "date": "2026-12-24",
-          "id": "97c28dfefe84",
-          "key": "2026-12-24:97c28dfefe84",
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Ag…",
-          "summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 72298",
+          "date": "2026-12-25",
+          "id": "e8bb9b5c5c77",
+          "key": "2026-12-25:e8bb9b5c5c77",
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
           "source": "github",
           "sourceName": "GitHub 新项目",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "publishedAt": "2026-12-23T10:25:20Z",
+          "url": "https://github.com/qybaihe/bla",
+          "publishedAt": "2026-12-24T15:22:20Z",
           "category": "开源项目",
           "tags": [
-            "claude",
-            "deepseek",
+            "ai",
+            "llm",
             "agent"
           ],
           "importance": 88,
@@ -127,15 +127,15 @@
           "correction": null
         },
         {
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "id": "a519f60a2170",
-          "key": "2026-12-24:a519f60a2170",
+          "key": "2026-12-25:a519f60a2170",
           "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
           "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
           "source": "github",
           "sourceName": "GitHub 新项目",
           "url": "https://github.com/alesha-pro/llm.asm",
-          "publishedAt": "2026-12-23T21:52:29Z",
+          "publishedAt": "2026-12-24T21:55:23Z",
           "category": "开源项目",
           "tags": [
             "ai",
@@ -149,19 +149,20 @@
           "correction": null
         },
         {
-          "date": "2026-12-24",
-          "id": "b3e2e463e3f2",
-          "key": "2026-12-24:b3e2e463e3f2",
-          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
-          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 41763",
+          "date": "2026-12-25",
+          "id": "e327d0bf7b2b",
+          "key": "2026-12-25:e327d0bf7b2b",
+          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+          "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 37626",
           "source": "github",
           "sourceName": "GitHub 新项目",
-          "url": "https://github.com/walidboulanouar/freefall",
-          "publishedAt": "2026-12-23T22:29:55Z",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "publishedAt": "2026-12-24T04:58:10Z",
           "category": "开源项目",
           "tags": [
+            "ai",
             "agent",
-            "openai"
+            "mcp"
           ],
           "importance": 83,
           "editorNote": "",
@@ -974,52 +975,52 @@
   "trends": [
     {
       "topic": "ai",
-      "count": 94,
+      "count": 96,
       "previousCount": 86,
-      "change": 8,
-      "score": 196
+      "change": 10,
+      "score": 202
     },
     {
       "topic": "agent",
-      "count": 39,
-      "previousCount": 34,
-      "change": 5,
-      "score": 83
+      "count": 43,
+      "previousCount": 32,
+      "change": 11,
+      "score": 97
     },
     {
       "topic": "claude",
-      "count": 29,
-      "previousCount": 17,
-      "change": 12,
-      "score": 70
+      "count": 30,
+      "previousCount": 15,
+      "change": 15,
+      "score": 75
     },
     {
       "topic": "llm",
-      "count": 16,
-      "previousCount": 11,
-      "change": 5,
-      "score": 37
+      "count": 19,
+      "previousCount": 10,
+      "change": 9,
+      "score": 47
     },
     {
       "topic": "openai",
-      "count": 13,
-      "previousCount": 2,
+      "count": 15,
+      "previousCount": 4,
       "change": 11,
-      "score": 37
+      "score": 41
     },
     {
       "topic": "gpt",
       "count": 11,
-      "previousCount": 8,
-      "change": 3,
-      "score": 25
+      "previousCount": 7,
+      "change": 4,
+      "score": 26
     },
     {
       "topic": "anthropic",
-      "count": 6,
+      "count": 7,
       "previousCount": 0,
-      "change": 6,
-      "score": 18
+      "change": 7,
+      "score": 21
     },
     {
       "topic": "deepseek",
@@ -1029,17 +1030,10 @@
       "score": 17
     },
     {
-      "topic": "大模型",
-      "count": 6,
-      "previousCount": 1,
-      "change": 5,
-      "score": 17
-    },
-    {
       "topic": "mcp",
       "count": 8,
-      "previousCount": 11,
-      "change": -3,
+      "previousCount": 9,
+      "change": -1,
       "score": 16
     },
     {
@@ -1051,10 +1045,17 @@
     },
     {
       "topic": "gemini",
-      "count": 6,
-      "previousCount": 8,
-      "change": -2,
-      "score": 12
+      "count": 7,
+      "previousCount": 7,
+      "change": 0,
+      "score": 14
+    },
+    {
+      "topic": "大模型",
+      "count": 5,
+      "previousCount": 2,
+      "change": 3,
+      "score": 13
     },
     {
       "topic": "mistral",
@@ -1064,13 +1065,6 @@
       "score": 6
     },
     {
-      "topic": "算力",
-      "count": 2,
-      "previousCount": 1,
-      "change": 1,
-      "score": 5
-    },
-    {
       "topic": "英伟达",
       "count": 2,
       "previousCount": 1,
@@ -1078,14 +1072,477 @@
       "score": 5
     },
     {
-      "topic": "agentic",
+      "topic": "nvidia",
       "count": 2,
       "previousCount": 1,
       "change": 1,
       "score": 5
+    },
+    {
+      "topic": "豆包",
+      "count": 1,
+      "previousCount": 0,
+      "change": 1,
+      "score": 3
     }
   ],
   "events": [
+    {
+      "id": "97c28dfefe84",
+      "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 39720",
+      "firstSeenAt": "2026-12-07T03:55:56Z",
+      "lastSeenAt": "2026-12-24T19:10:15Z",
+      "sourceCount": 1,
+      "sources": [
+        "GitHub 新项目"
+      ],
+      "heat": 1335,
+      "evidence": [
+        {
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Ag…",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Ag…",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Ag…",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-25"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-07T03:55:56Z",
+        "lastSeenAt": "2026-12-24T19:10:15Z",
+        "sourceCount": 1,
+        "updateCount": 16
+      },
+      "impact": [
+        "采用成本与迁移",
+        "维护活跃度与社区"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "Release 与提交活跃度",
+        "真实采用案例"
+      ],
+      "items": [
+        {
+          "date": "2026-12-07",
+          "id": "97c28dfefe84",
+          "key": "2026-12-07:97c28dfefe84",
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 39720",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "publishedAt": "2026-12-07T03:55:56Z",
+          "category": "开源项目",
+          "tags": [
+            "deepseek"
+          ],
+          "importance": 81,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-08",
+          "id": "97c28dfefe84",
+          "key": "2026-12-08:97c28dfefe84",
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 40501",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "publishedAt": "2026-12-08T07:57:25Z",
+          "category": "开源项目",
+          "tags": [
+            "deepseek"
+          ],
+          "importance": 72,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-09",
+          "id": "97c28dfefe84",
+          "key": "2026-12-09:97c28dfefe84",
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 41164",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "publishedAt": "2026-12-09T07:18:53Z",
+          "category": "开源项目",
+          "tags": [
+            "deepseek"
+          ],
+          "importance": 70,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-10",
+          "id": "97c28dfefe84",
+          "key": "2026-12-10:97c28dfefe84",
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 43005",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "publishedAt": "2026-12-10T10:57:53Z",
+          "category": "开源项目",
+          "tags": [
+            "deepseek"
+          ],
+          "importance": 74,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-11",
+          "id": "97c28dfefe84",
+          "key": "2026-12-11:97c28dfefe84",
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 45702",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "publishedAt": "2026-12-11T11:47:59Z",
+          "category": "开源项目",
+          "tags": [
+            "deepseek"
+          ],
+          "importance": 70,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-12",
+          "id": "97c28dfefe84",
+          "key": "2026-12-12:97c28dfefe84",
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 48358",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "publishedAt": "2026-12-12T12:02:49Z",
+          "category": "开源项目",
+          "tags": [
+            "deepseek"
+          ],
+          "importance": 77,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-14",
+          "id": "97c28dfefe84",
+          "key": "2026-12-14:97c28dfefe84",
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 52802",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "publishedAt": "2026-12-14T10:23:03Z",
+          "category": "开源项目",
+          "tags": [
+            "deepseek"
+          ],
+          "importance": 74,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-17",
+          "id": "97c28dfefe84",
+          "key": "2026-12-17:97c28dfefe84",
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 59605",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "publishedAt": "2026-12-17T02:32:10Z",
+          "category": "开源项目",
+          "tags": [
+            "deepseek"
+          ],
+          "importance": 83,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-18",
+          "id": "97c28dfefe84",
+          "key": "2026-12-18:97c28dfefe84",
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 61660",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "publishedAt": "2026-12-18T01:24:11Z",
+          "category": "开源项目",
+          "tags": [
+            "deepseek"
+          ],
+          "importance": 88,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-19",
+          "id": "97c28dfefe84",
+          "key": "2026-12-19:97c28dfefe84",
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 63678",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "publishedAt": "2026-12-19T00:58:30Z",
+          "category": "开源项目",
+          "tags": [
+            "deepseek"
+          ],
+          "importance": 90,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-20",
+          "id": "97c28dfefe84",
+          "key": "2026-12-20:97c28dfefe84",
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 65598",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "publishedAt": "2026-12-19T21:39:11Z",
+          "category": "开源项目",
+          "tags": [
+            "deepseek"
+          ],
+          "importance": 83,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-21",
+          "id": "97c28dfefe84",
+          "key": "2026-12-21:97c28dfefe84",
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 67338",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "publishedAt": "2026-12-20T23:03:46Z",
+          "category": "开源项目",
+          "tags": [
+            "deepseek"
+          ],
+          "importance": 83,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-22",
+          "id": "97c28dfefe84",
+          "key": "2026-12-22:97c28dfefe84",
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 69077",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "publishedAt": "2026-12-21T20:59:44Z",
+          "category": "开源项目",
+          "tags": [
+            "deepseek"
+          ],
+          "importance": 77,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-23",
+          "id": "97c28dfefe84",
+          "key": "2026-12-23:97c28dfefe84",
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Ag…",
+          "summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 70561",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "publishedAt": "2026-12-23T02:52:36Z",
+          "category": "开源项目",
+          "tags": [
+            "claude",
+            "deepseek",
+            "agent"
+          ],
+          "importance": 90,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-24",
+          "id": "97c28dfefe84",
+          "key": "2026-12-24:97c28dfefe84",
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Ag…",
+          "summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 72298",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "publishedAt": "2026-12-23T10:25:20Z",
+          "category": "开源项目",
+          "tags": [
+            "claude",
+            "deepseek",
+            "agent"
+          ],
+          "importance": 88,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-25",
+          "id": "97c28dfefe84",
+          "key": "2026-12-25:97c28dfefe84",
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Ag…",
+          "summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 75570",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "publishedAt": "2026-12-24T19:10:15Z",
+          "category": "开源项目",
+          "tags": [
+            "claude",
+            "deepseek",
+            "agent"
+          ],
+          "importance": 90,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
     {
       "id": "b086318dbacd",
       "title": "mdiri-ai/SoduWork · The AI-native engine for teams and their agents. Multi-harn…",
@@ -1553,444 +2010,16 @@
       ]
     },
     {
-      "id": "97c28dfefe84",
-      "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-      "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 39720",
-      "firstSeenAt": "2026-12-07T03:55:56Z",
-      "lastSeenAt": "2026-12-23T10:25:20Z",
-      "sourceCount": 1,
-      "sources": [
-        "GitHub 新项目"
-      ],
-      "heat": 1242,
-      "evidence": [
-        {
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-07"
-        },
-        {
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-09"
-        },
-        {
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-10"
-        },
-        {
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-11"
-        },
-        {
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-12"
-        },
-        {
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-14"
-        },
-        {
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-19"
-        },
-        {
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-20"
-        },
-        {
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Ag…",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Ag…",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-24"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-07T03:55:56Z",
-        "lastSeenAt": "2026-12-23T10:25:20Z",
-        "sourceCount": 1,
-        "updateCount": 15
-      },
-      "impact": [
-        "采用成本与迁移",
-        "维护活跃度与社区"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "Release 与提交活跃度",
-        "真实采用案例"
-      ],
-      "items": [
-        {
-          "date": "2026-12-07",
-          "id": "97c28dfefe84",
-          "key": "2026-12-07:97c28dfefe84",
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 39720",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "publishedAt": "2026-12-07T03:55:56Z",
-          "category": "开源项目",
-          "tags": [
-            "deepseek"
-          ],
-          "importance": 81,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-08",
-          "id": "97c28dfefe84",
-          "key": "2026-12-08:97c28dfefe84",
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 40501",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "publishedAt": "2026-12-08T07:57:25Z",
-          "category": "开源项目",
-          "tags": [
-            "deepseek"
-          ],
-          "importance": 72,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-09",
-          "id": "97c28dfefe84",
-          "key": "2026-12-09:97c28dfefe84",
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 41164",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "publishedAt": "2026-12-09T07:18:53Z",
-          "category": "开源项目",
-          "tags": [
-            "deepseek"
-          ],
-          "importance": 70,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-10",
-          "id": "97c28dfefe84",
-          "key": "2026-12-10:97c28dfefe84",
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 43005",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "publishedAt": "2026-12-10T10:57:53Z",
-          "category": "开源项目",
-          "tags": [
-            "deepseek"
-          ],
-          "importance": 74,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-11",
-          "id": "97c28dfefe84",
-          "key": "2026-12-11:97c28dfefe84",
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 45702",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "publishedAt": "2026-12-11T11:47:59Z",
-          "category": "开源项目",
-          "tags": [
-            "deepseek"
-          ],
-          "importance": 70,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-12",
-          "id": "97c28dfefe84",
-          "key": "2026-12-12:97c28dfefe84",
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 48358",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "publishedAt": "2026-12-12T12:02:49Z",
-          "category": "开源项目",
-          "tags": [
-            "deepseek"
-          ],
-          "importance": 77,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-14",
-          "id": "97c28dfefe84",
-          "key": "2026-12-14:97c28dfefe84",
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 52802",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "publishedAt": "2026-12-14T10:23:03Z",
-          "category": "开源项目",
-          "tags": [
-            "deepseek"
-          ],
-          "importance": 74,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-17",
-          "id": "97c28dfefe84",
-          "key": "2026-12-17:97c28dfefe84",
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 59605",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "publishedAt": "2026-12-17T02:32:10Z",
-          "category": "开源项目",
-          "tags": [
-            "deepseek"
-          ],
-          "importance": 83,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-18",
-          "id": "97c28dfefe84",
-          "key": "2026-12-18:97c28dfefe84",
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 61660",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "publishedAt": "2026-12-18T01:24:11Z",
-          "category": "开源项目",
-          "tags": [
-            "deepseek"
-          ],
-          "importance": 88,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-19",
-          "id": "97c28dfefe84",
-          "key": "2026-12-19:97c28dfefe84",
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 63678",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "publishedAt": "2026-12-19T00:58:30Z",
-          "category": "开源项目",
-          "tags": [
-            "deepseek"
-          ],
-          "importance": 90,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-20",
-          "id": "97c28dfefe84",
-          "key": "2026-12-20:97c28dfefe84",
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 65598",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "publishedAt": "2026-12-19T21:39:11Z",
-          "category": "开源项目",
-          "tags": [
-            "deepseek"
-          ],
-          "importance": 83,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-21",
-          "id": "97c28dfefe84",
-          "key": "2026-12-21:97c28dfefe84",
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 67338",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "publishedAt": "2026-12-20T23:03:46Z",
-          "category": "开源项目",
-          "tags": [
-            "deepseek"
-          ],
-          "importance": 83,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-22",
-          "id": "97c28dfefe84",
-          "key": "2026-12-22:97c28dfefe84",
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 69077",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "publishedAt": "2026-12-21T20:59:44Z",
-          "category": "开源项目",
-          "tags": [
-            "deepseek"
-          ],
-          "importance": 77,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-23",
-          "id": "97c28dfefe84",
-          "key": "2026-12-23:97c28dfefe84",
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Ag…",
-          "summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 70561",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "publishedAt": "2026-12-23T02:52:36Z",
-          "category": "开源项目",
-          "tags": [
-            "claude",
-            "deepseek",
-            "agent"
-          ],
-          "importance": 90,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-24",
-          "id": "97c28dfefe84",
-          "key": "2026-12-24:97c28dfefe84",
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Ag…",
-          "summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 72298",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "publishedAt": "2026-12-23T10:25:20Z",
-          "category": "开源项目",
-          "tags": [
-            "claude",
-            "deepseek",
-            "agent"
-          ],
-          "importance": 88,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
       "id": "a519f60a2170",
       "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
       "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
       "firstSeenAt": "2026-12-08T19:26:15Z",
-      "lastSeenAt": "2026-12-23T21:52:29Z",
+      "lastSeenAt": "2026-12-24T21:55:23Z",
       "sourceCount": 1,
       "sources": [
         "GitHub 新项目"
       ],
-      "heat": 1223,
+      "heat": 1311,
       "evidence": [
         {
           "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
@@ -2075,13 +2104,19 @@
           "url": "https://github.com/alesha-pro/llm.asm",
           "sourceName": "GitHub 新项目",
           "date": "2026-12-24"
+        },
+        {
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-25"
         }
       ],
       "context": {
         "firstSeenAt": "2026-12-08T19:26:15Z",
-        "lastSeenAt": "2026-12-23T21:52:29Z",
+        "lastSeenAt": "2026-12-24T21:55:23Z",
         "sourceCount": 1,
-        "updateCount": 14
+        "updateCount": 15
       },
       "impact": [
         "采用成本与迁移",
@@ -2399,6 +2434,426 @@
             "qwen"
           ],
           "importance": 85,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-25",
+          "id": "a519f60a2170",
+          "key": "2026-12-25:a519f60a2170",
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "publishedAt": "2026-12-24T21:55:23Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "qwen"
+          ],
+          "importance": 85,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
+      "id": "d98472028de2",
+      "title": "wrong-nebula/forma · A 1.2 MB pure-Rust rewrite of headless Blender built for A…",
+      "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server · Rust · ★ 11471",
+      "firstSeenAt": "2026-12-06T19:17:18Z",
+      "lastSeenAt": "2026-12-24T04:58:10Z",
+      "sourceCount": 1,
+      "sources": [
+        "GitHub 新项目"
+      ],
+      "heat": 1178,
+      "evidence": [
+        {
+          "title": "wrong-nebula/forma · A 1.2 MB pure-Rust rewrite of headless Blender built for A…",
+          "url": "https://github.com/wrong-nebula/forma",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust rewrite of headless Blender built for…",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-25"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-06T19:17:18Z",
+        "lastSeenAt": "2026-12-24T04:58:10Z",
+        "sourceCount": 1,
+        "updateCount": 13
+      },
+      "impact": [
+        "采用成本与迁移",
+        "维护活跃度与社区"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "Release 与提交活跃度",
+        "真实采用案例"
+      ],
+      "items": [
+        {
+          "date": "2026-12-07",
+          "id": "d98472028de2",
+          "key": "2026-12-07:d98472028de2",
+          "title": "wrong-nebula/forma · A 1.2 MB pure-Rust rewrite of headless Blender built for A…",
+          "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server · Rust · ★ 11471",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/wrong-nebula/forma",
+          "publishedAt": "2026-12-06T19:17:18Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent",
+            "mcp"
+          ],
+          "importance": 92,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-08",
+          "id": "e327d0bf7b2b",
+          "key": "2026-12-08:e327d0bf7b2b",
+          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust rewrite of headless Blender built for…",
+          "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server · Rust · ★ 13183",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "publishedAt": "2026-12-08T06:28:12Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent",
+            "mcp"
+          ],
+          "importance": 92,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-09",
+          "id": "e327d0bf7b2b",
+          "key": "2026-12-09:e327d0bf7b2b",
+          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+          "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 14363",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "publishedAt": "2026-12-09T06:19:52Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent",
+            "mcp"
+          ],
+          "importance": 90,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-10",
+          "id": "e327d0bf7b2b",
+          "key": "2026-12-10:e327d0bf7b2b",
+          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+          "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 16577",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "publishedAt": "2026-12-09T18:40:26Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent",
+            "mcp"
+          ],
+          "importance": 88,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-11",
+          "id": "e327d0bf7b2b",
+          "key": "2026-12-11:e327d0bf7b2b",
+          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+          "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 17980",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "publishedAt": "2026-12-10T19:12:43Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent",
+            "mcp"
+          ],
+          "importance": 85,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-12",
+          "id": "e327d0bf7b2b",
+          "key": "2026-12-12:e327d0bf7b2b",
+          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+          "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 18832",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "publishedAt": "2026-12-12T10:35:12Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent",
+            "mcp"
+          ],
+          "importance": 88,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-13",
+          "id": "e327d0bf7b2b",
+          "key": "2026-12-13:e327d0bf7b2b",
+          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+          "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 21483",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "publishedAt": "2026-12-13T08:51:39Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent",
+            "mcp"
+          ],
+          "importance": 88,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-14",
+          "id": "e327d0bf7b2b",
+          "key": "2026-12-14:e327d0bf7b2b",
+          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+          "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 24939",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "publishedAt": "2026-12-14T09:00:39Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent",
+            "mcp"
+          ],
+          "importance": 90,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-16",
+          "id": "e327d0bf7b2b",
+          "key": "2026-12-16:e327d0bf7b2b",
+          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+          "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 29129",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "publishedAt": "2026-12-14T15:15:39Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent",
+            "mcp"
+          ],
+          "importance": 79,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-22",
+          "id": "e327d0bf7b2b",
+          "key": "2026-12-22:e327d0bf7b2b",
+          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+          "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 35370",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "publishedAt": "2026-12-22T03:08:32Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent",
+            "mcp"
+          ],
+          "importance": 90,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-23",
+          "id": "e327d0bf7b2b",
+          "key": "2026-12-23:e327d0bf7b2b",
+          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+          "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 36194",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "publishedAt": "2026-12-23T02:53:29Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent",
+            "mcp"
+          ],
+          "importance": 85,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-24",
+          "id": "e327d0bf7b2b",
+          "key": "2026-12-24:e327d0bf7b2b",
+          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+          "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 36928",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "publishedAt": "2026-12-24T02:59:00Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent",
+            "mcp"
+          ],
+          "importance": 92,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-25",
+          "id": "e327d0bf7b2b",
+          "key": "2026-12-25:e327d0bf7b2b",
+          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+          "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 37626",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "publishedAt": "2026-12-24T04:58:10Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent",
+            "mcp"
+          ],
+          "importance": 83,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -2819,376 +3274,6 @@
       ]
     },
     {
-      "id": "d98472028de2",
-      "title": "wrong-nebula/forma · A 1.2 MB pure-Rust rewrite of headless Blender built for A…",
-      "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server · Rust · ★ 11471",
-      "firstSeenAt": "2026-12-06T19:17:18Z",
-      "lastSeenAt": "2026-12-24T02:59:00Z",
-      "sourceCount": 1,
-      "sources": [
-        "GitHub 新项目"
-      ],
-      "heat": 1092,
-      "evidence": [
-        {
-          "title": "wrong-nebula/forma · A 1.2 MB pure-Rust rewrite of headless Blender built for A…",
-          "url": "https://github.com/wrong-nebula/forma",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-07"
-        },
-        {
-          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust rewrite of headless Blender built for…",
-          "url": "https://github.com/wrong-nebula/sculta",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
-          "url": "https://github.com/wrong-nebula/sculta",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-09"
-        },
-        {
-          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
-          "url": "https://github.com/wrong-nebula/sculta",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-10"
-        },
-        {
-          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
-          "url": "https://github.com/wrong-nebula/sculta",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-11"
-        },
-        {
-          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
-          "url": "https://github.com/wrong-nebula/sculta",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-12"
-        },
-        {
-          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
-          "url": "https://github.com/wrong-nebula/sculta",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-13"
-        },
-        {
-          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
-          "url": "https://github.com/wrong-nebula/sculta",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-14"
-        },
-        {
-          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
-          "url": "https://github.com/wrong-nebula/sculta",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
-          "url": "https://github.com/wrong-nebula/sculta",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
-          "url": "https://github.com/wrong-nebula/sculta",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
-          "url": "https://github.com/wrong-nebula/sculta",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-24"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-06T19:17:18Z",
-        "lastSeenAt": "2026-12-24T02:59:00Z",
-        "sourceCount": 1,
-        "updateCount": 12
-      },
-      "impact": [
-        "采用成本与迁移",
-        "维护活跃度与社区"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "Release 与提交活跃度",
-        "真实采用案例"
-      ],
-      "items": [
-        {
-          "date": "2026-12-07",
-          "id": "d98472028de2",
-          "key": "2026-12-07:d98472028de2",
-          "title": "wrong-nebula/forma · A 1.2 MB pure-Rust rewrite of headless Blender built for A…",
-          "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server · Rust · ★ 11471",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/wrong-nebula/forma",
-          "publishedAt": "2026-12-06T19:17:18Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "agent",
-            "mcp"
-          ],
-          "importance": 92,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-08",
-          "id": "e327d0bf7b2b",
-          "key": "2026-12-08:e327d0bf7b2b",
-          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust rewrite of headless Blender built for…",
-          "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server · Rust · ★ 13183",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/wrong-nebula/sculta",
-          "publishedAt": "2026-12-08T06:28:12Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "agent",
-            "mcp"
-          ],
-          "importance": 92,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-09",
-          "id": "e327d0bf7b2b",
-          "key": "2026-12-09:e327d0bf7b2b",
-          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
-          "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 14363",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/wrong-nebula/sculta",
-          "publishedAt": "2026-12-09T06:19:52Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "agent",
-            "mcp"
-          ],
-          "importance": 90,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-10",
-          "id": "e327d0bf7b2b",
-          "key": "2026-12-10:e327d0bf7b2b",
-          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
-          "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 16577",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/wrong-nebula/sculta",
-          "publishedAt": "2026-12-09T18:40:26Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "agent",
-            "mcp"
-          ],
-          "importance": 88,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-11",
-          "id": "e327d0bf7b2b",
-          "key": "2026-12-11:e327d0bf7b2b",
-          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
-          "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 17980",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/wrong-nebula/sculta",
-          "publishedAt": "2026-12-10T19:12:43Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "agent",
-            "mcp"
-          ],
-          "importance": 85,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-12",
-          "id": "e327d0bf7b2b",
-          "key": "2026-12-12:e327d0bf7b2b",
-          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
-          "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 18832",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/wrong-nebula/sculta",
-          "publishedAt": "2026-12-12T10:35:12Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "agent",
-            "mcp"
-          ],
-          "importance": 88,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-13",
-          "id": "e327d0bf7b2b",
-          "key": "2026-12-13:e327d0bf7b2b",
-          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
-          "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 21483",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/wrong-nebula/sculta",
-          "publishedAt": "2026-12-13T08:51:39Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "agent",
-            "mcp"
-          ],
-          "importance": 88,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-14",
-          "id": "e327d0bf7b2b",
-          "key": "2026-12-14:e327d0bf7b2b",
-          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
-          "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 24939",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/wrong-nebula/sculta",
-          "publishedAt": "2026-12-14T09:00:39Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "agent",
-            "mcp"
-          ],
-          "importance": 90,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-16",
-          "id": "e327d0bf7b2b",
-          "key": "2026-12-16:e327d0bf7b2b",
-          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
-          "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 29129",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/wrong-nebula/sculta",
-          "publishedAt": "2026-12-14T15:15:39Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "agent",
-            "mcp"
-          ],
-          "importance": 79,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-22",
-          "id": "e327d0bf7b2b",
-          "key": "2026-12-22:e327d0bf7b2b",
-          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
-          "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 35370",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/wrong-nebula/sculta",
-          "publishedAt": "2026-12-22T03:08:32Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "agent",
-            "mcp"
-          ],
-          "importance": 90,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-23",
-          "id": "e327d0bf7b2b",
-          "key": "2026-12-23:e327d0bf7b2b",
-          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
-          "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 36194",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/wrong-nebula/sculta",
-          "publishedAt": "2026-12-23T02:53:29Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "agent",
-            "mcp"
-          ],
-          "importance": 85,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-24",
-          "id": "e327d0bf7b2b",
-          "key": "2026-12-24:e327d0bf7b2b",
-          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
-          "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 36928",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/wrong-nebula/sculta",
-          "publishedAt": "2026-12-24T02:59:00Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "agent",
-            "mcp"
-          ],
-          "importance": 92,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
       "id": "315b1944e606",
       "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
       "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. ·…",
@@ -3431,6 +3516,229 @@
       ]
     },
     {
+      "id": "b3e2e463e3f2",
+      "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 12122",
+      "firstSeenAt": "2026-12-16T09:47:55Z",
+      "lastSeenAt": "2026-12-25T00:08:45Z",
+      "sourceCount": 1,
+      "sources": [
+        "GitHub 新项目"
+      ],
+      "heat": 608,
+      "evidence": [
+        {
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-25"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-16T09:47:55Z",
+        "lastSeenAt": "2026-12-25T00:08:45Z",
+        "sourceCount": 1,
+        "updateCount": 7
+      },
+      "impact": [
+        "采用成本与迁移",
+        "维护活跃度与社区"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "Release 与提交活跃度",
+        "真实采用案例"
+      ],
+      "items": [
+        {
+          "date": "2026-12-16",
+          "id": "b3e2e463e3f2",
+          "key": "2026-12-16:b3e2e463e3f2",
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 12122",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "publishedAt": "2026-12-16T09:47:55Z",
+          "category": "开源项目",
+          "tags": [
+            "agent",
+            "openai"
+          ],
+          "importance": 88,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-17",
+          "id": "b3e2e463e3f2",
+          "key": "2026-12-17:b3e2e463e3f2",
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 19374",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "publishedAt": "2026-12-16T21:40:52Z",
+          "category": "开源项目",
+          "tags": [
+            "agent",
+            "openai"
+          ],
+          "importance": 88,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-18",
+          "id": "b3e2e463e3f2",
+          "key": "2026-12-18:b3e2e463e3f2",
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 26148",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "publishedAt": "2026-12-17T22:38:08Z",
+          "category": "开源项目",
+          "tags": [
+            "agent",
+            "openai"
+          ],
+          "importance": 90,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-19",
+          "id": "b3e2e463e3f2",
+          "key": "2026-12-19:b3e2e463e3f2",
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 30772",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "publishedAt": "2026-12-18T07:10:27Z",
+          "category": "开源项目",
+          "tags": [
+            "agent",
+            "openai"
+          ],
+          "importance": 81,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-23",
+          "id": "b3e2e463e3f2",
+          "key": "2026-12-23:b3e2e463e3f2",
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 40349",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "publishedAt": "2026-12-23T02:51:48Z",
+          "category": "开源项目",
+          "tags": [
+            "agent",
+            "openai"
+          ],
+          "importance": 79,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-24",
+          "id": "b3e2e463e3f2",
+          "key": "2026-12-24:b3e2e463e3f2",
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 41763",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "publishedAt": "2026-12-23T22:29:55Z",
+          "category": "开源项目",
+          "tags": [
+            "agent",
+            "openai"
+          ],
+          "importance": 83,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-25",
+          "id": "b3e2e463e3f2",
+          "key": "2026-12-25:b3e2e463e3f2",
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 42810",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "publishedAt": "2026-12-25T00:08:45Z",
+          "category": "开源项目",
+          "tags": [
+            "agent",
+            "openai"
+          ],
+          "importance": 81,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
       "id": "b05ceac2f48e",
       "title": "rehan-remade/universal-modder · Point Claude at any game. Skills, tools and the…",
       "summary": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/a…",
@@ -3654,6 +3962,208 @@
       ]
     },
     {
+      "id": "e8bb9b5c5c77",
+      "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+      "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
+      "firstSeenAt": "2026-12-14T05:49:37Z",
+      "lastSeenAt": "2026-12-24T15:22:20Z",
+      "sourceCount": 1,
+      "sources": [
+        "GitHub 新项目"
+      ],
+      "heat": 546,
+      "evidence": [
+        {
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "url": "https://github.com/qybaihe/bla",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "url": "https://github.com/qybaihe/bla",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "url": "https://github.com/qybaihe/bla",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "url": "https://github.com/qybaihe/bla",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "url": "https://github.com/qybaihe/bla",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "url": "https://github.com/qybaihe/bla",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-25"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-14T05:49:37Z",
+        "lastSeenAt": "2026-12-24T15:22:20Z",
+        "sourceCount": 1,
+        "updateCount": 6
+      },
+      "impact": [
+        "采用成本与迁移",
+        "维护活跃度与社区"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "Release 与提交活跃度",
+        "真实采用案例"
+      ],
+      "items": [
+        {
+          "date": "2026-12-14",
+          "id": "e8bb9b5c5c77",
+          "key": "2026-12-14:e8bb9b5c5c77",
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/qybaihe/bla",
+          "publishedAt": "2026-12-14T05:49:37Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "agent"
+          ],
+          "importance": 92,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-21",
+          "id": "e8bb9b5c5c77",
+          "key": "2026-12-21:e8bb9b5c5c77",
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/qybaihe/bla",
+          "publishedAt": "2026-12-20T14:14:26Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "agent"
+          ],
+          "importance": 90,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-22",
+          "id": "e8bb9b5c5c77",
+          "key": "2026-12-22:e8bb9b5c5c77",
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/qybaihe/bla",
+          "publishedAt": "2026-12-21T12:45:32Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "agent"
+          ],
+          "importance": 88,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-23",
+          "id": "e8bb9b5c5c77",
+          "key": "2026-12-23:e8bb9b5c5c77",
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/qybaihe/bla",
+          "publishedAt": "2026-12-22T05:42:15Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "agent"
+          ],
+          "importance": 83,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-24",
+          "id": "e8bb9b5c5c77",
+          "key": "2026-12-24:e8bb9b5c5c77",
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/qybaihe/bla",
+          "publishedAt": "2026-12-23T15:31:51Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "agent"
+          ],
+          "importance": 90,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-25",
+          "id": "e8bb9b5c5c77",
+          "key": "2026-12-25:e8bb9b5c5c77",
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/qybaihe/bla",
+          "publishedAt": "2026-12-24T15:22:20Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "agent"
+          ],
+          "importance": 88,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
       "id": "c4764ac37ccd",
       "title": "mksglu/context-mode · Free, local plugin that keeps tool output out of your c…",
       "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Cla…",
@@ -3848,202 +4358,6 @@
             "agent"
           ],
           "importance": 92,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
-      "id": "b3e2e463e3f2",
-      "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
-      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 12122",
-      "firstSeenAt": "2026-12-16T09:47:55Z",
-      "lastSeenAt": "2026-12-23T22:29:55Z",
-      "sourceCount": 1,
-      "sources": [
-        "GitHub 新项目"
-      ],
-      "heat": 524,
-      "evidence": [
-        {
-          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
-          "url": "https://github.com/walidboulanouar/freefall",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
-          "url": "https://github.com/walidboulanouar/freefall",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
-          "url": "https://github.com/walidboulanouar/freefall",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
-          "url": "https://github.com/walidboulanouar/freefall",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-19"
-        },
-        {
-          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
-          "url": "https://github.com/walidboulanouar/freefall",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
-          "url": "https://github.com/walidboulanouar/freefall",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-24"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-16T09:47:55Z",
-        "lastSeenAt": "2026-12-23T22:29:55Z",
-        "sourceCount": 1,
-        "updateCount": 6
-      },
-      "impact": [
-        "采用成本与迁移",
-        "维护活跃度与社区"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "Release 与提交活跃度",
-        "真实采用案例"
-      ],
-      "items": [
-        {
-          "date": "2026-12-16",
-          "id": "b3e2e463e3f2",
-          "key": "2026-12-16:b3e2e463e3f2",
-          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
-          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 12122",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/walidboulanouar/freefall",
-          "publishedAt": "2026-12-16T09:47:55Z",
-          "category": "开源项目",
-          "tags": [
-            "agent",
-            "openai"
-          ],
-          "importance": 88,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-17",
-          "id": "b3e2e463e3f2",
-          "key": "2026-12-17:b3e2e463e3f2",
-          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
-          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 19374",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/walidboulanouar/freefall",
-          "publishedAt": "2026-12-16T21:40:52Z",
-          "category": "开源项目",
-          "tags": [
-            "agent",
-            "openai"
-          ],
-          "importance": 88,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-18",
-          "id": "b3e2e463e3f2",
-          "key": "2026-12-18:b3e2e463e3f2",
-          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
-          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 26148",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/walidboulanouar/freefall",
-          "publishedAt": "2026-12-17T22:38:08Z",
-          "category": "开源项目",
-          "tags": [
-            "agent",
-            "openai"
-          ],
-          "importance": 90,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-19",
-          "id": "b3e2e463e3f2",
-          "key": "2026-12-19:b3e2e463e3f2",
-          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
-          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 30772",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/walidboulanouar/freefall",
-          "publishedAt": "2026-12-18T07:10:27Z",
-          "category": "开源项目",
-          "tags": [
-            "agent",
-            "openai"
-          ],
-          "importance": 81,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-23",
-          "id": "b3e2e463e3f2",
-          "key": "2026-12-23:b3e2e463e3f2",
-          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
-          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 40349",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/walidboulanouar/freefall",
-          "publishedAt": "2026-12-23T02:51:48Z",
-          "category": "开源项目",
-          "tags": [
-            "agent",
-            "openai"
-          ],
-          "importance": 79,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-24",
-          "id": "b3e2e463e3f2",
-          "key": "2026-12-24:b3e2e463e3f2",
-          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
-          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 41763",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/walidboulanouar/freefall",
-          "publishedAt": "2026-12-23T22:29:55Z",
-          "category": "开源项目",
-          "tags": [
-            "agent",
-            "openai"
-          ],
-          "importance": 83,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -4260,180 +4574,6 @@
             "mcp"
           ],
           "importance": 77,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
-      "id": "e8bb9b5c5c77",
-      "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
-      "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
-      "firstSeenAt": "2026-12-14T05:49:37Z",
-      "lastSeenAt": "2026-12-23T15:31:51Z",
-      "sourceCount": 1,
-      "sources": [
-        "GitHub 新项目"
-      ],
-      "heat": 455,
-      "evidence": [
-        {
-          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
-          "url": "https://github.com/qybaihe/bla",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-14"
-        },
-        {
-          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
-          "url": "https://github.com/qybaihe/bla",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
-          "url": "https://github.com/qybaihe/bla",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
-          "url": "https://github.com/qybaihe/bla",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
-          "url": "https://github.com/qybaihe/bla",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-24"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-14T05:49:37Z",
-        "lastSeenAt": "2026-12-23T15:31:51Z",
-        "sourceCount": 1,
-        "updateCount": 5
-      },
-      "impact": [
-        "采用成本与迁移",
-        "维护活跃度与社区"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "Release 与提交活跃度",
-        "真实采用案例"
-      ],
-      "items": [
-        {
-          "date": "2026-12-14",
-          "id": "e8bb9b5c5c77",
-          "key": "2026-12-14:e8bb9b5c5c77",
-          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
-          "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/qybaihe/bla",
-          "publishedAt": "2026-12-14T05:49:37Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "agent"
-          ],
-          "importance": 92,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-21",
-          "id": "e8bb9b5c5c77",
-          "key": "2026-12-21:e8bb9b5c5c77",
-          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
-          "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/qybaihe/bla",
-          "publishedAt": "2026-12-20T14:14:26Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "agent"
-          ],
-          "importance": 90,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-22",
-          "id": "e8bb9b5c5c77",
-          "key": "2026-12-22:e8bb9b5c5c77",
-          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
-          "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/qybaihe/bla",
-          "publishedAt": "2026-12-21T12:45:32Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "agent"
-          ],
-          "importance": 88,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-23",
-          "id": "e8bb9b5c5c77",
-          "key": "2026-12-23:e8bb9b5c5c77",
-          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
-          "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/qybaihe/bla",
-          "publishedAt": "2026-12-22T05:42:15Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "agent"
-          ],
-          "importance": 83,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-24",
-          "id": "e8bb9b5c5c77",
-          "key": "2026-12-24:e8bb9b5c5c77",
-          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
-          "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/qybaihe/bla",
-          "publishedAt": "2026-12-23T15:31:51Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "agent"
-          ],
-          "importance": 90,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -4785,6 +4925,152 @@
             "claude"
           ],
           "importance": 77,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
+      "id": "9a2d977585a6",
+      "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+      "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
+      "firstSeenAt": "2026-12-11T11:44:46Z",
+      "lastSeenAt": "2026-12-25T02:50:37Z",
+      "sourceCount": 1,
+      "sources": [
+        "GitHub 新项目"
+      ],
+      "heat": 371,
+      "evidence": [
+        {
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "url": "https://github.com/nexu-io/opengame",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "url": "https://github.com/nexu-io/opengame",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "url": "https://github.com/nexu-io/opengame",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "url": "https://github.com/nexu-io/opengame",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-25"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-11T11:44:46Z",
+        "lastSeenAt": "2026-12-25T02:50:37Z",
+        "sourceCount": 1,
+        "updateCount": 4
+      },
+      "impact": [
+        "采用成本与迁移",
+        "维护活跃度与社区"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "Release 与提交活跃度",
+        "真实采用案例"
+      ],
+      "items": [
+        {
+          "date": "2026-12-11",
+          "id": "9a2d977585a6",
+          "key": "2026-12-11:9a2d977585a6",
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/nexu-io/opengame",
+          "publishedAt": "2026-12-11T11:44:46Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "claude",
+            "deepseek"
+          ],
+          "importance": 90,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-12",
+          "id": "9a2d977585a6",
+          "key": "2026-12-12:9a2d977585a6",
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/nexu-io/opengame",
+          "publishedAt": "2026-12-12T12:01:50Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "claude",
+            "deepseek"
+          ],
+          "importance": 90,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-13",
+          "id": "9a2d977585a6",
+          "key": "2026-12-13:9a2d977585a6",
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/nexu-io/opengame",
+          "publishedAt": "2026-12-13T09:45:56Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "claude",
+            "deepseek"
+          ],
+          "importance": 90,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-25",
+          "id": "9a2d977585a6",
+          "key": "2026-12-25:9a2d977585a6",
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/nexu-io/opengame",
+          "publishedAt": "2026-12-25T02:50:37Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "claude",
+            "deepseek"
+          ],
+          "importance": 92,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -5193,124 +5479,6 @@
             "chatgpt"
           ],
           "importance": 92,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
-      "id": "9a2d977585a6",
-      "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-      "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
-      "firstSeenAt": "2026-12-11T11:44:46Z",
-      "lastSeenAt": "2026-12-13T09:45:56Z",
-      "sourceCount": 1,
-      "sources": [
-        "GitHub 新项目"
-      ],
-      "heat": 276,
-      "evidence": [
-        {
-          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-          "url": "https://github.com/nexu-io/opengame",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-11"
-        },
-        {
-          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-          "url": "https://github.com/nexu-io/opengame",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-12"
-        },
-        {
-          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-          "url": "https://github.com/nexu-io/opengame",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-13"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-11T11:44:46Z",
-        "lastSeenAt": "2026-12-13T09:45:56Z",
-        "sourceCount": 1,
-        "updateCount": 3
-      },
-      "impact": [
-        "采用成本与迁移",
-        "维护活跃度与社区"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "Release 与提交活跃度",
-        "真实采用案例"
-      ],
-      "items": [
-        {
-          "date": "2026-12-11",
-          "id": "9a2d977585a6",
-          "key": "2026-12-11:9a2d977585a6",
-          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/nexu-io/opengame",
-          "publishedAt": "2026-12-11T11:44:46Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "claude",
-            "deepseek"
-          ],
-          "importance": 90,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-12",
-          "id": "9a2d977585a6",
-          "key": "2026-12-12:9a2d977585a6",
-          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/nexu-io/opengame",
-          "publishedAt": "2026-12-12T12:01:50Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "claude",
-            "deepseek"
-          ],
-          "importance": 90,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-13",
-          "id": "9a2d977585a6",
-          "key": "2026-12-13:9a2d977585a6",
-          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/nexu-io/opengame",
-          "publishedAt": "2026-12-13T09:45:56Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "claude",
-            "deepseek"
-          ],
-          "importance": 90,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -6035,6 +6203,124 @@
       ]
     },
     {
+      "id": "7b480c91428f",
+      "title": "Anthropic is speedrunning the \"trust\" problem",
+      "summary": "Anthropic was once the golden child; the antithesis to OpenAI. I’ve read Empire of AI and the various literature that covered the infamous formation of OpenAI…",
+      "firstSeenAt": "2026-12-22T18:00:00Z",
+      "lastSeenAt": "2026-12-22T18:00:00Z",
+      "sourceCount": 1,
+      "sources": [
+        "Hacker News"
+      ],
+      "heat": 217,
+      "evidence": [
+        {
+          "title": "Anthropic is speedrunning the \"trust\" problem",
+          "url": "https://news.ycombinator.com/item?id=51010557",
+          "sourceName": "Hacker News",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Anthropic is speedrunning the \"trust\" problem",
+          "url": "https://news.ycombinator.com/item?id=51010557",
+          "sourceName": "Hacker News",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "Anthropic is speedrunning the \"trust\" problem",
+          "url": "https://news.ycombinator.com/item?id=51010557",
+          "sourceName": "Hacker News",
+          "date": "2026-12-25"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-22T18:00:00Z",
+        "lastSeenAt": "2026-12-22T18:00:00Z",
+        "sourceCount": 1,
+        "updateCount": 3
+      },
+      "impact": [
+        "使用流程",
+        "商业化与合规"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "真实用户反馈",
+        "定价、权限与合规说明"
+      ],
+      "items": [
+        {
+          "date": "2026-12-23",
+          "id": "7b480c91428f",
+          "key": "2026-12-23:7b480c91428f",
+          "title": "Anthropic is speedrunning the \"trust\" problem",
+          "summary": "Anthropic was once the golden child; the antithesis to OpenAI. I’ve read Empire of AI and the various literature that covered the infamous formation of OpenAI…",
+          "source": "hackernews",
+          "sourceName": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51010557",
+          "publishedAt": "2026-12-22T18:00:00Z",
+          "category": "产品应用",
+          "tags": [
+            "ai",
+            "claude",
+            "openai"
+          ],
+          "importance": 74,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-24",
+          "id": "7b480c91428f",
+          "key": "2026-12-24:7b480c91428f",
+          "title": "Anthropic is speedrunning the \"trust\" problem",
+          "summary": "Anthropic was once the golden child; the antithesis to OpenAI. I’ve read Empire of AI and the various literature that covered the infamous formation of OpenAI…",
+          "source": "hackernews",
+          "sourceName": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51010557",
+          "publishedAt": "2026-12-22T18:00:00Z",
+          "category": "产品应用",
+          "tags": [
+            "ai",
+            "claude",
+            "openai"
+          ],
+          "importance": 74,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-25",
+          "id": "7b480c91428f",
+          "key": "2026-12-25:7b480c91428f",
+          "title": "Anthropic is speedrunning the \"trust\" problem",
+          "summary": "Anthropic was once the golden child; the antithesis to OpenAI. I’ve read Empire of AI and the various literature that covered the infamous formation of OpenAI…",
+          "source": "hackernews",
+          "sourceName": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51010557",
+          "publishedAt": "2026-12-22T18:00:00Z",
+          "category": "产品应用",
+          "tags": [
+            "ai",
+            "claude",
+            "openai"
+          ],
+          "importance": 63,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
       "id": "8129f68e2603",
       "title": "erkamyaman/rust-anything · Rewrite your app in Rust, piece by piece, checked ag…",
       "summary": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Ko…",
@@ -6555,6 +6841,96 @@
           ],
           "importance": 50,
           "editorNote": "适合作为本地部署的第一份清单",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
+      "id": "f7cfdfd7bcc3",
+      "title": "alibaba/open-code-review · Secure, fast, efficient, battle-tested at Alibaba's…",
+      "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level commen…",
+      "firstSeenAt": "2026-12-24T02:59:10.965Z",
+      "lastSeenAt": "2026-12-25T02:52:05.980Z",
+      "sourceCount": 1,
+      "sources": [
+        "GitHub 热榜"
+      ],
+      "heat": 161,
+      "evidence": [
+        {
+          "title": "alibaba/open-code-review · Secure, fast, efficient, battle-tested at Alibaba's…",
+          "url": "https://github.com/alibaba/open-code-review",
+          "sourceName": "GitHub 热榜",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "alibaba/open-code-review · Secure, fast, efficient, battle-tested at Alibaba's…",
+          "url": "https://github.com/alibaba/open-code-review",
+          "sourceName": "GitHub 热榜",
+          "date": "2026-12-25"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-24T02:59:10.965Z",
+        "lastSeenAt": "2026-12-25T02:52:05.980Z",
+        "sourceCount": 1,
+        "updateCount": 2
+      },
+      "impact": [
+        "采用成本与迁移",
+        "维护活跃度与社区"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "Release 与提交活跃度",
+        "真实采用案例"
+      ],
+      "items": [
+        {
+          "date": "2026-12-24",
+          "id": "f7cfdfd7bcc3",
+          "key": "2026-12-24:f7cfdfd7bcc3",
+          "title": "alibaba/open-code-review · Secure, fast, efficient, battle-tested at Alibaba's…",
+          "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level commen…",
+          "source": "github",
+          "sourceName": "GitHub 热榜",
+          "url": "https://github.com/alibaba/open-code-review",
+          "publishedAt": "2026-12-24T02:59:10.965Z",
+          "category": "开源项目",
+          "tags": [
+            "llm",
+            "agent",
+            "openai"
+          ],
+          "importance": 81,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-25",
+          "id": "f7cfdfd7bcc3",
+          "key": "2026-12-25:f7cfdfd7bcc3",
+          "title": "alibaba/open-code-review · Secure, fast, efficient, battle-tested at Alibaba's…",
+          "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level commen…",
+          "source": "github",
+          "sourceName": "GitHub 热榜",
+          "url": "https://github.com/alibaba/open-code-review",
+          "publishedAt": "2026-12-25T02:52:05.980Z",
+          "category": "开源项目",
+          "tags": [
+            "llm",
+            "agent",
+            "openai"
+          ],
+          "importance": 77,
+          "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
           "correction": null
@@ -7097,96 +7473,6 @@
       ]
     },
     {
-      "id": "7b480c91428f",
-      "title": "Anthropic is speedrunning the \"trust\" problem",
-      "summary": "Anthropic was once the golden child; the antithesis to OpenAI. I’ve read Empire of AI and the various literature that covered the infamous formation of OpenAI…",
-      "firstSeenAt": "2026-12-22T18:00:00Z",
-      "lastSeenAt": "2026-12-22T18:00:00Z",
-      "sourceCount": 1,
-      "sources": [
-        "Hacker News"
-      ],
-      "heat": 151,
-      "evidence": [
-        {
-          "title": "Anthropic is speedrunning the \"trust\" problem",
-          "url": "https://news.ycombinator.com/item?id=51010557",
-          "sourceName": "Hacker News",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "Anthropic is speedrunning the \"trust\" problem",
-          "url": "https://news.ycombinator.com/item?id=51010557",
-          "sourceName": "Hacker News",
-          "date": "2026-12-24"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-22T18:00:00Z",
-        "lastSeenAt": "2026-12-22T18:00:00Z",
-        "sourceCount": 1,
-        "updateCount": 2
-      },
-      "impact": [
-        "使用流程",
-        "商业化与合规"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "真实用户反馈",
-        "定价、权限与合规说明"
-      ],
-      "items": [
-        {
-          "date": "2026-12-23",
-          "id": "7b480c91428f",
-          "key": "2026-12-23:7b480c91428f",
-          "title": "Anthropic is speedrunning the \"trust\" problem",
-          "summary": "Anthropic was once the golden child; the antithesis to OpenAI. I’ve read Empire of AI and the various literature that covered the infamous formation of OpenAI…",
-          "source": "hackernews",
-          "sourceName": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51010557",
-          "publishedAt": "2026-12-22T18:00:00Z",
-          "category": "产品应用",
-          "tags": [
-            "ai",
-            "claude",
-            "openai"
-          ],
-          "importance": 74,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-24",
-          "id": "7b480c91428f",
-          "key": "2026-12-24:7b480c91428f",
-          "title": "Anthropic is speedrunning the \"trust\" problem",
-          "summary": "Anthropic was once the golden child; the antithesis to OpenAI. I’ve read Empire of AI and the various literature that covered the infamous formation of OpenAI…",
-          "source": "hackernews",
-          "sourceName": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51010557",
-          "publishedAt": "2026-12-22T18:00:00Z",
-          "category": "产品应用",
-          "tags": [
-            "ai",
-            "claude",
-            "openai"
-          ],
-          "importance": 74,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
       "id": "c9d29fe58c3a",
       "title": "《原神》安娜丝塔夏角色PV——「一夜安眠」",
       "summary": "极夜如未融冰，折射着遥远黎明的光。 为那些徘徊在苦寒与仇恨之中的生命，带来一夜安眠。 中文CV： 「丑角」皮耶罗——符冲 安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——刘校妤 日文CV： 「丑角」皮耶罗——间宫康弘 安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——户松遥 《原神》bilibili服下载地址： https://www…",
@@ -7540,94 +7826,6 @@
           ],
           "importance": 76,
           "editorNote": "大厂出手做 Agent 工程化，值得一看",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
-      "id": "039e229845bd",
-      "title": "异世界当铺2【AI整活放映厅】",
-      "summary": "虽然有完整的大纲，但具体的情节编排，台词设计都是要边做边想的，还有人物图，场景图，道具图和特效件，都是要化时间和精力设计的，然后一集的成本上千，目前只能靠投币回血，1枚硬币=30积分，生成1秒4k视频就要785积分。 然后up选bgm，要想一些梗，把梗融入作品，剪辑视频，压缩情节画面，删掉多余的镜头和情节，这些都是要…",
-      "firstSeenAt": "2026-12-17T10:50:42.000Z",
-      "lastSeenAt": "2026-12-16T11:43:56.000Z",
-      "sourceCount": 1,
-      "sources": [
-        "B 站热榜"
-      ],
-      "heat": 147,
-      "evidence": [
-        {
-          "title": "异世界当铺2【AI整活放映厅】",
-          "url": "https://www.bilibili.com/video/BV1UBmdz6E3K",
-          "sourceName": "B 站热榜",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "异世界当铺【AI整活放映厅】",
-          "url": "https://www.bilibili.com/video/BV1kemmz3EpA",
-          "sourceName": "B 站热榜",
-          "date": "2026-12-18"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-17T10:50:42.000Z",
-        "lastSeenAt": "2026-12-16T11:43:56.000Z",
-        "sourceCount": 1,
-        "updateCount": 2
-      },
-      "impact": [
-        "能力与基准变化",
-        "开放方式与生态",
-        "使用流程"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "官方基准与模型卡",
-        "价格、上下文与开放时间",
-        "真实用户反馈"
-      ],
-      "items": [
-        {
-          "date": "2026-12-18",
-          "id": "039e229845bd",
-          "key": "2026-12-18:039e229845bd",
-          "title": "异世界当铺2【AI整活放映厅】",
-          "summary": "虽然有完整的大纲，但具体的情节编排，台词设计都是要边做边想的，还有人物图，场景图，道具图和特效件，都是要化时间和精力设计的，然后一集的成本上千，目前只能靠投币回血，1枚硬币=30积分，生成1秒4k视频就要785积分。 然后up选bgm，要想一些梗，把梗融入作品，剪辑视频，压缩情节画面，删掉多余的镜头和情节，这些都是要…",
-          "source": "bilibili",
-          "sourceName": "B 站热榜",
-          "url": "https://www.bilibili.com/video/BV1UBmdz6E3K",
-          "publishedAt": "2026-12-17T10:50:42.000Z",
-          "category": "模型发布",
-          "tags": [
-            "ai"
-          ],
-          "importance": 74,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-18",
-          "id": "293ff1cc5b30",
-          "key": "2026-12-18:293ff1cc5b30",
-          "title": "异世界当铺【AI整活放映厅】",
-          "summary": "本期视频全程使用seedance2.5 4k制作，所有角色图和场景图提示词，可以加主页催更群获取。 「本期视频由updream制作」 updream传送门：https://www.updream.cn up的updream的邀请码：mE3PVJcePM，填写充值双方均可获得额外积分 图片为本期视频提示词，看不清可以下…",
-          "source": "bilibili",
-          "sourceName": "B 站热榜",
-          "url": "https://www.bilibili.com/video/BV1kemmz3EpA",
-          "publishedAt": "2026-12-16T11:43:56.000Z",
-          "category": "产品应用",
-          "tags": [
-            "ai"
-          ],
-          "importance": 70,
-          "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
           "correction": null

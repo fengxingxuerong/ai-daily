@@ -1,0 +1,376 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T02:52:06.880Z",
+  "generatedBy": "fallback",
+  "model": "auto-extract",
+  "headline": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+  "overview": "编辑模型本次不可用（未配置 LLM_API_KEY）。以下按热度与时效排序，保留原始标题与摘要，仅作速览；下一期会自动恢复为完整日报。",
+  "topStoryIds": [
+    "9a2d977585a6",
+    "97c28dfefe84",
+    "e8bb9b5c5c77"
+  ],
+  "items": [
+    {
+      "id": "9a2d977585a6",
+      "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+      "originalTitle": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+      "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/nexu-io/opengame",
+      "publishedAt": "2026-12-25T02:50:37Z",
+      "tags": [
+        "ai",
+        "claude",
+        "deepseek"
+      ],
+      "category": "开源项目",
+      "importance": 92,
+      "heat": 7657,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "97c28dfefe84",
+      "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Ag…",
+      "originalTitle": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Age…",
+      "summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 75570",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "publishedAt": "2026-12-24T19:10:15Z",
+      "tags": [
+        "claude",
+        "deepseek",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 90,
+      "heat": 75570,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "e8bb9b5c5c77",
+      "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+      "originalTitle": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+      "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/qybaihe/bla",
+      "publishedAt": "2026-12-24T15:22:20Z",
+      "tags": [
+        "ai",
+        "llm",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 88,
+      "heat": 9234,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "a519f60a2170",
+      "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+      "originalTitle": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self…",
+      "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "publishedAt": "2026-12-24T21:55:23Z",
+      "tags": [
+        "ai",
+        "llm",
+        "qwen"
+      ],
+      "category": "开源项目",
+      "importance": 85,
+      "heat": 9495,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "e327d0bf7b2b",
+      "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+      "originalTitle": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an ind…",
+      "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 37626",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "publishedAt": "2026-12-24T04:58:10Z",
+      "tags": [
+        "ai",
+        "agent",
+        "mcp"
+      ],
+      "category": "开源项目",
+      "importance": 83,
+      "heat": 37626,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "b3e2e463e3f2",
+      "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+      "originalTitle": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Talk, it…",
+      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 42810",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "publishedAt": "2026-12-25T00:08:45Z",
+      "tags": [
+        "agent",
+        "openai"
+      ],
+      "category": "开源项目",
+      "importance": 81,
+      "heat": 42810,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "e2820020cd6d",
+      "title": "BerriAI/litellm · The fastest, litest AI Gateway. Rust core with Python S…",
+      "originalTitle": "BerriAI/litellm · The fastest, litest AI Gateway. Rust core with Python S…",
+      "summary": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and…",
+      "source": "github",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/BerriAI/litellm",
+      "publishedAt": "2026-12-25T02:52:05.980Z",
+      "tags": [
+        "ai",
+        "llm",
+        "nvidia"
+      ],
+      "category": "开源项目",
+      "importance": 79,
+      "heat": 75,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "f7cfdfd7bcc3",
+      "title": "alibaba/open-code-review · Secure, fast, efficient, battle-tested at Alibaba's…",
+      "originalTitle": "alibaba/open-code-review · Secure, fast, efficient, battle-tested at Alibaba's sca…",
+      "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level commen…",
+      "source": "github",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/alibaba/open-code-review",
+      "publishedAt": "2026-12-25T02:52:05.980Z",
+      "tags": [
+        "llm",
+        "agent",
+        "openai"
+      ],
+      "category": "开源项目",
+      "importance": 77,
+      "heat": 444,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "cddf2f3a7871",
+      "title": "雷神回应被毁灭博士反杀【AI整活放映厅】",
+      "originalTitle": "雷神回应被毁灭博士反杀【AI整活放映厅】",
+      "summary": "-",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1mcSszpEFa",
+      "publishedAt": "2026-12-24T04:40:57.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 74,
+      "heat": 397281,
+      "thumbnail": "https://i2.hdslb.com/bfs/archive/313167f0ca93a7b8b189551e0dcd5154b86189c9.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "d59c4458c3d0",
+      "title": "【AI绘画】绘世全新升级！Kano 启动器正式发布！一键安装/启动/修复/更新/模型下载管理全支持！ComfyUI整合包",
+      "originalTitle": "【AI绘画】绘世全新升级！Kano 启动器正式发布！一键安装/启动/修复/更新/模型下载管理全支持！ComfyUI整合包",
+      "summary": "Kano 是一款基于「插件」形式驱动的全新启动器，主要功能全部开源，插件生态完善！ 在这里，你将引导 「插件」之力，逐渐发现 “启动器” 的真相。 下载链接：https://pan.quark.cn/s/a0ddaa0099c8 Github：https://github.com/syncshio/kano",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1TwS4zhEkp",
+      "publishedAt": "2026-12-24T08:30:16.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "开源项目",
+      "importance": 72,
+      "heat": 161991,
+      "thumbnail": "https://i2.hdslb.com/bfs/archive/5d5ce867869ab83a9de781fca0ad5419970f4e1c.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "cb13c6a0858e",
+      "title": "逃遍90后小时候最想看完的动画片，你都还记得吗？【AI整活放映厅】",
+      "originalTitle": "逃遍90后小时候最想看完的动画片，你都还记得吗？【AI整活放映厅】",
+      "summary": "我是日行一扇 · 影视剪辑",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1hmUSzPEs2",
+      "publishedAt": "2026-12-23T11:52:05.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 70,
+      "heat": 678886,
+      "thumbnail": "https://i1.hdslb.com/bfs/archive/389e6c564140edb1ff83c7b9d54bf029531d8a62.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "d259095bd86a",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "originalTitle": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "summary": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "publishedAt": "2026-12-24T11:33:09Z",
+      "tags": [
+        "ai",
+        "nvidia"
+      ],
+      "category": "硬件算力",
+      "importance": 68,
+      "heat": 1103,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "0a0986eae5bd",
+      "title": "《郭海皇vs皮克》 太昂贵了 可灵4.5 大家感觉这套打斗设计的怎么样【AI MV大赛】",
+      "originalTitle": "《郭海皇vs皮克》 太昂贵了 可灵4.5 大家感觉这套打斗设计的怎么样【AI MV大赛】",
+      "summary": "郭海皇打得过皮克吗 大家感觉这套打斗设计的怎么样 neet裙：1021325171",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1fyU2zBEQC",
+      "publishedAt": "2026-12-23T03:18:22.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 66,
+      "heat": 864730,
+      "thumbnail": "https://i1.hdslb.com/bfs/archive/273acaaca7a93aa05e3e1faef29415336be932cf.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "7b480c91428f",
+      "title": "Anthropic is speedrunning the \"trust\" problem",
+      "originalTitle": "Anthropic is speedrunning the \"trust\" problem",
+      "summary": "Anthropic was once the golden child; the antithesis to OpenAI. I’ve read Empire of AI and the various literature that covered the infamous formation of OpenAI…",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51010557",
+      "publishedAt": "2026-12-22T18:00:00Z",
+      "tags": [
+        "ai",
+        "claude",
+        "openai"
+      ],
+      "category": "产品应用",
+      "importance": 63,
+      "heat": 354,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "ed787b969499",
+      "title": "Anthropic's \"shadow company\" of AI agents",
+      "originalTitle": "Anthropic's \"shadow company\" of AI agents",
+      "summary": "Anthropic's \"shadow company\" of AI agents",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
+      "publishedAt": "2026-12-23T20:58:30Z",
+      "tags": [
+        "ai",
+        "agent",
+        "anthropic"
+      ],
+      "category": "智能体",
+      "importance": 61,
+      "heat": 100,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "56db051cb158",
+      "title": "把人工智能九十年放进同一条时间轴",
+      "originalTitle": "把人工智能九十年放进同一条时间轴",
+      "summary": "【制作与说明】 · 本片由 AI Agent（Antigravity）gemini neon 基于 Remotion 代码独立编排、设计与渲染完成，全程无口播，建议戴耳机全屏观看。 · 注：05:58 起为基于现有演进斜率与现实引线的结构推演，非已发生事实。 · BGM：《Komm, süsser Tod / 甘き死…",
+      "source": "bilibili",
+      "sourceName": "B 站搜索",
+      "url": "https://www.bilibili.com/video/BV1uUSYzpEzY",
+      "publishedAt": "2026-12-25T02:49:47.000Z",
+      "tags": [
+        "ai",
+        "人工智能",
+        "gemini"
+      ],
+      "category": "智能体",
+      "importance": 59,
+      "heat": 0,
+      "thumbnail": "https://i0.hdslb.com/bfs/archive/24fb918832bcc427350ac4ee889349d0e46d884a.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "3ac06279d1ef",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "originalTitle": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "summary": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "publishedAt": "2026-12-23T19:56:25Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "智能体",
+      "importance": 57,
+      "heat": 212,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "3ce1e1fb6adb",
+      "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
+      "originalTitle": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
+      "summary": "17个Agent，自己把婚结了、娃养了",
+      "source": "rss",
+      "sourceName": "量子位",
+      "url": "https://www.qbitai.com/2026/12/519354.html",
+      "publishedAt": "2026-12-25T01:13:15.000Z",
+      "tags": [
+        "ai",
+        "agent",
+        "openai"
+      ],
+      "category": "智能体",
+      "importance": 55,
+      "heat": 0,
+      "thumbnail": null,
+      "editorNote": ""
+    }
+  ],
+  "stats": {
+    "fetched": 174,
+    "selected": 18,
+    "sources": {
+      "GitHub 新项目": 6,
+      "GitHub 热榜": 2,
+      "B 站热榜": 4,
+      "Hacker News": 4,
+      "B 站搜索": 1,
+      "量子位": 1
+    }
+  }
+}
