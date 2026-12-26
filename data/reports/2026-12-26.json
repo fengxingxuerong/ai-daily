@@ -1,0 +1,374 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T02:42:53.396Z",
+  "generatedBy": "fallback",
+  "model": "auto-extract",
+  "headline": "Opus5.6到底多离谱？大模型终局之战！",
+  "overview": "编辑模型本次不可用（未配置 LLM_API_KEY）。以下按热度与时效排序，保留原始标题与摘要，仅作速览；下一期会自动恢复为完整日报。",
+  "topStoryIds": [
+    "f8ebc24bc3e4",
+    "9a2d977585a6",
+    "e2820020cd6d"
+  ],
+  "items": [
+    {
+      "id": "f8ebc24bc3e4",
+      "title": "Opus5.6到底多离谱？大模型终局之战！",
+      "originalTitle": "Opus5.6到底多离谱？大模型终局之战！",
+      "summary": "Claude Opus5.6又杀回了世界第一，实际用起来真能吊打GPT 6.3Astra吗？这次我们拉上Gemini和DeepSeek，直接来一波硬核实测！从四大AI坦克大战，到复刻秦始皇陵，通过6大案例带大家看懂Opus5.6真实水平到底如何！",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1mKSbzvE5M",
+      "publishedAt": "2026-12-24T11:29:40.000Z",
+      "tags": [
+        "ai",
+        "大模型",
+        "gpt"
+      ],
+      "category": "模型发布",
+      "importance": 92,
+      "heat": 853620,
+      "thumbnail": "https://i0.hdslb.com/bfs/archive/891e21890f517dc2b6101d426ac897d0de9d7a07.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "9a2d977585a6",
+      "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+      "originalTitle": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+      "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/nexu-io/opengame",
+      "publishedAt": "2026-12-26T02:42:11Z",
+      "tags": [
+        "ai",
+        "claude",
+        "deepseek"
+      ],
+      "category": "开源项目",
+      "importance": 90,
+      "heat": 7746,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "e2820020cd6d",
+      "title": "BerriAI/litellm · The fastest, litest AI Gateway. Rust core with Python S…",
+      "originalTitle": "BerriAI/litellm · The fastest, litest AI Gateway. Rust core with Python S…",
+      "summary": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and…",
+      "source": "github",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/BerriAI/litellm",
+      "publishedAt": "2026-12-26T02:42:50.461Z",
+      "tags": [
+        "ai",
+        "llm",
+        "nvidia"
+      ],
+      "category": "开源项目",
+      "importance": 88,
+      "heat": 271,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "a519f60a2170",
+      "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+      "originalTitle": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self…",
+      "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "publishedAt": "2026-12-26T00:16:22Z",
+      "tags": [
+        "ai",
+        "llm",
+        "qwen"
+      ],
+      "category": "开源项目",
+      "importance": 85,
+      "heat": 9559,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "e327d0bf7b2b",
+      "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+      "originalTitle": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an ind…",
+      "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 38544",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "publishedAt": "2026-12-25T08:10:52Z",
+      "tags": [
+        "ai",
+        "agent",
+        "mcp"
+      ],
+      "category": "开源项目",
+      "importance": 83,
+      "heat": 38544,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "f7cfdfd7bcc3",
+      "title": "alibaba/open-code-review · Secure, fast, efficient, battle-tested at Alibaba's…",
+      "originalTitle": "alibaba/open-code-review · Secure, fast, efficient, battle-tested at Alibaba's sca…",
+      "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level commen…",
+      "source": "github",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/alibaba/open-code-review",
+      "publishedAt": "2026-12-26T02:42:50.461Z",
+      "tags": [
+        "llm",
+        "agent",
+        "openai"
+      ],
+      "category": "开源项目",
+      "importance": 81,
+      "heat": 469,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "97c28dfefe84",
+      "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Ag…",
+      "originalTitle": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Age…",
+      "summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 77841",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "publishedAt": "2026-12-24T19:10:15Z",
+      "tags": [
+        "claude",
+        "deepseek",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 79,
+      "heat": 77841,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "894495f986b0",
+      "title": "3小时，搞定12分钟，让AI独立完成，这部中式志怪短片《红线》，GPT6.3加可灵4.5preview，许愿式生成。【AI全民制作人】",
+      "originalTitle": "3小时，搞定12分钟，让AI独立完成，这部中式志怪短片《红线》，GPT6.3加可灵4.5preview，许愿式生成。【AI全民制作人】",
+      "summary": "本视频的剧本，内容划分，图片生成，视频生成，提示词编写，后期剪辑均为GPT6.3完成，结合目前最强的动画模型Kling4.5Preview许愿式产出视频内容，几乎零抽卡率，一抽即用，只花了短短3小时！两个结合简直是王炸，想了解具体工作流的可以三连加关注，免费分享！",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1RiSMzWE3a",
+      "publishedAt": "2026-12-25T07:00:00.000Z",
+      "tags": [
+        "ai",
+        "gpt"
+      ],
+      "category": "模型发布",
+      "importance": 77,
+      "heat": 346559,
+      "thumbnail": "https://i0.hdslb.com/bfs/archive/c566905441b06febb7cedcd34ea8099f399f5022.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "e8bb9b5c5c77",
+      "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+      "originalTitle": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+      "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/qybaihe/bla",
+      "publishedAt": "2026-12-24T15:22:20Z",
+      "tags": [
+        "ai",
+        "llm",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 74,
+      "heat": 9274,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "b3e2e463e3f2",
+      "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+      "originalTitle": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Talk, it…",
+      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 43707",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "publishedAt": "2026-12-25T15:41:19Z",
+      "tags": [
+        "agent",
+        "openai"
+      ],
+      "category": "开源项目",
+      "importance": 72,
+      "heat": 43707,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "f486f8c002bc",
+      "title": "假如你和十万人一起剪头发【AI全民制作人】",
+      "originalTitle": "假如你和十万人一起剪头发【AI全民制作人】",
+      "summary": "阿丸的十万人宿舍日常之理发篇",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1o6SxzyECU",
+      "publishedAt": "2026-12-25T10:00:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 70,
+      "heat": 551527,
+      "thumbnail": "https://i2.hdslb.com/bfs/archive/bb9820eeedbe0431136b43989ddb998abb4a91eb.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "4f2ac1f04158",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "originalTitle": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "summary": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and c…",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "publishedAt": "2026-12-25T15:34:21Z",
+      "tags": [
+        "ai",
+        "claude",
+        "anthropic"
+      ],
+      "category": "产品应用",
+      "importance": 68,
+      "heat": 260,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "aee8b494abdf",
+      "title": "鸣人，师傅回来晚了……【可灵AI动画百万挑战赛】",
+      "originalTitle": "鸣人，师傅回来晚了……【可灵AI动画百万挑战赛】",
+      "summary": "一个6年前就在脑子里的想法终于通过AI做出来了",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1PmS4zfESM",
+      "publishedAt": "2026-12-24T15:04:19.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 66,
+      "heat": 1281567,
+      "thumbnail": "https://i2.hdslb.com/bfs/archive/4aac0ef81ca436a53b5716912398b68489407a41.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "b62dc12ef416",
+      "title": "中国AI公司拒绝向Anthropic授权",
+      "originalTitle": "中国AI公司拒绝向Anthropic授权",
+      "summary": "中国AI公司拒绝向Anthropic授权",
+      "source": "weibo",
+      "sourceName": "微博热搜",
+      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BDAI%E5%85%AC%E5%8F%B8%E6%8B%92%E7%BB%9D%E5%90%91Anthropic%E6%8E%88%E6%9D%83%23",
+      "publishedAt": null,
+      "tags": [
+        "ai",
+        "anthropic"
+      ],
+      "category": "行业动态",
+      "importance": 63,
+      "heat": 487399,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "57dc885d45d5",
+      "title": "人类简史作者预言AI两种结局",
+      "originalTitle": "人类简史作者预言AI两种结局",
+      "summary": "人类简史作者预言AI两种结局",
+      "source": "weibo",
+      "sourceName": "微博热搜",
+      "url": "https://s.weibo.com/weibo?q=%23%E4%BA%BA%E7%B1%BB%E7%AE%80%E5%8F%B2%E4%BD%9C%E8%80%85%E9%A2%84%E8%A8%80AI%E4%B8%A4%E7%A7%8D%E7%BB%93%E5%B1%80%23",
+      "publishedAt": null,
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 61,
+      "heat": 319047,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "d259095bd86a",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "originalTitle": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "summary": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "publishedAt": "2026-12-24T11:33:09Z",
+      "tags": [
+        "ai",
+        "nvidia"
+      ],
+      "category": "硬件算力",
+      "importance": 59,
+      "heat": 1270,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "2f7888b38015",
+      "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+      "originalTitle": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+      "summary": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "publishedAt": "2026-12-25T14:59:14Z",
+      "tags": [
+        "ai",
+        "llm"
+      ],
+      "category": "产品应用",
+      "importance": 57,
+      "heat": 69,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "9148e31342dd",
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "originalTitle": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "summary": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
+      "publishedAt": "2026-12-25T17:35:19Z",
+      "tags": [
+        "ai",
+        "mcp"
+      ],
+      "category": "智能体",
+      "importance": 55,
+      "heat": 53,
+      "thumbnail": null,
+      "editorNote": ""
+    }
+  ],
+  "stats": {
+    "fetched": 175,
+    "selected": 18,
+    "sources": {
+      "B 站热榜": 4,
+      "GitHub 新项目": 6,
+      "GitHub 热榜": 2,
+      "Hacker News": 4,
+      "微博热搜": 2
+    }
+  }
+}

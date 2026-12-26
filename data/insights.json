@@ -1,19 +1,20 @@
 {
-  "generatedAt": "2026-12-25T02:52:06.884Z",
+  "generatedAt": "2026-12-26T02:42:53.400Z",
   "weekly": [
     {
       "weekStart": "2026-12-21",
       "weekEnd": "2026-12-27",
       "headline": "open-free-llm-api/awesome-freellm-apis · 134+ free LLM APIs & AI API keys from…",
-      "overview": "本周收录 56 条去重资讯，主要集中在产品应用；以下按影响度选出最值得回看的条目。",
-      "itemCount": 56,
+      "overview": "本周收录 65 条去重资讯，主要集中在产品应用；以下按影响度选出最值得回看的条目。",
+      "itemCount": 65,
       "categories": {
-        "产品应用": 22,
+        "产品应用": 27,
         "开源项目": 16,
-        "智能体": 9,
-        "模型发布": 4,
+        "智能体": 10,
+        "模型发布": 6,
         "硬件算力": 4,
-        "免费资源": 1
+        "免费资源": 1,
+        "行业动态": 1
       },
       "topItems": [
         {
@@ -39,20 +40,20 @@
           "correction": null
         },
         {
-          "date": "2026-12-25",
-          "id": "9a2d977585a6",
-          "key": "2026-12-25:9a2d977585a6",
-          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/nexu-io/opengame",
-          "publishedAt": "2026-12-25T02:50:37Z",
-          "category": "开源项目",
+          "date": "2026-12-26",
+          "id": "f8ebc24bc3e4",
+          "key": "2026-12-26:f8ebc24bc3e4",
+          "title": "Opus5.6到底多离谱？大模型终局之战！",
+          "summary": "Claude Opus5.6又杀回了世界第一，实际用起来真能吊打GPT 6.3Astra吗？这次我们拉上Gemini和DeepSeek，直接来一波硬核实测！从四大AI坦克大战，到复刻秦始皇陵，通过6大案例带大家看懂Opus5.6真实水平到底如何！",
+          "source": "bilibili",
+          "sourceName": "B 站热榜",
+          "url": "https://www.bilibili.com/video/BV1mKSbzvE5M",
+          "publishedAt": "2026-12-24T11:29:40.000Z",
+          "category": "模型发布",
           "tags": [
             "ai",
-            "claude",
-            "deepseek"
+            "大模型",
+            "gpt"
           ],
           "importance": 92,
           "editorNote": "",
@@ -61,20 +62,20 @@
           "correction": null
         },
         {
-          "date": "2026-12-25",
-          "id": "97c28dfefe84",
-          "key": "2026-12-25:97c28dfefe84",
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Ag…",
-          "summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 75570",
+          "date": "2026-12-26",
+          "id": "9a2d977585a6",
+          "key": "2026-12-26:9a2d977585a6",
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
           "source": "github",
           "sourceName": "GitHub 新项目",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "publishedAt": "2026-12-24T19:10:15Z",
+          "url": "https://github.com/nexu-io/opengame",
+          "publishedAt": "2026-12-26T02:42:11Z",
           "category": "开源项目",
           "tags": [
+            "ai",
             "claude",
-            "deepseek",
-            "agent"
+            "deepseek"
           ],
           "importance": 90,
           "editorNote": "",
@@ -105,20 +106,20 @@
           "correction": null
         },
         {
-          "date": "2026-12-25",
-          "id": "e8bb9b5c5c77",
-          "key": "2026-12-25:e8bb9b5c5c77",
-          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
-          "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
+          "date": "2026-12-26",
+          "id": "e2820020cd6d",
+          "key": "2026-12-26:e2820020cd6d",
+          "title": "BerriAI/litellm · The fastest, litest AI Gateway. Rust core with Python S…",
+          "summary": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and…",
           "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/qybaihe/bla",
-          "publishedAt": "2026-12-24T15:22:20Z",
+          "sourceName": "GitHub 热榜",
+          "url": "https://github.com/BerriAI/litellm",
+          "publishedAt": "2026-12-26T02:42:50.461Z",
           "category": "开源项目",
           "tags": [
             "ai",
             "llm",
-            "agent"
+            "nvidia"
           ],
           "importance": 88,
           "editorNote": "",
@@ -127,15 +128,15 @@
           "correction": null
         },
         {
-          "date": "2026-12-25",
+          "date": "2026-12-26",
           "id": "a519f60a2170",
-          "key": "2026-12-25:a519f60a2170",
+          "key": "2026-12-26:a519f60a2170",
           "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
           "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
           "source": "github",
           "sourceName": "GitHub 新项目",
           "url": "https://github.com/alesha-pro/llm.asm",
-          "publishedAt": "2026-12-24T21:55:23Z",
+          "publishedAt": "2026-12-26T00:16:22Z",
           "category": "开源项目",
           "tags": [
             "ai",
@@ -149,15 +150,15 @@
           "correction": null
         },
         {
-          "date": "2026-12-25",
+          "date": "2026-12-26",
           "id": "e327d0bf7b2b",
-          "key": "2026-12-25:e327d0bf7b2b",
+          "key": "2026-12-26:e327d0bf7b2b",
           "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
-          "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 37626",
+          "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 38544",
           "source": "github",
           "sourceName": "GitHub 新项目",
           "url": "https://github.com/wrong-nebula/sculta",
-          "publishedAt": "2026-12-24T04:58:10Z",
+          "publishedAt": "2026-12-25T08:10:52Z",
           "category": "开源项目",
           "tags": [
             "ai",
@@ -975,66 +976,66 @@
   "trends": [
     {
       "topic": "ai",
-      "count": 96,
-      "previousCount": 86,
-      "change": 10,
-      "score": 202
+      "count": 99,
+      "previousCount": 83,
+      "change": 16,
+      "score": 214
     },
     {
       "topic": "agent",
       "count": 43,
-      "previousCount": 32,
-      "change": 11,
-      "score": 97
+      "previousCount": 33,
+      "change": 10,
+      "score": 96
     },
     {
       "topic": "claude",
-      "count": 30,
+      "count": 29,
       "previousCount": 15,
-      "change": 15,
-      "score": 75
+      "change": 14,
+      "score": 72
     },
     {
       "topic": "llm",
-      "count": 19,
+      "count": 22,
       "previousCount": 10,
-      "change": 9,
-      "score": 47
+      "change": 12,
+      "score": 56
     },
     {
       "topic": "openai",
-      "count": 15,
-      "previousCount": 4,
+      "count": 16,
+      "previousCount": 5,
       "change": 11,
-      "score": 41
+      "score": 43
     },
     {
       "topic": "gpt",
-      "count": 11,
+      "count": 12,
       "previousCount": 7,
-      "change": 4,
-      "score": 26
+      "change": 5,
+      "score": 29
     },
     {
       "topic": "anthropic",
-      "count": 7,
+      "count": 9,
       "previousCount": 0,
-      "change": 7,
-      "score": 21
+      "change": 9,
+      "score": 27
     },
     {
       "topic": "deepseek",
-      "count": 8,
-      "previousCount": 7,
-      "change": 1,
-      "score": 17
+      "count": 9,
+      "previousCount": 6,
+      "change": 3,
+      "score": 21
     },
     {
       "topic": "mcp",
-      "count": 8,
-      "previousCount": 9,
-      "change": -1,
-      "score": 16
+      "count": 9,
+      "previousCount": 8,
+      "change": 1,
+      "score": 19
     },
     {
       "topic": "qwen",
@@ -1044,18 +1045,25 @@
       "score": 15
     },
     {
+      "topic": "nvidia",
+      "count": 4,
+      "previousCount": 0,
+      "change": 4,
+      "score": 12
+    },
+    {
       "topic": "gemini",
-      "count": 7,
-      "previousCount": 7,
-      "change": 0,
-      "score": 14
+      "count": 5,
+      "previousCount": 8,
+      "change": -3,
+      "score": 10
     },
     {
       "topic": "大模型",
-      "count": 5,
-      "previousCount": 2,
-      "change": 3,
-      "score": 13
+      "count": 4,
+      "previousCount": 4,
+      "change": 0,
+      "score": 8
     },
     {
       "topic": "mistral",
@@ -1066,13 +1074,6 @@
     },
     {
       "topic": "英伟达",
-      "count": 2,
-      "previousCount": 1,
-      "change": 1,
-      "score": 5
-    },
-    {
-      "topic": "nvidia",
       "count": 2,
       "previousCount": 1,
       "change": 1,
@@ -1097,7 +1098,7 @@
       "sources": [
         "GitHub 新项目"
       ],
-      "heat": 1335,
+      "heat": 1417,
       "evidence": [
         {
           "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
@@ -1194,13 +1195,19 @@
           "url": "https://github.com/ccch1mneyyy/dsh-Go",
           "sourceName": "GitHub 新项目",
           "date": "2026-12-25"
+        },
+        {
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Ag…",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-26"
         }
       ],
       "context": {
         "firstSeenAt": "2026-12-07T03:55:56Z",
         "lastSeenAt": "2026-12-24T19:10:15Z",
         "sourceCount": 1,
-        "updateCount": 16
+        "updateCount": 17
       },
       "impact": [
         "采用成本与迁移",
@@ -1536,6 +1543,510 @@
             "agent"
           ],
           "importance": 90,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-26",
+          "id": "97c28dfefe84",
+          "key": "2026-12-26:97c28dfefe84",
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Ag…",
+          "summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 77841",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "publishedAt": "2026-12-24T19:10:15Z",
+          "category": "开源项目",
+          "tags": [
+            "claude",
+            "deepseek",
+            "agent"
+          ],
+          "importance": 79,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
+      "id": "a519f60a2170",
+      "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+      "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+      "firstSeenAt": "2026-12-08T19:26:15Z",
+      "lastSeenAt": "2026-12-26T00:16:22Z",
+      "sourceCount": 1,
+      "sources": [
+        "GitHub 新项目"
+      ],
+      "heat": 1399,
+      "evidence": [
+        {
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-26"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-08T19:26:15Z",
+        "lastSeenAt": "2026-12-26T00:16:22Z",
+        "sourceCount": 1,
+        "updateCount": 16
+      },
+      "impact": [
+        "采用成本与迁移",
+        "维护活跃度与社区"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "Release 与提交活跃度",
+        "真实采用案例"
+      ],
+      "items": [
+        {
+          "date": "2026-12-09",
+          "id": "a519f60a2170",
+          "key": "2026-12-09:a519f60a2170",
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "publishedAt": "2026-12-08T19:26:15Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "qwen"
+          ],
+          "importance": 81,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-11",
+          "id": "a519f60a2170",
+          "key": "2026-12-11:a519f60a2170",
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "publishedAt": "2026-12-10T17:46:27Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "qwen"
+          ],
+          "importance": 77,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-12",
+          "id": "a519f60a2170",
+          "key": "2026-12-12:a519f60a2170",
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "publishedAt": "2026-12-12T06:34:40Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "qwen"
+          ],
+          "importance": 83,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-13",
+          "id": "a519f60a2170",
+          "key": "2026-12-13:a519f60a2170",
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "publishedAt": "2026-12-13T06:28:08Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "qwen"
+          ],
+          "importance": 83,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-14",
+          "id": "a519f60a2170",
+          "key": "2026-12-14:a519f60a2170",
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "publishedAt": "2026-12-14T06:48:35Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "qwen"
+          ],
+          "importance": 85,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-16",
+          "id": "a519f60a2170",
+          "key": "2026-12-16:a519f60a2170",
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "publishedAt": "2026-12-16T07:18:42Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "qwen"
+          ],
+          "importance": 90,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-17",
+          "id": "a519f60a2170",
+          "key": "2026-12-17:a519f60a2170",
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "publishedAt": "2026-12-17T00:30:27Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "qwen"
+          ],
+          "importance": 92,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-18",
+          "id": "a519f60a2170",
+          "key": "2026-12-18:a519f60a2170",
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "publishedAt": "2026-12-17T18:41:58Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "qwen"
+          ],
+          "importance": 92,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-19",
+          "id": "a519f60a2170",
+          "key": "2026-12-19:a519f60a2170",
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "publishedAt": "2026-12-17T18:41:58Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "qwen"
+          ],
+          "importance": 72,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-20",
+          "id": "a519f60a2170",
+          "key": "2026-12-20:a519f60a2170",
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "publishedAt": "2026-12-19T19:35:55Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "qwen"
+          ],
+          "importance": 90,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-21",
+          "id": "a519f60a2170",
+          "key": "2026-12-21:a519f60a2170",
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "publishedAt": "2026-12-20T21:36:11Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "qwen"
+          ],
+          "importance": 88,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-22",
+          "id": "a519f60a2170",
+          "key": "2026-12-22:a519f60a2170",
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "publishedAt": "2026-12-22T03:34:05Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "qwen"
+          ],
+          "importance": 85,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-23",
+          "id": "a519f60a2170",
+          "key": "2026-12-23:a519f60a2170",
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "publishedAt": "2026-12-22T23:05:50Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "qwen"
+          ],
+          "importance": 81,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-24",
+          "id": "a519f60a2170",
+          "key": "2026-12-24:a519f60a2170",
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "publishedAt": "2026-12-23T21:52:29Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "qwen"
+          ],
+          "importance": 85,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-25",
+          "id": "a519f60a2170",
+          "key": "2026-12-25:a519f60a2170",
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "publishedAt": "2026-12-24T21:55:23Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "qwen"
+          ],
+          "importance": 85,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-26",
+          "id": "a519f60a2170",
+          "key": "2026-12-26:a519f60a2170",
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "publishedAt": "2026-12-26T00:16:22Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "qwen"
+          ],
+          "importance": 85,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -2010,470 +2521,16 @@
       ]
     },
     {
-      "id": "a519f60a2170",
-      "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-      "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
-      "firstSeenAt": "2026-12-08T19:26:15Z",
-      "lastSeenAt": "2026-12-24T21:55:23Z",
-      "sourceCount": 1,
-      "sources": [
-        "GitHub 新项目"
-      ],
-      "heat": 1311,
-      "evidence": [
-        {
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-09"
-        },
-        {
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-11"
-        },
-        {
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-12"
-        },
-        {
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-13"
-        },
-        {
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-14"
-        },
-        {
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-19"
-        },
-        {
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-20"
-        },
-        {
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-25"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-08T19:26:15Z",
-        "lastSeenAt": "2026-12-24T21:55:23Z",
-        "sourceCount": 1,
-        "updateCount": 15
-      },
-      "impact": [
-        "采用成本与迁移",
-        "维护活跃度与社区"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "Release 与提交活跃度",
-        "真实采用案例"
-      ],
-      "items": [
-        {
-          "date": "2026-12-09",
-          "id": "a519f60a2170",
-          "key": "2026-12-09:a519f60a2170",
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "publishedAt": "2026-12-08T19:26:15Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "qwen"
-          ],
-          "importance": 81,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-11",
-          "id": "a519f60a2170",
-          "key": "2026-12-11:a519f60a2170",
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "publishedAt": "2026-12-10T17:46:27Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "qwen"
-          ],
-          "importance": 77,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-12",
-          "id": "a519f60a2170",
-          "key": "2026-12-12:a519f60a2170",
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "publishedAt": "2026-12-12T06:34:40Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "qwen"
-          ],
-          "importance": 83,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-13",
-          "id": "a519f60a2170",
-          "key": "2026-12-13:a519f60a2170",
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "publishedAt": "2026-12-13T06:28:08Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "qwen"
-          ],
-          "importance": 83,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-14",
-          "id": "a519f60a2170",
-          "key": "2026-12-14:a519f60a2170",
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "publishedAt": "2026-12-14T06:48:35Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "qwen"
-          ],
-          "importance": 85,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-16",
-          "id": "a519f60a2170",
-          "key": "2026-12-16:a519f60a2170",
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "publishedAt": "2026-12-16T07:18:42Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "qwen"
-          ],
-          "importance": 90,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-17",
-          "id": "a519f60a2170",
-          "key": "2026-12-17:a519f60a2170",
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "publishedAt": "2026-12-17T00:30:27Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "qwen"
-          ],
-          "importance": 92,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-18",
-          "id": "a519f60a2170",
-          "key": "2026-12-18:a519f60a2170",
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "publishedAt": "2026-12-17T18:41:58Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "qwen"
-          ],
-          "importance": 92,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-19",
-          "id": "a519f60a2170",
-          "key": "2026-12-19:a519f60a2170",
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "publishedAt": "2026-12-17T18:41:58Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "qwen"
-          ],
-          "importance": 72,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-20",
-          "id": "a519f60a2170",
-          "key": "2026-12-20:a519f60a2170",
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "publishedAt": "2026-12-19T19:35:55Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "qwen"
-          ],
-          "importance": 90,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-21",
-          "id": "a519f60a2170",
-          "key": "2026-12-21:a519f60a2170",
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "publishedAt": "2026-12-20T21:36:11Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "qwen"
-          ],
-          "importance": 88,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-22",
-          "id": "a519f60a2170",
-          "key": "2026-12-22:a519f60a2170",
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "publishedAt": "2026-12-22T03:34:05Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "qwen"
-          ],
-          "importance": 85,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-23",
-          "id": "a519f60a2170",
-          "key": "2026-12-23:a519f60a2170",
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "publishedAt": "2026-12-22T23:05:50Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "qwen"
-          ],
-          "importance": 81,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-24",
-          "id": "a519f60a2170",
-          "key": "2026-12-24:a519f60a2170",
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "publishedAt": "2026-12-23T21:52:29Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "qwen"
-          ],
-          "importance": 85,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-25",
-          "id": "a519f60a2170",
-          "key": "2026-12-25:a519f60a2170",
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "publishedAt": "2026-12-24T21:55:23Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "qwen"
-          ],
-          "importance": 85,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
       "id": "d98472028de2",
       "title": "wrong-nebula/forma · A 1.2 MB pure-Rust rewrite of headless Blender built for A…",
       "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server · Rust · ★ 11471",
       "firstSeenAt": "2026-12-06T19:17:18Z",
-      "lastSeenAt": "2026-12-24T04:58:10Z",
+      "lastSeenAt": "2026-12-25T08:10:52Z",
       "sourceCount": 1,
       "sources": [
         "GitHub 新项目"
       ],
-      "heat": 1178,
+      "heat": 1264,
       "evidence": [
         {
           "title": "wrong-nebula/forma · A 1.2 MB pure-Rust rewrite of headless Blender built for A…",
@@ -2552,13 +2609,19 @@
           "url": "https://github.com/wrong-nebula/sculta",
           "sourceName": "GitHub 新项目",
           "date": "2026-12-25"
+        },
+        {
+          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-26"
         }
       ],
       "context": {
         "firstSeenAt": "2026-12-06T19:17:18Z",
-        "lastSeenAt": "2026-12-24T04:58:10Z",
+        "lastSeenAt": "2026-12-25T08:10:52Z",
         "sourceCount": 1,
-        "updateCount": 13
+        "updateCount": 14
       },
       "impact": [
         "采用成本与迁移",
@@ -2847,6 +2910,28 @@
           "sourceName": "GitHub 新项目",
           "url": "https://github.com/wrong-nebula/sculta",
           "publishedAt": "2026-12-24T04:58:10Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent",
+            "mcp"
+          ],
+          "importance": 83,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-26",
+          "id": "e327d0bf7b2b",
+          "key": "2026-12-26:e327d0bf7b2b",
+          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+          "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 38544",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "publishedAt": "2026-12-25T08:10:52Z",
           "category": "开源项目",
           "tags": [
             "ai",
@@ -3274,6 +3359,256 @@
       ]
     },
     {
+      "id": "b3e2e463e3f2",
+      "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 12122",
+      "firstSeenAt": "2026-12-16T09:47:55Z",
+      "lastSeenAt": "2026-12-25T15:41:19Z",
+      "sourceCount": 1,
+      "sources": [
+        "GitHub 新项目"
+      ],
+      "heat": 683,
+      "evidence": [
+        {
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-26"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-16T09:47:55Z",
+        "lastSeenAt": "2026-12-25T15:41:19Z",
+        "sourceCount": 1,
+        "updateCount": 8
+      },
+      "impact": [
+        "采用成本与迁移",
+        "维护活跃度与社区"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "Release 与提交活跃度",
+        "真实采用案例"
+      ],
+      "items": [
+        {
+          "date": "2026-12-16",
+          "id": "b3e2e463e3f2",
+          "key": "2026-12-16:b3e2e463e3f2",
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 12122",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "publishedAt": "2026-12-16T09:47:55Z",
+          "category": "开源项目",
+          "tags": [
+            "agent",
+            "openai"
+          ],
+          "importance": 88,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-17",
+          "id": "b3e2e463e3f2",
+          "key": "2026-12-17:b3e2e463e3f2",
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 19374",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "publishedAt": "2026-12-16T21:40:52Z",
+          "category": "开源项目",
+          "tags": [
+            "agent",
+            "openai"
+          ],
+          "importance": 88,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-18",
+          "id": "b3e2e463e3f2",
+          "key": "2026-12-18:b3e2e463e3f2",
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 26148",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "publishedAt": "2026-12-17T22:38:08Z",
+          "category": "开源项目",
+          "tags": [
+            "agent",
+            "openai"
+          ],
+          "importance": 90,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-19",
+          "id": "b3e2e463e3f2",
+          "key": "2026-12-19:b3e2e463e3f2",
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 30772",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "publishedAt": "2026-12-18T07:10:27Z",
+          "category": "开源项目",
+          "tags": [
+            "agent",
+            "openai"
+          ],
+          "importance": 81,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-23",
+          "id": "b3e2e463e3f2",
+          "key": "2026-12-23:b3e2e463e3f2",
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 40349",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "publishedAt": "2026-12-23T02:51:48Z",
+          "category": "开源项目",
+          "tags": [
+            "agent",
+            "openai"
+          ],
+          "importance": 79,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-24",
+          "id": "b3e2e463e3f2",
+          "key": "2026-12-24:b3e2e463e3f2",
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 41763",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "publishedAt": "2026-12-23T22:29:55Z",
+          "category": "开源项目",
+          "tags": [
+            "agent",
+            "openai"
+          ],
+          "importance": 83,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-25",
+          "id": "b3e2e463e3f2",
+          "key": "2026-12-25:b3e2e463e3f2",
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 42810",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "publishedAt": "2026-12-25T00:08:45Z",
+          "category": "开源项目",
+          "tags": [
+            "agent",
+            "openai"
+          ],
+          "importance": 81,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-26",
+          "id": "b3e2e463e3f2",
+          "key": "2026-12-26:b3e2e463e3f2",
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 43707",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "publishedAt": "2026-12-25T15:41:19Z",
+          "category": "开源项目",
+          "tags": [
+            "agent",
+            "openai"
+          ],
+          "importance": 72,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
       "id": "315b1944e606",
       "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
       "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. ·…",
@@ -3516,63 +3851,63 @@
       ]
     },
     {
-      "id": "b3e2e463e3f2",
-      "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
-      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 12122",
-      "firstSeenAt": "2026-12-16T09:47:55Z",
-      "lastSeenAt": "2026-12-25T00:08:45Z",
+      "id": "e8bb9b5c5c77",
+      "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+      "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
+      "firstSeenAt": "2026-12-14T05:49:37Z",
+      "lastSeenAt": "2026-12-24T15:22:20Z",
       "sourceCount": 1,
       "sources": [
         "GitHub 新项目"
       ],
-      "heat": 608,
+      "heat": 623,
       "evidence": [
         {
-          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
-          "url": "https://github.com/walidboulanouar/freefall",
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "url": "https://github.com/qybaihe/bla",
           "sourceName": "GitHub 新项目",
-          "date": "2026-12-16"
+          "date": "2026-12-14"
         },
         {
-          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
-          "url": "https://github.com/walidboulanouar/freefall",
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "url": "https://github.com/qybaihe/bla",
           "sourceName": "GitHub 新项目",
-          "date": "2026-12-17"
+          "date": "2026-12-21"
         },
         {
-          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
-          "url": "https://github.com/walidboulanouar/freefall",
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "url": "https://github.com/qybaihe/bla",
           "sourceName": "GitHub 新项目",
-          "date": "2026-12-18"
+          "date": "2026-12-22"
         },
         {
-          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
-          "url": "https://github.com/walidboulanouar/freefall",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-19"
-        },
-        {
-          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
-          "url": "https://github.com/walidboulanouar/freefall",
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "url": "https://github.com/qybaihe/bla",
           "sourceName": "GitHub 新项目",
           "date": "2026-12-23"
         },
         {
-          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
-          "url": "https://github.com/walidboulanouar/freefall",
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "url": "https://github.com/qybaihe/bla",
           "sourceName": "GitHub 新项目",
           "date": "2026-12-24"
         },
         {
-          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
-          "url": "https://github.com/walidboulanouar/freefall",
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "url": "https://github.com/qybaihe/bla",
           "sourceName": "GitHub 新项目",
           "date": "2026-12-25"
+        },
+        {
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "url": "https://github.com/qybaihe/bla",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-26"
         }
       ],
       "context": {
-        "firstSeenAt": "2026-12-16T09:47:55Z",
-        "lastSeenAt": "2026-12-25T00:08:45Z",
+        "firstSeenAt": "2026-12-14T05:49:37Z",
+        "lastSeenAt": "2026-12-24T15:22:20Z",
         "sourceCount": 1,
         "updateCount": 7
       },
@@ -3590,61 +3925,42 @@
       ],
       "items": [
         {
-          "date": "2026-12-16",
-          "id": "b3e2e463e3f2",
-          "key": "2026-12-16:b3e2e463e3f2",
-          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
-          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 12122",
+          "date": "2026-12-14",
+          "id": "e8bb9b5c5c77",
+          "key": "2026-12-14:e8bb9b5c5c77",
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
           "source": "github",
           "sourceName": "GitHub 新项目",
-          "url": "https://github.com/walidboulanouar/freefall",
-          "publishedAt": "2026-12-16T09:47:55Z",
+          "url": "https://github.com/qybaihe/bla",
+          "publishedAt": "2026-12-14T05:49:37Z",
           "category": "开源项目",
           "tags": [
-            "agent",
-            "openai"
+            "ai",
+            "llm",
+            "agent"
           ],
-          "importance": 88,
+          "importance": 92,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
           "correction": null
         },
         {
-          "date": "2026-12-17",
-          "id": "b3e2e463e3f2",
-          "key": "2026-12-17:b3e2e463e3f2",
-          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
-          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 19374",
+          "date": "2026-12-21",
+          "id": "e8bb9b5c5c77",
+          "key": "2026-12-21:e8bb9b5c5c77",
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
           "source": "github",
           "sourceName": "GitHub 新项目",
-          "url": "https://github.com/walidboulanouar/freefall",
-          "publishedAt": "2026-12-16T21:40:52Z",
+          "url": "https://github.com/qybaihe/bla",
+          "publishedAt": "2026-12-20T14:14:26Z",
           "category": "开源项目",
           "tags": [
-            "agent",
-            "openai"
-          ],
-          "importance": 88,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-18",
-          "id": "b3e2e463e3f2",
-          "key": "2026-12-18:b3e2e463e3f2",
-          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
-          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 26148",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/walidboulanouar/freefall",
-          "publishedAt": "2026-12-17T22:38:08Z",
-          "category": "开源项目",
-          "tags": [
-            "agent",
-            "openai"
+            "ai",
+            "llm",
+            "agent"
           ],
           "importance": 90,
           "editorNote": "",
@@ -3653,21 +3969,22 @@
           "correction": null
         },
         {
-          "date": "2026-12-19",
-          "id": "b3e2e463e3f2",
-          "key": "2026-12-19:b3e2e463e3f2",
-          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
-          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 30772",
+          "date": "2026-12-22",
+          "id": "e8bb9b5c5c77",
+          "key": "2026-12-22:e8bb9b5c5c77",
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
           "source": "github",
           "sourceName": "GitHub 新项目",
-          "url": "https://github.com/walidboulanouar/freefall",
-          "publishedAt": "2026-12-18T07:10:27Z",
+          "url": "https://github.com/qybaihe/bla",
+          "publishedAt": "2026-12-21T12:45:32Z",
           "category": "开源项目",
           "tags": [
-            "agent",
-            "openai"
+            "ai",
+            "llm",
+            "agent"
           ],
-          "importance": 81,
+          "importance": 88,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -3675,39 +3992,19 @@
         },
         {
           "date": "2026-12-23",
-          "id": "b3e2e463e3f2",
-          "key": "2026-12-23:b3e2e463e3f2",
-          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
-          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 40349",
+          "id": "e8bb9b5c5c77",
+          "key": "2026-12-23:e8bb9b5c5c77",
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
           "source": "github",
           "sourceName": "GitHub 新项目",
-          "url": "https://github.com/walidboulanouar/freefall",
-          "publishedAt": "2026-12-23T02:51:48Z",
+          "url": "https://github.com/qybaihe/bla",
+          "publishedAt": "2026-12-22T05:42:15Z",
           "category": "开源项目",
           "tags": [
-            "agent",
-            "openai"
-          ],
-          "importance": 79,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-24",
-          "id": "b3e2e463e3f2",
-          "key": "2026-12-24:b3e2e463e3f2",
-          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
-          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 41763",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/walidboulanouar/freefall",
-          "publishedAt": "2026-12-23T22:29:55Z",
-          "category": "开源项目",
-          "tags": [
-            "agent",
-            "openai"
+            "ai",
+            "llm",
+            "agent"
           ],
           "importance": 83,
           "editorNote": "",
@@ -3716,21 +4013,66 @@
           "correction": null
         },
         {
-          "date": "2026-12-25",
-          "id": "b3e2e463e3f2",
-          "key": "2026-12-25:b3e2e463e3f2",
-          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
-          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 42810",
+          "date": "2026-12-24",
+          "id": "e8bb9b5c5c77",
+          "key": "2026-12-24:e8bb9b5c5c77",
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
           "source": "github",
           "sourceName": "GitHub 新项目",
-          "url": "https://github.com/walidboulanouar/freefall",
-          "publishedAt": "2026-12-25T00:08:45Z",
+          "url": "https://github.com/qybaihe/bla",
+          "publishedAt": "2026-12-23T15:31:51Z",
           "category": "开源项目",
           "tags": [
-            "agent",
-            "openai"
+            "ai",
+            "llm",
+            "agent"
           ],
-          "importance": 81,
+          "importance": 90,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-25",
+          "id": "e8bb9b5c5c77",
+          "key": "2026-12-25:e8bb9b5c5c77",
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/qybaihe/bla",
+          "publishedAt": "2026-12-24T15:22:20Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "agent"
+          ],
+          "importance": 88,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-26",
+          "id": "e8bb9b5c5c77",
+          "key": "2026-12-26:e8bb9b5c5c77",
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/qybaihe/bla",
+          "publishedAt": "2026-12-24T15:22:20Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "agent"
+          ],
+          "importance": 74,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -3954,208 +4296,6 @@
             "mcp"
           ],
           "importance": 77,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
-      "id": "e8bb9b5c5c77",
-      "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
-      "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
-      "firstSeenAt": "2026-12-14T05:49:37Z",
-      "lastSeenAt": "2026-12-24T15:22:20Z",
-      "sourceCount": 1,
-      "sources": [
-        "GitHub 新项目"
-      ],
-      "heat": 546,
-      "evidence": [
-        {
-          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
-          "url": "https://github.com/qybaihe/bla",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-14"
-        },
-        {
-          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
-          "url": "https://github.com/qybaihe/bla",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
-          "url": "https://github.com/qybaihe/bla",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
-          "url": "https://github.com/qybaihe/bla",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
-          "url": "https://github.com/qybaihe/bla",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
-          "url": "https://github.com/qybaihe/bla",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-25"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-14T05:49:37Z",
-        "lastSeenAt": "2026-12-24T15:22:20Z",
-        "sourceCount": 1,
-        "updateCount": 6
-      },
-      "impact": [
-        "采用成本与迁移",
-        "维护活跃度与社区"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "Release 与提交活跃度",
-        "真实采用案例"
-      ],
-      "items": [
-        {
-          "date": "2026-12-14",
-          "id": "e8bb9b5c5c77",
-          "key": "2026-12-14:e8bb9b5c5c77",
-          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
-          "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/qybaihe/bla",
-          "publishedAt": "2026-12-14T05:49:37Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "agent"
-          ],
-          "importance": 92,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-21",
-          "id": "e8bb9b5c5c77",
-          "key": "2026-12-21:e8bb9b5c5c77",
-          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
-          "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/qybaihe/bla",
-          "publishedAt": "2026-12-20T14:14:26Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "agent"
-          ],
-          "importance": 90,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-22",
-          "id": "e8bb9b5c5c77",
-          "key": "2026-12-22:e8bb9b5c5c77",
-          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
-          "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/qybaihe/bla",
-          "publishedAt": "2026-12-21T12:45:32Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "agent"
-          ],
-          "importance": 88,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-23",
-          "id": "e8bb9b5c5c77",
-          "key": "2026-12-23:e8bb9b5c5c77",
-          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
-          "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/qybaihe/bla",
-          "publishedAt": "2026-12-22T05:42:15Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "agent"
-          ],
-          "importance": 83,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-24",
-          "id": "e8bb9b5c5c77",
-          "key": "2026-12-24:e8bb9b5c5c77",
-          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
-          "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/qybaihe/bla",
-          "publishedAt": "2026-12-23T15:31:51Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "agent"
-          ],
-          "importance": 90,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-25",
-          "id": "e8bb9b5c5c77",
-          "key": "2026-12-25:e8bb9b5c5c77",
-          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
-          "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/qybaihe/bla",
-          "publishedAt": "2026-12-24T15:22:20Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "agent"
-          ],
-          "importance": 88,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -4582,6 +4722,180 @@
       ]
     },
     {
+      "id": "9a2d977585a6",
+      "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+      "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
+      "firstSeenAt": "2026-12-11T11:44:46Z",
+      "lastSeenAt": "2026-12-26T02:42:11Z",
+      "sourceCount": 1,
+      "sources": [
+        "GitHub 新项目"
+      ],
+      "heat": 464,
+      "evidence": [
+        {
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "url": "https://github.com/nexu-io/opengame",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "url": "https://github.com/nexu-io/opengame",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "url": "https://github.com/nexu-io/opengame",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "url": "https://github.com/nexu-io/opengame",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "url": "https://github.com/nexu-io/opengame",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-26"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-11T11:44:46Z",
+        "lastSeenAt": "2026-12-26T02:42:11Z",
+        "sourceCount": 1,
+        "updateCount": 5
+      },
+      "impact": [
+        "采用成本与迁移",
+        "维护活跃度与社区"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "Release 与提交活跃度",
+        "真实采用案例"
+      ],
+      "items": [
+        {
+          "date": "2026-12-11",
+          "id": "9a2d977585a6",
+          "key": "2026-12-11:9a2d977585a6",
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/nexu-io/opengame",
+          "publishedAt": "2026-12-11T11:44:46Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "claude",
+            "deepseek"
+          ],
+          "importance": 90,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-12",
+          "id": "9a2d977585a6",
+          "key": "2026-12-12:9a2d977585a6",
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/nexu-io/opengame",
+          "publishedAt": "2026-12-12T12:01:50Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "claude",
+            "deepseek"
+          ],
+          "importance": 90,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-13",
+          "id": "9a2d977585a6",
+          "key": "2026-12-13:9a2d977585a6",
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/nexu-io/opengame",
+          "publishedAt": "2026-12-13T09:45:56Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "claude",
+            "deepseek"
+          ],
+          "importance": 90,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-25",
+          "id": "9a2d977585a6",
+          "key": "2026-12-25:9a2d977585a6",
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/nexu-io/opengame",
+          "publishedAt": "2026-12-25T02:50:37Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "claude",
+            "deepseek"
+          ],
+          "importance": 92,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-26",
+          "id": "9a2d977585a6",
+          "key": "2026-12-26:9a2d977585a6",
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/nexu-io/opengame",
+          "publishedAt": "2026-12-26T02:42:11Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "claude",
+            "deepseek"
+          ],
+          "importance": 90,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
       "id": "9082ea4d357e",
       "title": "开源 Agent 技能 geo-sleuth 可反查照片拍摄地",
       "summary": "项目以 OpenStreetMap 几何、海拔天际线、卫星影像与街景为线索推断照片拍摄地，并展示推理过程；兼容 Claude Code、Codex、Cursor、Gemini CLI 等编码 Agent。",
@@ -4925,152 +5239,6 @@
             "claude"
           ],
           "importance": 77,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
-      "id": "9a2d977585a6",
-      "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-      "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
-      "firstSeenAt": "2026-12-11T11:44:46Z",
-      "lastSeenAt": "2026-12-25T02:50:37Z",
-      "sourceCount": 1,
-      "sources": [
-        "GitHub 新项目"
-      ],
-      "heat": 371,
-      "evidence": [
-        {
-          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-          "url": "https://github.com/nexu-io/opengame",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-11"
-        },
-        {
-          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-          "url": "https://github.com/nexu-io/opengame",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-12"
-        },
-        {
-          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-          "url": "https://github.com/nexu-io/opengame",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-13"
-        },
-        {
-          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-          "url": "https://github.com/nexu-io/opengame",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-25"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-11T11:44:46Z",
-        "lastSeenAt": "2026-12-25T02:50:37Z",
-        "sourceCount": 1,
-        "updateCount": 4
-      },
-      "impact": [
-        "采用成本与迁移",
-        "维护活跃度与社区"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "Release 与提交活跃度",
-        "真实采用案例"
-      ],
-      "items": [
-        {
-          "date": "2026-12-11",
-          "id": "9a2d977585a6",
-          "key": "2026-12-11:9a2d977585a6",
-          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/nexu-io/opengame",
-          "publishedAt": "2026-12-11T11:44:46Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "claude",
-            "deepseek"
-          ],
-          "importance": 90,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-12",
-          "id": "9a2d977585a6",
-          "key": "2026-12-12:9a2d977585a6",
-          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/nexu-io/opengame",
-          "publishedAt": "2026-12-12T12:01:50Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "claude",
-            "deepseek"
-          ],
-          "importance": 90,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-13",
-          "id": "9a2d977585a6",
-          "key": "2026-12-13:9a2d977585a6",
-          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/nexu-io/opengame",
-          "publishedAt": "2026-12-13T09:45:56Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "claude",
-            "deepseek"
-          ],
-          "importance": 90,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-25",
-          "id": "9a2d977585a6",
-          "key": "2026-12-25:9a2d977585a6",
-          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/nexu-io/opengame",
-          "publishedAt": "2026-12-25T02:50:37Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "claude",
-            "deepseek"
-          ],
-          "importance": 92,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -5723,6 +5891,124 @@
       ]
     },
     {
+      "id": "f7cfdfd7bcc3",
+      "title": "alibaba/open-code-review · Secure, fast, efficient, battle-tested at Alibaba's…",
+      "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level commen…",
+      "firstSeenAt": "2026-12-24T02:59:10.965Z",
+      "lastSeenAt": "2026-12-26T02:42:50.461Z",
+      "sourceCount": 1,
+      "sources": [
+        "GitHub 热榜"
+      ],
+      "heat": 245,
+      "evidence": [
+        {
+          "title": "alibaba/open-code-review · Secure, fast, efficient, battle-tested at Alibaba's…",
+          "url": "https://github.com/alibaba/open-code-review",
+          "sourceName": "GitHub 热榜",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "alibaba/open-code-review · Secure, fast, efficient, battle-tested at Alibaba's…",
+          "url": "https://github.com/alibaba/open-code-review",
+          "sourceName": "GitHub 热榜",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "alibaba/open-code-review · Secure, fast, efficient, battle-tested at Alibaba's…",
+          "url": "https://github.com/alibaba/open-code-review",
+          "sourceName": "GitHub 热榜",
+          "date": "2026-12-26"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-24T02:59:10.965Z",
+        "lastSeenAt": "2026-12-26T02:42:50.461Z",
+        "sourceCount": 1,
+        "updateCount": 3
+      },
+      "impact": [
+        "采用成本与迁移",
+        "维护活跃度与社区"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "Release 与提交活跃度",
+        "真实采用案例"
+      ],
+      "items": [
+        {
+          "date": "2026-12-24",
+          "id": "f7cfdfd7bcc3",
+          "key": "2026-12-24:f7cfdfd7bcc3",
+          "title": "alibaba/open-code-review · Secure, fast, efficient, battle-tested at Alibaba's…",
+          "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level commen…",
+          "source": "github",
+          "sourceName": "GitHub 热榜",
+          "url": "https://github.com/alibaba/open-code-review",
+          "publishedAt": "2026-12-24T02:59:10.965Z",
+          "category": "开源项目",
+          "tags": [
+            "llm",
+            "agent",
+            "openai"
+          ],
+          "importance": 81,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-25",
+          "id": "f7cfdfd7bcc3",
+          "key": "2026-12-25:f7cfdfd7bcc3",
+          "title": "alibaba/open-code-review · Secure, fast, efficient, battle-tested at Alibaba's…",
+          "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level commen…",
+          "source": "github",
+          "sourceName": "GitHub 热榜",
+          "url": "https://github.com/alibaba/open-code-review",
+          "publishedAt": "2026-12-25T02:52:05.980Z",
+          "category": "开源项目",
+          "tags": [
+            "llm",
+            "agent",
+            "openai"
+          ],
+          "importance": 77,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-26",
+          "id": "f7cfdfd7bcc3",
+          "key": "2026-12-26:f7cfdfd7bcc3",
+          "title": "alibaba/open-code-review · Secure, fast, efficient, battle-tested at Alibaba's…",
+          "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level commen…",
+          "source": "github",
+          "sourceName": "GitHub 热榜",
+          "url": "https://github.com/alibaba/open-code-review",
+          "publishedAt": "2026-12-26T02:42:50.461Z",
+          "category": "开源项目",
+          "tags": [
+            "llm",
+            "agent",
+            "openai"
+          ],
+          "importance": 81,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
       "id": "f2155f2e5494",
       "title": "免登录免 Key 插件可调用 DeepSeek V4.1 等模型",
       "summary": "该项目称在 dsh 安装插件后无需登录、注册或填 API Key，即可不限量使用 DeepSeek V4.1 Flash、Kimi K3 等前沿模型。此类免费通道的稳定性与合规性存疑，建议谨慎。",
@@ -6203,6 +6489,131 @@
       ]
     },
     {
+      "id": "43d2fbf28dd4",
+      "title": "Carry：把各家 AI 对话存成本地 Markdown",
+      "summary": "Show HN 项目 Carry 可自动把 Gemini、ChatGPT、Claude、Grok 的对话保存为本地文件夹中的 Markdown，支持跨应用搜索与一键交接。",
+      "firstSeenAt": "2026-11-25T03:19:02Z",
+      "lastSeenAt": "2026-12-24T11:29:40.000Z",
+      "sourceCount": 4,
+      "sources": [
+        "Hacker News",
+        "GitHub 新项目",
+        "B 站搜索",
+        "B 站热榜"
+      ],
+      "heat": 218,
+      "evidence": [
+        {
+          "title": "Carry：把各家 AI 对话存成本地 Markdown",
+          "url": "https://carry.md/",
+          "sourceName": "Hacker News",
+          "date": "2026-11-26"
+        },
+        {
+          "title": "把4个顶流 AI 娘抓去玩俄罗斯轮盘赌！吹牛输了扣左轮，倒下还复活找我算账？",
+          "url": "https://www.bilibili.com/video/BV1ytUJzvE3i",
+          "sourceName": "B 站搜索",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "Opus5.6到底多离谱？大模型终局之战！",
+          "url": "https://www.bilibili.com/video/BV1mKSbzvE5M",
+          "sourceName": "B 站热榜",
+          "date": "2026-12-26"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-11-25T03:19:02Z",
+        "lastSeenAt": "2026-12-24T11:29:40.000Z",
+        "sourceCount": 4,
+        "updateCount": 3
+      },
+      "impact": [
+        "使用流程",
+        "商业化与合规",
+        "能力与基准变化"
+      ],
+      "judgment": {
+        "level": "multi-source",
+        "text": "多来源共同指向同一事件，细节仍以原始证据为准。"
+      },
+      "nextSignal": [
+        "真实用户反馈",
+        "定价、权限与合规说明",
+        "官方基准与模型卡"
+      ],
+      "items": [
+        {
+          "date": "2026-11-26",
+          "id": "43d2fbf28dd4",
+          "key": "2026-11-26:43d2fbf28dd4",
+          "title": "Carry：把各家 AI 对话存成本地 Markdown",
+          "summary": "Show HN 项目 Carry 可自动把 Gemini、ChatGPT、Claude、Grok 的对话保存为本地文件夹中的 Markdown，支持跨应用搜索与一键交接。",
+          "source": "hackernews",
+          "sourceName": "Hacker News",
+          "url": "https://carry.md/",
+          "publishedAt": "2026-11-25T03:19:02Z",
+          "category": "产品应用",
+          "tags": [
+            "对话存档",
+            "本地优先",
+            "Markdown"
+          ],
+          "importance": 57,
+          "editorNote": "数据自主可控，但依赖各站页面结构",
+          "alsoReportedBy": [
+            "GitHub 新项目"
+          ],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-20",
+          "id": "ece0a237d323",
+          "key": "2026-12-20:ece0a237d323",
+          "title": "把4个顶流 AI 娘抓去玩俄罗斯轮盘赌！吹牛输了扣左轮，倒下还复活找我算账？",
+          "summary": "凌晨三点测大模型测到破防，一个个装乖宝宝打太极。 干脆拉闸断网做成立体纸板，抓 GPT-6.3 Astra、Gemini 4 Carbon、Claude Fable 5.2、GLM-5.4 上桌玩《骗子酒馆》俄罗斯轮盘赌—— 桌上没有真实人类，吹牛输了直接扣六发左轮，反正是 AI 娘，真子弹打崩进程待会再重启，活到最…",
+          "source": "bilibili",
+          "sourceName": "B 站搜索",
+          "url": "https://www.bilibili.com/video/BV1ytUJzvE3i",
+          "publishedAt": "2026-12-20T01:34:48.000Z",
+          "category": "模型发布",
+          "tags": [
+            "ai",
+            "大模型",
+            "gpt"
+          ],
+          "importance": 63,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-26",
+          "id": "f8ebc24bc3e4",
+          "key": "2026-12-26:f8ebc24bc3e4",
+          "title": "Opus5.6到底多离谱？大模型终局之战！",
+          "summary": "Claude Opus5.6又杀回了世界第一，实际用起来真能吊打GPT 6.3Astra吗？这次我们拉上Gemini和DeepSeek，直接来一波硬核实测！从四大AI坦克大战，到复刻秦始皇陵，通过6大案例带大家看懂Opus5.6真实水平到底如何！",
+          "source": "bilibili",
+          "sourceName": "B 站热榜",
+          "url": "https://www.bilibili.com/video/BV1mKSbzvE5M",
+          "publishedAt": "2026-12-24T11:29:40.000Z",
+          "category": "模型发布",
+          "tags": [
+            "ai",
+            "大模型",
+            "gpt"
+          ],
+          "importance": 92,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
       "id": "7b480c91428f",
       "title": "Anthropic is speedrunning the \"trust\" problem",
       "summary": "Anthropic was once the golden child; the antithesis to OpenAI. I’ve read Empire of AI and the various literature that covered the infamous formation of OpenAI…",
@@ -6551,6 +6962,127 @@
       ]
     },
     {
+      "id": "60c0e7ed2f24",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professi…",
+      "firstSeenAt": "2026-12-21T19:00:00.000Z",
+      "lastSeenAt": "2026-12-25T15:34:21Z",
+      "sourceCount": 2,
+      "sources": [
+        "The Verge AI",
+        "Hacker News"
+      ],
+      "heat": 188,
+      "evidence": [
+        {
+          "title": "Anthropic debuts new models with controversial restrictions on AI research",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+          "sourceName": "The Verge AI",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "Anthropic debuts new models with controversial restrictions on AI research",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+          "sourceName": "The Verge AI",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+          "url": "https://news.ycombinator.com/item?id=51050528",
+          "sourceName": "Hacker News",
+          "date": "2026-12-26"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-21T19:00:00.000Z",
+        "lastSeenAt": "2026-12-25T15:34:21Z",
+        "sourceCount": 2,
+        "updateCount": 3
+      },
+      "impact": [
+        "能力与基准变化",
+        "开放方式与生态",
+        "使用流程"
+      ],
+      "judgment": {
+        "level": "multi-source",
+        "text": "多来源共同指向同一事件，细节仍以原始证据为准。"
+      },
+      "nextSignal": [
+        "官方基准与模型卡",
+        "价格、上下文与开放时间",
+        "真实用户反馈"
+      ],
+      "items": [
+        {
+          "date": "2026-12-22",
+          "id": "60c0e7ed2f24",
+          "key": "2026-12-22:60c0e7ed2f24",
+          "title": "Anthropic debuts new models with controversial restrictions on AI research",
+          "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professi…",
+          "source": "rss",
+          "sourceName": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+          "publishedAt": "2026-12-21T19:00:00.000Z",
+          "category": "模型发布",
+          "tags": [
+            "ai",
+            "claude",
+            "anthropic"
+          ],
+          "importance": 57,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-23",
+          "id": "60c0e7ed2f24",
+          "key": "2026-12-23:60c0e7ed2f24",
+          "title": "Anthropic debuts new models with controversial restrictions on AI research",
+          "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professi…",
+          "source": "rss",
+          "sourceName": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+          "publishedAt": "2026-12-21T19:00:00.000Z",
+          "category": "模型发布",
+          "tags": [
+            "ai",
+            "claude",
+            "anthropic"
+          ],
+          "importance": 57,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-26",
+          "id": "4f2ac1f04158",
+          "key": "2026-12-26:4f2ac1f04158",
+          "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+          "summary": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and c…",
+          "source": "hackernews",
+          "sourceName": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51050528",
+          "publishedAt": "2026-12-25T15:34:21Z",
+          "category": "产品应用",
+          "tags": [
+            "ai",
+            "claude",
+            "anthropic"
+          ],
+          "importance": 68,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
       "id": "cd3fdce6f705",
       "title": "女儿更新后变聪明了，聪明全用在偷看电视上【AI整活放映厅】",
       "summary": "视频内容仅供娱乐，不代表对任何AI产品的商业评价或技术评测。角色形象参考来自b站up： @ZipZipPipe @这个刀子真甜 updream是自己根据updream出的形象设计的 1214更新了，你用了吗？ 视频模型：seedance2.5 AI开支相当大，在此请求各位投币支持！您投的每个币都会变成算力积分，帮助提…",
@@ -6631,6 +7163,96 @@
             "算力"
           ],
           "importance": 81,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
+      "id": "e2820020cd6d",
+      "title": "BerriAI/litellm · The fastest, litest AI Gateway. Rust core with Python S…",
+      "summary": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and…",
+      "firstSeenAt": "2026-12-25T02:52:05.980Z",
+      "lastSeenAt": "2026-12-26T02:42:50.461Z",
+      "sourceCount": 1,
+      "sources": [
+        "GitHub 热榜"
+      ],
+      "heat": 170,
+      "evidence": [
+        {
+          "title": "BerriAI/litellm · The fastest, litest AI Gateway. Rust core with Python S…",
+          "url": "https://github.com/BerriAI/litellm",
+          "sourceName": "GitHub 热榜",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "BerriAI/litellm · The fastest, litest AI Gateway. Rust core with Python S…",
+          "url": "https://github.com/BerriAI/litellm",
+          "sourceName": "GitHub 热榜",
+          "date": "2026-12-26"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-25T02:52:05.980Z",
+        "lastSeenAt": "2026-12-26T02:42:50.461Z",
+        "sourceCount": 1,
+        "updateCount": 2
+      },
+      "impact": [
+        "采用成本与迁移",
+        "维护活跃度与社区"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "Release 与提交活跃度",
+        "真实采用案例"
+      ],
+      "items": [
+        {
+          "date": "2026-12-25",
+          "id": "e2820020cd6d",
+          "key": "2026-12-25:e2820020cd6d",
+          "title": "BerriAI/litellm · The fastest, litest AI Gateway. Rust core with Python S…",
+          "summary": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and…",
+          "source": "github",
+          "sourceName": "GitHub 热榜",
+          "url": "https://github.com/BerriAI/litellm",
+          "publishedAt": "2026-12-25T02:52:05.980Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "nvidia"
+          ],
+          "importance": 79,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-26",
+          "id": "e2820020cd6d",
+          "key": "2026-12-26:e2820020cd6d",
+          "title": "BerriAI/litellm · The fastest, litest AI Gateway. Rust core with Python S…",
+          "summary": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and…",
+          "source": "github",
+          "sourceName": "GitHub 热榜",
+          "url": "https://github.com/BerriAI/litellm",
+          "publishedAt": "2026-12-26T02:42:50.461Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "nvidia"
+          ],
+          "importance": 88,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -6841,96 +7463,6 @@
           ],
           "importance": 50,
           "editorNote": "适合作为本地部署的第一份清单",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
-      "id": "f7cfdfd7bcc3",
-      "title": "alibaba/open-code-review · Secure, fast, efficient, battle-tested at Alibaba's…",
-      "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level commen…",
-      "firstSeenAt": "2026-12-24T02:59:10.965Z",
-      "lastSeenAt": "2026-12-25T02:52:05.980Z",
-      "sourceCount": 1,
-      "sources": [
-        "GitHub 热榜"
-      ],
-      "heat": 161,
-      "evidence": [
-        {
-          "title": "alibaba/open-code-review · Secure, fast, efficient, battle-tested at Alibaba's…",
-          "url": "https://github.com/alibaba/open-code-review",
-          "sourceName": "GitHub 热榜",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "alibaba/open-code-review · Secure, fast, efficient, battle-tested at Alibaba's…",
-          "url": "https://github.com/alibaba/open-code-review",
-          "sourceName": "GitHub 热榜",
-          "date": "2026-12-25"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-24T02:59:10.965Z",
-        "lastSeenAt": "2026-12-25T02:52:05.980Z",
-        "sourceCount": 1,
-        "updateCount": 2
-      },
-      "impact": [
-        "采用成本与迁移",
-        "维护活跃度与社区"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "Release 与提交活跃度",
-        "真实采用案例"
-      ],
-      "items": [
-        {
-          "date": "2026-12-24",
-          "id": "f7cfdfd7bcc3",
-          "key": "2026-12-24:f7cfdfd7bcc3",
-          "title": "alibaba/open-code-review · Secure, fast, efficient, battle-tested at Alibaba's…",
-          "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level commen…",
-          "source": "github",
-          "sourceName": "GitHub 热榜",
-          "url": "https://github.com/alibaba/open-code-review",
-          "publishedAt": "2026-12-24T02:59:10.965Z",
-          "category": "开源项目",
-          "tags": [
-            "llm",
-            "agent",
-            "openai"
-          ],
-          "importance": 81,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-25",
-          "id": "f7cfdfd7bcc3",
-          "key": "2026-12-25:f7cfdfd7bcc3",
-          "title": "alibaba/open-code-review · Secure, fast, efficient, battle-tested at Alibaba's…",
-          "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level commen…",
-          "source": "github",
-          "sourceName": "GitHub 热榜",
-          "url": "https://github.com/alibaba/open-code-review",
-          "publishedAt": "2026-12-25T02:52:05.980Z",
-          "category": "开源项目",
-          "tags": [
-            "llm",
-            "agent",
-            "openai"
-          ],
-          "importance": 77,
-          "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
           "correction": null
@@ -7552,280 +8084,6 @@
           ],
           "importance": 63,
           "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
-      "id": "1555ed6bcb12",
-      "title": "MiniMind：两小时从零训练 64M 小模型",
-      "summary": "开源项目 MiniMind 提供完整流程，可在约两小时内从零训练出 64M 参数的小型语言模型，覆盖预训练到微调的主要环节，适合作为学习练手项目。项目今日新增约 727 星。",
-      "firstSeenAt": "2026-11-24T19:03:23.197Z",
-      "lastSeenAt": "2026-12-02T09:28:36.721Z",
-      "sourceCount": 1,
-      "sources": [
-        "GitHub 热榜"
-      ],
-      "heat": 150,
-      "evidence": [
-        {
-          "title": "MiniMind：两小时从零训练 64M 小模型",
-          "url": "https://github.com/jingyaogong/minimind",
-          "sourceName": "GitHub 热榜",
-          "date": "2026-11-25"
-        },
-        {
-          "title": "两小时从零训练 64M 大模型",
-          "url": "https://github.com/jingyaogong/minimind",
-          "sourceName": "GitHub 热榜",
-          "date": "2026-12-02"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-11-24T19:03:23.197Z",
-        "lastSeenAt": "2026-12-02T09:28:36.721Z",
-        "sourceCount": 1,
-        "updateCount": 2
-      },
-      "impact": [
-        "采用成本与迁移",
-        "维护活跃度与社区"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "Release 与提交活跃度",
-        "真实采用案例"
-      ],
-      "items": [
-        {
-          "date": "2026-11-25",
-          "id": "1555ed6bcb12",
-          "key": "2026-11-25:1555ed6bcb12",
-          "title": "MiniMind：两小时从零训练 64M 小模型",
-          "summary": "开源项目 MiniMind 提供完整流程，可在约两小时内从零训练出 64M 参数的小型语言模型，覆盖预训练到微调的主要环节，适合作为学习练手项目。项目今日新增约 727 星。",
-          "source": "github",
-          "sourceName": "GitHub 热榜",
-          "url": "https://github.com/jingyaogong/minimind",
-          "publishedAt": "2026-11-24T19:03:23.197Z",
-          "category": "开源项目",
-          "tags": [
-            "小模型",
-            "训练流程",
-            "开源"
-          ],
-          "importance": 64,
-          "editorNote": "入门练手成本低，但离实用模型尚远",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-02",
-          "id": "1555ed6bcb12",
-          "key": "2026-12-02:1555ed6bcb12",
-          "title": "两小时从零训练 64M 大模型",
-          "summary": "GitHub 项目 minimind 提供从零训练 64M 大模型的教程与代码，称两小时可完成；以 Python 实现，单日新增 699 star。",
-          "source": "github",
-          "sourceName": "GitHub 热榜",
-          "url": "https://github.com/jingyaogong/minimind",
-          "publishedAt": "2026-12-02T09:28:36.721Z",
-          "category": "开源项目",
-          "tags": [
-            "大模型",
-            "训练",
-            "开源"
-          ],
-          "importance": 83,
-          "editorNote": "适合教学练手，64M 模型能力有限。",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
-      "id": "84c5a9d9cc6c",
-      "title": "智谱发布 GLM-5.4：参数不变，循环层跑两遍",
-      "summary": "智谱推出 GLM-5.4，28 层循环跑两遍、参数未增加，官方称可对标两到三万亿参数模型；订阅额度升至 1.5 倍，支持看图写代码。公开跑分与 API、权重仍待安全评估。",
-      "firstSeenAt": "2026-11-23T23:53:33.000Z",
-      "lastSeenAt": "2026-12-02T08:24:05Z",
-      "sourceCount": 2,
-      "sources": [
-        "B 站搜索",
-        "Hacker News"
-      ],
-      "heat": 150,
-      "evidence": [
-        {
-          "title": "智谱发布 GLM-5.4：参数不变，循环层跑两遍",
-          "url": "https://www.bilibili.com/video/BV1VEydzCEu8",
-          "sourceName": "B 站搜索",
-          "date": "2026-11-24"
-        },
-        {
-          "title": "GLM-5.4 API 上线 Z.ai 平台",
-          "url": "https://docs.z.ai/guides/llm/glm-5.4",
-          "sourceName": "Hacker News",
-          "date": "2026-12-02"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-11-23T23:53:33.000Z",
-        "lastSeenAt": "2026-12-02T08:24:05Z",
-        "sourceCount": 2,
-        "updateCount": 2
-      },
-      "impact": [
-        "能力与基准变化",
-        "开放方式与生态"
-      ],
-      "judgment": {
-        "level": "unverified",
-        "text": "含未核实社交信号，结论需等待官方或媒体佐证。"
-      },
-      "nextSignal": [
-        "官方基准与模型卡",
-        "价格、上下文与开放时间"
-      ],
-      "items": [
-        {
-          "date": "2026-11-24",
-          "id": "84c5a9d9cc6c",
-          "key": "2026-11-24:84c5a9d9cc6c",
-          "title": "智谱发布 GLM-5.4：参数不变，循环层跑两遍",
-          "summary": "智谱推出 GLM-5.4，28 层循环跑两遍、参数未增加，官方称可对标两到三万亿参数模型；订阅额度升至 1.5 倍，支持看图写代码。公开跑分与 API、权重仍待安全评估。",
-          "source": "bilibili",
-          "sourceName": "B 站搜索",
-          "url": "https://www.bilibili.com/video/BV1VEydzCEu8",
-          "publishedAt": "2026-11-23T23:53:33.000Z",
-          "category": "模型发布",
-          "tags": [
-            "智谱",
-            "GLM-5.4",
-            "模型发布",
-            "待核实"
-          ],
-          "importance": 65,
-          "editorNote": "架构取巧待跑分验证，权重未放是硬伤",
-          "alsoReportedBy": [],
-          "unverified": true,
-          "correction": null
-        },
-        {
-          "date": "2026-12-02",
-          "id": "e83100c36b7a",
-          "key": "2026-12-02:e83100c36b7a",
-          "title": "GLM-5.4 API 上线 Z.ai 平台",
-          "summary": "智谱 GLM-5.4 的 API 已在 Z.ai API 平台开放调用，开发者可直接接入。官方暂未公布定价、上下文长度与基准成绩等细节。",
-          "source": "hackernews",
-          "sourceName": "Hacker News",
-          "url": "https://docs.z.ai/guides/llm/glm-5.4",
-          "publishedAt": "2026-12-02T08:24:05Z",
-          "category": "模型发布",
-          "tags": [
-            "GLM-5.4",
-            "智谱",
-            "API"
-          ],
-          "importance": 82,
-          "editorNote": "版本号跳得快，能力与价格仍待官方披露",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
-      "id": "b145c01d75a1",
-      "title": "谷歌开源 Agent 软件设计与评审插件",
-      "summary": "谷歌在 GitHub 开源 elephant-goldfish-model，用 Agent 辅助软件设计与评审，以 Python 实现，已获约 2.2 万星标。候选信息有限，具体能力待文档确认。",
-      "firstSeenAt": "2026-11-23T19:10:30Z",
-      "lastSeenAt": "2026-11-25T16:52:54Z",
-      "sourceCount": 1,
-      "sources": [
-        "GitHub 新项目"
-      ],
-      "heat": 149,
-      "evidence": [
-        {
-          "title": "谷歌开源 Agent 软件设计与评审插件",
-          "url": "https://github.com/google/elephant-goldfish-model",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-11-24"
-        },
-        {
-          "title": "谷歌开源 Agent 软件设计评审插件",
-          "url": "https://github.com/google/elephant-goldfish-model",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-11-26"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-11-23T19:10:30Z",
-        "lastSeenAt": "2026-11-25T16:52:54Z",
-        "sourceCount": 1,
-        "updateCount": 2
-      },
-      "impact": [
-        "开发与协作流程",
-        "权限、可靠性与成本",
-        "采用成本与迁移"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "真实任务成功率",
-        "权限边界与人工接管机制",
-        "Release 与提交活跃度"
-      ],
-      "items": [
-        {
-          "date": "2026-11-24",
-          "id": "b145c01d75a1",
-          "key": "2026-11-24:b145c01d75a1",
-          "title": "谷歌开源 Agent 软件设计与评审插件",
-          "summary": "谷歌在 GitHub 开源 elephant-goldfish-model，用 Agent 辅助软件设计与评审，以 Python 实现，已获约 2.2 万星标。候选信息有限，具体能力待文档确认。",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/google/elephant-goldfish-model",
-          "publishedAt": "2026-11-23T19:10:30Z",
-          "category": "智能体",
-          "tags": [
-            "谷歌",
-            "Agent",
-            "代码评审"
-          ],
-          "importance": 70,
-          "editorNote": "大厂出手的 Agent 工作流插件",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-11-26",
-          "id": "b145c01d75a1",
-          "key": "2026-11-26:b145c01d75a1",
-          "title": "谷歌开源 Agent 软件设计评审插件",
-          "summary": "谷歌开源 elephant-goldfish-model 插件，用 Agent 辅助软件设计与评审，Python 实现，GitHub 星标约 2.3 万。",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/google/elephant-goldfish-model",
-          "publishedAt": "2026-11-25T16:52:54Z",
-          "category": "开源项目",
-          "tags": [
-            "Google",
-            "Agent",
-            "软件工程"
-          ],
-          "importance": 76,
-          "editorNote": "大厂出手做 Agent 工程化，值得一看",
           "alsoReportedBy": [],
           "unverified": false,
           "correction": null
