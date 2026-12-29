@@ -1,0 +1,376 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T04:31:38.542Z",
+  "generatedBy": "fallback",
+  "model": "auto-extract",
+  "headline": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Ag…",
+  "overview": "编辑模型本次不可用（未配置 LLM_API_KEY）。以下按热度与时效排序，保留原始标题与摘要，仅作速览；下一期会自动恢复为完整日报。",
+  "topStoryIds": [
+    "97c28dfefe84",
+    "9a2d977585a6",
+    "e327d0bf7b2b"
+  ],
+  "items": [
+    {
+      "id": "97c28dfefe84",
+      "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Ag…",
+      "originalTitle": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Age…",
+      "summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 83666",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "publishedAt": "2026-12-29T04:09:02Z",
+      "tags": [
+        "claude",
+        "deepseek",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 92,
+      "heat": 83666,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "9a2d977585a6",
+      "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+      "originalTitle": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+      "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/nexu-io/opengame",
+      "publishedAt": "2026-12-29T04:30:22Z",
+      "tags": [
+        "ai",
+        "claude",
+        "deepseek"
+      ],
+      "category": "开源项目",
+      "importance": 90,
+      "heat": 7979,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "e327d0bf7b2b",
+      "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+      "originalTitle": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an ind…",
+      "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 41335",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "publishedAt": "2026-12-29T04:18:26Z",
+      "tags": [
+        "ai",
+        "agent",
+        "mcp"
+      ],
+      "category": "开源项目",
+      "importance": 88,
+      "heat": 41335,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "8abd18d318e8",
+      "title": "yushui2022/Moltskin-Browser · Open-source anti-detect fingerprint browser built…",
+      "originalTitle": "yushui2022/Moltskin-Browser · Open-source anti-detect fingerprint browser built on pa…",
+      "summary": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravit…",
+      "source": "github",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "publishedAt": "2026-12-29T04:31:35.147Z",
+      "tags": [
+        "ai",
+        "gpt",
+        "claude"
+      ],
+      "category": "开源项目",
+      "importance": 85,
+      "heat": 532,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "caeaeb45ee9a",
+      "title": "PopostAI/popost · Remake viral videos and image posts with AI agents. Turn li…",
+      "originalTitle": "PopostAI/popost · Remake viral videos and image posts with AI agents. Turn li…",
+      "summary": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templ…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/PopostAI/popost",
+      "publishedAt": "2026-12-29T02:16:55Z",
+      "tags": [
+        "ai",
+        "claude",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 83,
+      "heat": 12485,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "a519f60a2170",
+      "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+      "originalTitle": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self…",
+      "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "publishedAt": "2026-12-29T03:42:18Z",
+      "tags": [
+        "ai",
+        "llm",
+        "qwen"
+      ],
+      "category": "开源项目",
+      "importance": 81,
+      "heat": 9827,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "e8bb9b5c5c77",
+      "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+      "originalTitle": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+      "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/qybaihe/bla",
+      "publishedAt": "2026-12-28T06:28:46Z",
+      "tags": [
+        "ai",
+        "llm",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 79,
+      "heat": 9392,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "eee670ff039c",
+      "title": "史上最酷的终末地基建！以自动控制诠释何为基建深度！武陵最高产能！",
+      "originalTitle": "史上最酷的终末地基建！以自动控制诠释何为基建深度！武陵最高产能！",
+      "summary": "华而不实的蓝图——那我华到这种程度你不是炸了：）） 参与制作（碳基在前硅基在后，字母顺序排序）： 蓝图：13x286 bear Bronser c Cipolla_ 东弓 赫塔 jnk 蓝海露花_kokobird 陆陆hy 君 软柠 斯改 ssnighter 无辜 言 Gemini_Neon 视频：Bronser 侃…",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1qc2Ez7E53",
+      "publishedAt": "2026-12-27T15:00:18.000Z",
+      "tags": [
+        "gpt",
+        "gemini",
+        "deepseek"
+      ],
+      "category": "产品应用",
+      "importance": 77,
+      "heat": 778521,
+      "thumbnail": "https://i2.hdslb.com/bfs/archive/755b8886cbacff53ae79f61c82629d83afc1d778.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "e883cd5e8bf6",
+      "title": "换了人间！中国将以怎样的姿态迎接2027？【2026年终回顾】｜存档2026",
+      "originalTitle": "换了人间！中国将以怎样的姿态迎接2027？【2026年终回顾】｜存档2026",
+      "summary": "本期视频提及的事件以及信息来源如下： 《被美军抓走的委总统马杜罗已抵达纽约州》，新华网，2026-01-04 《哈梅内伊身亡 伊朗宣布40天全国哀悼》，新华网，2026-03-01 《焦点丨从跟风“养虾”到理性选择：AI 智能体该怎么用》，新华网，2026-04-03 《两会受权发布丨第十四届全国人民代表大会第四次会…",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV17y1ZztEJF",
+      "publishedAt": "2026-12-28T09:55:00.000Z",
+      "tags": [
+        "ai",
+        "智能体"
+      ],
+      "category": "模型发布",
+      "importance": 74,
+      "heat": 489773,
+      "thumbnail": "https://i1.hdslb.com/bfs/archive/31c8272bd0dcc829dc7040514850862c78a06780.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "b3e2e463e3f2",
+      "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+      "originalTitle": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Talk, it…",
+      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 46407",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "publishedAt": "2026-12-29T00:24:18Z",
+      "tags": [
+        "agent",
+        "openai"
+      ],
+      "category": "开源项目",
+      "importance": 72,
+      "heat": 46407,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "2bec48b9a866",
+      "title": "谁是最绿茶的AI？5个AI娘互相挖墙脚，看看谁更卑女！【牢大法庭21】",
+      "originalTitle": "谁是最绿茶的AI？5个AI娘互相挖墙脚，看看谁更卑女！【牢大法庭21】",
+      "summary": "肥鱼在升级到1214后，这一期小法庭表现还算不错，终于不用重ROLL那么多次了，不过在下一期偏向悬疑的故事接龙里（可能是下一期），表现还是区（小模型的问题），至于GROK小姐则是一如既往地惊天一条。这一期整体发挥其实比往期好，大部分重ROLL都是因为有几个AI撞了策略。因为OAI改了生图计费，题目图是用大香蕉做的，不…",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1rLS4zDEDK",
+      "publishedAt": "2026-12-26T02:00:00.000Z",
+      "tags": [
+        "ai",
+        "gpt",
+        "deepseek"
+      ],
+      "category": "模型发布",
+      "importance": 70,
+      "heat": 829745,
+      "thumbnail": "https://i1.hdslb.com/bfs/archive/700abb92510401f83d05118a0a62b0b4bb08ecdb.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "d8f1b3f84391",
+      "title": "我把千问大小姐做到了MC里",
+      "originalTitle": "我把千问大小姐做到了MC里",
+      "summary": "模组制作：@老丹Daniel",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1GV1ZzUEDn",
+      "publishedAt": "2026-12-28T10:38:05.000Z",
+      "tags": [
+        "千问"
+      ],
+      "category": "产品应用",
+      "importance": 68,
+      "heat": 1033471,
+      "thumbnail": "https://i1.hdslb.com/bfs/archive/e7f3e6c7832bc0d6f582e208b4c5438fc63d7ef4.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "56bbb72aef67",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "originalTitle": "Mistral AI discloses breach, asks users to rotate credentials",
+      "summary": "Mistral AI discloses breach, asks users to rotate credentials",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
+      "publishedAt": "2026-12-28T18:06:20Z",
+      "tags": [
+        "ai",
+        "mistral"
+      ],
+      "category": "产品应用",
+      "importance": 66,
+      "heat": 153,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "c47fdff204bd",
+      "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+      "originalTitle": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+      "summary": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
+      "publishedAt": "2026-12-28T20:15:36Z",
+      "tags": [
+        "ai",
+        "llm"
+      ],
+      "category": "产品应用",
+      "importance": 63,
+      "heat": 34,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "fc4b1a397af4",
+      "title": "SomebodyGPT – Humans Replace AI",
+      "originalTitle": "SomebodyGPT – Humans Replace AI",
+      "summary": "SomebodyGPT – Humans Replace AI",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://somebodygpt.com/",
+      "publishedAt": "2026-12-28T12:39:41Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 61,
+      "heat": 385,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "85c63f7564c7",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "originalTitle": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay compet…",
+      "source": "rss",
+      "sourceName": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
+      "publishedAt": "2026-12-28T20:33:01.000Z",
+      "tags": [
+        "ai",
+        "openai",
+        "anthropic"
+      ],
+      "category": "开源项目",
+      "importance": 59,
+      "heat": 0,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "0afbe81ea15b",
+      "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+      "originalTitle": "20%任务吃掉80%Token预算！大模型算账指南来了",
+      "summary": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
+      "source": "rss",
+      "sourceName": "量子位",
+      "url": "https://www.qbitai.com/2026/12/519889.html",
+      "publishedAt": "2026-12-28T02:58:09.000Z",
+      "tags": [
+        "ai",
+        "大模型"
+      ],
+      "category": "模型发布",
+      "importance": 57,
+      "heat": 0,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "c9f18b4d6afc",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "originalTitle": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defe…",
+      "source": "rss",
+      "sourceName": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+      "publishedAt": "2026-12-28T22:30:28.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 55,
+      "heat": 0,
+      "thumbnail": null,
+      "editorNote": ""
+    }
+  ],
+  "stats": {
+    "fetched": 168,
+    "selected": 18,
+    "sources": {
+      "GitHub 新项目": 7,
+      "GitHub 热榜": 1,
+      "B 站热榜": 4,
+      "Hacker News": 3,
+      "TechCrunch AI": 2,
+      "量子位": 1
+    }
+  }
+}
