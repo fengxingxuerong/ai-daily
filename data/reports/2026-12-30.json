@@ -1,0 +1,372 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T03:12:27.543Z",
+  "generatedBy": "fallback",
+  "model": "auto-extract",
+  "headline": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Ag…",
+  "overview": "编辑模型本次不可用（未配置 LLM_API_KEY）。以下按热度与时效排序，保留原始标题与摘要，仅作速览；下一期会自动恢复为完整日报。",
+  "topStoryIds": [
+    "97c28dfefe84",
+    "9a2d977585a6",
+    "e8bb9b5c5c77"
+  ],
+  "items": [
+    {
+      "id": "97c28dfefe84",
+      "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Ag…",
+      "originalTitle": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Age…",
+      "summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 84894",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "publishedAt": "2026-12-30T00:34:23Z",
+      "tags": [
+        "claude",
+        "deepseek",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 92,
+      "heat": 84894,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "9a2d977585a6",
+      "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+      "originalTitle": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+      "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/nexu-io/opengame",
+      "publishedAt": "2026-12-29T19:55:14Z",
+      "tags": [
+        "ai",
+        "claude",
+        "deepseek"
+      ],
+      "category": "开源项目",
+      "importance": 90,
+      "heat": 8068,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "e8bb9b5c5c77",
+      "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+      "originalTitle": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+      "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/qybaihe/bla",
+      "publishedAt": "2026-12-29T05:45:41Z",
+      "tags": [
+        "ai",
+        "llm",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 88,
+      "heat": 9417,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "e327d0bf7b2b",
+      "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+      "originalTitle": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an ind…",
+      "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 41967",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "publishedAt": "2026-12-29T09:22:53Z",
+      "tags": [
+        "ai",
+        "agent",
+        "mcp"
+      ],
+      "category": "开源项目",
+      "importance": 85,
+      "heat": 41967,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "b3e2e463e3f2",
+      "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+      "originalTitle": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Talk, it…",
+      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 47103",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "publishedAt": "2026-12-30T03:00:51Z",
+      "tags": [
+        "agent",
+        "openai"
+      ],
+      "category": "开源项目",
+      "importance": 83,
+      "heat": 47103,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "a519f60a2170",
+      "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+      "originalTitle": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self…",
+      "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "publishedAt": "2026-12-29T21:32:08Z",
+      "tags": [
+        "ai",
+        "llm",
+        "qwen"
+      ],
+      "category": "开源项目",
+      "importance": 81,
+      "heat": 9895,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "caeaeb45ee9a",
+      "title": "PopostAI/popost · Remake viral videos and image posts with AI agents. Turn li…",
+      "originalTitle": "PopostAI/popost · Remake viral videos and image posts with AI agents. Turn li…",
+      "summary": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templ…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/PopostAI/popost",
+      "publishedAt": "2026-12-29T16:20:17Z",
+      "tags": [
+        "ai",
+        "claude",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 79,
+      "heat": 13306,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "eee670ff039c",
+      "title": "史上最酷的终末地基建！以自动控制诠释何为基建深度！武陵最高产能！",
+      "originalTitle": "史上最酷的终末地基建！以自动控制诠释何为基建深度！武陵最高产能！",
+      "summary": "华而不实的蓝图——那我华到这种程度你不是炸了：）） 参与制作（碳基在前硅基在后，字母顺序排序）： 蓝图：13x286 bear Bronser c Cipolla_ 东弓 赫塔 jnk 蓝海露花_kokobird 陆陆hy 君 软柠 斯改 ssnighter 无辜 言 Gemini_Neon 视频：Bronser 侃…",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1qc2Ez7E53",
+      "publishedAt": "2026-12-27T15:00:18.000Z",
+      "tags": [
+        "gpt",
+        "gemini",
+        "deepseek"
+      ],
+      "category": "产品应用",
+      "importance": 77,
+      "heat": 1041113,
+      "thumbnail": "https://i2.hdslb.com/bfs/archive/755b8886cbacff53ae79f61c82629d83afc1d778.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "e883cd5e8bf6",
+      "title": "换了人间！中国将以怎样的姿态迎接2027？【2026年终回顾】｜存档2026",
+      "originalTitle": "换了人间！中国将以怎样的姿态迎接2027？【2026年终回顾】｜存档2026",
+      "summary": "本期视频提及的事件以及信息来源如下： 《被美军抓走的委总统马杜罗已抵达纽约州》，新华网，2026-01-04 《哈梅内伊身亡 伊朗宣布40天全国哀悼》，新华网，2026-03-01 《焦点丨从跟风“养虾”到理性选择：AI 智能体该怎么用》，新华网，2026-04-03 《两会受权发布丨第十四届全国人民代表大会第四次会…",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV17y1ZztEJF",
+      "publishedAt": "2026-12-28T09:55:00.000Z",
+      "tags": [
+        "ai",
+        "智能体"
+      ],
+      "category": "模型发布",
+      "importance": 74,
+      "heat": 764830,
+      "thumbnail": "https://i1.hdslb.com/bfs/archive/31c8272bd0dcc829dc7040514850862c78a06780.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "172a6b44cb32",
+      "title": "舌尖上的中庭【绯铃角魔篇】【AI全民制作人】",
+      "originalTitle": "舌尖上的中庭【绯铃角魔篇】【AI全民制作人】",
+      "summary": "舌尖上的中庭【绯铃角魔篇】[本作品由 LibTV 制作][本作品由@LibTV 制作] 听说每年春末，生活在高山牧场上的绯铃角魔，都会与漫山遍野的鲜花一同进入花期。她们所产的绯铃花蜜，仅仅一滴，便能让人的五感变得异常敏锐…… 咦？那位姑娘刚刚还在追蝴蝶，怎么一转眼就趴在花丛里吃起花来了？我们赶紧过去瞧瞧吧～",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1Xt2PzYEwc",
+      "publishedAt": "2026-12-29T04:29:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 72,
+      "heat": 634750,
+      "thumbnail": "https://i1.hdslb.com/bfs/archive/676507a405edfba632e0d5ee691c52e4158bd6f9.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "f1d229086fa4",
+      "title": "thisnick/agent-wechat · Open source WeChat client alternative for desktop, CLI,…",
+      "originalTitle": "thisnick/agent-wechat · Open source WeChat client alternative for desktop, CLI,…",
+      "summary": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端 · Rust · 今日 +1877 star",
+      "source": "github",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "publishedAt": "2026-12-30T03:12:25.035Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 70,
+      "heat": 1877,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "949ff073816e",
+      "title": "异世界万族风情录-绯角魔族·下【AI全民制作人】",
+      "originalTitle": "异世界万族风情录-绯角魔族·下【AI全民制作人】",
+      "summary": "如果喜欢这部剧，还请观众姥爷们多多关注、投币，每一枚投币都会成为up更新的动力。 1枚硬币=30积分，只要485积分就可以生成1秒1080p视频。 所有角色图，场景图提示词以及视频生成提示词，都可以加主页催更群获取。 「本期视频由updream制作」 updream传送门：https://www.updream.cn…",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1sF2PzQEf2",
+      "publishedAt": "2026-12-29T03:00:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "模型发布",
+      "importance": 68,
+      "heat": 307898,
+      "thumbnail": "https://i0.hdslb.com/bfs/archive/a90bbc6d9276e0f2e21d38d71be40d8aa10e1b42.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "123f8b6c96a2",
+      "title": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
+      "originalTitle": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
+      "summary": "Top 10 trending stories on Hacker News in 24 hours are about AI, and 6 out of 10 are Anthropic and Claude. Conversation is not about AI innovation, but about p…",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51109643",
+      "publishedAt": "2026-12-29T20:40:52Z",
+      "tags": [
+        "ai",
+        "claude",
+        "anthropic"
+      ],
+      "category": "开源项目",
+      "importance": 66,
+      "heat": 55,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "fb41ddef8d02",
+      "title": "易烊千玺说上千问给新年开好头",
+      "originalTitle": "易烊千玺说上千问给新年开好头",
+      "summary": "易烊千玺说上千问给新年开好头",
+      "source": "weibo",
+      "sourceName": "微博热搜",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%98%93%E7%83%8A%E5%8D%83%E7%8E%BA%E8%AF%B4%E4%B8%8A%E5%8D%83%E9%97%AE%E7%BB%99%E6%96%B0%E5%B9%B4%E5%BC%80%E5%A5%BD%E5%A4%B4%23",
+      "publishedAt": null,
+      "tags": [
+        "千问"
+      ],
+      "category": "产品应用",
+      "importance": 63,
+      "heat": 1854329,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "9705894cc88f",
+      "title": "Ask HN: What is the end game of AI?",
+      "originalTitle": "Ask HN: What is the end game of AI?",
+      "summary": "It seems that as AI models get better, they can do more and more work without human intervention. Right now AI models are used as question-answering assistants…",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51108165",
+      "publishedAt": "2026-12-29T18:59:30Z",
+      "tags": [
+        "ai",
+        "openai"
+      ],
+      "category": "产品应用",
+      "importance": 61,
+      "heat": 59,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "e3cc0b448d55",
+      "title": "内娱拍不出的上位感AI短剧给了",
+      "originalTitle": "内娱拍不出的上位感AI短剧给了",
+      "summary": "内娱拍不出的上位感AI短剧给了",
+      "source": "weibo",
+      "sourceName": "微博热搜",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%86%85%E5%A8%B1%E6%8B%8D%E4%B8%8D%E5%87%BA%E7%9A%84%E4%B8%8A%E4%BD%8D%E6%84%9FAI%E7%9F%AD%E5%89%A7%E7%BB%99%E4%BA%86%23",
+      "publishedAt": null,
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 59,
+      "heat": 239094,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "cd103dbeb6bf",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "originalTitle": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "summary": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "publishedAt": "2026-12-29T11:37:46Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 57,
+      "heat": 698,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "55697b2014a8",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "originalTitle": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "source": "rss",
+      "sourceName": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+      "publishedAt": "2026-12-29T16:05:00.000Z",
+      "tags": [
+        "ai",
+        "nvidia"
+      ],
+      "category": "硬件算力",
+      "importance": 55,
+      "heat": 0,
+      "thumbnail": null,
+      "editorNote": ""
+    }
+  ],
+  "stats": {
+    "fetched": 171,
+    "selected": 18,
+    "sources": {
+      "GitHub 新项目": 7,
+      "B 站热榜": 4,
+      "GitHub 热榜": 1,
+      "Hacker News": 3,
+      "微博热搜": 2,
+      "TechCrunch AI": 1
+    }
+  }
+}
