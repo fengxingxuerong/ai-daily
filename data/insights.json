@@ -1,34 +1,35 @@
 {
-  "generatedAt": "2026-12-30T03:12:27.548Z",
+  "generatedAt": "2026-12-31T03:19:29.443Z",
   "weekly": [
     {
       "weekStart": "2026-12-28",
       "weekEnd": "2027-01-03",
-      "headline": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Ag…",
-      "overview": "本周收录 35 条去重资讯，主要集中在产品应用；以下按影响度选出最值得回看的条目。",
-      "itemCount": 35,
+      "headline": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+      "overview": "本周收录 42 条去重资讯，主要集中在产品应用；以下按影响度选出最值得回看的条目。",
+      "itemCount": 42,
       "categories": {
-        "产品应用": 15,
+        "产品应用": 20,
         "开源项目": 12,
-        "模型发布": 6,
-        "硬件算力": 2
+        "模型发布": 7,
+        "硬件算力": 2,
+        "研究论文": 1
       },
       "topItems": [
         {
-          "date": "2026-12-30",
-          "id": "97c28dfefe84",
-          "key": "2026-12-30:97c28dfefe84",
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Ag…",
-          "summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 84894",
+          "date": "2026-12-31",
+          "id": "9a2d977585a6",
+          "key": "2026-12-31:9a2d977585a6",
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
           "source": "github",
           "sourceName": "GitHub 新项目",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "publishedAt": "2026-12-30T00:34:23Z",
+          "url": "https://github.com/nexu-io/opengame",
+          "publishedAt": "2026-12-31T03:02:23Z",
           "category": "开源项目",
           "tags": [
+            "ai",
             "claude",
-            "deepseek",
-            "agent"
+            "deepseek"
           ],
           "importance": 92,
           "editorNote": "",
@@ -37,20 +38,20 @@
           "correction": null
         },
         {
-          "date": "2026-12-30",
-          "id": "9a2d977585a6",
-          "key": "2026-12-30:9a2d977585a6",
-          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
+          "date": "2026-12-31",
+          "id": "97c28dfefe84",
+          "key": "2026-12-31:97c28dfefe84",
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Ag…",
+          "summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 86200",
           "source": "github",
           "sourceName": "GitHub 新项目",
-          "url": "https://github.com/nexu-io/opengame",
-          "publishedAt": "2026-12-29T19:55:14Z",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "publishedAt": "2026-12-30T18:43:01Z",
           "category": "开源项目",
           "tags": [
-            "ai",
             "claude",
-            "deepseek"
+            "deepseek",
+            "agent"
           ],
           "importance": 90,
           "editorNote": "",
@@ -59,20 +60,20 @@
           "correction": null
         },
         {
-          "date": "2026-12-30",
-          "id": "e8bb9b5c5c77",
-          "key": "2026-12-30:e8bb9b5c5c77",
-          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
-          "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
+          "date": "2026-12-31",
+          "id": "8abd18d318e8",
+          "key": "2026-12-31:8abd18d318e8",
+          "title": "yushui2022/Moltskin-Browser · Open-source anti-detect fingerprint browser built…",
+          "summary": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravit…",
           "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/qybaihe/bla",
-          "publishedAt": "2026-12-29T05:45:41Z",
+          "sourceName": "GitHub 热榜",
+          "url": "https://github.com/yushui2022/Moltskin-Browser",
+          "publishedAt": "2026-12-31T03:19:28.235Z",
           "category": "开源项目",
           "tags": [
             "ai",
-            "llm",
-            "agent"
+            "gpt",
+            "claude"
           ],
           "importance": 88,
           "editorNote": "",
@@ -81,20 +82,20 @@
           "correction": null
         },
         {
-          "date": "2026-12-29",
-          "id": "8abd18d318e8",
-          "key": "2026-12-29:8abd18d318e8",
-          "title": "yushui2022/Moltskin-Browser · Open-source anti-detect fingerprint browser built…",
-          "summary": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravit…",
+          "date": "2026-12-31",
+          "id": "e8bb9b5c5c77",
+          "key": "2026-12-31:e8bb9b5c5c77",
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
           "source": "github",
-          "sourceName": "GitHub 热榜",
-          "url": "https://github.com/yushui2022/Moltskin-Browser",
-          "publishedAt": "2026-12-29T04:31:35.147Z",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/qybaihe/bla",
+          "publishedAt": "2026-12-30T17:13:30Z",
           "category": "开源项目",
           "tags": [
             "ai",
-            "gpt",
-            "claude"
+            "llm",
+            "agent"
           ],
           "importance": 85,
           "editorNote": "",
@@ -103,11 +104,76 @@
           "correction": null
         },
         {
-          "date": "2026-12-30",
+          "date": "2026-12-31",
+          "id": "a519f60a2170",
+          "key": "2026-12-31:a519f60a2170",
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "publishedAt": "2026-12-30T21:34:21Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "qwen"
+          ],
+          "importance": 83,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-31",
+          "id": "caeaeb45ee9a",
+          "key": "2026-12-31:caeaeb45ee9a",
+          "title": "PopostAI/popost · Remake viral videos and image posts with AI agents. Turn li…",
+          "summary": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templ…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/PopostAI/popost",
+          "publishedAt": "2026-12-30T13:19:36Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "claude",
+            "agent"
+          ],
+          "importance": 81,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-31",
+          "id": "b3e2e463e3f2",
+          "key": "2026-12-31:b3e2e463e3f2",
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 47819",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "publishedAt": "2026-12-30T17:25:09Z",
+          "category": "开源项目",
+          "tags": [
+            "agent",
+            "openai"
+          ],
+          "importance": 79,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-31",
           "id": "e327d0bf7b2b",
-          "key": "2026-12-30:e327d0bf7b2b",
+          "key": "2026-12-31:e327d0bf7b2b",
           "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
-          "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 41967",
+          "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 42622",
           "source": "github",
           "sourceName": "GitHub 新项目",
           "url": "https://github.com/wrong-nebula/sculta",
@@ -118,72 +184,7 @@
             "agent",
             "mcp"
           ],
-          "importance": 85,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-30",
-          "id": "b3e2e463e3f2",
-          "key": "2026-12-30:b3e2e463e3f2",
-          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
-          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 47103",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/walidboulanouar/freefall",
-          "publishedAt": "2026-12-30T03:00:51Z",
-          "category": "开源项目",
-          "tags": [
-            "agent",
-            "openai"
-          ],
-          "importance": 83,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-30",
-          "id": "a519f60a2170",
-          "key": "2026-12-30:a519f60a2170",
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "publishedAt": "2026-12-29T21:32:08Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "qwen"
-          ],
-          "importance": 81,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-30",
-          "id": "caeaeb45ee9a",
-          "key": "2026-12-30:caeaeb45ee9a",
-          "title": "PopostAI/popost · Remake viral videos and image posts with AI agents. Turn li…",
-          "summary": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templ…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/PopostAI/popost",
-          "publishedAt": "2026-12-29T16:20:17Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "claude",
-            "agent"
-          ],
-          "importance": 79,
+          "importance": 77,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -1168,52 +1169,59 @@
   "trends": [
     {
       "topic": "ai",
-      "count": 100,
-      "previousCount": 95,
-      "change": 5,
-      "score": 205
+      "count": 103,
+      "previousCount": 94,
+      "change": 9,
+      "score": 215
     },
     {
       "topic": "agent",
-      "count": 44,
-      "previousCount": 34,
-      "change": 10,
-      "score": 98
-    },
-    {
-      "topic": "llm",
-      "count": 25,
-      "previousCount": 13,
-      "change": 12,
-      "score": 62
-    },
-    {
-      "topic": "claude",
-      "count": 25,
-      "previousCount": 27,
-      "change": -2,
-      "score": 50
+      "count": 40,
+      "previousCount": 39,
+      "change": 1,
+      "score": 81
     },
     {
       "topic": "deepseek",
-      "count": 19,
+      "count": 21,
       "previousCount": 8,
-      "change": 11,
-      "score": 49
+      "change": 13,
+      "score": 55
     },
     {
-      "topic": "openai",
-      "count": 16,
-      "previousCount": 11,
-      "change": 5,
-      "score": 37
+      "topic": "llm",
+      "count": 23,
+      "previousCount": 16,
+      "change": 7,
+      "score": 53
+    },
+    {
+      "topic": "claude",
+      "count": 26,
+      "previousCount": 29,
+      "change": -3,
+      "score": 52
     },
     {
       "topic": "gpt",
-      "count": 13,
-      "previousCount": 12,
+      "count": 14,
+      "previousCount": 11,
+      "change": 3,
+      "score": 31
+    },
+    {
+      "topic": "openai",
+      "count": 14,
+      "previousCount": 13,
       "change": 1,
-      "score": 27
+      "score": 29
+    },
+    {
+      "topic": "anthropic",
+      "count": 8,
+      "previousCount": 6,
+      "change": 2,
+      "score": 18
     },
     {
       "topic": "nvidia",
@@ -1230,13 +1238,6 @@
       "score": 16
     },
     {
-      "topic": "anthropic",
-      "count": 7,
-      "previousCount": 5,
-      "change": 2,
-      "score": 16
-    },
-    {
       "topic": "qwen",
       "count": 7,
       "previousCount": 7,
@@ -1244,18 +1245,18 @@
       "score": 14
     },
     {
-      "topic": "智能体",
-      "count": 4,
-      "previousCount": 0,
-      "change": 4,
+      "topic": "gemini",
+      "count": 6,
+      "previousCount": 6,
+      "change": 0,
       "score": 12
     },
     {
-      "topic": "gemini",
-      "count": 5,
-      "previousCount": 8,
-      "change": -3,
-      "score": 10
+      "topic": "智能体",
+      "count": 4,
+      "previousCount": 1,
+      "change": 3,
+      "score": 11
     },
     {
       "topic": "千问",
@@ -1272,11 +1273,11 @@
       "score": 6
     },
     {
-      "topic": "mistral",
+      "topic": "大模型",
       "count": 2,
-      "previousCount": 1,
-      "change": 1,
-      "score": 5
+      "previousCount": 6,
+      "change": -4,
+      "score": 4
     }
   ],
   "events": [
@@ -1285,12 +1286,12 @@
       "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
       "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 39720",
       "firstSeenAt": "2026-12-07T03:55:56Z",
-      "lastSeenAt": "2026-12-30T00:34:23Z",
+      "lastSeenAt": "2026-12-30T18:43:01Z",
       "sourceCount": 1,
       "sources": [
         "GitHub 新项目"
       ],
-      "heat": 1789,
+      "heat": 1882,
       "evidence": [
         {
           "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
@@ -1417,13 +1418,19 @@
           "url": "https://github.com/ccch1mneyyy/dsh-Go",
           "sourceName": "GitHub 新项目",
           "date": "2026-12-30"
+        },
+        {
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Ag…",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-31"
         }
       ],
       "context": {
         "firstSeenAt": "2026-12-07T03:55:56Z",
-        "lastSeenAt": "2026-12-30T00:34:23Z",
+        "lastSeenAt": "2026-12-30T18:43:01Z",
         "sourceCount": 1,
-        "updateCount": 21
+        "updateCount": 22
       },
       "impact": [
         "采用成本与迁移",
@@ -1873,6 +1880,28 @@
           "alsoReportedBy": [],
           "unverified": false,
           "correction": null
+        },
+        {
+          "date": "2026-12-31",
+          "id": "97c28dfefe84",
+          "key": "2026-12-31:97c28dfefe84",
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Ag…",
+          "summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 86200",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "publishedAt": "2026-12-30T18:43:01Z",
+          "category": "开源项目",
+          "tags": [
+            "claude",
+            "deepseek",
+            "agent"
+          ],
+          "importance": 90,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
         }
       ]
     },
@@ -1881,12 +1910,12 @@
       "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
       "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
       "firstSeenAt": "2026-12-08T19:26:15Z",
-      "lastSeenAt": "2026-12-29T21:32:08Z",
+      "lastSeenAt": "2026-12-30T21:34:21Z",
       "sourceCount": 1,
       "sources": [
         "GitHub 新项目"
       ],
-      "heat": 1733,
+      "heat": 1819,
       "evidence": [
         {
           "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
@@ -2007,13 +2036,19 @@
           "url": "https://github.com/alesha-pro/llm.asm",
           "sourceName": "GitHub 新项目",
           "date": "2026-12-30"
+        },
+        {
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-31"
         }
       ],
       "context": {
         "firstSeenAt": "2026-12-08T19:26:15Z",
-        "lastSeenAt": "2026-12-29T21:32:08Z",
+        "lastSeenAt": "2026-12-30T21:34:21Z",
         "sourceCount": 1,
-        "updateCount": 20
+        "updateCount": 21
       },
       "impact": [
         "采用成本与迁移",
@@ -2467,6 +2502,28 @@
           "alsoReportedBy": [],
           "unverified": false,
           "correction": null
+        },
+        {
+          "date": "2026-12-31",
+          "id": "a519f60a2170",
+          "key": "2026-12-31:a519f60a2170",
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "publishedAt": "2026-12-30T21:34:21Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "qwen"
+          ],
+          "importance": 83,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
         }
       ]
     },
@@ -2480,7 +2537,7 @@
       "sources": [
         "GitHub 新项目"
       ],
-      "heat": 1602,
+      "heat": 1682,
       "evidence": [
         {
           "title": "wrong-nebula/forma · A 1.2 MB pure-Rust rewrite of headless Blender built for A…",
@@ -2589,13 +2646,19 @@
           "url": "https://github.com/wrong-nebula/sculta",
           "sourceName": "GitHub 新项目",
           "date": "2026-12-30"
+        },
+        {
+          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-31"
         }
       ],
       "context": {
         "firstSeenAt": "2026-12-06T19:17:18Z",
         "lastSeenAt": "2026-12-29T09:22:53Z",
         "sourceCount": 1,
-        "updateCount": 18
+        "updateCount": 19
       },
       "impact": [
         "采用成本与迁移",
@@ -3001,6 +3064,28 @@
             "mcp"
           ],
           "importance": 85,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-31",
+          "id": "e327d0bf7b2b",
+          "key": "2026-12-31:e327d0bf7b2b",
+          "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+          "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 42622",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "publishedAt": "2026-12-29T09:22:53Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent",
+            "mcp"
+          ],
+          "importance": 77,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -3891,12 +3976,12 @@
       "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
       "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 12122",
       "firstSeenAt": "2026-12-16T09:47:55Z",
-      "lastSeenAt": "2026-12-30T03:00:51Z",
+      "lastSeenAt": "2026-12-30T17:25:09Z",
       "sourceCount": 1,
       "sources": [
         "GitHub 新项目"
       ],
-      "heat": 1001,
+      "heat": 1083,
       "evidence": [
         {
           "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
@@ -3969,13 +4054,19 @@
           "url": "https://github.com/walidboulanouar/freefall",
           "sourceName": "GitHub 新项目",
           "date": "2026-12-30"
+        },
+        {
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-31"
         }
       ],
       "context": {
         "firstSeenAt": "2026-12-16T09:47:55Z",
-        "lastSeenAt": "2026-12-30T03:00:51Z",
+        "lastSeenAt": "2026-12-30T17:25:09Z",
         "sourceCount": 1,
-        "updateCount": 12
+        "updateCount": 13
       },
       "impact": [
         "采用成本与迁移",
@@ -4241,6 +4332,27 @@
           "alsoReportedBy": [],
           "unverified": false,
           "correction": null
+        },
+        {
+          "date": "2026-12-31",
+          "id": "b3e2e463e3f2",
+          "key": "2026-12-31:b3e2e463e3f2",
+          "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 47819",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "publishedAt": "2026-12-30T17:25:09Z",
+          "category": "开源项目",
+          "tags": [
+            "agent",
+            "openai"
+          ],
+          "importance": 79,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
         }
       ]
     },
@@ -4249,12 +4361,12 @@
       "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
       "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
       "firstSeenAt": "2026-12-14T05:49:37Z",
-      "lastSeenAt": "2026-12-29T05:45:41Z",
+      "lastSeenAt": "2026-12-30T17:13:30Z",
       "sourceCount": 1,
       "sources": [
         "GitHub 新项目"
       ],
-      "heat": 979,
+      "heat": 1067,
       "evidence": [
         {
           "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
@@ -4321,13 +4433,19 @@
           "url": "https://github.com/qybaihe/bla",
           "sourceName": "GitHub 新项目",
           "date": "2026-12-30"
+        },
+        {
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "url": "https://github.com/qybaihe/bla",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-31"
         }
       ],
       "context": {
         "firstSeenAt": "2026-12-14T05:49:37Z",
-        "lastSeenAt": "2026-12-29T05:45:41Z",
+        "lastSeenAt": "2026-12-30T17:13:30Z",
         "sourceCount": 1,
-        "updateCount": 11
+        "updateCount": 12
       },
       "impact": [
         "采用成本与迁移",
@@ -4583,6 +4701,28 @@
           "alsoReportedBy": [],
           "unverified": false,
           "correction": null
+        },
+        {
+          "date": "2026-12-31",
+          "id": "e8bb9b5c5c77",
+          "key": "2026-12-31:e8bb9b5c5c77",
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/qybaihe/bla",
+          "publishedAt": "2026-12-30T17:13:30Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "agent"
+          ],
+          "importance": 85,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
         }
       ]
     },
@@ -4591,12 +4731,12 @@
       "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
       "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
       "firstSeenAt": "2026-12-11T11:44:46Z",
-      "lastSeenAt": "2026-12-29T19:55:14Z",
+      "lastSeenAt": "2026-12-31T03:02:23Z",
       "sourceCount": 1,
       "sources": [
         "GitHub 新项目"
       ],
-      "heat": 836,
+      "heat": 931,
       "evidence": [
         {
           "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
@@ -4651,13 +4791,19 @@
           "url": "https://github.com/nexu-io/opengame",
           "sourceName": "GitHub 新项目",
           "date": "2026-12-30"
+        },
+        {
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "url": "https://github.com/nexu-io/opengame",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-31"
         }
       ],
       "context": {
         "firstSeenAt": "2026-12-11T11:44:46Z",
-        "lastSeenAt": "2026-12-29T19:55:14Z",
+        "lastSeenAt": "2026-12-31T03:02:23Z",
         "sourceCount": 1,
-        "updateCount": 9
+        "updateCount": 10
       },
       "impact": [
         "采用成本与迁移",
@@ -4865,6 +5011,28 @@
             "deepseek"
           ],
           "importance": 90,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-31",
+          "id": "9a2d977585a6",
+          "key": "2026-12-31:9a2d977585a6",
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/nexu-io/opengame",
+          "publishedAt": "2026-12-31T03:02:23Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "claude",
+            "deepseek"
+          ],
+          "importance": 92,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -5756,6 +5924,208 @@
       ]
     },
     {
+      "id": "caeaeb45ee9a",
+      "title": "PopostAI/popost · Remake viral videos and image posts with AI agents. Turn li…",
+      "summary": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templ…",
+      "firstSeenAt": "2026-12-22T13:42:02Z",
+      "lastSeenAt": "2026-12-30T13:19:36Z",
+      "sourceCount": 1,
+      "sources": [
+        "GitHub 新项目"
+      ],
+      "heat": 488,
+      "evidence": [
+        {
+          "title": "PopostAI/popost · Remake viral videos and image posts with AI agents. Turn li…",
+          "url": "https://github.com/PopostAI/popost",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "PopostAI/popost · Remake viral videos and image posts with AI agents. Turn li…",
+          "url": "https://github.com/PopostAI/popost",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "PopostAI/popost · Remake viral videos and image posts with AI agents. Turn li…",
+          "url": "https://github.com/PopostAI/popost",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "PopostAI/popost · Remake viral videos and image posts with AI agents. Turn li…",
+          "url": "https://github.com/PopostAI/popost",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "PopostAI/popost · Remake viral videos and image posts with AI agents. Turn li…",
+          "url": "https://github.com/PopostAI/popost",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "PopostAI/popost · Remake viral videos and image posts with AI agents. Turn li…",
+          "url": "https://github.com/PopostAI/popost",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-31"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-22T13:42:02Z",
+        "lastSeenAt": "2026-12-30T13:19:36Z",
+        "sourceCount": 1,
+        "updateCount": 6
+      },
+      "impact": [
+        "采用成本与迁移",
+        "维护活跃度与社区"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "Release 与提交活跃度",
+        "真实采用案例"
+      ],
+      "items": [
+        {
+          "date": "2026-12-23",
+          "id": "caeaeb45ee9a",
+          "key": "2026-12-23:caeaeb45ee9a",
+          "title": "PopostAI/popost · Remake viral videos and image posts with AI agents. Turn li…",
+          "summary": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templ…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/PopostAI/popost",
+          "publishedAt": "2026-12-22T13:42:02Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "claude",
+            "agent"
+          ],
+          "importance": 77,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-24",
+          "id": "caeaeb45ee9a",
+          "key": "2026-12-24:caeaeb45ee9a",
+          "title": "PopostAI/popost · Remake viral videos and image posts with AI agents. Turn li…",
+          "summary": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templ…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/PopostAI/popost",
+          "publishedAt": "2026-12-23T13:03:53Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "claude",
+            "agent"
+          ],
+          "importance": 79,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-28",
+          "id": "caeaeb45ee9a",
+          "key": "2026-12-28:caeaeb45ee9a",
+          "title": "PopostAI/popost · Remake viral videos and image posts with AI agents. Turn li…",
+          "summary": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templ…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/PopostAI/popost",
+          "publishedAt": "2026-12-27T05:15:09Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "claude",
+            "agent"
+          ],
+          "importance": 74,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-29",
+          "id": "caeaeb45ee9a",
+          "key": "2026-12-29:caeaeb45ee9a",
+          "title": "PopostAI/popost · Remake viral videos and image posts with AI agents. Turn li…",
+          "summary": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templ…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/PopostAI/popost",
+          "publishedAt": "2026-12-29T02:16:55Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "claude",
+            "agent"
+          ],
+          "importance": 83,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-30",
+          "id": "caeaeb45ee9a",
+          "key": "2026-12-30:caeaeb45ee9a",
+          "title": "PopostAI/popost · Remake viral videos and image posts with AI agents. Turn li…",
+          "summary": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templ…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/PopostAI/popost",
+          "publishedAt": "2026-12-29T16:20:17Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "claude",
+            "agent"
+          ],
+          "importance": 79,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-31",
+          "id": "caeaeb45ee9a",
+          "key": "2026-12-31:caeaeb45ee9a",
+          "title": "PopostAI/popost · Remake viral videos and image posts with AI agents. Turn li…",
+          "summary": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templ…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/PopostAI/popost",
+          "publishedAt": "2026-12-30T13:19:36Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "claude",
+            "agent"
+          ],
+          "importance": 81,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
       "id": "9082ea4d357e",
       "title": "开源 Agent 技能 geo-sleuth 可反查照片拍摄地",
       "summary": "项目以 OpenStreetMap 几何、海拔天际线、卫星影像与街景为线索推断照片拍摄地，并展示推理过程；兼容 Claude Code、Codex、Cursor、Gemini CLI 等编码 Agent。",
@@ -6107,53 +6477,252 @@
       ]
     },
     {
-      "id": "caeaeb45ee9a",
-      "title": "PopostAI/popost · Remake viral videos and image posts with AI agents. Turn li…",
-      "summary": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templ…",
-      "firstSeenAt": "2026-12-22T13:42:02Z",
-      "lastSeenAt": "2026-12-29T16:20:17Z",
-      "sourceCount": 1,
+      "id": "60c0e7ed2f24",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professi…",
+      "firstSeenAt": "2026-12-21T19:00:00.000Z",
+      "lastSeenAt": "2026-12-29T20:40:52Z",
+      "sourceCount": 2,
       "sources": [
-        "GitHub 新项目"
+        "The Verge AI",
+        "Hacker News"
       ],
-      "heat": 404,
+      "heat": 386,
       "evidence": [
         {
-          "title": "PopostAI/popost · Remake viral videos and image posts with AI agents. Turn li…",
-          "url": "https://github.com/PopostAI/popost",
-          "sourceName": "GitHub 新项目",
+          "title": "Anthropic debuts new models with controversial restrictions on AI research",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+          "sourceName": "The Verge AI",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "Anthropic debuts new models with controversial restrictions on AI research",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+          "sourceName": "The Verge AI",
           "date": "2026-12-23"
         },
         {
-          "title": "PopostAI/popost · Remake viral videos and image posts with AI agents. Turn li…",
-          "url": "https://github.com/PopostAI/popost",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-24"
+          "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+          "url": "https://news.ycombinator.com/item?id=51050528",
+          "sourceName": "Hacker News",
+          "date": "2026-12-26"
         },
         {
-          "title": "PopostAI/popost · Remake viral videos and image posts with AI agents. Turn li…",
-          "url": "https://github.com/PopostAI/popost",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-28"
+          "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+          "url": "https://news.ycombinator.com/item?id=51050528",
+          "sourceName": "Hacker News",
+          "date": "2026-12-27"
         },
         {
-          "title": "PopostAI/popost · Remake viral videos and image posts with AI agents. Turn li…",
-          "url": "https://github.com/PopostAI/popost",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-29"
-        },
-        {
-          "title": "PopostAI/popost · Remake viral videos and image posts with AI agents. Turn li…",
-          "url": "https://github.com/PopostAI/popost",
-          "sourceName": "GitHub 新项目",
+          "title": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
+          "url": "https://news.ycombinator.com/item?id=51109643",
+          "sourceName": "Hacker News",
           "date": "2026-12-30"
+        },
+        {
+          "title": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
+          "url": "https://news.ycombinator.com/item?id=51109643",
+          "sourceName": "Hacker News",
+          "date": "2026-12-31"
         }
       ],
       "context": {
-        "firstSeenAt": "2026-12-22T13:42:02Z",
-        "lastSeenAt": "2026-12-29T16:20:17Z",
+        "firstSeenAt": "2026-12-21T19:00:00.000Z",
+        "lastSeenAt": "2026-12-29T20:40:52Z",
+        "sourceCount": 2,
+        "updateCount": 6
+      },
+      "impact": [
+        "能力与基准变化",
+        "开放方式与生态",
+        "使用流程"
+      ],
+      "judgment": {
+        "level": "multi-source",
+        "text": "多来源共同指向同一事件，细节仍以原始证据为准。"
+      },
+      "nextSignal": [
+        "官方基准与模型卡",
+        "价格、上下文与开放时间",
+        "真实用户反馈"
+      ],
+      "items": [
+        {
+          "date": "2026-12-22",
+          "id": "60c0e7ed2f24",
+          "key": "2026-12-22:60c0e7ed2f24",
+          "title": "Anthropic debuts new models with controversial restrictions on AI research",
+          "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professi…",
+          "source": "rss",
+          "sourceName": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+          "publishedAt": "2026-12-21T19:00:00.000Z",
+          "category": "模型发布",
+          "tags": [
+            "ai",
+            "claude",
+            "anthropic"
+          ],
+          "importance": 57,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-23",
+          "id": "60c0e7ed2f24",
+          "key": "2026-12-23:60c0e7ed2f24",
+          "title": "Anthropic debuts new models with controversial restrictions on AI research",
+          "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professi…",
+          "source": "rss",
+          "sourceName": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+          "publishedAt": "2026-12-21T19:00:00.000Z",
+          "category": "模型发布",
+          "tags": [
+            "ai",
+            "claude",
+            "anthropic"
+          ],
+          "importance": 57,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-26",
+          "id": "4f2ac1f04158",
+          "key": "2026-12-26:4f2ac1f04158",
+          "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+          "summary": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and c…",
+          "source": "hackernews",
+          "sourceName": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51050528",
+          "publishedAt": "2026-12-25T15:34:21Z",
+          "category": "产品应用",
+          "tags": [
+            "ai",
+            "claude",
+            "anthropic"
+          ],
+          "importance": 68,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-27",
+          "id": "4f2ac1f04158",
+          "key": "2026-12-27:4f2ac1f04158",
+          "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+          "summary": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and c…",
+          "source": "hackernews",
+          "sourceName": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51050528",
+          "publishedAt": "2026-12-25T15:34:21Z",
+          "category": "产品应用",
+          "tags": [
+            "ai",
+            "claude",
+            "anthropic"
+          ],
+          "importance": 66,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-30",
+          "id": "123f8b6c96a2",
+          "key": "2026-12-30:123f8b6c96a2",
+          "title": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
+          "summary": "Top 10 trending stories on Hacker News in 24 hours are about AI, and 6 out of 10 are Anthropic and Claude. Conversation is not about AI innovation, but about p…",
+          "source": "hackernews",
+          "sourceName": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51109643",
+          "publishedAt": "2026-12-29T20:40:52Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "claude",
+            "anthropic"
+          ],
+          "importance": 66,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-31",
+          "id": "123f8b6c96a2",
+          "key": "2026-12-31:123f8b6c96a2",
+          "title": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
+          "summary": "Top 10 trending stories on Hacker News in 24 hours are about AI, and 6 out of 10 are Anthropic and Claude. Conversation is not about AI innovation, but about p…",
+          "source": "hackernews",
+          "sourceName": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51109643",
+          "publishedAt": "2026-12-29T20:40:52Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "claude",
+            "anthropic"
+          ],
+          "importance": 57,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
+      "id": "519ff9d3faff",
+      "title": "0x4m4/hexstrike-ai · HexStrike AI MCP Agents is an advanced MCP server that…",
+      "summary": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pent…",
+      "firstSeenAt": "2026-12-20T01:37:44.321Z",
+      "lastSeenAt": "2026-12-31T03:19:28.235Z",
+      "sourceCount": 1,
+      "sources": [
+        "GitHub 热榜"
+      ],
+      "heat": 355,
+      "evidence": [
+        {
+          "title": "0x4m4/hexstrike-ai · HexStrike AI MCP Agents is an advanced MCP server that…",
+          "url": "https://github.com/0x4m4/hexstrike-ai",
+          "sourceName": "GitHub 热榜",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "yushui2022/Moltskin-Browser · Open-source anti-detect fingerprint browser built…",
+          "url": "https://github.com/yushui2022/Moltskin-Browser",
+          "sourceName": "GitHub 热榜",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "yushui2022/Moltskin-Browser · Open-source anti-detect fingerprint browser built…",
+          "url": "https://github.com/yushui2022/Moltskin-Browser",
+          "sourceName": "GitHub 热榜",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "yushui2022/Moltskin-Browser · Open-source anti-detect fingerprint browser built…",
+          "url": "https://github.com/yushui2022/Moltskin-Browser",
+          "sourceName": "GitHub 热榜",
+          "date": "2026-12-31"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-20T01:37:44.321Z",
+        "lastSeenAt": "2026-12-31T03:19:28.235Z",
         "sourceCount": 1,
-        "updateCount": 5
+        "updateCount": 4
       },
       "impact": [
         "采用成本与迁移",
@@ -6169,44 +6738,22 @@
       ],
       "items": [
         {
-          "date": "2026-12-23",
-          "id": "caeaeb45ee9a",
-          "key": "2026-12-23:caeaeb45ee9a",
-          "title": "PopostAI/popost · Remake viral videos and image posts with AI agents. Turn li…",
-          "summary": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templ…",
+          "date": "2026-12-20",
+          "id": "519ff9d3faff",
+          "key": "2026-12-20:519ff9d3faff",
+          "title": "0x4m4/hexstrike-ai · HexStrike AI MCP Agents is an advanced MCP server that…",
+          "summary": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pent…",
           "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/PopostAI/popost",
-          "publishedAt": "2026-12-22T13:42:02Z",
+          "sourceName": "GitHub 热榜",
+          "url": "https://github.com/0x4m4/hexstrike-ai",
+          "publishedAt": "2026-12-20T01:37:44.321Z",
           "category": "开源项目",
           "tags": [
             "ai",
-            "claude",
-            "agent"
+            "llm",
+            "gpt"
           ],
-          "importance": 77,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-24",
-          "id": "caeaeb45ee9a",
-          "key": "2026-12-24:caeaeb45ee9a",
-          "title": "PopostAI/popost · Remake viral videos and image posts with AI agents. Turn li…",
-          "summary": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templ…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/PopostAI/popost",
-          "publishedAt": "2026-12-23T13:03:53Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "claude",
-            "agent"
-          ],
-          "importance": 79,
+          "importance": 92,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -6214,21 +6761,21 @@
         },
         {
           "date": "2026-12-28",
-          "id": "caeaeb45ee9a",
-          "key": "2026-12-28:caeaeb45ee9a",
-          "title": "PopostAI/popost · Remake viral videos and image posts with AI agents. Turn li…",
-          "summary": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templ…",
+          "id": "8abd18d318e8",
+          "key": "2026-12-28:8abd18d318e8",
+          "title": "yushui2022/Moltskin-Browser · Open-source anti-detect fingerprint browser built…",
+          "summary": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravit…",
           "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/PopostAI/popost",
-          "publishedAt": "2026-12-27T05:15:09Z",
+          "sourceName": "GitHub 热榜",
+          "url": "https://github.com/yushui2022/Moltskin-Browser",
+          "publishedAt": "2026-12-28T02:36:07.779Z",
           "category": "开源项目",
           "tags": [
             "ai",
-            "claude",
-            "agent"
+            "gpt",
+            "claude"
           ],
-          "importance": 74,
+          "importance": 81,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -6236,43 +6783,43 @@
         },
         {
           "date": "2026-12-29",
-          "id": "caeaeb45ee9a",
-          "key": "2026-12-29:caeaeb45ee9a",
-          "title": "PopostAI/popost · Remake viral videos and image posts with AI agents. Turn li…",
-          "summary": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templ…",
+          "id": "8abd18d318e8",
+          "key": "2026-12-29:8abd18d318e8",
+          "title": "yushui2022/Moltskin-Browser · Open-source anti-detect fingerprint browser built…",
+          "summary": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravit…",
           "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/PopostAI/popost",
-          "publishedAt": "2026-12-29T02:16:55Z",
+          "sourceName": "GitHub 热榜",
+          "url": "https://github.com/yushui2022/Moltskin-Browser",
+          "publishedAt": "2026-12-29T04:31:35.147Z",
           "category": "开源项目",
           "tags": [
             "ai",
-            "claude",
-            "agent"
+            "gpt",
+            "claude"
           ],
-          "importance": 83,
+          "importance": 85,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
           "correction": null
         },
         {
-          "date": "2026-12-30",
-          "id": "caeaeb45ee9a",
-          "key": "2026-12-30:caeaeb45ee9a",
-          "title": "PopostAI/popost · Remake viral videos and image posts with AI agents. Turn li…",
-          "summary": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templ…",
+          "date": "2026-12-31",
+          "id": "8abd18d318e8",
+          "key": "2026-12-31:8abd18d318e8",
+          "title": "yushui2022/Moltskin-Browser · Open-source anti-detect fingerprint browser built…",
+          "summary": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravit…",
           "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/PopostAI/popost",
-          "publishedAt": "2026-12-29T16:20:17Z",
+          "sourceName": "GitHub 热榜",
+          "url": "https://github.com/yushui2022/Moltskin-Browser",
+          "publishedAt": "2026-12-31T03:19:28.235Z",
           "category": "开源项目",
           "tags": [
             "ai",
-            "claude",
-            "agent"
+            "gpt",
+            "claude"
           ],
-          "importance": 79,
+          "importance": 88,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -6571,183 +7118,6 @@
       ]
     },
     {
-      "id": "60c0e7ed2f24",
-      "title": "Anthropic debuts new models with controversial restrictions on AI research",
-      "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professi…",
-      "firstSeenAt": "2026-12-21T19:00:00.000Z",
-      "lastSeenAt": "2026-12-29T20:40:52Z",
-      "sourceCount": 2,
-      "sources": [
-        "The Verge AI",
-        "Hacker News"
-      ],
-      "heat": 326,
-      "evidence": [
-        {
-          "title": "Anthropic debuts new models with controversial restrictions on AI research",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-          "sourceName": "The Verge AI",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "Anthropic debuts new models with controversial restrictions on AI research",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-          "sourceName": "The Verge AI",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-          "url": "https://news.ycombinator.com/item?id=51050528",
-          "sourceName": "Hacker News",
-          "date": "2026-12-26"
-        },
-        {
-          "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-          "url": "https://news.ycombinator.com/item?id=51050528",
-          "sourceName": "Hacker News",
-          "date": "2026-12-27"
-        },
-        {
-          "title": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
-          "url": "https://news.ycombinator.com/item?id=51109643",
-          "sourceName": "Hacker News",
-          "date": "2026-12-30"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-21T19:00:00.000Z",
-        "lastSeenAt": "2026-12-29T20:40:52Z",
-        "sourceCount": 2,
-        "updateCount": 5
-      },
-      "impact": [
-        "能力与基准变化",
-        "开放方式与生态",
-        "使用流程"
-      ],
-      "judgment": {
-        "level": "multi-source",
-        "text": "多来源共同指向同一事件，细节仍以原始证据为准。"
-      },
-      "nextSignal": [
-        "官方基准与模型卡",
-        "价格、上下文与开放时间",
-        "真实用户反馈"
-      ],
-      "items": [
-        {
-          "date": "2026-12-22",
-          "id": "60c0e7ed2f24",
-          "key": "2026-12-22:60c0e7ed2f24",
-          "title": "Anthropic debuts new models with controversial restrictions on AI research",
-          "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professi…",
-          "source": "rss",
-          "sourceName": "The Verge AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-          "publishedAt": "2026-12-21T19:00:00.000Z",
-          "category": "模型发布",
-          "tags": [
-            "ai",
-            "claude",
-            "anthropic"
-          ],
-          "importance": 57,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-23",
-          "id": "60c0e7ed2f24",
-          "key": "2026-12-23:60c0e7ed2f24",
-          "title": "Anthropic debuts new models with controversial restrictions on AI research",
-          "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professi…",
-          "source": "rss",
-          "sourceName": "The Verge AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-          "publishedAt": "2026-12-21T19:00:00.000Z",
-          "category": "模型发布",
-          "tags": [
-            "ai",
-            "claude",
-            "anthropic"
-          ],
-          "importance": 57,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-26",
-          "id": "4f2ac1f04158",
-          "key": "2026-12-26:4f2ac1f04158",
-          "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-          "summary": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and c…",
-          "source": "hackernews",
-          "sourceName": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51050528",
-          "publishedAt": "2026-12-25T15:34:21Z",
-          "category": "产品应用",
-          "tags": [
-            "ai",
-            "claude",
-            "anthropic"
-          ],
-          "importance": 68,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-27",
-          "id": "4f2ac1f04158",
-          "key": "2026-12-27:4f2ac1f04158",
-          "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-          "summary": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and c…",
-          "source": "hackernews",
-          "sourceName": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51050528",
-          "publishedAt": "2026-12-25T15:34:21Z",
-          "category": "产品应用",
-          "tags": [
-            "ai",
-            "claude",
-            "anthropic"
-          ],
-          "importance": 66,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-30",
-          "id": "123f8b6c96a2",
-          "key": "2026-12-30:123f8b6c96a2",
-          "title": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
-          "summary": "Top 10 trending stories on Hacker News in 24 hours are about AI, and 6 out of 10 are Anthropic and Claude. Conversation is not about AI innovation, but about p…",
-          "source": "hackernews",
-          "sourceName": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51109643",
-          "publishedAt": "2026-12-29T20:40:52Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "claude",
-            "anthropic"
-          ],
-          "importance": 66,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
       "id": "f7cfdfd7bcc3",
       "title": "alibaba/open-code-review · Secure, fast, efficient, battle-tested at Alibaba's…",
       "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level commen…",
@@ -6886,6 +7256,152 @@
             "openai"
           ],
           "importance": 77,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
+      "id": "eee670ff039c",
+      "title": "史上最酷的终末地基建！以自动控制诠释何为基建深度！武陵最高产能！",
+      "summary": "华而不实的蓝图——那我华到这种程度你不是炸了：）） 参与制作（碳基在前硅基在后，字母顺序排序）： 蓝图：13x286 bear Bronser c Cipolla_ 东弓 赫塔 jnk 蓝海露花_kokobird 陆陆hy 君 软柠 斯改 ssnighter 无辜 言 Gemini_Neon 视频：Bronser 侃…",
+      "firstSeenAt": "2026-12-27T15:00:18.000Z",
+      "lastSeenAt": "2026-12-27T15:00:18.000Z",
+      "sourceCount": 1,
+      "sources": [
+        "B 站热榜"
+      ],
+      "heat": 314,
+      "evidence": [
+        {
+          "title": "史上最酷的终末地基建！以自动控制诠释何为基建深度！武陵最高产能！",
+          "url": "https://www.bilibili.com/video/BV1qc2Ez7E53",
+          "sourceName": "B 站热榜",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "史上最酷的终末地基建！以自动控制诠释何为基建深度！武陵最高产能！",
+          "url": "https://www.bilibili.com/video/BV1qc2Ez7E53",
+          "sourceName": "B 站热榜",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "史上最酷的终末地基建！以自动控制诠释何为基建深度！武陵最高产能！",
+          "url": "https://www.bilibili.com/video/BV1qc2Ez7E53",
+          "sourceName": "B 站热榜",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "史上最酷的终末地基建！以自动控制诠释何为基建深度！武陵最高产能！",
+          "url": "https://www.bilibili.com/video/BV1qc2Ez7E53",
+          "sourceName": "B 站热榜",
+          "date": "2026-12-31"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-27T15:00:18.000Z",
+        "lastSeenAt": "2026-12-27T15:00:18.000Z",
+        "sourceCount": 1,
+        "updateCount": 4
+      },
+      "impact": [
+        "使用流程",
+        "商业化与合规"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "真实用户反馈",
+        "定价、权限与合规说明"
+      ],
+      "items": [
+        {
+          "date": "2026-12-28",
+          "id": "eee670ff039c",
+          "key": "2026-12-28:eee670ff039c",
+          "title": "史上最酷的终末地基建！以自动控制诠释何为基建深度！武陵最高产能！",
+          "summary": "华而不实的蓝图——那我华到这种程度你不是炸了：）） 参与制作（碳基在前硅基在后，字母顺序排序）： 蓝图：13x286 bear Bronser c Cipolla_ 东弓 赫塔 jnk 蓝海露花_kokobird 陆陆hy 君 软柠 斯改 ssnighter 无辜 言 Gemini_Neon 视频：Bronser 侃…",
+          "source": "bilibili",
+          "sourceName": "B 站热榜",
+          "url": "https://www.bilibili.com/video/BV1qc2Ez7E53",
+          "publishedAt": "2026-12-27T15:00:18.000Z",
+          "category": "产品应用",
+          "tags": [
+            "gpt",
+            "gemini",
+            "deepseek"
+          ],
+          "importance": 83,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-29",
+          "id": "eee670ff039c",
+          "key": "2026-12-29:eee670ff039c",
+          "title": "史上最酷的终末地基建！以自动控制诠释何为基建深度！武陵最高产能！",
+          "summary": "华而不实的蓝图——那我华到这种程度你不是炸了：）） 参与制作（碳基在前硅基在后，字母顺序排序）： 蓝图：13x286 bear Bronser c Cipolla_ 东弓 赫塔 jnk 蓝海露花_kokobird 陆陆hy 君 软柠 斯改 ssnighter 无辜 言 Gemini_Neon 视频：Bronser 侃…",
+          "source": "bilibili",
+          "sourceName": "B 站热榜",
+          "url": "https://www.bilibili.com/video/BV1qc2Ez7E53",
+          "publishedAt": "2026-12-27T15:00:18.000Z",
+          "category": "产品应用",
+          "tags": [
+            "gpt",
+            "gemini",
+            "deepseek"
+          ],
+          "importance": 77,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-30",
+          "id": "eee670ff039c",
+          "key": "2026-12-30:eee670ff039c",
+          "title": "史上最酷的终末地基建！以自动控制诠释何为基建深度！武陵最高产能！",
+          "summary": "华而不实的蓝图——那我华到这种程度你不是炸了：）） 参与制作（碳基在前硅基在后，字母顺序排序）： 蓝图：13x286 bear Bronser c Cipolla_ 东弓 赫塔 jnk 蓝海露花_kokobird 陆陆hy 君 软柠 斯改 ssnighter 无辜 言 Gemini_Neon 视频：Bronser 侃…",
+          "source": "bilibili",
+          "sourceName": "B 站热榜",
+          "url": "https://www.bilibili.com/video/BV1qc2Ez7E53",
+          "publishedAt": "2026-12-27T15:00:18.000Z",
+          "category": "产品应用",
+          "tags": [
+            "gpt",
+            "gemini",
+            "deepseek"
+          ],
+          "importance": 77,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-31",
+          "id": "eee670ff039c",
+          "key": "2026-12-31:eee670ff039c",
+          "title": "史上最酷的终末地基建！以自动控制诠释何为基建深度！武陵最高产能！",
+          "summary": "华而不实的蓝图——那我华到这种程度你不是炸了：）） 参与制作（碳基在前硅基在后，字母顺序排序）： 蓝图：13x286 bear Bronser c Cipolla_ 东弓 赫塔 jnk 蓝海露花_kokobird 陆陆hy 君 软柠 斯改 ssnighter 无辜 言 Gemini_Neon 视频：Bronser 侃…",
+          "source": "bilibili",
+          "sourceName": "B 站热榜",
+          "url": "https://www.bilibili.com/video/BV1qc2Ez7E53",
+          "publishedAt": "2026-12-27T15:00:18.000Z",
+          "category": "产品应用",
+          "tags": [
+            "gpt",
+            "gemini",
+            "deepseek"
+          ],
+          "importance": 68,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -7279,124 +7795,6 @@
       ]
     },
     {
-      "id": "519ff9d3faff",
-      "title": "0x4m4/hexstrike-ai · HexStrike AI MCP Agents is an advanced MCP server that…",
-      "summary": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pent…",
-      "firstSeenAt": "2026-12-20T01:37:44.321Z",
-      "lastSeenAt": "2026-12-29T04:31:35.147Z",
-      "sourceCount": 1,
-      "sources": [
-        "GitHub 热榜"
-      ],
-      "heat": 264,
-      "evidence": [
-        {
-          "title": "0x4m4/hexstrike-ai · HexStrike AI MCP Agents is an advanced MCP server that…",
-          "url": "https://github.com/0x4m4/hexstrike-ai",
-          "sourceName": "GitHub 热榜",
-          "date": "2026-12-20"
-        },
-        {
-          "title": "yushui2022/Moltskin-Browser · Open-source anti-detect fingerprint browser built…",
-          "url": "https://github.com/yushui2022/Moltskin-Browser",
-          "sourceName": "GitHub 热榜",
-          "date": "2026-12-28"
-        },
-        {
-          "title": "yushui2022/Moltskin-Browser · Open-source anti-detect fingerprint browser built…",
-          "url": "https://github.com/yushui2022/Moltskin-Browser",
-          "sourceName": "GitHub 热榜",
-          "date": "2026-12-29"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-20T01:37:44.321Z",
-        "lastSeenAt": "2026-12-29T04:31:35.147Z",
-        "sourceCount": 1,
-        "updateCount": 3
-      },
-      "impact": [
-        "采用成本与迁移",
-        "维护活跃度与社区"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "Release 与提交活跃度",
-        "真实采用案例"
-      ],
-      "items": [
-        {
-          "date": "2026-12-20",
-          "id": "519ff9d3faff",
-          "key": "2026-12-20:519ff9d3faff",
-          "title": "0x4m4/hexstrike-ai · HexStrike AI MCP Agents is an advanced MCP server that…",
-          "summary": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pent…",
-          "source": "github",
-          "sourceName": "GitHub 热榜",
-          "url": "https://github.com/0x4m4/hexstrike-ai",
-          "publishedAt": "2026-12-20T01:37:44.321Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "gpt"
-          ],
-          "importance": 92,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-28",
-          "id": "8abd18d318e8",
-          "key": "2026-12-28:8abd18d318e8",
-          "title": "yushui2022/Moltskin-Browser · Open-source anti-detect fingerprint browser built…",
-          "summary": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravit…",
-          "source": "github",
-          "sourceName": "GitHub 热榜",
-          "url": "https://github.com/yushui2022/Moltskin-Browser",
-          "publishedAt": "2026-12-28T02:36:07.779Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "gpt",
-            "claude"
-          ],
-          "importance": 81,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-29",
-          "id": "8abd18d318e8",
-          "key": "2026-12-29:8abd18d318e8",
-          "title": "yushui2022/Moltskin-Browser · Open-source anti-detect fingerprint browser built…",
-          "summary": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravit…",
-          "source": "github",
-          "sourceName": "GitHub 热榜",
-          "url": "https://github.com/yushui2022/Moltskin-Browser",
-          "publishedAt": "2026-12-29T04:31:35.147Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "gpt",
-            "claude"
-          ],
-          "importance": 85,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
       "id": "5094532b4e2e",
       "title": "GLM-5.4 发布：首个 loop transformer 面向通用编码",
       "summary": "GLM-5.4 在 Hacker News 发布，官方称这是其首个 loop transformer 架构，主打通用编码能力。除架构描述外，暂未披露具体基准数据。",
@@ -7744,124 +8142,6 @@
             "kimi"
           ],
           "importance": 88,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
-      "id": "eee670ff039c",
-      "title": "史上最酷的终末地基建！以自动控制诠释何为基建深度！武陵最高产能！",
-      "summary": "华而不实的蓝图——那我华到这种程度你不是炸了：）） 参与制作（碳基在前硅基在后，字母顺序排序）： 蓝图：13x286 bear Bronser c Cipolla_ 东弓 赫塔 jnk 蓝海露花_kokobird 陆陆hy 君 软柠 斯改 ssnighter 无辜 言 Gemini_Neon 视频：Bronser 侃…",
-      "firstSeenAt": "2026-12-27T15:00:18.000Z",
-      "lastSeenAt": "2026-12-27T15:00:18.000Z",
-      "sourceCount": 1,
-      "sources": [
-        "B 站热榜"
-      ],
-      "heat": 243,
-      "evidence": [
-        {
-          "title": "史上最酷的终末地基建！以自动控制诠释何为基建深度！武陵最高产能！",
-          "url": "https://www.bilibili.com/video/BV1qc2Ez7E53",
-          "sourceName": "B 站热榜",
-          "date": "2026-12-28"
-        },
-        {
-          "title": "史上最酷的终末地基建！以自动控制诠释何为基建深度！武陵最高产能！",
-          "url": "https://www.bilibili.com/video/BV1qc2Ez7E53",
-          "sourceName": "B 站热榜",
-          "date": "2026-12-29"
-        },
-        {
-          "title": "史上最酷的终末地基建！以自动控制诠释何为基建深度！武陵最高产能！",
-          "url": "https://www.bilibili.com/video/BV1qc2Ez7E53",
-          "sourceName": "B 站热榜",
-          "date": "2026-12-30"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-27T15:00:18.000Z",
-        "lastSeenAt": "2026-12-27T15:00:18.000Z",
-        "sourceCount": 1,
-        "updateCount": 3
-      },
-      "impact": [
-        "使用流程",
-        "商业化与合规"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "真实用户反馈",
-        "定价、权限与合规说明"
-      ],
-      "items": [
-        {
-          "date": "2026-12-28",
-          "id": "eee670ff039c",
-          "key": "2026-12-28:eee670ff039c",
-          "title": "史上最酷的终末地基建！以自动控制诠释何为基建深度！武陵最高产能！",
-          "summary": "华而不实的蓝图——那我华到这种程度你不是炸了：）） 参与制作（碳基在前硅基在后，字母顺序排序）： 蓝图：13x286 bear Bronser c Cipolla_ 东弓 赫塔 jnk 蓝海露花_kokobird 陆陆hy 君 软柠 斯改 ssnighter 无辜 言 Gemini_Neon 视频：Bronser 侃…",
-          "source": "bilibili",
-          "sourceName": "B 站热榜",
-          "url": "https://www.bilibili.com/video/BV1qc2Ez7E53",
-          "publishedAt": "2026-12-27T15:00:18.000Z",
-          "category": "产品应用",
-          "tags": [
-            "gpt",
-            "gemini",
-            "deepseek"
-          ],
-          "importance": 83,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-29",
-          "id": "eee670ff039c",
-          "key": "2026-12-29:eee670ff039c",
-          "title": "史上最酷的终末地基建！以自动控制诠释何为基建深度！武陵最高产能！",
-          "summary": "华而不实的蓝图——那我华到这种程度你不是炸了：）） 参与制作（碳基在前硅基在后，字母顺序排序）： 蓝图：13x286 bear Bronser c Cipolla_ 东弓 赫塔 jnk 蓝海露花_kokobird 陆陆hy 君 软柠 斯改 ssnighter 无辜 言 Gemini_Neon 视频：Bronser 侃…",
-          "source": "bilibili",
-          "sourceName": "B 站热榜",
-          "url": "https://www.bilibili.com/video/BV1qc2Ez7E53",
-          "publishedAt": "2026-12-27T15:00:18.000Z",
-          "category": "产品应用",
-          "tags": [
-            "gpt",
-            "gemini",
-            "deepseek"
-          ],
-          "importance": 77,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-30",
-          "id": "eee670ff039c",
-          "key": "2026-12-30:eee670ff039c",
-          "title": "史上最酷的终末地基建！以自动控制诠释何为基建深度！武陵最高产能！",
-          "summary": "华而不实的蓝图——那我华到这种程度你不是炸了：）） 参与制作（碳基在前硅基在后，字母顺序排序）： 蓝图：13x286 bear Bronser c Cipolla_ 东弓 赫塔 jnk 蓝海露花_kokobird 陆陆hy 君 软柠 斯改 ssnighter 无辜 言 Gemini_Neon 视频：Bronser 侃…",
-          "source": "bilibili",
-          "sourceName": "B 站热榜",
-          "url": "https://www.bilibili.com/video/BV1qc2Ez7E53",
-          "publishedAt": "2026-12-27T15:00:18.000Z",
-          "category": "产品应用",
-          "tags": [
-            "gpt",
-            "gemini",
-            "deepseek"
-          ],
-          "importance": 77,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -8223,6 +8503,121 @@
             "英伟达"
           ],
           "importance": 70,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
+      "id": "e883cd5e8bf6",
+      "title": "换了人间！中国将以怎样的姿态迎接2027？【2026年终回顾】｜存档2026",
+      "summary": "本期视频提及的事件以及信息来源如下： 《被美军抓走的委总统马杜罗已抵达纽约州》，新华网，2026-01-04 《哈梅内伊身亡 伊朗宣布40天全国哀悼》，新华网，2026-03-01 《焦点丨从跟风“养虾”到理性选择：AI 智能体该怎么用》，新华网，2026-04-03 《两会受权发布丨第十四届全国人民代表大会第四次会…",
+      "firstSeenAt": "2026-12-28T09:55:00.000Z",
+      "lastSeenAt": "2026-12-28T09:55:00.000Z",
+      "sourceCount": 1,
+      "sources": [
+        "B 站热榜"
+      ],
+      "heat": 220,
+      "evidence": [
+        {
+          "title": "换了人间！中国将以怎样的姿态迎接2027？【2026年终回顾】｜存档2026",
+          "url": "https://www.bilibili.com/video/BV17y1ZztEJF",
+          "sourceName": "B 站热榜",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "换了人间！中国将以怎样的姿态迎接2027？【2026年终回顾】｜存档2026",
+          "url": "https://www.bilibili.com/video/BV17y1ZztEJF",
+          "sourceName": "B 站热榜",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "换了人间！中国将以怎样的姿态迎接2027？【2026年终回顾】｜存档2026",
+          "url": "https://www.bilibili.com/video/BV17y1ZztEJF",
+          "sourceName": "B 站热榜",
+          "date": "2026-12-31"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-28T09:55:00.000Z",
+        "lastSeenAt": "2026-12-28T09:55:00.000Z",
+        "sourceCount": 1,
+        "updateCount": 3
+      },
+      "impact": [
+        "能力与基准变化",
+        "开放方式与生态"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "官方基准与模型卡",
+        "价格、上下文与开放时间"
+      ],
+      "items": [
+        {
+          "date": "2026-12-29",
+          "id": "e883cd5e8bf6",
+          "key": "2026-12-29:e883cd5e8bf6",
+          "title": "换了人间！中国将以怎样的姿态迎接2027？【2026年终回顾】｜存档2026",
+          "summary": "本期视频提及的事件以及信息来源如下： 《被美军抓走的委总统马杜罗已抵达纽约州》，新华网，2026-01-04 《哈梅内伊身亡 伊朗宣布40天全国哀悼》，新华网，2026-03-01 《焦点丨从跟风“养虾”到理性选择：AI 智能体该怎么用》，新华网，2026-04-03 《两会受权发布丨第十四届全国人民代表大会第四次会…",
+          "source": "bilibili",
+          "sourceName": "B 站热榜",
+          "url": "https://www.bilibili.com/video/BV17y1ZztEJF",
+          "publishedAt": "2026-12-28T09:55:00.000Z",
+          "category": "模型发布",
+          "tags": [
+            "ai",
+            "智能体"
+          ],
+          "importance": 74,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-30",
+          "id": "e883cd5e8bf6",
+          "key": "2026-12-30:e883cd5e8bf6",
+          "title": "换了人间！中国将以怎样的姿态迎接2027？【2026年终回顾】｜存档2026",
+          "summary": "本期视频提及的事件以及信息来源如下： 《被美军抓走的委总统马杜罗已抵达纽约州》，新华网，2026-01-04 《哈梅内伊身亡 伊朗宣布40天全国哀悼》，新华网，2026-03-01 《焦点丨从跟风“养虾”到理性选择：AI 智能体该怎么用》，新华网，2026-04-03 《两会受权发布丨第十四届全国人民代表大会第四次会…",
+          "source": "bilibili",
+          "sourceName": "B 站热榜",
+          "url": "https://www.bilibili.com/video/BV17y1ZztEJF",
+          "publishedAt": "2026-12-28T09:55:00.000Z",
+          "category": "模型发布",
+          "tags": [
+            "ai",
+            "智能体"
+          ],
+          "importance": 74,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-31",
+          "id": "e883cd5e8bf6",
+          "key": "2026-12-31:e883cd5e8bf6",
+          "title": "换了人间！中国将以怎样的姿态迎接2027？【2026年终回顾】｜存档2026",
+          "summary": "本期视频提及的事件以及信息来源如下： 《被美军抓走的委总统马杜罗已抵达纽约州》，新华网，2026-01-04 《哈梅内伊身亡 伊朗宣布40天全国哀悼》，新华网，2026-03-01 《焦点丨从跟风“养虾”到理性选择：AI 智能体该怎么用》，新华网，2026-04-03 《两会受权发布丨第十四届全国人民代表大会第四次会…",
+          "source": "bilibili",
+          "sourceName": "B 站热榜",
+          "url": "https://www.bilibili.com/video/BV17y1ZztEJF",
+          "publishedAt": "2026-12-28T09:55:00.000Z",
+          "category": "模型发布",
+          "tags": [
+            "ai",
+            "智能体"
+          ],
+          "importance": 66,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -9144,94 +9539,6 @@
             "ai"
           ],
           "importance": 70,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
-      "id": "8898dc1fb352",
-      "title": "heygen-com/hyperframes · Open-source AI video editor: edit your own footage, or…",
-      "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By H…",
-      "firstSeenAt": "2026-12-16T10:02:09.776Z",
-      "lastSeenAt": "2026-12-17T02:57:24.161Z",
-      "sourceCount": 1,
-      "sources": [
-        "GitHub 热榜"
-      ],
-      "heat": 154,
-      "evidence": [
-        {
-          "title": "heygen-com/hyperframes · Open-source AI video editor: edit your own footage, or…",
-          "url": "https://github.com/heygen-com/hyperframes",
-          "sourceName": "GitHub 热榜",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "heygen-com/hyperframes · Open-source AI video editor: edit your own footage, or…",
-          "url": "https://github.com/heygen-com/hyperframes",
-          "sourceName": "GitHub 热榜",
-          "date": "2026-12-17"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-16T10:02:09.776Z",
-        "lastSeenAt": "2026-12-17T02:57:24.161Z",
-        "sourceCount": 1,
-        "updateCount": 2
-      },
-      "impact": [
-        "采用成本与迁移",
-        "维护活跃度与社区"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "Release 与提交活跃度",
-        "真实采用案例"
-      ],
-      "items": [
-        {
-          "date": "2026-12-16",
-          "id": "8898dc1fb352",
-          "key": "2026-12-16:8898dc1fb352",
-          "title": "heygen-com/hyperframes · Open-source AI video editor: edit your own footage, or…",
-          "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By H…",
-          "source": "github",
-          "sourceName": "GitHub 热榜",
-          "url": "https://github.com/heygen-com/hyperframes",
-          "publishedAt": "2026-12-16T10:02:09.776Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "claude"
-          ],
-          "importance": 77,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-17",
-          "id": "8898dc1fb352",
-          "key": "2026-12-17:8898dc1fb352",
-          "title": "heygen-com/hyperframes · Open-source AI video editor: edit your own footage, or…",
-          "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By H…",
-          "source": "github",
-          "sourceName": "GitHub 热榜",
-          "url": "https://github.com/heygen-com/hyperframes",
-          "publishedAt": "2026-12-17T02:57:24.161Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "claude"
-          ],
-          "importance": 74,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,

@@ -1,0 +1,373 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T03:19:29.429Z",
+  "generatedBy": "fallback",
+  "model": "auto-extract",
+  "headline": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+  "overview": "编辑模型本次不可用（未配置 LLM_API_KEY）。以下按热度与时效排序，保留原始标题与摘要，仅作速览；下一期会自动恢复为完整日报。",
+  "topStoryIds": [
+    "9a2d977585a6",
+    "97c28dfefe84",
+    "8abd18d318e8"
+  ],
+  "items": [
+    {
+      "id": "9a2d977585a6",
+      "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+      "originalTitle": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+      "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/nexu-io/opengame",
+      "publishedAt": "2026-12-31T03:02:23Z",
+      "tags": [
+        "ai",
+        "claude",
+        "deepseek"
+      ],
+      "category": "开源项目",
+      "importance": 92,
+      "heat": 8192,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "97c28dfefe84",
+      "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Ag…",
+      "originalTitle": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Age…",
+      "summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 86200",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "publishedAt": "2026-12-30T18:43:01Z",
+      "tags": [
+        "claude",
+        "deepseek",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 90,
+      "heat": 86200,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "8abd18d318e8",
+      "title": "yushui2022/Moltskin-Browser · Open-source anti-detect fingerprint browser built…",
+      "originalTitle": "yushui2022/Moltskin-Browser · Open-source anti-detect fingerprint browser built on pa…",
+      "summary": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravit…",
+      "source": "github",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "publishedAt": "2026-12-31T03:19:28.235Z",
+      "tags": [
+        "ai",
+        "gpt",
+        "claude"
+      ],
+      "category": "开源项目",
+      "importance": 88,
+      "heat": 520,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "e8bb9b5c5c77",
+      "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+      "originalTitle": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+      "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/qybaihe/bla",
+      "publishedAt": "2026-12-30T17:13:30Z",
+      "tags": [
+        "ai",
+        "llm",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 85,
+      "heat": 9451,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "a519f60a2170",
+      "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+      "originalTitle": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self…",
+      "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "publishedAt": "2026-12-30T21:34:21Z",
+      "tags": [
+        "ai",
+        "llm",
+        "qwen"
+      ],
+      "category": "开源项目",
+      "importance": 83,
+      "heat": 9972,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "caeaeb45ee9a",
+      "title": "PopostAI/popost · Remake viral videos and image posts with AI agents. Turn li…",
+      "originalTitle": "PopostAI/popost · Remake viral videos and image posts with AI agents. Turn li…",
+      "summary": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templ…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/PopostAI/popost",
+      "publishedAt": "2026-12-30T13:19:36Z",
+      "tags": [
+        "ai",
+        "claude",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 81,
+      "heat": 13713,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "b3e2e463e3f2",
+      "title": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Ta…",
+      "originalTitle": "walidboulanouar/freefall · The #1 open-source alternative to OpenAI Skydive. Talk, it…",
+      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ★ 47819",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "publishedAt": "2026-12-30T17:25:09Z",
+      "tags": [
+        "agent",
+        "openai"
+      ],
+      "category": "开源项目",
+      "importance": 79,
+      "heat": 47819,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "e327d0bf7b2b",
+      "title": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an i…",
+      "originalTitle": "wrong-nebula/sculta · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an ind…",
+      "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · ★ 42622",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "publishedAt": "2026-12-29T09:22:53Z",
+      "tags": [
+        "ai",
+        "agent",
+        "mcp"
+      ],
+      "category": "开源项目",
+      "importance": 77,
+      "heat": 42622,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "3861171c8714",
+      "title": "一条视频看2026：中美要“独立”，小国争列强，AI解放谁？【王骁年度分享丨存档2026】",
+      "originalTitle": "一条视频看2026：中美要“独立”，小国争列强，AI解放谁？【王骁年度分享丨存档2026】",
+      "summary": "一键三连推荐给更多朋友！",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1aK2UzxEdd",
+      "publishedAt": "2026-12-31T01:40:44.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 74,
+      "heat": 82329,
+      "thumbnail": "https://i2.hdslb.com/bfs/archive/0016ddfe37574e6aa7e68d7d18a053a35956265e.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "ab788741189e",
+      "title": "📞当我跟我妈打电话，室友在旁边疯狂捣乱📞",
+      "originalTitle": "📞当我跟我妈打电话，室友在旁边疯狂捣乱📞",
+      "summary": "今日特别！两集连播！ 你好，这里是继续用AI做3D视频研究创作的小仙童，喜欢可以关注一下哦 特别感谢 技术指导@水霓代子想当欢乐企鹅 首席充电@峰Thoma-Ace 聊天亲友@海市千帆",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1sT26zXErC",
+      "publishedAt": "2026-12-30T03:30:47.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "研究论文",
+      "importance": 72,
+      "heat": 1478805,
+      "thumbnail": "https://i2.hdslb.com/bfs/archive/3c7728a21bcd5ef795200399c191e6a3ea346d95.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "e8489d1ec8db",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "originalTitle": "SpaceX used Anthropic AI to train Grok",
+      "summary": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "publishedAt": "2026-12-30T18:09:34Z",
+      "tags": [
+        "ai",
+        "grok",
+        "anthropic"
+      ],
+      "category": "产品应用",
+      "importance": 70,
+      "heat": 467,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "eee670ff039c",
+      "title": "史上最酷的终末地基建！以自动控制诠释何为基建深度！武陵最高产能！",
+      "originalTitle": "史上最酷的终末地基建！以自动控制诠释何为基建深度！武陵最高产能！",
+      "summary": "华而不实的蓝图——那我华到这种程度你不是炸了：）） 参与制作（碳基在前硅基在后，字母顺序排序）： 蓝图：13x286 bear Bronser c Cipolla_ 东弓 赫塔 jnk 蓝海露花_kokobird 陆陆hy 君 软柠 斯改 ssnighter 无辜 言 Gemini_Neon 视频：Bronser 侃…",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1qc2Ez7E53",
+      "publishedAt": "2026-12-27T15:00:18.000Z",
+      "tags": [
+        "gpt",
+        "gemini",
+        "deepseek"
+      ],
+      "category": "产品应用",
+      "importance": 68,
+      "heat": 1222253,
+      "thumbnail": "https://i2.hdslb.com/bfs/archive/755b8886cbacff53ae79f61c82629d83afc1d778.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "e883cd5e8bf6",
+      "title": "换了人间！中国将以怎样的姿态迎接2027？【2026年终回顾】｜存档2026",
+      "originalTitle": "换了人间！中国将以怎样的姿态迎接2027？【2026年终回顾】｜存档2026",
+      "summary": "本期视频提及的事件以及信息来源如下： 《被美军抓走的委总统马杜罗已抵达纽约州》，新华网，2026-01-04 《哈梅内伊身亡 伊朗宣布40天全国哀悼》，新华网，2026-03-01 《焦点丨从跟风“养虾”到理性选择：AI 智能体该怎么用》，新华网，2026-04-03 《两会受权发布丨第十四届全国人民代表大会第四次会…",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV17y1ZztEJF",
+      "publishedAt": "2026-12-28T09:55:00.000Z",
+      "tags": [
+        "ai",
+        "智能体"
+      ],
+      "category": "模型发布",
+      "importance": 66,
+      "heat": 956499,
+      "thumbnail": "https://i1.hdslb.com/bfs/archive/31c8272bd0dcc829dc7040514850862c78a06780.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "13cc7f48548e",
+      "title": "古巴民众庆祝美国行动实为AI",
+      "originalTitle": "古巴民众庆祝美国行动实为AI",
+      "summary": "古巴民众庆祝美国行动实为AI",
+      "source": "weibo",
+      "sourceName": "微博热搜",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%8F%A4%E5%B7%B4%E6%B0%91%E4%BC%97%E5%BA%86%E7%A5%9D%E7%BE%8E%E5%9B%BD%E8%A1%8C%E5%8A%A8%E5%AE%9E%E4%B8%BAAI%23",
+      "publishedAt": null,
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 63,
+      "heat": 337285,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "aaff8db7e615",
+      "title": "台湾女生用AI成为中国烹饪大师了",
+      "originalTitle": "台湾女生用AI成为中国烹饪大师了",
+      "summary": "台湾女生用AI成为中国烹饪大师了",
+      "source": "weibo",
+      "sourceName": "微博热搜",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%8F%B0%E6%B9%BE%E5%A5%B3%E7%94%9F%E7%94%A8AI%E6%88%90%E4%B8%BA%E4%B8%AD%E5%9B%BD%E7%83%B9%E9%A5%AA%E5%A4%A7%E5%B8%88%E4%BA%86%23",
+      "publishedAt": null,
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 61,
+      "heat": 299617,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "3a1d16ae3cb0",
+      "title": "科技巨头承认破坏性扫描纸质书训练AI",
+      "originalTitle": "科技巨头承认破坏性扫描纸质书训练AI",
+      "summary": "科技巨头承认破坏性扫描纸质书训练AI",
+      "source": "weibo",
+      "sourceName": "微博热搜",
+      "url": "https://s.weibo.com/weibo?q=%23%E7%A7%91%E6%8A%80%E5%B7%A8%E5%A4%B4%E6%89%BF%E8%AE%A4%E7%A0%B4%E5%9D%8F%E6%80%A7%E6%89%AB%E6%8F%8F%E7%BA%B8%E8%B4%A8%E4%B9%A6%E8%AE%AD%E7%BB%83AI%23",
+      "publishedAt": null,
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 59,
+      "heat": 265060,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "123f8b6c96a2",
+      "title": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
+      "originalTitle": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
+      "summary": "Top 10 trending stories on Hacker News in 24 hours are about AI, and 6 out of 10 are Anthropic and Claude. Conversation is not about AI innovation, but about p…",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51109643",
+      "publishedAt": "2026-12-29T20:40:52Z",
+      "tags": [
+        "ai",
+        "claude",
+        "anthropic"
+      ],
+      "category": "开源项目",
+      "importance": 57,
+      "heat": 62,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "617932a2c7b0",
+      "title": "免卡送1000分API永不过期！再领两款4C8G免费云机，附12-31跨年最后截止清单",
+      "originalTitle": "免卡送1000分API永不过期！再领两款4C8G免费云机，附12-31跨年最后截止清单",
+      "summary": "📌 AI 福利午报 2026-12-31（第 29 期 · 跨年收官）章节导览： 00:00 Adaption 免卡送 1,000 分：永不过期但两大暗坑要看清 00:35 Freestyle 月送 200 核时云机：E2B 送 $100 防闲置秒扣 01:10 今晚 12-31 最后几小时截止：76 万播 0 元…",
+      "source": "bilibili",
+      "sourceName": "B 站搜索",
+      "url": "https://www.bilibili.com/video/BV1hR2DzhEau",
+      "publishedAt": "2026-12-31T03:12:31.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "模型发布",
+      "importance": 55,
+      "heat": 6,
+      "thumbnail": "https://i1.hdslb.com/bfs/archive/310a4a7cb30a191df78ed60cd43ae02199079e11.jpg",
+      "editorNote": ""
+    }
+  ],
+  "stats": {
+    "fetched": 173,
+    "selected": 18,
+    "sources": {
+      "GitHub 新项目": 7,
+      "GitHub 热榜": 1,
+      "B 站热榜": 4,
+      "Hacker News": 2,
+      "微博热搜": 3,
+      "B 站搜索": 1
+    }
+  }
+}
