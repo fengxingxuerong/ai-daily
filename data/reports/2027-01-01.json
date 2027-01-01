@@ -1,0 +1,375 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T03:28:03.116Z",
+  "generatedBy": "fallback",
+  "model": "auto-extract",
+  "headline": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+  "overview": "编辑模型本次不可用（未配置 LLM_API_KEY）。以下按热度与时效排序，保留原始标题与摘要，仅作速览；下一期会自动恢复为完整日报。",
+  "topStoryIds": [
+    "9a2d977585a6",
+    "97c28dfefe84",
+    "f7d6dac2aa95"
+  ],
+  "items": [
+    {
+      "id": "9a2d977585a6",
+      "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+      "originalTitle": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+      "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/nexu-io/opengame",
+      "publishedAt": "2027-01-01T00:06:37Z",
+      "tags": [
+        "ai",
+        "claude",
+        "deepseek"
+      ],
+      "category": "开源项目",
+      "importance": 92,
+      "heat": 8285,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "97c28dfefe84",
+      "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Ag…",
+      "originalTitle": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Age…",
+      "summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 87485",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "publishedAt": "2026-12-31T17:01:22Z",
+      "tags": [
+        "claude",
+        "deepseek",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 90,
+      "heat": 87485,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "f7d6dac2aa95",
+      "title": "在B站就能玩到的搜打撤，点击即玩！！【B站AI创造公开赛】",
+      "originalTitle": "在B站就能玩到的搜打撤，点击即玩！！【B站AI创造公开赛】",
+      "summary": "使用GPT6.3 Astra+Claude Opus5.6开发 游玩链接：https://www.bilibili.com/toy/potatoepic",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1uV2xzpEEq",
+      "publishedAt": "2026-12-31T10:05:00.000Z",
+      "tags": [
+        "ai",
+        "gpt",
+        "claude"
+      ],
+      "category": "产品应用",
+      "importance": 88,
+      "heat": 119424,
+      "thumbnail": "https://i1.hdslb.com/bfs/archive/4a735328968fabeb089286db3850a3154944b6c6.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "a519f60a2170",
+      "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+      "originalTitle": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self…",
+      "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "publishedAt": "2026-12-31T21:49:04Z",
+      "tags": [
+        "ai",
+        "llm",
+        "qwen"
+      ],
+      "category": "开源项目",
+      "importance": 85,
+      "heat": 10010,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "d8ce408c4034",
+      "title": "future-agi/omega · Next-generation open-source framework for long-running, sel…",
+      "originalTitle": "future-agi/omega · Next-generation open-source framework for long-running, sel…",
+      "summary": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0) · TypeScript · ★ 8445",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/future-agi/omega",
+      "publishedAt": "2026-12-31T19:15:49Z",
+      "tags": [
+        "ai",
+        "agi",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 83,
+      "heat": 8445,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "e8bb9b5c5c77",
+      "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+      "originalTitle": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+      "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/qybaihe/bla",
+      "publishedAt": "2026-12-30T17:13:30Z",
+      "tags": [
+        "ai",
+        "llm",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 81,
+      "heat": 9479,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "caeaeb45ee9a",
+      "title": "PopostAI/popost · Remake viral videos and image posts with AI agents. Turn li…",
+      "originalTitle": "PopostAI/popost · Remake viral videos and image posts with AI agents. Turn li…",
+      "summary": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templ…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/PopostAI/popost",
+      "publishedAt": "2026-12-31T05:14:07Z",
+      "tags": [
+        "ai",
+        "claude",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 79,
+      "heat": 14078,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "f72111f2a530",
+      "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+      "originalTitle": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+      "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 12395",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/wangzan101/Mika",
+      "publishedAt": "2027-01-01T03:19:57Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 77,
+      "heat": 12395,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "8637e99b3e45",
+      "title": "【石流龙无伤宿傩】你这家伙……也太过甜美了吧！！！【B站AI创造公开赛】",
+      "originalTitle": "【石流龙无伤宿傩】你这家伙……也太过甜美了吧！！！【B站AI创造公开赛】",
+      "summary": "你这家伙……也太过甜美了吧！！！ 点击即玩《宇宙无敌超级霹雳咒术回战》：https://www.bilibili.com/toy/3avpeuj9fIhdehr3/index.html",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV18h24zfEUV",
+      "publishedAt": "2026-12-31T16:00:00.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 74,
+      "heat": 169263,
+      "thumbnail": "https://i0.hdslb.com/bfs/archive/0f38106750f2822d0e88550c21b5b7b920fd64a3.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "3861171c8714",
+      "title": "一条视频看2026：中美要“独立”，小国争列强，AI解放谁？【王骁年度分享丨存档2026】",
+      "originalTitle": "一条视频看2026：中美要“独立”，小国争列强，AI解放谁？【王骁年度分享丨存档2026】",
+      "summary": "一键三连推荐给更多朋友！",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1aK2UzxEdd",
+      "publishedAt": "2026-12-31T01:40:44.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 72,
+      "heat": 867567,
+      "thumbnail": "https://i2.hdslb.com/bfs/archive/0016ddfe37574e6aa7e68d7d18a053a35956265e.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "4b85ac05544e",
+      "title": "【家主秘闻】去年许的愿，今年实现了吗——坎特蕾拉【可灵AI动画百万挑战赛】",
+      "originalTitle": "【家主秘闻】去年许的愿，今年实现了吗——坎特蕾拉【可灵AI动画百万挑战赛】",
+      "summary": "新年快乐！这次是糖分超高的元旦特别篇！家主回归了姐姐（妈妈）感，希望各位喜欢哦！ 希望各位多投点币吧，这期成本真的很高！ 我们明年见！爱你们哦！",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1GQ2DzeERK",
+      "publishedAt": "2026-12-31T03:00:33.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 70,
+      "heat": 434559,
+      "thumbnail": "https://i0.hdslb.com/bfs/archive/9e38e12c2ab30b877f5996dcbe45a946c3e14829.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "86cd17b5526e",
+      "title": "opendatalab/MinerU · Transforms complex documents like PDFs and Office docs…",
+      "originalTitle": "opendatalab/MinerU · Transforms complex documents like PDFs and Office docs…",
+      "summary": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. · Python · 今日 +968 star",
+      "source": "github",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/opendatalab/MinerU",
+      "publishedAt": "2027-01-01T03:28:02.268Z",
+      "tags": [
+        "llm",
+        "agentic"
+      ],
+      "category": "开源项目",
+      "importance": 68,
+      "heat": 968,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "e8489d1ec8db",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "originalTitle": "SpaceX used Anthropic AI to train Grok",
+      "summary": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "publishedAt": "2026-12-30T18:09:34Z",
+      "tags": [
+        "ai",
+        "grok",
+        "anthropic"
+      ],
+      "category": "产品应用",
+      "importance": 66,
+      "heat": 560,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "25f6a5942fc5",
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "originalTitle": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "summary": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "publishedAt": "2026-12-31T09:16:33Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 63,
+      "heat": 501,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "de8a2d395597",
+      "title": "Tibo Sottiaux 确认 Codex 曾误传本地代码变更！创作者称 Claude 做了 121 处未经要求的调整",
+      "originalTitle": "Tibo Sottiaux 确认 Codex 曾误传本地代码变更！创作者称 Claude 做了 121 处未经要求的调整",
+      "summary": "AI 早报｜2027年1月1日，本期整理了 5 条 AI 动态。视频含 AI 生成内容。 00:00 今日导览 00:03 Tibo Sottiaux 确认 Codex 曾误传本地代码变更 00:23 【媒体报道】报道称 Rocket 和 Mem 先后公布停运计划 00:39 【媒体报道】报道称 OpenAI 三季度…",
+      "source": "bilibili",
+      "sourceName": "B 站搜索",
+      "url": "https://www.bilibili.com/video/BV1nr2aztEjD",
+      "publishedAt": "2027-01-01T03:23:32.000Z",
+      "tags": [
+        "ai",
+        "claude",
+        "openai"
+      ],
+      "category": "研究论文",
+      "importance": 61,
+      "heat": 0,
+      "thumbnail": "https://i2.hdslb.com/bfs/archive/c5a25721e7b82054fa1c561d5cf5fd785eddded8.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "41d836294ae9",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "originalTitle": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "source": "rss",
+      "sourceName": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
+      "publishedAt": "2026-12-31T18:30:00.000Z",
+      "tags": [
+        "ai",
+        "openai"
+      ],
+      "category": "开源项目",
+      "importance": 59,
+      "heat": 0,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "af288804e979",
+      "title": "再降价、PLUS：小米 智能中控屏家庭面板 全面屏 白色 AI大模型 赋能",
+      "originalTitle": "再降价、PLUS：小米 智能中控屏家庭面板 全面屏 白色 AI大模型 赋能",
+      "summary": "星舒向蓝 · 数码",
+      "source": "bilibili",
+      "sourceName": "B 站搜索",
+      "url": "https://www.bilibili.com/video/BV1dU2azQEor",
+      "publishedAt": "2027-01-01T03:20:09.000Z",
+      "tags": [
+        "ai",
+        "大模型"
+      ],
+      "category": "模型发布",
+      "importance": 57,
+      "heat": 0,
+      "thumbnail": "https://i0.hdslb.com/bfs/archive/68dbc86f8363b1d747d332dd5596a95488d90e5a.png",
+      "editorNote": ""
+    },
+    {
+      "id": "14b2d5809146",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "originalTitle": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The indust…",
+      "source": "rss",
+      "sourceName": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "publishedAt": "2026-12-30T13:00:00.000Z",
+      "tags": [
+        "ai",
+        "nvidia"
+      ],
+      "category": "硬件算力",
+      "importance": 55,
+      "heat": 0,
+      "thumbnail": null,
+      "editorNote": ""
+    }
+  ],
+  "stats": {
+    "fetched": 166,
+    "selected": 18,
+    "sources": {
+      "GitHub 新项目": 7,
+      "B 站热榜": 4,
+      "GitHub 热榜": 1,
+      "Hacker News": 2,
+      "B 站搜索": 2,
+      "TechCrunch AI": 1,
+      "The Verge AI": 1
+    }
+  }
+}
