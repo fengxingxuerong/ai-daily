@@ -1,0 +1,376 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T03:01:59.738Z",
+  "generatedBy": "fallback",
+  "model": "auto-extract",
+  "headline": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Ag…",
+  "overview": "编辑模型本次不可用（未配置 LLM_API_KEY）。以下按热度与时效排序，保留原始标题与摘要，仅作速览；下一期会自动恢复为完整日报。",
+  "topStoryIds": [
+    "97c28dfefe84",
+    "9a2d977585a6",
+    "394a9c682afc"
+  ],
+  "items": [
+    {
+      "id": "97c28dfefe84",
+      "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Ag…",
+      "originalTitle": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Age…",
+      "summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 88895",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "publishedAt": "2027-01-01T22:29:21Z",
+      "tags": [
+        "claude",
+        "deepseek",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 92,
+      "heat": 88895,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "9a2d977585a6",
+      "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+      "originalTitle": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+      "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/nexu-io/opengame",
+      "publishedAt": "2027-01-01T19:49:09Z",
+      "tags": [
+        "ai",
+        "claude",
+        "deepseek"
+      ],
+      "category": "开源项目",
+      "importance": 90,
+      "heat": 8349,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "394a9c682afc",
+      "title": "【AGI王】梁武锋VS马斯克【可灵AI动画百万挑战赛】",
+      "originalTitle": "【AGI王】梁武锋VS马斯克【可灵AI动画百万挑战赛】",
+      "summary": "视频由GPT 6.3 Astra +Kling 4.5 Preview 生成 由Updream画布平台支持制作 （故事纯属虚构，与现实人物事件重名纯属巧合）",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1hE2azVEAQ",
+      "publishedAt": "2027-01-01T10:00:00.000Z",
+      "tags": [
+        "ai",
+        "agi",
+        "gpt"
+      ],
+      "category": "产品应用",
+      "importance": 88,
+      "heat": 309331,
+      "thumbnail": "https://i2.hdslb.com/bfs/archive/6b4d223d4f7a420923c4088b8ee3c4429a5f9778.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "d8ce408c4034",
+      "title": "future-agi/omega · Next-generation open-source framework for long-running, sel…",
+      "originalTitle": "future-agi/omega · Next-generation open-source framework for long-running, sel…",
+      "summary": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0) · TypeScript · ★ 8630",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/future-agi/omega",
+      "publishedAt": "2027-01-02T02:52:54Z",
+      "tags": [
+        "ai",
+        "agi",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 85,
+      "heat": 8630,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "f7d6dac2aa95",
+      "title": "在B站就能玩到的搜打撤，点击即玩！！【B站AI创造公开赛】",
+      "originalTitle": "在B站就能玩到的搜打撤，点击即玩！！【B站AI创造公开赛】",
+      "summary": "使用GPT6.3 Astra+Claude Opus5.6开发 游玩链接：https://www.bilibili.com/toy/potatoepic",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1uV2xzpEEq",
+      "publishedAt": "2026-12-31T10:05:00.000Z",
+      "tags": [
+        "ai",
+        "gpt",
+        "claude"
+      ],
+      "category": "产品应用",
+      "importance": 83,
+      "heat": 252208,
+      "thumbnail": "https://i1.hdslb.com/bfs/archive/4a735328968fabeb089286db3850a3154944b6c6.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "a519f60a2170",
+      "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+      "originalTitle": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self…",
+      "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "publishedAt": "2027-01-01T03:55:03Z",
+      "tags": [
+        "ai",
+        "llm",
+        "qwen"
+      ],
+      "category": "开源项目",
+      "importance": 81,
+      "heat": 10031,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "a1d6f40fb9c3",
+      "title": "舌尖上的中庭【瑟蕾娅眷族章鱼篇】【AI全民制作人】",
+      "originalTitle": "舌尖上的中庭【瑟蕾娅眷族章鱼篇】【AI全民制作人】",
+      "summary": "【全片由即梦制作】听说在祈亡海的深处，栖息着一种极少与人类接触的瑟蕾娅眷族章鱼。据《方舟观测日记》记载，她们的味觉器官，竟然分布在腕足的吸盘上。无论是鲜虾还是扇贝，只需用腕足轻轻一碰，便能尝出其中的滋味…… 哗啦—— 咦？三天前我们出海寻找「月珠泪」时，不就是这位章鱼小姐救了我们一命吗？瞧，她还特意给我们带来了一箱海…",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1rW2vzqEMp",
+      "publishedAt": "2027-01-01T13:17:51.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 79,
+      "heat": 432822,
+      "thumbnail": "https://i2.hdslb.com/bfs/archive/b2bea25e8e9ba254674f0be003e73b61cd83fa7b.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "3400785e0033",
+      "title": "EL4CTEO/fast-anything · Know why your code is slow, and whether your fix worked…",
+      "originalTitle": "EL4CTEO/fast-anything · Know why your code is slow, and whether your fix worked. Pe…",
+      "summary": "Know why your code is slow, and whether your fix worked. Performance analysis for developers and AI agents. · Rust · ★ 8837",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "publishedAt": "2027-01-01T21:17:24Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 77,
+      "heat": 8837,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "f72111f2a530",
+      "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+      "originalTitle": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+      "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 12428",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/wangzan101/Mika",
+      "publishedAt": "2027-01-01T17:34:49Z",
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 74,
+      "heat": 12428,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "5ee9f1a88ae5",
+      "title": "大革新！《植物娘大战僵尸》正式版2.0宣传片！",
+      "originalTitle": "大革新！《植物娘大战僵尸》正式版2.0宣传片！",
+      "summary": "坚果娘CV：@奶茶味の企鹅酱 熬了三个通宵，终于赶出来了，可惜没在元旦赶出来。 游戏中美术音乐配音均不使用AI",
+      "source": "bilibili",
+      "sourceName": "B 站热榜",
+      "url": "https://www.bilibili.com/video/BV1jVmMzpEeo",
+      "publishedAt": "2027-01-02T00:36:18.000Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 72,
+      "heat": 82454,
+      "thumbnail": "https://i1.hdslb.com/bfs/archive/25cedb125d7c3a152e75d7b62b10426fedc9adb5.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "e8bb9b5c5c77",
+      "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+      "originalTitle": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+      "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
+      "source": "github",
+      "sourceName": "GitHub 新项目",
+      "url": "https://github.com/qybaihe/bla",
+      "publishedAt": "2026-12-30T17:13:30Z",
+      "tags": [
+        "ai",
+        "llm",
+        "agent"
+      ],
+      "category": "开源项目",
+      "importance": 70,
+      "heat": 9506,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "0cd76b46ab14",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "originalTitle": "Ask HN: What tools are you using to avoid AI lock in?",
+      "summary": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only becom…",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "publishedAt": "2027-01-01T14:12:19Z",
+      "tags": [
+        "ai",
+        "agent",
+        "anthropic"
+      ],
+      "category": "智能体",
+      "importance": 68,
+      "heat": 319,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "b01295803dfe",
+      "title": "unslothai/unsloth · Run and train LLMs and diffusion models locally. Suppor…",
+      "originalTitle": "unslothai/unsloth · Run and train LLMs and diffusion models locally. Suppor…",
+      "summary": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more. · Python · 今日 +200 star",
+      "source": "github",
+      "sourceName": "GitHub 热榜",
+      "url": "https://github.com/unslothai/unsloth",
+      "publishedAt": "2027-01-02T03:01:52.216Z",
+      "tags": [
+        "llm",
+        "deepseek",
+        "qwen"
+      ],
+      "category": "开源项目",
+      "importance": 66,
+      "heat": 200,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "34a0be9e7450",
+      "title": "导师称论文AI感太重取消预答辩",
+      "originalTitle": "导师称论文AI感太重取消预答辩",
+      "summary": "导师称论文AI感太重取消预答辩",
+      "source": "weibo",
+      "sourceName": "微博热搜",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%AF%BC%E5%B8%88%E7%A7%B0%E8%AE%BA%E6%96%87AI%E6%84%9F%E5%A4%AA%E9%87%8D%E5%8F%96%E6%B6%88%E9%A2%84%E7%AD%94%E8%BE%A9%23",
+      "publishedAt": null,
+      "tags": [
+        "ai"
+      ],
+      "category": "研究论文",
+      "importance": 63,
+      "heat": 228069,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "c988cf4f6af0",
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "originalTitle": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "summary": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
+      "publishedAt": "2027-01-01T15:04:49Z",
+      "tags": [
+        "ai"
+      ],
+      "category": "产品应用",
+      "importance": 61,
+      "heat": 436,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "e8489d1ec8db",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "originalTitle": "SpaceX used Anthropic AI to train Grok",
+      "summary": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "publishedAt": "2026-12-30T18:09:34Z",
+      "tags": [
+        "ai",
+        "grok",
+        "anthropic"
+      ],
+      "category": "产品应用",
+      "importance": 59,
+      "heat": 570,
+      "thumbnail": null,
+      "editorNote": ""
+    },
+    {
+      "id": "807975d99184",
+      "title": "外模御三家放开进来国模还能活吗？国内牛的还是开源的，北美大豆包再拉也比糖豆强，用最多卡效果最唐-老弟一号",
+      "originalTitle": "外模御三家放开进来国模还能活吗？国内牛的还是开源的，北美大豆包再拉也比糖豆强，用最多卡效果最唐-老弟一号",
+      "summary": "https://live.bilibili.com/10308958 集齐mixfold4还有su7Max的老米粉：老弟一号“潍坊第一高端装机”？iPhone17PM（已出）和小米18fold机主。 勇斗BY的老弟一号每周日抽象直播 直播听不懂方言的一定一定要看AI字幕，谨代表主播本人的使用和售前售后反馈。老弟说话口…",
+      "source": "bilibili",
+      "sourceName": "B 站搜索",
+      "url": "https://www.bilibili.com/video/BV1Z4mTz9EoX",
+      "publishedAt": "2027-01-02T02:59:19.000Z",
+      "tags": [
+        "ai",
+        "豆包"
+      ],
+      "category": "开源项目",
+      "importance": 57,
+      "heat": 9,
+      "thumbnail": "https://i0.hdslb.com/bfs/archive/e2dda1d6b74ee9e9f11ae1bcfe9a0b7c91c7df6e.jpg",
+      "editorNote": ""
+    },
+    {
+      "id": "1d6137d03505",
+      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "originalTitle": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "summary": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape…",
+      "source": "arxiv",
+      "sourceName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.51184v1",
+      "publishedAt": "2026-12-31T18:57:20.000Z",
+      "tags": [
+        "llm",
+        "agent"
+      ],
+      "category": "研究论文",
+      "importance": 55,
+      "heat": 0,
+      "thumbnail": null,
+      "editorNote": ""
+    }
+  ],
+  "stats": {
+    "fetched": 170,
+    "selected": 18,
+    "sources": {
+      "GitHub 新项目": 7,
+      "B 站热榜": 4,
+      "Hacker News": 3,
+      "GitHub 热榜": 1,
+      "微博热搜": 1,
+      "B 站搜索": 1,
+      "arXiv": 1
+    }
+  }
+}

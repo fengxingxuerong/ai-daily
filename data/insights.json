@@ -1,35 +1,36 @@
 {
-  "generatedAt": "2027-01-01T03:28:03.121Z",
+  "generatedAt": "2027-01-02T03:01:59.743Z",
   "weekly": [
     {
       "weekStart": "2026-12-28",
       "weekEnd": "2027-01-03",
-      "headline": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-      "overview": "本周收录 53 条去重资讯，主要集中在产品应用；以下按影响度选出最值得回看的条目。",
-      "itemCount": 53,
+      "headline": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Ag…",
+      "overview": "本周收录 63 条去重资讯，主要集中在产品应用；以下按影响度选出最值得回看的条目。",
+      "itemCount": 63,
       "categories": {
-        "产品应用": 24,
-        "开源项目": 16,
+        "产品应用": 28,
+        "开源项目": 19,
         "模型发布": 8,
+        "研究论文": 4,
         "硬件算力": 3,
-        "研究论文": 2
+        "智能体": 1
       },
       "topItems": [
         {
-          "date": "2027-01-01",
-          "id": "9a2d977585a6",
-          "key": "2027-01-01:9a2d977585a6",
-          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
+          "date": "2027-01-02",
+          "id": "97c28dfefe84",
+          "key": "2027-01-02:97c28dfefe84",
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Ag…",
+          "summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 88895",
           "source": "github",
           "sourceName": "GitHub 新项目",
-          "url": "https://github.com/nexu-io/opengame",
-          "publishedAt": "2027-01-01T00:06:37Z",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "publishedAt": "2027-01-01T22:29:21Z",
           "category": "开源项目",
           "tags": [
-            "ai",
             "claude",
-            "deepseek"
+            "deepseek",
+            "agent"
           ],
           "importance": 92,
           "editorNote": "",
@@ -38,20 +39,20 @@
           "correction": null
         },
         {
-          "date": "2027-01-01",
-          "id": "97c28dfefe84",
-          "key": "2027-01-01:97c28dfefe84",
-          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Ag…",
-          "summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 87485",
+          "date": "2027-01-02",
+          "id": "9a2d977585a6",
+          "key": "2027-01-02:9a2d977585a6",
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
           "source": "github",
           "sourceName": "GitHub 新项目",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "publishedAt": "2026-12-31T17:01:22Z",
+          "url": "https://github.com/nexu-io/opengame",
+          "publishedAt": "2027-01-01T19:49:09Z",
           "category": "开源项目",
           "tags": [
+            "ai",
             "claude",
-            "deepseek",
-            "agent"
+            "deepseek"
           ],
           "importance": 90,
           "editorNote": "",
@@ -82,9 +83,53 @@
           "correction": null
         },
         {
-          "date": "2027-01-01",
+          "date": "2027-01-02",
+          "id": "394a9c682afc",
+          "key": "2027-01-02:394a9c682afc",
+          "title": "【AGI王】梁武锋VS马斯克【可灵AI动画百万挑战赛】",
+          "summary": "视频由GPT 6.3 Astra +Kling 4.5 Preview 生成 由Updream画布平台支持制作 （故事纯属虚构，与现实人物事件重名纯属巧合）",
+          "source": "bilibili",
+          "sourceName": "B 站热榜",
+          "url": "https://www.bilibili.com/video/BV1hE2azVEAQ",
+          "publishedAt": "2027-01-01T10:00:00.000Z",
+          "category": "产品应用",
+          "tags": [
+            "ai",
+            "agi",
+            "gpt"
+          ],
+          "importance": 88,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2027-01-02",
+          "id": "d8ce408c4034",
+          "key": "2027-01-02:d8ce408c4034",
+          "title": "future-agi/omega · Next-generation open-source framework for long-running, sel…",
+          "summary": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0) · TypeScript · ★ 8630",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/future-agi/omega",
+          "publishedAt": "2027-01-02T02:52:54Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agi",
+            "agent"
+          ],
+          "importance": 85,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2027-01-02",
           "id": "f7d6dac2aa95",
-          "key": "2027-01-01:f7d6dac2aa95",
+          "key": "2027-01-02:f7d6dac2aa95",
           "title": "在B站就能玩到的搜打撤，点击即玩！！【B站AI创造公开赛】",
           "summary": "使用GPT6.3 Astra+Claude Opus5.6开发 游玩链接：https://www.bilibili.com/toy/potatoepic",
           "source": "bilibili",
@@ -97,50 +142,6 @@
             "gpt",
             "claude"
           ],
-          "importance": 88,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2027-01-01",
-          "id": "a519f60a2170",
-          "key": "2027-01-01:a519f60a2170",
-          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
-          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "publishedAt": "2026-12-31T21:49:04Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "qwen"
-          ],
-          "importance": 85,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2027-01-01",
-          "id": "d8ce408c4034",
-          "key": "2027-01-01:d8ce408c4034",
-          "title": "future-agi/omega · Next-generation open-source framework for long-running, sel…",
-          "summary": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0) · TypeScript · ★ 8445",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/future-agi/omega",
-          "publishedAt": "2026-12-31T19:15:49Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "agi",
-            "agent"
-          ],
           "importance": 83,
           "editorNote": "",
           "alsoReportedBy": [],
@@ -148,20 +149,20 @@
           "correction": null
         },
         {
-          "date": "2027-01-01",
-          "id": "e8bb9b5c5c77",
-          "key": "2027-01-01:e8bb9b5c5c77",
-          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
-          "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
+          "date": "2027-01-02",
+          "id": "a519f60a2170",
+          "key": "2027-01-02:a519f60a2170",
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
           "source": "github",
           "sourceName": "GitHub 新项目",
-          "url": "https://github.com/qybaihe/bla",
-          "publishedAt": "2026-12-30T17:13:30Z",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "publishedAt": "2027-01-01T03:55:03Z",
           "category": "开源项目",
           "tags": [
             "ai",
             "llm",
-            "agent"
+            "qwen"
           ],
           "importance": 81,
           "editorNote": "",
@@ -1171,79 +1172,72 @@
     {
       "topic": "ai",
       "count": 104,
-      "previousCount": 96,
-      "change": 8,
-      "score": 216
+      "previousCount": 99,
+      "change": 5,
+      "score": 213
     },
     {
       "topic": "agent",
-      "count": 37,
+      "count": 39,
       "previousCount": 43,
-      "change": -6,
-      "score": 74
+      "change": -4,
+      "score": 78
+    },
+    {
+      "topic": "deepseek",
+      "count": 22,
+      "previousCount": 9,
+      "change": 13,
+      "score": 57
     },
     {
       "topic": "claude",
       "count": 28,
-      "previousCount": 30,
-      "change": -2,
+      "previousCount": 29,
+      "change": -1,
       "score": 56
     },
     {
-      "topic": "deepseek",
-      "count": 21,
-      "previousCount": 8,
-      "change": 13,
-      "score": 55
-    },
-    {
       "topic": "llm",
-      "count": 22,
-      "previousCount": 19,
-      "change": 3,
-      "score": 47
+      "count": 21,
+      "previousCount": 22,
+      "change": -1,
+      "score": 42
     },
     {
       "topic": "gpt",
       "count": 15,
-      "previousCount": 11,
-      "change": 4,
-      "score": 34
+      "previousCount": 12,
+      "change": 3,
+      "score": 33
     },
     {
       "topic": "openai",
-      "count": 12,
-      "previousCount": 15,
-      "change": -3,
-      "score": 24
+      "count": 10,
+      "previousCount": 16,
+      "change": -6,
+      "score": 20
     },
     {
-      "topic": "anthropic",
+      "topic": "qwen",
       "count": 8,
       "previousCount": 7,
       "change": 1,
       "score": 17
     },
     {
-      "topic": "mcp",
-      "count": 7,
-      "previousCount": 8,
+      "topic": "anthropic",
+      "count": 8,
+      "previousCount": 9,
       "change": -1,
-      "score": 14
+      "score": 16
     },
     {
-      "topic": "qwen",
-      "count": 7,
-      "previousCount": 7,
-      "change": 0,
-      "score": 14
-    },
-    {
-      "topic": "nvidia",
+      "topic": "agi",
       "count": 5,
-      "previousCount": 2,
-      "change": 3,
-      "score": 13
+      "previousCount": 0,
+      "change": 5,
+      "score": 15
     },
     {
       "topic": "智能体",
@@ -1255,22 +1249,29 @@
     {
       "topic": "gemini",
       "count": 5,
-      "previousCount": 7,
-      "change": -2,
+      "previousCount": 5,
+      "change": 0,
       "score": 10
     },
     {
-      "topic": "agi",
+      "topic": "mcp",
+      "count": 5,
+      "previousCount": 9,
+      "change": -4,
+      "score": 10
+    },
+    {
+      "topic": "grok",
       "count": 3,
       "previousCount": 0,
       "change": 3,
       "score": 9
     },
     {
-      "topic": "大模型",
+      "topic": "nvidia",
       "count": 3,
-      "previousCount": 5,
-      "change": -2,
+      "previousCount": 4,
+      "change": -1,
       "score": 6
     },
     {
@@ -1287,12 +1288,12 @@
       "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
       "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 39720",
       "firstSeenAt": "2026-12-07T03:55:56Z",
-      "lastSeenAt": "2026-12-31T17:01:22Z",
+      "lastSeenAt": "2027-01-01T22:29:21Z",
       "sourceCount": 1,
       "sources": [
         "GitHub 新项目"
       ],
-      "heat": 1975,
+      "heat": 2070,
       "evidence": [
         {
           "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
@@ -1431,13 +1432,19 @@
           "url": "https://github.com/ccch1mneyyy/dsh-Go",
           "sourceName": "GitHub 新项目",
           "date": "2027-01-01"
+        },
+        {
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Ag…",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "sourceName": "GitHub 新项目",
+          "date": "2027-01-02"
         }
       ],
       "context": {
         "firstSeenAt": "2026-12-07T03:55:56Z",
-        "lastSeenAt": "2026-12-31T17:01:22Z",
+        "lastSeenAt": "2027-01-01T22:29:21Z",
         "sourceCount": 1,
-        "updateCount": 23
+        "updateCount": 24
       },
       "impact": [
         "采用成本与迁移",
@@ -1931,6 +1938,28 @@
           "alsoReportedBy": [],
           "unverified": false,
           "correction": null
+        },
+        {
+          "date": "2027-01-02",
+          "id": "97c28dfefe84",
+          "key": "2027-01-02:97c28dfefe84",
+          "title": "ccch1mneyyy/dsh-Go · dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Ag…",
+          "summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 · Dart · ★ 88895",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "publishedAt": "2027-01-01T22:29:21Z",
+          "category": "开源项目",
+          "tags": [
+            "claude",
+            "deepseek",
+            "agent"
+          ],
+          "importance": 92,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
         }
       ]
     },
@@ -1939,12 +1968,12 @@
       "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
       "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
       "firstSeenAt": "2026-12-08T19:26:15Z",
-      "lastSeenAt": "2026-12-31T21:49:04Z",
+      "lastSeenAt": "2027-01-01T03:55:03Z",
       "sourceCount": 1,
       "sources": [
         "GitHub 新项目"
       ],
-      "heat": 1907,
+      "heat": 1991,
       "evidence": [
         {
           "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
@@ -2077,13 +2106,19 @@
           "url": "https://github.com/alesha-pro/llm.asm",
           "sourceName": "GitHub 新项目",
           "date": "2027-01-01"
+        },
+        {
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "sourceName": "GitHub 新项目",
+          "date": "2027-01-02"
         }
       ],
       "context": {
         "firstSeenAt": "2026-12-08T19:26:15Z",
-        "lastSeenAt": "2026-12-31T21:49:04Z",
+        "lastSeenAt": "2027-01-01T03:55:03Z",
         "sourceCount": 1,
-        "updateCount": 22
+        "updateCount": 23
       },
       "impact": [
         "采用成本与迁移",
@@ -2577,6 +2612,28 @@
             "qwen"
           ],
           "importance": 85,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2027-01-02",
+          "id": "a519f60a2170",
+          "key": "2027-01-02:a519f60a2170",
+          "title": "alesha-pro/llm.asm · Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 sel…",
+          "summary": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "publishedAt": "2027-01-01T03:55:03Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "qwen"
+          ],
+          "importance": 81,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -3621,12 +3678,12 @@
       "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
       "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 10909",
       "firstSeenAt": "2026-12-06T17:53:06Z",
-      "lastSeenAt": "2027-01-01T03:19:57Z",
+      "lastSeenAt": "2027-01-01T17:34:49Z",
       "sourceCount": 1,
       "sources": [
         "GitHub 新项目"
       ],
-      "heat": 1231,
+      "heat": 1308,
       "evidence": [
         {
           "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
@@ -3717,13 +3774,19 @@
           "url": "https://github.com/wangzan101/Mika",
           "sourceName": "GitHub 新项目",
           "date": "2027-01-01"
+        },
+        {
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "url": "https://github.com/wangzan101/Mika",
+          "sourceName": "GitHub 新项目",
+          "date": "2027-01-02"
         }
       ],
       "context": {
         "firstSeenAt": "2026-12-06T17:53:06Z",
-        "lastSeenAt": "2027-01-01T03:19:57Z",
+        "lastSeenAt": "2027-01-01T17:34:49Z",
         "sourceCount": 1,
-        "updateCount": 15
+        "updateCount": 16
       },
       "impact": [
         "采用成本与迁移",
@@ -4052,6 +4115,27 @@
           "alsoReportedBy": [],
           "unverified": false,
           "correction": null
+        },
+        {
+          "date": "2027-01-02",
+          "id": "f72111f2a530",
+          "key": "2027-01-02:f72111f2a530",
+          "title": "wangzan101/Mika · An on-device AI agent for Android that operates apps and th…",
+          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you. · Kotlin · ★ 12428",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/wangzan101/Mika",
+          "publishedAt": "2027-01-01T17:34:49Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "importance": 74,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
         }
       ]
     },
@@ -4065,7 +4149,7 @@
       "sources": [
         "GitHub 新项目"
       ],
-      "heat": 1151,
+      "heat": 1224,
       "evidence": [
         {
           "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
@@ -4144,13 +4228,19 @@
           "url": "https://github.com/qybaihe/bla",
           "sourceName": "GitHub 新项目",
           "date": "2027-01-01"
+        },
+        {
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "url": "https://github.com/qybaihe/bla",
+          "sourceName": "GitHub 新项目",
+          "date": "2027-01-02"
         }
       ],
       "context": {
         "firstSeenAt": "2026-12-14T05:49:37Z",
         "lastSeenAt": "2026-12-30T17:13:30Z",
         "sourceCount": 1,
-        "updateCount": 13
+        "updateCount": 14
       },
       "impact": [
         "采用成本与迁移",
@@ -4446,6 +4536,398 @@
             "agent"
           ],
           "importance": 81,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2027-01-02",
+          "id": "e8bb9b5c5c77",
+          "key": "2027-01-02:e8bb9b5c5c77",
+          "title": "qybaihe/bla · 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue D…",
+          "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/qybaihe/bla",
+          "publishedAt": "2026-12-30T17:13:30Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "agent"
+          ],
+          "importance": 70,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
+      "id": "9a2d977585a6",
+      "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+      "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
+      "firstSeenAt": "2026-12-11T11:44:46Z",
+      "lastSeenAt": "2027-01-01T19:49:09Z",
+      "sourceCount": 1,
+      "sources": [
+        "GitHub 新项目"
+      ],
+      "heat": 1119,
+      "evidence": [
+        {
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "url": "https://github.com/nexu-io/opengame",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "url": "https://github.com/nexu-io/opengame",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "url": "https://github.com/nexu-io/opengame",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "url": "https://github.com/nexu-io/opengame",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "url": "https://github.com/nexu-io/opengame",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "url": "https://github.com/nexu-io/opengame",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "url": "https://github.com/nexu-io/opengame",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "url": "https://github.com/nexu-io/opengame",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "url": "https://github.com/nexu-io/opengame",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "url": "https://github.com/nexu-io/opengame",
+          "sourceName": "GitHub 新项目",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "url": "https://github.com/nexu-io/opengame",
+          "sourceName": "GitHub 新项目",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "url": "https://github.com/nexu-io/opengame",
+          "sourceName": "GitHub 新项目",
+          "date": "2027-01-02"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-11T11:44:46Z",
+        "lastSeenAt": "2027-01-01T19:49:09Z",
+        "sourceCount": 1,
+        "updateCount": 12
+      },
+      "impact": [
+        "采用成本与迁移",
+        "维护活跃度与社区"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "Release 与提交活跃度",
+        "真实采用案例"
+      ],
+      "items": [
+        {
+          "date": "2026-12-11",
+          "id": "9a2d977585a6",
+          "key": "2026-12-11:9a2d977585a6",
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/nexu-io/opengame",
+          "publishedAt": "2026-12-11T11:44:46Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "claude",
+            "deepseek"
+          ],
+          "importance": 90,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-12",
+          "id": "9a2d977585a6",
+          "key": "2026-12-12:9a2d977585a6",
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/nexu-io/opengame",
+          "publishedAt": "2026-12-12T12:01:50Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "claude",
+            "deepseek"
+          ],
+          "importance": 90,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-13",
+          "id": "9a2d977585a6",
+          "key": "2026-12-13:9a2d977585a6",
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/nexu-io/opengame",
+          "publishedAt": "2026-12-13T09:45:56Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "claude",
+            "deepseek"
+          ],
+          "importance": 90,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-25",
+          "id": "9a2d977585a6",
+          "key": "2026-12-25:9a2d977585a6",
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/nexu-io/opengame",
+          "publishedAt": "2026-12-25T02:50:37Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "claude",
+            "deepseek"
+          ],
+          "importance": 92,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-26",
+          "id": "9a2d977585a6",
+          "key": "2026-12-26:9a2d977585a6",
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/nexu-io/opengame",
+          "publishedAt": "2026-12-26T02:42:11Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "claude",
+            "deepseek"
+          ],
+          "importance": 90,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-27",
+          "id": "9a2d977585a6",
+          "key": "2026-12-27:9a2d977585a6",
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/nexu-io/opengame",
+          "publishedAt": "2026-12-27T00:41:45Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "claude",
+            "deepseek"
+          ],
+          "importance": 90,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-28",
+          "id": "9a2d977585a6",
+          "key": "2026-12-28:9a2d977585a6",
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/nexu-io/opengame",
+          "publishedAt": "2026-12-28T02:34:20Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "claude",
+            "deepseek"
+          ],
+          "importance": 90,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-29",
+          "id": "9a2d977585a6",
+          "key": "2026-12-29:9a2d977585a6",
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/nexu-io/opengame",
+          "publishedAt": "2026-12-29T04:30:22Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "claude",
+            "deepseek"
+          ],
+          "importance": 90,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-30",
+          "id": "9a2d977585a6",
+          "key": "2026-12-30:9a2d977585a6",
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/nexu-io/opengame",
+          "publishedAt": "2026-12-29T19:55:14Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "claude",
+            "deepseek"
+          ],
+          "importance": 90,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-31",
+          "id": "9a2d977585a6",
+          "key": "2026-12-31:9a2d977585a6",
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/nexu-io/opengame",
+          "publishedAt": "2026-12-31T03:02:23Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "claude",
+            "deepseek"
+          ],
+          "importance": 92,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2027-01-01",
+          "id": "9a2d977585a6",
+          "key": "2027-01-01:9a2d977585a6",
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/nexu-io/opengame",
+          "publishedAt": "2027-01-01T00:06:37Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "claude",
+            "deepseek"
+          ],
+          "importance": 92,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2027-01-02",
+          "id": "9a2d977585a6",
+          "key": "2027-01-02:9a2d977585a6",
+          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
+          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/nexu-io/opengame",
+          "publishedAt": "2027-01-01T19:49:09Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "claude",
+            "deepseek"
+          ],
+          "importance": 90,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -4839,348 +5321,6 @@
       ]
     },
     {
-      "id": "9a2d977585a6",
-      "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-      "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
-      "firstSeenAt": "2026-12-11T11:44:46Z",
-      "lastSeenAt": "2027-01-01T00:06:37Z",
-      "sourceCount": 1,
-      "sources": [
-        "GitHub 新项目"
-      ],
-      "heat": 1026,
-      "evidence": [
-        {
-          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-          "url": "https://github.com/nexu-io/opengame",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-11"
-        },
-        {
-          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-          "url": "https://github.com/nexu-io/opengame",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-12"
-        },
-        {
-          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-          "url": "https://github.com/nexu-io/opengame",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-13"
-        },
-        {
-          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-          "url": "https://github.com/nexu-io/opengame",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-25"
-        },
-        {
-          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-          "url": "https://github.com/nexu-io/opengame",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-26"
-        },
-        {
-          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-          "url": "https://github.com/nexu-io/opengame",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-27"
-        },
-        {
-          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-          "url": "https://github.com/nexu-io/opengame",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-28"
-        },
-        {
-          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-          "url": "https://github.com/nexu-io/opengame",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-29"
-        },
-        {
-          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-          "url": "https://github.com/nexu-io/opengame",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-          "url": "https://github.com/nexu-io/opengame",
-          "sourceName": "GitHub 新项目",
-          "date": "2026-12-31"
-        },
-        {
-          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-          "url": "https://github.com/nexu-io/opengame",
-          "sourceName": "GitHub 新项目",
-          "date": "2027-01-01"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-11T11:44:46Z",
-        "lastSeenAt": "2027-01-01T00:06:37Z",
-        "sourceCount": 1,
-        "updateCount": 11
-      },
-      "impact": [
-        "采用成本与迁移",
-        "维护活跃度与社区"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "Release 与提交活跃度",
-        "真实采用案例"
-      ],
-      "items": [
-        {
-          "date": "2026-12-11",
-          "id": "9a2d977585a6",
-          "key": "2026-12-11:9a2d977585a6",
-          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/nexu-io/opengame",
-          "publishedAt": "2026-12-11T11:44:46Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "claude",
-            "deepseek"
-          ],
-          "importance": 90,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-12",
-          "id": "9a2d977585a6",
-          "key": "2026-12-12:9a2d977585a6",
-          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/nexu-io/opengame",
-          "publishedAt": "2026-12-12T12:01:50Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "claude",
-            "deepseek"
-          ],
-          "importance": 90,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-13",
-          "id": "9a2d977585a6",
-          "key": "2026-12-13:9a2d977585a6",
-          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/nexu-io/opengame",
-          "publishedAt": "2026-12-13T09:45:56Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "claude",
-            "deepseek"
-          ],
-          "importance": 90,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-25",
-          "id": "9a2d977585a6",
-          "key": "2026-12-25:9a2d977585a6",
-          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/nexu-io/opengame",
-          "publishedAt": "2026-12-25T02:50:37Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "claude",
-            "deepseek"
-          ],
-          "importance": 92,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-26",
-          "id": "9a2d977585a6",
-          "key": "2026-12-26:9a2d977585a6",
-          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/nexu-io/opengame",
-          "publishedAt": "2026-12-26T02:42:11Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "claude",
-            "deepseek"
-          ],
-          "importance": 90,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-27",
-          "id": "9a2d977585a6",
-          "key": "2026-12-27:9a2d977585a6",
-          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/nexu-io/opengame",
-          "publishedAt": "2026-12-27T00:41:45Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "claude",
-            "deepseek"
-          ],
-          "importance": 90,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-28",
-          "id": "9a2d977585a6",
-          "key": "2026-12-28:9a2d977585a6",
-          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/nexu-io/opengame",
-          "publishedAt": "2026-12-28T02:34:20Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "claude",
-            "deepseek"
-          ],
-          "importance": 90,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-29",
-          "id": "9a2d977585a6",
-          "key": "2026-12-29:9a2d977585a6",
-          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/nexu-io/opengame",
-          "publishedAt": "2026-12-29T04:30:22Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "claude",
-            "deepseek"
-          ],
-          "importance": 90,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-30",
-          "id": "9a2d977585a6",
-          "key": "2026-12-30:9a2d977585a6",
-          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/nexu-io/opengame",
-          "publishedAt": "2026-12-29T19:55:14Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "claude",
-            "deepseek"
-          ],
-          "importance": 90,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-31",
-          "id": "9a2d977585a6",
-          "key": "2026-12-31:9a2d977585a6",
-          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/nexu-io/opengame",
-          "publishedAt": "2026-12-31T03:02:23Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "claude",
-            "deepseek"
-          ],
-          "importance": 92,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2027-01-01",
-          "id": "9a2d977585a6",
-          "key": "2027-01-01:9a2d977585a6",
-          "title": "nexu-io/opengame · The Super Game Agent — ship your first $100K game with AI.…",
-          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
-          "source": "github",
-          "sourceName": "GitHub 新项目",
-          "url": "https://github.com/nexu-io/opengame",
-          "publishedAt": "2027-01-01T00:06:37Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "claude",
-            "deepseek"
-          ],
-          "importance": 92,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
       "id": "315b1944e606",
       "title": "BaaRai/ARTEX · ARTEX: AI autonomous penetration testing system. Self-hoste…",
       "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. ·…",
@@ -5415,6 +5555,234 @@
             "ai"
           ],
           "importance": 81,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
+      "id": "80bf46b609cf",
+      "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
+      "summary": "全程使用Claude Fable 5.2开发~ 三连+关注即可畅玩所有模式！ 游玩链接：https://www.bilibili.com/toy/potatoepic",
+      "firstSeenAt": "2026-12-11T09:00:00.000Z",
+      "lastSeenAt": "2026-12-31T10:05:00.000Z",
+      "sourceCount": 1,
+      "sources": [
+        "B 站热榜"
+      ],
+      "heat": 590,
+      "evidence": [
+        {
+          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
+          "url": "https://www.bilibili.com/video/BV1AcC4zzEhA",
+          "sourceName": "B 站热榜",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
+          "url": "https://www.bilibili.com/video/BV1AcC4zzEhA",
+          "sourceName": "B 站热榜",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
+          "url": "https://www.bilibili.com/video/BV1TUUezEE2P",
+          "sourceName": "B 站热榜",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
+          "url": "https://www.bilibili.com/video/BV1TUUezEE2P",
+          "sourceName": "B 站热榜",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
+          "url": "https://www.bilibili.com/video/BV1TUUezEE2P",
+          "sourceName": "B 站热榜",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "在B站就能玩到的搜打撤，点击即玩！！【B站AI创造公开赛】",
+          "url": "https://www.bilibili.com/video/BV1uV2xzpEEq",
+          "sourceName": "B 站热榜",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "在B站就能玩到的搜打撤，点击即玩！！【B站AI创造公开赛】",
+          "url": "https://www.bilibili.com/video/BV1uV2xzpEEq",
+          "sourceName": "B 站热榜",
+          "date": "2027-01-02"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-11T09:00:00.000Z",
+        "lastSeenAt": "2026-12-31T10:05:00.000Z",
+        "sourceCount": 1,
+        "updateCount": 7
+      },
+      "impact": [
+        "使用流程",
+        "商业化与合规"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "真实用户反馈",
+        "定价、权限与合规说明"
+      ],
+      "items": [
+        {
+          "date": "2026-12-12",
+          "id": "80bf46b609cf",
+          "key": "2026-12-12:80bf46b609cf",
+          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
+          "summary": "全程使用Claude Fable 5.2开发~ 三连+关注即可畅玩所有模式！ 游玩链接：https://www.bilibili.com/toy/potatoepic",
+          "source": "bilibili",
+          "sourceName": "B 站热榜",
+          "url": "https://www.bilibili.com/video/BV1AcC4zzEhA",
+          "publishedAt": "2026-12-11T09:00:00.000Z",
+          "category": "产品应用",
+          "tags": [
+            "ai",
+            "claude"
+          ],
+          "importance": 79,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-13",
+          "id": "80bf46b609cf",
+          "key": "2026-12-13:80bf46b609cf",
+          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
+          "summary": "全程使用Claude Fable 5.2开发~ 三连+关注即可畅玩所有模式！ 游玩链接：https://www.bilibili.com/toy/potatoepic",
+          "source": "bilibili",
+          "sourceName": "B 站热榜",
+          "url": "https://www.bilibili.com/video/BV1AcC4zzEhA",
+          "publishedAt": "2026-12-11T09:00:00.000Z",
+          "category": "产品应用",
+          "tags": [
+            "ai",
+            "claude"
+          ],
+          "importance": 68,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-19",
+          "id": "d93598216e41",
+          "key": "2026-12-19:d93598216e41",
+          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
+          "summary": "全程使用Claude Fable 5.2+GPT6.3 Astra开发~ 三连+关注即可畅玩所有模式！ 游玩链接：https://www.bilibili.com/toy/potatoepic",
+          "source": "bilibili",
+          "sourceName": "B 站热榜",
+          "url": "https://www.bilibili.com/video/BV1TUUezEE2P",
+          "publishedAt": "2026-12-18T10:01:39.000Z",
+          "category": "产品应用",
+          "tags": [
+            "ai",
+            "gpt",
+            "claude"
+          ],
+          "importance": 92,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-20",
+          "id": "d93598216e41",
+          "key": "2026-12-20:d93598216e41",
+          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
+          "summary": "全程使用Claude Fable 5.2+GPT6.3 Astra开发~ 三连+关注即可畅玩所有模式！ 游玩链接：https://www.bilibili.com/toy/potatoepic",
+          "source": "bilibili",
+          "sourceName": "B 站热榜",
+          "url": "https://www.bilibili.com/video/BV1TUUezEE2P",
+          "publishedAt": "2026-12-18T10:01:39.000Z",
+          "category": "产品应用",
+          "tags": [
+            "ai",
+            "gpt",
+            "claude"
+          ],
+          "importance": 85,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-21",
+          "id": "d93598216e41",
+          "key": "2026-12-21:d93598216e41",
+          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
+          "summary": "全程使用Claude Fable 5.2+GPT6.3 Astra开发~ 三连+关注即可畅玩所有模式！ 游玩链接：https://www.bilibili.com/toy/potatoepic",
+          "source": "bilibili",
+          "sourceName": "B 站热榜",
+          "url": "https://www.bilibili.com/video/BV1TUUezEE2P",
+          "publishedAt": "2026-12-18T10:01:39.000Z",
+          "category": "产品应用",
+          "tags": [
+            "ai",
+            "gpt",
+            "claude"
+          ],
+          "importance": 77,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2027-01-01",
+          "id": "f7d6dac2aa95",
+          "key": "2027-01-01:f7d6dac2aa95",
+          "title": "在B站就能玩到的搜打撤，点击即玩！！【B站AI创造公开赛】",
+          "summary": "使用GPT6.3 Astra+Claude Opus5.6开发 游玩链接：https://www.bilibili.com/toy/potatoepic",
+          "source": "bilibili",
+          "sourceName": "B 站热榜",
+          "url": "https://www.bilibili.com/video/BV1uV2xzpEEq",
+          "publishedAt": "2026-12-31T10:05:00.000Z",
+          "category": "产品应用",
+          "tags": [
+            "ai",
+            "gpt",
+            "claude"
+          ],
+          "importance": 88,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2027-01-02",
+          "id": "f7d6dac2aa95",
+          "key": "2027-01-02:f7d6dac2aa95",
+          "title": "在B站就能玩到的搜打撤，点击即玩！！【B站AI创造公开赛】",
+          "summary": "使用GPT6.3 Astra+Claude Opus5.6开发 游玩链接：https://www.bilibili.com/toy/potatoepic",
+          "source": "bilibili",
+          "sourceName": "B 站热榜",
+          "url": "https://www.bilibili.com/video/BV1uV2xzpEEq",
+          "publishedAt": "2026-12-31T10:05:00.000Z",
+          "category": "产品应用",
+          "tags": [
+            "ai",
+            "gpt",
+            "claude"
+          ],
+          "importance": 83,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -6070,206 +6438,6 @@
             "agent"
           ],
           "importance": 92,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
-      "id": "80bf46b609cf",
-      "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
-      "summary": "全程使用Claude Fable 5.2开发~ 三连+关注即可畅玩所有模式！ 游玩链接：https://www.bilibili.com/toy/potatoepic",
-      "firstSeenAt": "2026-12-11T09:00:00.000Z",
-      "lastSeenAt": "2026-12-31T10:05:00.000Z",
-      "sourceCount": 1,
-      "sources": [
-        "B 站热榜"
-      ],
-      "heat": 504,
-      "evidence": [
-        {
-          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
-          "url": "https://www.bilibili.com/video/BV1AcC4zzEhA",
-          "sourceName": "B 站热榜",
-          "date": "2026-12-12"
-        },
-        {
-          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
-          "url": "https://www.bilibili.com/video/BV1AcC4zzEhA",
-          "sourceName": "B 站热榜",
-          "date": "2026-12-13"
-        },
-        {
-          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
-          "url": "https://www.bilibili.com/video/BV1TUUezEE2P",
-          "sourceName": "B 站热榜",
-          "date": "2026-12-19"
-        },
-        {
-          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
-          "url": "https://www.bilibili.com/video/BV1TUUezEE2P",
-          "sourceName": "B 站热榜",
-          "date": "2026-12-20"
-        },
-        {
-          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
-          "url": "https://www.bilibili.com/video/BV1TUUezEE2P",
-          "sourceName": "B 站热榜",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "在B站就能玩到的搜打撤，点击即玩！！【B站AI创造公开赛】",
-          "url": "https://www.bilibili.com/video/BV1uV2xzpEEq",
-          "sourceName": "B 站热榜",
-          "date": "2027-01-01"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-11T09:00:00.000Z",
-        "lastSeenAt": "2026-12-31T10:05:00.000Z",
-        "sourceCount": 1,
-        "updateCount": 6
-      },
-      "impact": [
-        "使用流程",
-        "商业化与合规"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "真实用户反馈",
-        "定价、权限与合规说明"
-      ],
-      "items": [
-        {
-          "date": "2026-12-12",
-          "id": "80bf46b609cf",
-          "key": "2026-12-12:80bf46b609cf",
-          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
-          "summary": "全程使用Claude Fable 5.2开发~ 三连+关注即可畅玩所有模式！ 游玩链接：https://www.bilibili.com/toy/potatoepic",
-          "source": "bilibili",
-          "sourceName": "B 站热榜",
-          "url": "https://www.bilibili.com/video/BV1AcC4zzEhA",
-          "publishedAt": "2026-12-11T09:00:00.000Z",
-          "category": "产品应用",
-          "tags": [
-            "ai",
-            "claude"
-          ],
-          "importance": 79,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-13",
-          "id": "80bf46b609cf",
-          "key": "2026-12-13:80bf46b609cf",
-          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
-          "summary": "全程使用Claude Fable 5.2开发~ 三连+关注即可畅玩所有模式！ 游玩链接：https://www.bilibili.com/toy/potatoepic",
-          "source": "bilibili",
-          "sourceName": "B 站热榜",
-          "url": "https://www.bilibili.com/video/BV1AcC4zzEhA",
-          "publishedAt": "2026-12-11T09:00:00.000Z",
-          "category": "产品应用",
-          "tags": [
-            "ai",
-            "claude"
-          ],
-          "importance": 68,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-19",
-          "id": "d93598216e41",
-          "key": "2026-12-19:d93598216e41",
-          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
-          "summary": "全程使用Claude Fable 5.2+GPT6.3 Astra开发~ 三连+关注即可畅玩所有模式！ 游玩链接：https://www.bilibili.com/toy/potatoepic",
-          "source": "bilibili",
-          "sourceName": "B 站热榜",
-          "url": "https://www.bilibili.com/video/BV1TUUezEE2P",
-          "publishedAt": "2026-12-18T10:01:39.000Z",
-          "category": "产品应用",
-          "tags": [
-            "ai",
-            "gpt",
-            "claude"
-          ],
-          "importance": 92,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-20",
-          "id": "d93598216e41",
-          "key": "2026-12-20:d93598216e41",
-          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
-          "summary": "全程使用Claude Fable 5.2+GPT6.3 Astra开发~ 三连+关注即可畅玩所有模式！ 游玩链接：https://www.bilibili.com/toy/potatoepic",
-          "source": "bilibili",
-          "sourceName": "B 站热榜",
-          "url": "https://www.bilibili.com/video/BV1TUUezEE2P",
-          "publishedAt": "2026-12-18T10:01:39.000Z",
-          "category": "产品应用",
-          "tags": [
-            "ai",
-            "gpt",
-            "claude"
-          ],
-          "importance": 85,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-21",
-          "id": "d93598216e41",
-          "key": "2026-12-21:d93598216e41",
-          "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
-          "summary": "全程使用Claude Fable 5.2+GPT6.3 Astra开发~ 三连+关注即可畅玩所有模式！ 游玩链接：https://www.bilibili.com/toy/potatoepic",
-          "source": "bilibili",
-          "sourceName": "B 站热榜",
-          "url": "https://www.bilibili.com/video/BV1TUUezEE2P",
-          "publishedAt": "2026-12-18T10:01:39.000Z",
-          "category": "产品应用",
-          "tags": [
-            "ai",
-            "gpt",
-            "claude"
-          ],
-          "importance": 77,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2027-01-01",
-          "id": "f7d6dac2aa95",
-          "key": "2027-01-01:f7d6dac2aa95",
-          "title": "在B站就能玩到的搜打撤，点击即玩！！【B站AI创造公开赛】",
-          "summary": "使用GPT6.3 Astra+Claude Opus5.6开发 游玩链接：https://www.bilibili.com/toy/potatoepic",
-          "source": "bilibili",
-          "sourceName": "B 站热榜",
-          "url": "https://www.bilibili.com/video/BV1uV2xzpEEq",
-          "publishedAt": "2026-12-31T10:05:00.000Z",
-          "category": "产品应用",
-          "tags": [
-            "ai",
-            "gpt",
-            "claude"
-          ],
-          "importance": 88,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -7314,6 +7482,152 @@
       ]
     },
     {
+      "id": "b01295803dfe",
+      "title": "unslothai/unsloth · Local UI to run and train LLMs and diffusion models. Su…",
+      "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. · Python · 今日 +476 star",
+      "firstSeenAt": "2026-12-07T03:56:43.340Z",
+      "lastSeenAt": "2027-01-02T03:01:52.216Z",
+      "sourceCount": 1,
+      "sources": [
+        "GitHub 热榜"
+      ],
+      "heat": 340,
+      "evidence": [
+        {
+          "title": "unslothai/unsloth · Local UI to run and train LLMs and diffusion models. Su…",
+          "url": "https://github.com/unslothai/unsloth",
+          "sourceName": "GitHub 热榜",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "unslothai/unsloth · Local UI to run and train LLMs and diffusion models. Su…",
+          "url": "https://github.com/unslothai/unsloth",
+          "sourceName": "GitHub 热榜",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "unslothai/unsloth · Local UI to run and train LLMs and diffusion models. Su…",
+          "url": "https://github.com/unslothai/unsloth",
+          "sourceName": "GitHub 热榜",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "unslothai/unsloth · Run and train LLMs and diffusion models locally. Suppor…",
+          "url": "https://github.com/unslothai/unsloth",
+          "sourceName": "GitHub 热榜",
+          "date": "2027-01-02"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-07T03:56:43.340Z",
+        "lastSeenAt": "2027-01-02T03:01:52.216Z",
+        "sourceCount": 1,
+        "updateCount": 4
+      },
+      "impact": [
+        "采用成本与迁移",
+        "维护活跃度与社区"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "Release 与提交活跃度",
+        "真实采用案例"
+      ],
+      "items": [
+        {
+          "date": "2026-12-07",
+          "id": "b01295803dfe",
+          "key": "2026-12-07:b01295803dfe",
+          "title": "unslothai/unsloth · Local UI to run and train LLMs and diffusion models. Su…",
+          "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. · Python · 今日 +476 star",
+          "source": "github",
+          "sourceName": "GitHub 热榜",
+          "url": "https://github.com/unslothai/unsloth",
+          "publishedAt": "2026-12-07T03:56:43.340Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "deepseek"
+          ],
+          "importance": 90,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-08",
+          "id": "b01295803dfe",
+          "key": "2026-12-08:b01295803dfe",
+          "title": "unslothai/unsloth · Local UI to run and train LLMs and diffusion models. Su…",
+          "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. · Python · 今日 +483 star",
+          "source": "github",
+          "sourceName": "GitHub 热榜",
+          "url": "https://github.com/unslothai/unsloth",
+          "publishedAt": "2026-12-08T07:59:06.167Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "deepseek"
+          ],
+          "importance": 90,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2026-12-09",
+          "id": "b01295803dfe",
+          "key": "2026-12-09:b01295803dfe",
+          "title": "unslothai/unsloth · Local UI to run and train LLMs and diffusion models. Su…",
+          "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. · Python · 今日 +465 star",
+          "source": "github",
+          "sourceName": "GitHub 热榜",
+          "url": "https://github.com/unslothai/unsloth",
+          "publishedAt": "2026-12-09T07:25:34.863Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "llm",
+            "deepseek"
+          ],
+          "importance": 85,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2027-01-02",
+          "id": "b01295803dfe",
+          "key": "2027-01-02:b01295803dfe",
+          "title": "unslothai/unsloth · Run and train LLMs and diffusion models locally. Suppor…",
+          "summary": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more. · Python · 今日 +200 star",
+          "source": "github",
+          "sourceName": "GitHub 热榜",
+          "url": "https://github.com/unslothai/unsloth",
+          "publishedAt": "2027-01-02T03:01:52.216Z",
+          "category": "开源项目",
+          "tags": [
+            "llm",
+            "deepseek",
+            "qwen"
+          ],
+          "importance": 66,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
       "id": "f7cfdfd7bcc3",
       "title": "alibaba/open-code-review · Secure, fast, efficient, battle-tested at Alibaba's…",
       "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level commen…",
@@ -7865,124 +8179,6 @@
             "anthropic"
           ],
           "importance": 59,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
-      "id": "b01295803dfe",
-      "title": "unslothai/unsloth · Local UI to run and train LLMs and diffusion models. Su…",
-      "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. · Python · 今日 +476 star",
-      "firstSeenAt": "2026-12-07T03:56:43.340Z",
-      "lastSeenAt": "2026-12-09T07:25:34.863Z",
-      "sourceCount": 1,
-      "sources": [
-        "GitHub 热榜"
-      ],
-      "heat": 271,
-      "evidence": [
-        {
-          "title": "unslothai/unsloth · Local UI to run and train LLMs and diffusion models. Su…",
-          "url": "https://github.com/unslothai/unsloth",
-          "sourceName": "GitHub 热榜",
-          "date": "2026-12-07"
-        },
-        {
-          "title": "unslothai/unsloth · Local UI to run and train LLMs and diffusion models. Su…",
-          "url": "https://github.com/unslothai/unsloth",
-          "sourceName": "GitHub 热榜",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "unslothai/unsloth · Local UI to run and train LLMs and diffusion models. Su…",
-          "url": "https://github.com/unslothai/unsloth",
-          "sourceName": "GitHub 热榜",
-          "date": "2026-12-09"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-07T03:56:43.340Z",
-        "lastSeenAt": "2026-12-09T07:25:34.863Z",
-        "sourceCount": 1,
-        "updateCount": 3
-      },
-      "impact": [
-        "采用成本与迁移",
-        "维护活跃度与社区"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "Release 与提交活跃度",
-        "真实采用案例"
-      ],
-      "items": [
-        {
-          "date": "2026-12-07",
-          "id": "b01295803dfe",
-          "key": "2026-12-07:b01295803dfe",
-          "title": "unslothai/unsloth · Local UI to run and train LLMs and diffusion models. Su…",
-          "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. · Python · 今日 +476 star",
-          "source": "github",
-          "sourceName": "GitHub 热榜",
-          "url": "https://github.com/unslothai/unsloth",
-          "publishedAt": "2026-12-07T03:56:43.340Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "deepseek"
-          ],
-          "importance": 90,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-08",
-          "id": "b01295803dfe",
-          "key": "2026-12-08:b01295803dfe",
-          "title": "unslothai/unsloth · Local UI to run and train LLMs and diffusion models. Su…",
-          "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. · Python · 今日 +483 star",
-          "source": "github",
-          "sourceName": "GitHub 热榜",
-          "url": "https://github.com/unslothai/unsloth",
-          "publishedAt": "2026-12-08T07:59:06.167Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "deepseek"
-          ],
-          "importance": 90,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-09",
-          "id": "b01295803dfe",
-          "key": "2026-12-09:b01295803dfe",
-          "title": "unslothai/unsloth · Local UI to run and train LLMs and diffusion models. Su…",
-          "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. · Python · 今日 +465 star",
-          "source": "github",
-          "sourceName": "GitHub 热榜",
-          "url": "https://github.com/unslothai/unsloth",
-          "publishedAt": "2026-12-09T07:25:34.863Z",
-          "category": "开源项目",
-          "tags": [
-            "ai",
-            "llm",
-            "deepseek"
-          ],
-          "importance": 85,
           "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
@@ -8947,6 +9143,124 @@
       ]
     },
     {
+      "id": "e8489d1ec8db",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "summary": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
+      "firstSeenAt": "2026-12-30T18:09:34Z",
+      "lastSeenAt": "2026-12-30T18:09:34Z",
+      "sourceCount": 1,
+      "sources": [
+        "Hacker News"
+      ],
+      "heat": 201,
+      "evidence": [
+        {
+          "title": "SpaceX used Anthropic AI to train Grok",
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+          "sourceName": "Hacker News",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "SpaceX used Anthropic AI to train Grok",
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+          "sourceName": "Hacker News",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "SpaceX used Anthropic AI to train Grok",
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+          "sourceName": "Hacker News",
+          "date": "2027-01-02"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-30T18:09:34Z",
+        "lastSeenAt": "2026-12-30T18:09:34Z",
+        "sourceCount": 1,
+        "updateCount": 3
+      },
+      "impact": [
+        "使用流程",
+        "商业化与合规"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "真实用户反馈",
+        "定价、权限与合规说明"
+      ],
+      "items": [
+        {
+          "date": "2026-12-31",
+          "id": "e8489d1ec8db",
+          "key": "2026-12-31:e8489d1ec8db",
+          "title": "SpaceX used Anthropic AI to train Grok",
+          "summary": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
+          "source": "hackernews",
+          "sourceName": "Hacker News",
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+          "publishedAt": "2026-12-30T18:09:34Z",
+          "category": "产品应用",
+          "tags": [
+            "ai",
+            "grok",
+            "anthropic"
+          ],
+          "importance": 70,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2027-01-01",
+          "id": "e8489d1ec8db",
+          "key": "2027-01-01:e8489d1ec8db",
+          "title": "SpaceX used Anthropic AI to train Grok",
+          "summary": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
+          "source": "hackernews",
+          "sourceName": "Hacker News",
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+          "publishedAt": "2026-12-30T18:09:34Z",
+          "category": "产品应用",
+          "tags": [
+            "ai",
+            "grok",
+            "anthropic"
+          ],
+          "importance": 66,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2027-01-02",
+          "id": "e8489d1ec8db",
+          "key": "2027-01-02:e8489d1ec8db",
+          "title": "SpaceX used Anthropic AI to train Grok",
+          "summary": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
+          "source": "hackernews",
+          "sourceName": "Hacker News",
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+          "publishedAt": "2026-12-30T18:09:34Z",
+          "category": "产品应用",
+          "tags": [
+            "ai",
+            "grok",
+            "anthropic"
+          ],
+          "importance": 59,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
       "id": "8129f68e2603",
       "title": "erkamyaman/rust-anything · Rewrite your app in Rust, piece by piece, checked ag…",
       "summary": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Ko…",
@@ -9265,6 +9579,96 @@
       ]
     },
     {
+      "id": "d8ce408c4034",
+      "title": "future-agi/omega · Next-generation open-source framework for long-running, sel…",
+      "summary": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0) · TypeScript · ★ 8445",
+      "firstSeenAt": "2026-12-31T19:15:49Z",
+      "lastSeenAt": "2027-01-02T02:52:54Z",
+      "sourceCount": 1,
+      "sources": [
+        "GitHub 新项目"
+      ],
+      "heat": 171,
+      "evidence": [
+        {
+          "title": "future-agi/omega · Next-generation open-source framework for long-running, sel…",
+          "url": "https://github.com/future-agi/omega",
+          "sourceName": "GitHub 新项目",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "future-agi/omega · Next-generation open-source framework for long-running, sel…",
+          "url": "https://github.com/future-agi/omega",
+          "sourceName": "GitHub 新项目",
+          "date": "2027-01-02"
+        }
+      ],
+      "context": {
+        "firstSeenAt": "2026-12-31T19:15:49Z",
+        "lastSeenAt": "2027-01-02T02:52:54Z",
+        "sourceCount": 1,
+        "updateCount": 2
+      },
+      "impact": [
+        "采用成本与迁移",
+        "维护活跃度与社区"
+      ],
+      "judgment": {
+        "level": "single-source",
+        "text": "单一来源观察，暂不作为已证实行业结论。"
+      },
+      "nextSignal": [
+        "Release 与提交活跃度",
+        "真实采用案例"
+      ],
+      "items": [
+        {
+          "date": "2027-01-01",
+          "id": "d8ce408c4034",
+          "key": "2027-01-01:d8ce408c4034",
+          "title": "future-agi/omega · Next-generation open-source framework for long-running, sel…",
+          "summary": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0) · TypeScript · ★ 8445",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/future-agi/omega",
+          "publishedAt": "2026-12-31T19:15:49Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agi",
+            "agent"
+          ],
+          "importance": 83,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        },
+        {
+          "date": "2027-01-02",
+          "id": "d8ce408c4034",
+          "key": "2027-01-02:d8ce408c4034",
+          "title": "future-agi/omega · Next-generation open-source framework for long-running, sel…",
+          "summary": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0) · TypeScript · ★ 8630",
+          "source": "github",
+          "sourceName": "GitHub 新项目",
+          "url": "https://github.com/future-agi/omega",
+          "publishedAt": "2027-01-02T02:52:54Z",
+          "category": "开源项目",
+          "tags": [
+            "ai",
+            "agi",
+            "agent"
+          ],
+          "importance": 85,
+          "editorNote": "",
+          "alsoReportedBy": [],
+          "unverified": false,
+          "correction": null
+        }
+      ]
+    },
+    {
       "id": "e2820020cd6d",
       "title": "BerriAI/litellm · The fastest, litest AI Gateway. Rust core with Python S…",
       "summary": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and…",
@@ -9557,185 +9961,6 @@
           ],
           "importance": 50,
           "editorNote": "适合作为本地部署的第一份清单",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
-      "id": "49ef9cf5084c",
-      "title": "Claude Ship 上线：智能体可审阅、修复并批准 PR",
-      "summary": "Anthropic 发布 Claude Ship，Claude 可自动审阅、修复并批准 pull request，目标是消除 AI 生成代码大量堆积后形成的评审瓶颈。",
-      "firstSeenAt": "2026-11-23T20:00:00.000Z",
-      "lastSeenAt": "2026-12-21T01:30:52Z",
-      "sourceCount": 2,
-      "sources": [
-        "The Verge AI",
-        "Hacker News"
-      ],
-      "heat": 160,
-      "evidence": [
-        {
-          "title": "Claude Ship 上线：智能体可审阅、修复并批准 PR",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests",
-          "sourceName": "The Verge AI",
-          "date": "2026-11-24"
-        },
-        {
-          "title": "Anthropic to block Claude from being used to pretrain new AI models",
-          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-          "sourceName": "Hacker News",
-          "date": "2026-12-22"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-11-23T20:00:00.000Z",
-        "lastSeenAt": "2026-12-21T01:30:52Z",
-        "sourceCount": 2,
-        "updateCount": 2
-      },
-      "impact": [
-        "开发与协作流程",
-        "权限、可靠性与成本",
-        "使用流程"
-      ],
-      "judgment": {
-        "level": "multi-source",
-        "text": "多来源共同指向同一事件，细节仍以原始证据为准。"
-      },
-      "nextSignal": [
-        "真实任务成功率",
-        "权限边界与人工接管机制",
-        "真实用户反馈"
-      ],
-      "items": [
-        {
-          "date": "2026-11-24",
-          "id": "49ef9cf5084c",
-          "key": "2026-11-24:49ef9cf5084c",
-          "title": "Claude Ship 上线：智能体可审阅、修复并批准 PR",
-          "summary": "Anthropic 发布 Claude Ship，Claude 可自动审阅、修复并批准 pull request，目标是消除 AI 生成代码大量堆积后形成的评审瓶颈。",
-          "source": "rss",
-          "sourceName": "The Verge AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests",
-          "publishedAt": "2026-11-23T20:00:00.000Z",
-          "category": "智能体",
-          "tags": [
-            "Anthropic",
-            "Claude Ship",
-            "编码智能体"
-          ],
-          "importance": 85,
-          "editorNote": "评审自动化落地，权限边界才是关键",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-22",
-          "id": "eeec5d9c8556",
-          "key": "2026-12-22:eeec5d9c8556",
-          "title": "Anthropic to block Claude from being used to pretrain new AI models",
-          "summary": "Anthropic to block Claude from being used to pretrain new AI models",
-          "source": "hackernews",
-          "sourceName": "Hacker News",
-          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-          "publishedAt": "2026-12-21T01:30:52Z",
-          "category": "产品应用",
-          "tags": [
-            "ai",
-            "claude",
-            "anthropic"
-          ],
-          "importance": 72,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        }
-      ]
-    },
-    {
-      "id": "ed165e7d3bab",
-      "title": "《明日方舟：终末地》TGA2026宣传PV",
-      "summary": "欢迎回到罗德岛，管理员。 ---------------- 《明日方舟：终末地》2.0全新篇章即将开启 前往下载：https://www.biligame.com/detail?id=108406",
-      "firstSeenAt": "2026-12-11T02:39:06.000Z",
-      "lastSeenAt": "2026-12-11T02:39:06.000Z",
-      "sourceCount": 1,
-      "sources": [
-        "B 站热榜"
-      ],
-      "heat": 156,
-      "evidence": [
-        {
-          "title": "《明日方舟：终末地》TGA2026宣传PV",
-          "url": "https://www.bilibili.com/video/BV1VeCWzJEgS",
-          "sourceName": "B 站热榜",
-          "date": "2026-12-11"
-        },
-        {
-          "title": "《明日方舟：终末地》TGA2026宣传PV",
-          "url": "https://www.bilibili.com/video/BV1VeCWzJEgS",
-          "sourceName": "B 站热榜",
-          "date": "2026-12-12"
-        }
-      ],
-      "context": {
-        "firstSeenAt": "2026-12-11T02:39:06.000Z",
-        "lastSeenAt": "2026-12-11T02:39:06.000Z",
-        "sourceCount": 1,
-        "updateCount": 2
-      },
-      "impact": [
-        "使用流程",
-        "商业化与合规"
-      ],
-      "judgment": {
-        "level": "single-source",
-        "text": "单一来源观察，暂不作为已证实行业结论。"
-      },
-      "nextSignal": [
-        "真实用户反馈",
-        "定价、权限与合规说明"
-      ],
-      "items": [
-        {
-          "date": "2026-12-11",
-          "id": "ed165e7d3bab",
-          "key": "2026-12-11:ed165e7d3bab",
-          "title": "《明日方舟：终末地》TGA2026宣传PV",
-          "summary": "欢迎回到罗德岛，管理员。 ---------------- 《明日方舟：终末地》2.0全新篇章即将开启 前往下载：https://www.biligame.com/detail?id=108406",
-          "source": "bilibili",
-          "sourceName": "B 站热榜",
-          "url": "https://www.bilibili.com/video/BV1VeCWzJEgS",
-          "publishedAt": "2026-12-11T02:39:06.000Z",
-          "category": "产品应用",
-          "tags": [
-            "ai"
-          ],
-          "importance": 83,
-          "editorNote": "",
-          "alsoReportedBy": [],
-          "unverified": false,
-          "correction": null
-        },
-        {
-          "date": "2026-12-12",
-          "id": "ed165e7d3bab",
-          "key": "2026-12-12:ed165e7d3bab",
-          "title": "《明日方舟：终末地》TGA2026宣传PV",
-          "summary": "欢迎回到罗德岛，管理员。 ---------------- 《明日方舟：终末地》2.0全新篇章即将开启 前往下载：https://www.biligame.com/detail?id=108406",
-          "source": "bilibili",
-          "sourceName": "B 站热榜",
-          "url": "https://www.bilibili.com/video/BV1VeCWzJEgS",
-          "publishedAt": "2026-12-11T02:39:06.000Z",
-          "category": "产品应用",
-          "tags": [
-            "ai"
-          ],
-          "importance": 70,
-          "editorNote": "",
           "alsoReportedBy": [],
           "unverified": false,
           "correction": null

@@ -1,9 +1,9 @@
 {
-  "lastRunAt": "2027-01-01T03:28:03.870Z",
-  "lastReportDate": "2027-01-01",
+  "lastRunAt": "2027-01-02T03:02:00.552Z",
+  "lastReportDate": "2027-01-02",
   "lastModelsUpdate": "2026-11-25",
   "lastRun": {
-    "fetched": 166,
+    "fetched": 170,
     "selected": 18,
     "errors": 0,
     "failedSources": [],
